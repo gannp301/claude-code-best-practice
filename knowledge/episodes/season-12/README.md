@@ -35,11 +35,13 @@
 
 ## S12E01 — The Conjugal Configuration
 
-Series no. 256 · aired 2018-09-24 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 256 · aired 2018-09-24 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy honeymoon at Legoland California and then in New York City. Sheldon has put their lovemaking on a written schedule, which leaves Amy feeling pressured and testy, until he explains the schedule is how he reminds himself to be intimate. They settle on letting him schedule it as long as she never sees the plan.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Mrs. Fowler, Larry Fowler, Neil deGrasse Tyson, Bill Nye
+
+**Guest cast:** Kathy Bates as Mrs. Fowler; Teller as Mr. Fowler; Dr. Neil deGrasse Tyson as Himself; Bill Nye as Himself; Giovanni Bejarano as Bellman; Ciara Renee as Sunny Morrow; Andy Kim as Tour Guide
 
 **Secondary storylines:**
 
@@ -130,11 +132,13 @@ Series no. 256 · aired 2018-09-24 · status `summary` · confidence high · sou
 
 ## S12E02 — The Wedding Gift Wormhole
 
-Series no. 257 · aired 2018-09-27 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 257 · aired 2018-09-27 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy cannot work out what Leonard and Penny's wedding present, a glass rod, is for, decide it is a clue to a scavenger hunt and follow it to the coffee shop where they first met. There they find a crystal locket in the lost-and-found box and take it as the real gift. The rod is actually a crystal chakra wand Raj gave Howard and Bernadette, who regifted it to Leonard and Penny.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Bert Kibbler, Venkatesh Koothrappali
+
+**Guest cast:** Kevin Sussman as Stuart; Brian George as Dr. Koothrappali; Brian Posehn as Bert; Lauren Lapkus as Denise; Luis Aldana as Greg; Kikey Castillo as Leslie
 
 **Secondary storylines:**
 
@@ -224,11 +228,13 @@ Series no. 257 · aired 2018-09-27 · status `summary` · confidence high · sou
 
 ## S12E03 — The Procreation Calculation
 
-Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj meets Anu, the hotel concierge his father found, whose blunt, practical view of marriage startles him; he calls it off on the first planning date and she wins him back by proposing on one knee. Raj's compatibility questionnaire exposes that Penny does not want children while Leonard does. Leonard is hurt but decides having Penny matters more, and she rents him a 1966-style Batmobile for a day.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Anu, Denise, Wyatt, Halley Wolowitz, Neil Michael Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Keith Carradine as Wyatt; Lauren Lapkus as Denise; Rati Gupta as Anu; Matt Knudsen as Waiter
 
 **Secondary storylines:**
 
@@ -317,11 +323,13 @@ Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sou
 
 ## S12E04 — The Tam Turbulence
 
-Series no. 259 · aired 2018-10-11 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 259 · aired 2018-10-11 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Tam, Sheldon's childhood best friend from Texas, visits Caltech with his son, but Sheldon refuses to see him and has him on his enemies list. Tam believes they simply drifted apart. Sheldon eventually explains that Tam promised to move to California with him and stayed behind for a girlfriend; Tam says he was happy and proud of Sheldon, and they reconcile.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Tam Nguyen, George Cooper Jr., Anu
+
+**Guest cast:** Jerry O'Connell as Georgie; Rati Gupta as Anu; Robert Wu as Tam
 
 **Secondary storylines:**
 
@@ -403,11 +411,13 @@ Series no. 259 · aired 2018-10-11 · status `summary` · confidence high · sou
 
 ## S12E05 — The Planetarium Collision
 
-Series no. 260 · aired 2018-10-18 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 260 · aired 2018-10-18 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Frustrated that Amy's own research leaves her little time for their super-asymmetry work, Sheldon gets President Siebert to pull her off her project. Amy, finding a Dr. Park taking it over, is furious at losing her independent identity, and Siebert says reversing it is not easy. After dream advice from Professor Proton, Sheldon wakes her and the two talk through their fears.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, President Siebert, Arthur Jeffries
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries; Joshua Malina as President Siebert; Eddie Shin as Dr. Park; Alison Martin as Andrea; Hermie Castillo as Colin
 
 **Secondary storylines:**
 
@@ -487,11 +497,13 @@ Series no. 260 · aired 2018-10-18 · status `summary` · confidence high · sou
 
 ## S12E06 — The Imitation Perturbation
 
-Series no. 261 · aired 2018-10-25 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 261 · aired 2018-10-25 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard dresses as Sheldon for Halloween, which wounds Sheldon once he understands people are laughing at him. Bernadette reveals the costume was her payback for Sheldon's jabs at Howard and at Halley, and at Leonard and Penny's party Sheldon and Amy retaliate by dressing as Howard and Bernadette. Sheldon and Bernadette later bond over childhoods of being small and mocked.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Anu, Bert Kibbler, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Posehn as Bert; Rati Gupta as Anu; Pamela Adlon as Halley; David Theune as Dr. Graybel
 
 **Secondary storylines:**
 
@@ -571,11 +583,13 @@ Series no. 261 · aired 2018-10-25 · status `summary` · confidence high · sou
 
 ## S12E07 — The Grant Allocation Derivation
 
-Series no. 262 · aired 2018-11-01 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 262 · aired 2018-11-01 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** President Siebert hands Leonard the job of awarding surplus grant money, and colleagues immediately suck up to him. Leonard cannot choose among Raj's telescope software, Kripke's project and Dr. Lee's crow research, realizes he will be resented whatever he picks, and awards the money to himself for a laser.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, President Siebert, Barry Kripke, Halley Wolowitz, Neil Michael Wolowitz
+
+**Guest cast:** Joshua Malina as President Siebert; John Ross Bowie as Barry Kripke; Maribeth Monroe as Doctor Lee
 
 **Secondary storylines:**
 
@@ -655,11 +669,13 @@ Series no. 262 · aired 2018-11-01 · status `summary` · confidence high · sou
 
 ## S12E08 — The Consummation Deviation
 
-Series no. 263 · aired 2018-11-08 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 263 · aired 2018-11-08 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Anu proposes that she and Raj have sex before the wedding, and Raj's nerves bring back his selective mutism at her hotel. He explains, she admits she dislikes all music, and the next morning they have sex in the shower. Sheldon tries to bond with Larry Fowler, loses him to Howard's magic, and ends up bonding with Mrs. Fowler after learning Amy has used him as an excuse to avoid her mother.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Anu, Larry Fowler, Mrs. Fowler
+
+**Guest cast:** Kevin Sussman as Stuart; Kathy Bates as Mrs. Fowler; Teller as Mr. Fowler; Rati Gupta as Anu
 
 **Secondary storylines:**
 
@@ -742,11 +758,13 @@ Series no. 263 · aired 2018-11-08 · status `summary` · confidence high · sou
 
 ## S12E09 — The Citation Negation
 
-Series no. 264 · aired 2018-11-15 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 264 · aired 2018-11-15 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy hand Leonard the job of checking their super-asymmetry citations, and in the library he and Raj find an untranslated Russian paper showing that the model was proposed earlier and is flawed. Leonard reluctantly breaks the news; Sheldon wrecks his whiteboard and the couple sink into days of depression in their pajamas.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Denise
+
+**Guest cast:** Lauren Lapkus as Denise
 
 **Secondary storylines:**
 
@@ -825,11 +843,13 @@ Series no. 264 · aired 2018-11-15 · status `summary` · confidence high · sou
 
 ## S12E10 — The VCR Illumination
 
-Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** A despondent Sheldon reexamines every opinion he holds until Leonard produces an emergency pep talk Sheldon taped as a boy. His late father had recorded a high school football game over it, but George's halftime speech about learning from defeat moves Sheldon, and Amy's remark about symmetry between father and son leads her to propose that symmetry and asymmetry are observer-relative, reviving the theory.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter, George Cooper Sr., George Cooper Jr.
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Iain Armitage as Young Sheldon; Lance Barber as George Sr.; Montana Jordan as Georgie; Kurt Scholler as Judge
 
 **Secondary storylines:**
 
@@ -924,11 +944,13 @@ Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sou
 
 ## S12E11 — The Paintball Scattering
 
-Series no. 266 · aired 2019-01-03 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 266 · aired 2019-01-03 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** The published super-asymmetry paper is hailed as a triumph, but Siebert wants Amy alone to do the publicity, and a Wired headline crediting the neurobiologist leaves Sheldon jealous. He fights with her during a paintball match, then walks out of their first joint interview when asked about the Russian scientists' earlier work, leaving Amy to carry it.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Anu, President Siebert
+
+**Guest cast:** Kevin Sussman as Stuart; Joshua Malina as President Siebert; Lauren Lapkus as Denise; Rati Gupta as Anu; Hira Ambrosino as Cynthia
 
 **Secondary storylines:**
 
@@ -1009,11 +1031,13 @@ Series no. 266 · aired 2019-01-03 · status `summary` · confidence high · sou
 
 ## S12E12 — The Propagation Proposition
 
-Series no. 267 · aired 2019-01-10 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 267 · aired 2019-01-10 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny's ex Zack, newly rich from selling his company and married to the similarly sweet and dim Marissa, reveals he is infertile and asks Leonard to donate sperm. Leonard is flattered, Penny is unsettled given her decision not to have children, and Sheldon suggests she may object to a child that is his but not hers. Leonard offers to refuse; Penny says it is his choice.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Zack Johnson, Anu, Venkatesh Koothrappali
+
+**Guest cast:** Brian George as Dr. Koothrappali; Brian Thomas Smith as Zack; Rati Gupta as Anu; Lindsey Kraft as Marissa; Shay Ali as Greg; Chip Chinery as Bob
 
 **Secondary storylines:**
 
@@ -1092,11 +1116,13 @@ Series no. 267 · aired 2019-01-10 · status `summary` · confidence high · sou
 
 ## S12E13 — The Confirmation Polarization
 
-Series no. 268 · aired 2019-01-17 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 268 · aired 2019-01-17 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Fermilab physicists Greg Pemberton and Kevin Campbell accidentally confirm super-asymmetry with kaon data, opening a path to a Nobel Prize. Because a submission allows only three names, they plan to name Sheldon and drop Amy. Amy is willing to step aside, but Sheldon has Caltech insist she be included, and Siebert agrees despite the coming fight.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, President Siebert, Greg Pemberton, Kevin Campbell
+
+**Guest cast:** Joshua Malina as President Siebert; Sean Astin as Dr. Pemberton; Kal Penn as Dr. Campbell; Caleb Pierce as Jess
 
 **Secondary storylines:**
 
@@ -1184,11 +1210,13 @@ Series no. 268 · aired 2019-01-17 · status `summary` · confidence high · sou
 
 ## S12E14 — The Meteorite Manifestation
 
-Series no. 269 · aired 2019-01-31 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 269 · aired 2019-01-31 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard and Bernadette's new neighbor Andy installs a balcony with motion-activated floodlights that ruin their deck and hot tub. Sheldon gleefully helps with the city paperwork, discovers the Wolowitzes built their own deck and bathroom work without permits, and agonizes over reporting them before putting friendship first and reporting only Andy, whose balcony crosses the property line.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Bert Kibbler
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Posehn as Bert; Lauren Lapkus as Denise; Andy Daly as Nathan; Joel McCrary as Andy; Minerva Garcia as Linda
 
 **Secondary storylines:**
 
@@ -1276,11 +1304,13 @@ Series no. 269 · aired 2019-01-31 · status `summary` · confidence high · sou
 
 ## S12E15 — The Donation Oscillation
 
-Series no. 270 · aired 2019-02-07 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 270 · aired 2019-02-07 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard agrees to donate for Zack and Marissa and must abstain for days, but Penny tries to seduce him. Her visiting father Wyatt suggests she is really upset with herself about the no-baby decision; she admits it and he promises support either way. Leonard then decides he could not bear having a child he could not be father to and backs out.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Wyatt, Zack Johnson, Anu
+
+**Guest cast:** Keith Carradine as Wyatt; Brian Thomas Smith as Zack; Rati Gupta as Anu; Lindsey Kraft as Marissa; Eric Nenniger as Neil
 
 **Secondary storylines:**
 
@@ -1372,11 +1402,13 @@ Series no. 270 · aired 2019-02-07 · status `summary` · confidence high · sou
 
 ## S12E16 — The D&D Vortex
 
-Series no. 271 · aired 2019-02-21 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 271 · aired 2019-02-21 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** After Sheldon is so thrilled to meet William Shatner on Wil Wheaton's Professor Proton show that he vomits on him, he learns Wil runs a secret celebrity Dungeons & Dragons game. Leonard is invited to replace Stuart, tells Penny, and is expelled when the news reaches the women. The guys apologize, but Wil is already playing with Penny, Amy and Bernadette.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Wil Wheaton, William Shatner, Kevin Smith, Joe Manganiello, Kareem Abdul-Jabbar
+
+**Guest cast:** Kevin Sussman as Stuart; Wil Wheaton as Himself; Kevin Smith as Himself; William Shatner as Himself; Joe Manganiello as Himself; Kareem Abdul-Jabbar as Himself
 
 **Secondary storylines:**
 
@@ -1458,11 +1490,13 @@ Series no. 271 · aired 2019-02-21 · status `summary` · confidence high · sou
 
 ## S12E17 — The Conference Valuation
 
-Series no. 272 · aired 2019-03-07 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 272 · aired 2019-03-07 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** At a San Diego pharmaceutical conference, rival recruiter Danny Jacobs offers Penny a job, and Bernadette's dismissive remarks push her to consider it until Bernadette praises her as the best salesperson she has seen; Penny stays. Back home, Sheldon runs experiments from a child-study book on Halley and Michael, and Leonard realizes his mother experimented on him throughout childhood.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter, Halley Wolowitz, Neil Michael Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; Pamela Adlon as Halley; Chasty Ballesteros as Karen; Jason Kravits as Danny; Andre Boyer as Kwame; Ben Rauch as Darren
 
 **Secondary storylines:**
 
@@ -1548,11 +1582,13 @@ Series no. 272 · aired 2019-03-07 · status `summary` · confidence high · sou
 
 ## S12E18 — The Laureate Accumulation
 
-Series no. 273 · aired 2019-04-04 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 273 · aired 2019-04-04 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Pemberton and Campbell charm the public, including on Ellen, while Caltech plans a reception with Nobel laureates. Sheldon's past insults lead George Smoot, Kip Thorne and others to reject his cookies, though Leonard and Penny help get guests to attend. When the rivals crash the party, Leonard silences Sheldon but Amy explodes and calls them frauds.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, President Siebert, Greg Pemberton, Kevin Campbell, George Smoot, Kip Thorne, Frances H. Arnold, Ellen DeGeneres, Halley Wolowitz, Neil Michael Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Joshua Malina as President Siebert; Sean Astin as Dr. Pemberton; Kal Penn as Dr. Campbell; Dr. George F. Smoot as Himself; Dr. Frances H. Arnold as Herself; Kip Thorne as Himself
 
 **Secondary storylines:**
 
@@ -1635,11 +1671,13 @@ Series no. 273 · aired 2019-04-04 · status `summary` · confidence high · sou
 
 ## S12E19 — The Inspiration Deprivation
 
-Series no. 274 · aired 2019-04-18 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 274 · aired 2019-04-18 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Janine Davis and Siebert rebuke Sheldon and Amy for risking the Nobel and pull their publicity, stressing Amy would be only the fourth woman to win in Physics. Sensory deprivation tanks soothe Sheldon but give Amy visions of failing all women. Unsure how to help, Sheldon simply holds her and sings 'Soft Kitty', and Amy returns to HR ready to campaign.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, President Siebert, Janine Davis, Bert Kibbler
+
+**Guest cast:** Regina King as Mrs. Davis; Joshua Malina as President Siebert; Brian Posehn as Bert; Brooke Dillman as Bebe
 
 **Secondary storylines:**
 
@@ -1722,11 +1760,13 @@ Series no. 274 · aired 2019-04-18 · status `summary` · confidence high · sou
 
 ## S12E20 — The Decision Reverberation
 
-Series no. 275 · aired 2019-04-25 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 275 · aired 2019-04-25 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny urges people-pleasing Leonard to decide for himself; he claims Sheldon's spot, picks food, and demands Caltech back his plasma physics proposal or he will leave. Sheldon worries he will fail, Amy reads that worry as care, and Siebert rejects the proposal but keeps Leonard by making him co-lead of a photon entanglement project.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Anu, President Siebert
+
+**Guest cast:** Joshua Malina as President Siebert; Rati Gupta as Anu; David Theune as Dr. Graybel; Angela Lin as Maritza; Elijah Isaiah Cook as Terry
 
 **Secondary storylines:**
 
@@ -1812,11 +1852,13 @@ Series no. 275 · aired 2019-04-25 · status `summary` · confidence high · sou
 
 ## S12E21 — The Plagiarism Schism
 
-Series no. 276 · aired 2019-05-02 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 276 · aired 2019-05-02 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Kripke says Pemberton plagiarized his thesis, which could knock him out of the Nobel race; Sheldon and Amy decide to win on merit, but Leonard quietly obtains the proof. Sheldon and Amy hand the evidence to Pemberton and Campbell rather than use it, Campbell learns of the fraud, admits sleeping with Pemberton's ex-wife, and afterwards publishes it, getting both rivals fired.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, President Siebert, Barry Kripke, Greg Pemberton, Kevin Campbell
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Joshua Malina as President Siebert; Sean Astin as Dr. Pemberton; Kal Penn as Dr. Campbell; Mimi Gianopulos as Trina
 
 **Secondary storylines:**
 
@@ -1898,11 +1940,13 @@ Series no. 276 · aired 2019-05-02 · status `summary` · confidence high · sou
 
 ## S12E22 — The Maternal Conclusion
 
-Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Beverly visits and seems genuinely warm, taking interest in Leonard's photon entanglement lab, until Leonard learns she is researching a book on how her parenting affected her adult children. Furious, he plans to list her failures but instead forgives her and himself, and Beverly is moved to hug him.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Beverly Hofstadter, Anu
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; Lauren Lapkus as Denise; Rati Gupta as Anu; Todd Giebenhain as Mitch
 
 **Secondary storylines:**
 
@@ -1992,11 +2036,13 @@ Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sou
 
 ## S12E23 — The Change Constant
 
-Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** After a prank call from Kripke, Sheldon and Amy learn they have won the Nobel Prize in Physics. Press attention rattles Sheldon, and unflattering photos upset Amy, who gets a Raj-guided makeover that Sheldon begs her to undo. At the Cheesecake Factory, Penny's point that change is constant helps him accept it, and she pushes him into the newly fixed elevator.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, President Siebert, Barry Kripke
+
+**Guest cast:** Joshua Malina as President Siebert; John Ross Bowie as Barry Kripke; Dinora Walcott as Reporter #1; Blair Hickey as Reporter #2; Rodney J. Hobbs as Reporter #3
 
 **Secondary storylines:**
 
@@ -2086,11 +2132,13 @@ Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 ## S12E24 — The Stockholm Syndrome
 
-Series no. 279 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes
+Series no. 279 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Two months later the gang flies to Stockholm for Sheldon and Amy's Nobel ceremony; Penny is secretly pregnant and Howard and Bernadette have left their kids for the first time. Sheldon's self-centred reaction to the pregnancy and the parents' worries drive friends to talk of leaving, until Amy tells him he broke their hearts. He discards his long, egotistical speech to honor his friends and family.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, Stuart Bloom, Halley Wolowitz, Neil Michael Wolowitz, Sarah Michelle Gellar
+
+**Guest cast:** Kevin Sussman as Stuart; Sarah Michelle Gellar as Herself; Brian Posehn as Bert; Thomas Albany as King of Sweden; Sailah Nicol as Halley Wolowitz; Nate Ash as Michael Wolowitz; Ulf Bjorlin as Announcer
 
 **Secondary storylines:**
 
