@@ -2368,13 +2368,132 @@
   "writer": "Story:  Chuck Lorre & Bill Prady & Tara Hernandez; Teleplay:  Steven Molaro & Eric Kaplan & Steve Holland",
   "us_viewers_millions": "15.04",
   "production_code": "3X6869",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Raj organizes an all-weekend marathon of the new Star Wars online game, but Sheldon has already promised to attend Amy's aunt Flora's 93rd birthday. Sheldon gets out of going when Amy sarcastically tells him to stay if gaming matters more, and after a painful party Amy, coached by Penny, makes a scene.",
+  "secondary": [
+   "Howard is maneuvered into bringing Bernadette, whose gleeful playing irritates the guys",
+   "Raj explodes about how the group changed once the others got girlfriends",
+   "The marathon ends when Howard's mother arrives demanding he come home"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "howard",
+   "raj",
+   "penny",
+   "amy",
+   "bernadette",
+   "stuart"
+  ],
+  "interactions": [
+   "Sheldon offers Penny Gummy bears or Cooper Coupons to manipulate Amy; she refuses",
+   "Stuart suggests an Excalibur sword cane or a Batman utility belt as a gift for Flora",
+   "Howard and later Sheldon play a whip-crack app to mock whipped boyfriends, including Howard",
+   "Penny and Amy play quarters and Amy is so good that Penny gets drunk",
+   "Amy redeems a coupon at once for a trip to the California Science Center"
+  ],
+  "relationships": [
+   "Amy's relatives doubted Sheldon exists, after her invented boyfriend Armin",
+   "Penny outwardly tells Leonard he is free to play, acting it up",
+   "Bernadette pushes Howard into matching robes and divides his attention",
+   "Raj feels left behind as the only one without a girlfriend"
+  ],
+  "emotional": [
+   "Amy is hurt at being mocked for lacking a boyfriend",
+   "Raj is bitter and lonely",
+   "Amy admits she wanted to show Sheldon off"
+  ],
+  "decisions": [
+   "Sheldon stays home on a technicality",
+   "Howard invites Bernadette and buys her a laptop and the game",
+   "Sheldon concedes Amy's point and compensates her with coupons"
+  ],
+  "science": [
+   "Sheldon checks required inoculations with the CDC for Orange County"
+  ],
+  "pop_culture": [
+   "Star Wars: The Old Republic",
+   "Excalibur",
+   "Batman utility belt",
+   "Darth Maul print",
+   "whip-crack phone app"
+  ],
+  "running_jokes": [
+   "Relationship Agreement (72 hours notice)",
+   "Cooper Coupons",
+   "whip-crack sound",
+   "Howard's mother shouting",
+   "Raj's loneliness"
+  ],
+  "objects_locations": [
+   "apartment 4A",
+   "comic book store",
+   "Penny's apartment",
+   "Excalibur sword",
+   "laptops",
+   "Aunt Flora's nursing home in Orange County"
+  ],
+  "continuity": [
+   "Returns to the invented boyfriend story Amy used before (spelled Arman in the wiki)",
+   "Sheldon had earlier said he was an Empire man (S04E03)",
+   "Excalibur replica at the store follows S05E05 (wiki)",
+   "Amy is from Glendale"
+  ],
+  "consequences": [
+   "Sheldon owes Amy a Science Center trip"
+  ],
+  "contradictions": [
+   "Wiki spells Amy's invented boyfriend Arman; the name is not in Wikipedia",
+   "Wikipedia says Amy goes home and tells Penny her feelings, then makes a scene; wiki agrees but adds her relatives' doubts"
+  ],
+  "character_info": [
+   {
+    "character": "amy",
+    "fact": "Excellent at the drinking game quarters",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Has an aunt Flora turning 93 who lives in a nursing home in Orange County",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Previously invented a miniature-horse-breeder boyfriend",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Resents being the only one without a girlfriend",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Plays the healer and enjoys the Star Wars game loudly",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "His mother climbs the stairs to fetch him when his phone is off",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Outburst about being left behind"
+   },
+   {
+    "character": "amy",
+    "why": "Shows her wish to be seen with a boyfriend"
+   }
+  ]
  },
  {
   "id": "S05E20",
@@ -2387,13 +2506,129 @@
   "writer": "Story: Chuck Lorre & Bill Prady & Maria Ferrari; Teleplay: Steven Molaro & Jim Reynolds & Steve Holland",
   "us_viewers_millions": "13.96",
   "production_code": "3X6870",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Penny spends a residual check on vintage 1975 Mego Star Trek transporter toys for Sheldon and Leonard, who refuse to open them. Sheldon, urged by his Spock action figure in a dream, plays with his, breaks it and swaps it for Leonard's, then is haunted until the truth comes out.",
+  "secondary": [
+   "Raj asks his parents to arrange a match; Lakshmi turns out to be a lesbian who assumed he was gay, and he considers a sham marriage",
+   "Howard and Bernadette give Raj a Yorkie puppy, which he names Cinnamon"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "v-m-koothrappali",
+   "mrs-koothrappali"
+  ],
+  "interactions": [
+   "Penny jokes about opening toys and her mother's view of virginity",
+   "Spock's voice tells Sheldon that leaving a toy unused is illogical",
+   "Spock says he is ashamed; Sheldon throws him away and is attacked by a Gorn",
+   "Leonard opens his box to honor Penny's gift and finds it broken",
+   "Howard tells Raj not to settle for a woman who has slept with more women than he has"
+  ],
+  "relationships": [
+   "Penny repays the guys for constantly eating their food",
+   "Lakshmi and Raj get along well before the disclosure",
+   "Howard and Bernadette look after Raj",
+   "Bernadette privately suspects Raj is not just metrosexual"
+  ],
+  "emotional": [
+   "Sheldon's guilt over the swap",
+   "Raj's loneliness in the face of going to the wedding alone",
+   "Penny's disappointment that they won't open the toys"
+  ],
+  "decisions": [
+   "Raj asks for an arranged match",
+   "Sheldon swaps the boxes and later cannot bring himself to swap them back",
+   "Leonard decides never to sell the gift, so opens it",
+   "Raj weighs a marriage of convenience"
+  ],
+  "science": [
+   "Vulcan's two suns in Sheldon's dream",
+   "whiteboard physics likened to seeing the universe naked"
+  ],
+  "pop_culture": [
+   "Star Trek (Spock, Vulcan, Gorn, transporter)",
+   "Mego toys",
+   "Label maker",
+   "Skype"
+  ],
+  "running_jokes": [
+   "Penny eating their food",
+   "mint-in-box collecting",
+   "Sheldon rarely hugs",
+   "Gorn-infested dreams from guilt",
+   "rumors that Raj is gay"
+  ],
+  "objects_locations": [
+   "Mego transporter toys",
+   "Spock action figure",
+   "comic book store",
+   "label maker",
+   "Cheesecake-funded residual check",
+   "Cinnamon the Yorkie"
+  ],
+  "continuity": [
+   "Penny's hemorrhoid commercial money",
+   "Sheldon's Gorn dreams recall S04E07",
+   "Lakshmi was mentioned as a prospective date in S03E07",
+   "Leonard Nimoy voices Spock (Sheldon had a restraining order from him, S03E16)",
+   "First appearance of Cinnamon"
+  ],
+  "consequences": [
+   "Raj gets Cinnamon, his dog",
+   "Leonard's gift turns out broken and Sheldon's act is exposed"
+  ],
+  "contradictions": [
+   "Bernadette hands over the puppy without fear although S03E05 says she was once bitten and dislikes puppies (wiki)",
+   "Wiki says Penny also gave Leonard a label maker and a transporter; reads as confused"
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Gets residual checks from a hemorrhoid commercial",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Saves hugs for special occasions",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Keeps a Spock figurine and values unopened collectibles",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Asked his parents to arrange a match",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Owns a Yorkshire terrier named Cinnamon, a gift from Howard and Bernadette",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Arranged-match date and gift of Cinnamon"
+   },
+   {
+    "character": "sheldon",
+    "why": "Spock guilt dream"
+   }
+  ]
  },
  {
   "id": "S05E21",
@@ -2406,13 +2641,126 @@
   "writer": "Story: Bill Prady & Steven Molaro & Steve Holland; Teleplay: Chuck Lorre & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "13.29",
   "production_code": "3X6871",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Howard is hired to maintain Stephen Hawking's wheelchair during a Caltech visit, and Sheldon, having insulted Howard's job, must do humiliating tasks before Howard will pass Hawking his Higgs boson paper. Howard had already delivered it, and Hawking meets Sheldon only to point out an arithmetic error that sinks the paper, and Sheldon faints.",
+  "secondary": [
+   "Sheldon polishes belt buckles, wears a French maid outfit through the cafeteria, does laundry and helps Mrs. Wolowitz try on a dress"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "howard",
+   "raj",
+   "penny",
+   "bernadette",
+   "stephen-hawking"
+  ],
+  "interactions": [
+   "Sheldon likens meeting Hawking to meeting a person in a world of dogs",
+   "Penny, seeing Sheldon wash leopard-print underwear, first assumes it is Amy's",
+   "Bernadette thinks Howard is cruel until she recalls taking his mother dress shopping",
+   "Howard asks for a compliment; Sheldon says his work is just not worth doing",
+   "Hawking calls the error a big one and notes another fainter"
+  ],
+  "relationships": [
+   "Howard exploits Sheldon's hero worship to even the score for insults",
+   "Howard ultimately does Sheldon a favor before the tasks end"
+  ],
+  "emotional": [
+   "Sheldon's desperate idolization and joy at the invitation",
+   "Howard's hurt over constant contempt for his job"
+  ],
+  "decisions": [
+   "Howard hands over the paper days before finishing the tasks",
+   "Sheldon accepts every task"
+  ],
+  "science": [
+   "Higgs boson paper proposing it is a black hole accelerating backwards through time",
+   "arithmetic error on page two",
+   "binary ASCII code",
+   "Hawking's singularity theorems on whiteboards"
+  ],
+  "pop_culture": [
+   "Stephen Hawking",
+   "Twelve Labors of Hercules",
+   "French maid costume",
+   "Princess Leia and Jabba diorama",
+   "Boba Fett print"
+  ],
+  "running_jokes": [
+   "Sheldon mocking Howard's lack of a doctorate",
+   "Mrs. Wolowitz shouting",
+   "Sheldon's restraining orders",
+   "Howard's belt buckles"
+  ],
+  "objects_locations": [
+   "Hawking's wheelchair",
+   "Caltech cafeteria",
+   "laundry room",
+   "dress shop",
+   "Howard's bedroom",
+   "belt buckle collection"
+  ],
+  "continuity": [
+   "Howard earlier imitated Hawking's voice to prank Sheldon (S04E21)",
+   "Restraining orders from Nimoy, Sagan and Stan Lee are recalled",
+   "Sheldon similarly pitched a paper to George Smoot (S02E17)"
+  ],
+  "consequences": [
+   "Sheldon's first meeting with Hawking, who later keeps in touch by video or phone"
+  ],
+  "contradictions": [
+   "Howard says he owns one belt although he wears many across the series (wiki)",
+   "Sheldon denies ever saying Howard is bad at his job despite calling him a minor-league engineer in S04E07 (wiki)"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Regards Hawking as perhaps his only intellectual equal",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Faints on learning of his mistake",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Was hired to maintain Hawking's wheelchair",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Bought a French maid outfit for Bernadette",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Collects belt buckles",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Calls himself the group historian",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Meets his idol Stephen Hawking"
+   },
+   {
+    "character": "howard",
+    "why": "Works for Hawking"
+   }
+  ]
  },
  {
   "id": "S05E22",
@@ -2425,13 +2773,140 @@
   "writer": "Story: Billy Prady & Steve Holland & Eric Kaplan; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
   "us_viewers_millions": "12.65",
   "production_code": "3X6872",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "At Howard's bachelor party, a drunk Raj's toast reveals Howard's sexual past, and Wil Wheaton records it and posts it on YouTube. Bernadette is devastated and questions the marriage until Howard's heartfelt apology, relayed through Penny, wins her back.",
+  "secondary": [
+   "Bernadette turns on Penny for setting them up while knowing Howard's history",
+   "Leonard tries to prove he can be wild by proposing laundry-room sex, and Penny declines"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "howard",
+   "raj",
+   "penny",
+   "bernadette",
+   "amy",
+   "stuart",
+   "barry-kripke",
+   "wil-wheaton",
+   "captain-sweatpants"
+  ],
+  "interactions": [
+   "Over lunch the guys pick species to merge with: Raj swan, Leonard horse, Howard kangaroo, Sheldon lichen",
+   "Sheldon warns Wil Wheaton about being Howard's friend",
+   "Sheldon's toast falls flat apart from a double bazinga",
+   "Stuart says he is unhappy living in the back of the store; Kripke complains there are no strippers",
+   "Penny answers Bernadette insensitively; Amy films bridal-party questions"
+  ],
+  "relationships": [
+   "Raj calls Howard his best friend who ended his loneliness",
+   "Bernadette and Howard's engagement nearly breaks, then holds",
+   "Sheldon calls Howard a good friend"
+  ],
+  "emotional": [
+   "Bernadette feels she does not know the man she is marrying",
+   "Howard is ashamed of his past",
+   "Penny is moved to tears by the apology",
+   "Stuart's loneliness"
+  ],
+  "decisions": [
+   "Howard promises no strippers",
+   "Howard credits Bernadette for who he is now",
+   "Bernadette keeps the wedding on while still angry"
+  ],
+  "science": [
+   "symbiosis of algae and fungi in lichens"
+  ],
+  "pop_culture": [
+   "Sailor Moon",
+   "Comic-Con",
+   "YouTube",
+   "Napa Valley wine train",
+   "Peter Pan's Lost Boys"
+  ],
+  "running_jokes": [
+   "Howard's womanizing past",
+   "Sheldon's bazinga",
+   "Raj's Grasshopper cocktail",
+   "Amy's enthusiasm for female friendship"
+  ],
+  "objects_locations": [
+   "Caltech cafeteria",
+   "bachelor party venue",
+   "Bernadette's apartment 306",
+   "laundry room",
+   "Penny's apartment"
+  ],
+  "continuity": [
+   "Stories recall the second cousin (S03E08) and the Las Vegas role-playing prostitute (S02E21)",
+   "First of the three wedding-arc episodes",
+   "Howard and Bernadette's families were neighbors in Poland per the episode notes"
+  ],
+  "consequences": [
+   "The toasts are public on YouTube",
+   "Howard and Bernadette reconcile"
+  ],
+  "contradictions": [
+   "Wiki says the group video-watching image was only a promo, not an actual scene"
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Lost his virginity to his second cousin",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Had group sex with a woman dressed as Sailor Moon at Comic-Con",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Leonard and Raj once paid a Jewish role-playing prostitute in Las Vegas for him after Leslie dumped him",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Lives in apartment 306",
+    "class": "INFERRED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Lives in the back of his comic book store and says he is 37",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Favorite drink on show: Grasshopper",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Drinks alcohol at the party as part of the stag convention",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Confronts his past and keeps the engagement"
+   },
+   {
+    "character": "bernadette",
+    "why": "Learns about Howard's history"
+   },
+   {
+    "character": "raj",
+    "why": "His toast exposes Howard"
+   }
+  ]
  },
  {
   "id": "S05E23",
@@ -2444,13 +2919,147 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Jim Reynolds; Teleplay: Bill Prady & Steve Holland & Maria Ferrari",
   "us_viewers_millions": "13.91",
   "production_code": "3X6873",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.",
+  "secondary": [
+   "After sex with Penny, Leonard blurts a proposal; she later says no but stays with him",
+   "Amy tries to transfer Sheldon's attachments onto herself and succeeds enough to unsettle him, ending in a Star Trek doctor role-play"
+  ],
+  "characters": [
+   "howard",
+   "bernadette",
+   "leonard",
+   "penny",
+   "sheldon",
+   "amy",
+   "raj",
+   "mike-rostenkowski"
+  ],
+  "interactions": [
+   "Leonard and Penny breathe sulfur hexafluoride to deepen their voices",
+   "Amy serves Super Mario Bros. music, strawberry Quik and spaghetti with hot dog pieces",
+   "Sheldon asks Leonard for advice about women over three-dimensional chess, which Leonard wins",
+   "Mike shows murder-scene photos and cracks walnuts, then says Bernadette can find someone else if Howard dies",
+   "Leonard asks on the stairs whether they are still dating; Penny says yes"
+  ],
+  "relationships": [
+   "Mike Rostenkowski accepts Howard because of the space flight",
+   "Leonard and Penny, in a trial-run reunion, have sex for the first time since S03E23",
+   "Amy and Sheldon move toward physical play after two years",
+   "Bernadette supports Howard's dream even if it delays the wedding"
+  ],
+  "emotional": [
+   "Howard's relief turns to dread of dying in space",
+   "Penny is upset Leonard is moving too fast",
+   "Sheldon is disturbed by intrusive affection for Amy"
+  ],
+  "decisions": [
+   "Howard goes to Mike to get out of it and fails",
+   "Penny declines the proposal",
+   "Sheldon lets Amy continue"
+  ],
+  "science": [
+   "sulfur hexafluoride lowers voice pitch",
+   "neurobiology of emotional attachment and transference",
+   "Soyuz pressurization test",
+   "International Space Station telescope"
+  ],
+  "pop_culture": [
+   "Super Mario Bros.",
+   "LEGO Indiana Jones",
+   "Dirty Dancing final dance",
+   "The Flash",
+   "Star Trek original series medical uniform",
+   "Amtrak junior conductor",
+   "Rocky and Bullwinkle"
+  ],
+  "running_jokes": [
+   "Sheldon's germ fear (long underwear, Purell)",
+   "Sheldon's Date Night rules",
+   "Howard's mother"
+  ],
+  "objects_locations": [
+   "tuxedo shop",
+   "apartment stairwell",
+   "Amy's apartment",
+   "Mike's house with a cupboard of shotguns",
+   "LEGO store"
+  ],
+  "continuity": [
+   "First appearance of Mike Rostenkowski",
+   "Hot dog spaghetti, Sheldon's mother's dish, recalls an earlier spaghetti episode (The Spaghetti Catalyst)",
+   "Sheldon's Mario hours recall S02E02",
+   "Penny has a Cookie Monster tattoo"
+  ],
+  "consequences": [
+   "Howard's launch is moved up, forcing the wedding plans to change (S05E24)",
+   "Amy gets a physical foothold with Sheldon"
+  ],
+  "contradictions": [
+   "Physics goof: an SF6-filled balloon should sink, but it floats up (wiki)",
+   "Wiki date-night note says they are meeting monthly"
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Is terrified of dying in space",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Wants to learn the Dirty Dancing finale for the first dance, taking the woman's part",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Likes spaghetti with cut-up hot dogs, strawberry Quik and the Super Mario Bros. theme",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wears long underwear under a tuxedo for hygiene",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "mike-rostenkowski",
+    "fact": "Former police officer who keeps shotguns and case photos",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has a Cookie Monster tattoo",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Arranged for Sheldon to be an Amtrak junior conductor for a day",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Accidental proposal"
+   },
+   {
+    "character": "penny",
+    "why": "Turns down Leonard"
+   },
+   {
+    "character": "howard",
+    "why": "Mission revived; Mike approves"
+   },
+   {
+    "character": "sheldon",
+    "why": "Amy awakens feelings"
+   }
+  ]
  },
  {
   "id": "S05E24",
@@ -2463,12 +3072,147 @@
   "writer": "Story: Bill Prady & Eric Kaplan & Steve Holland; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
   "us_viewers_millions": "13.72",
   "production_code": "3X6874",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Waiting in the Soyuz capsule with Mike Massimino and Dimitri Rezinov, Howard recalls the rush to marry Bernadette before leaving. After City Hall runs out of slots, the friends get ordained online and marry the couple on the apartment roof, timed to a Google satellite pass, and then everyone watches the launch.",
+  "secondary": [
+   "Amy mourns her lost maid of honor experience",
+   "Leonard and Penny trade barbs over the rejected proposal during the ceremony"
+  ],
+  "characters": [
+   "howard",
+   "bernadette",
+   "sheldon",
+   "leonard",
+   "penny",
+   "raj",
+   "amy",
+   "mike-massimino",
+   "dimitri-rezinov",
+   "mike-rostenkowski",
+   "mrs-rostenkowski",
+   "debbie-wolowitz"
+  ],
+  "interactions": [
+   "Howard gives Bernadette a star pendant to take into space",
+   "Sheldon reveals Leonard's mid-sex proposal at City Hall",
+   "Sheldon offers to officiate in Klingon and is made to use English",
+   "Howard gives groomsmen a Fantastic Four comic and Sheldon pays him the difference in value",
+   "Howard snaps at his mother to stop yelling during the ceremony",
+   "Amy tells Bernadette she would be maid of honor again if the marriage fails"
+  ],
+  "relationships": [
+   "Howard and Bernadette marry",
+   "Sheldon takes Amy's hand during the launch",
+   "Penny takes Leonard's hand; Bernadette takes Raj's"
+  ],
+  "emotional": [
+   "Howard is terrified and later sobs that he will miss friends and wife",
+   "Raj is too touched to finish his part",
+   "Bernadette stress-eats before the launch",
+   "Raj has gained weight from stress"
+  ],
+  "decisions": [
+   "Bernadette insists on marrying before the launch",
+   "Rooftop wedding with all five friends as ministers"
+  ],
+  "science": [
+   "eidetic memory recites Pringles ingredients",
+   "Google satellite imaging pass",
+   "Soyuz launch and absorbency garment"
+  ],
+  "pop_culture": [
+   "Fantastic Four (Reed Richards and Sue Storm)",
+   "Klingon",
+   "Star Trek 'boldly go'",
+   "NASA TV",
+   "Vivaldi's Spring"
+  ],
+  "running_jokes": [
+   "Sheldon's dislike of gift-giving",
+   "Howard's nickname Froot Loops",
+   "Mrs. Wolowitz shouting",
+   "Penny Blossom"
+  ],
+  "objects_locations": [
+   "Soyuz capsule in Kazakhstan",
+   "Pasadena City Hall",
+   "apartment building roof",
+   "star necklace",
+   "heart-and-arrow decoration",
+   "Cheesecake Factory bar"
+  ],
+  "continuity": [
+   "Roof first shown in S03E23",
+   "Penny Blossom from S02E18 worn at the wedding",
+   "Amy wears the tiara from S05E12",
+   "Mike Massimino first seen on video in S05E15",
+   "Mrs. Wolowitz seen for the first time, face hidden (wiki)"
+  ],
+  "consequences": [
+   "Howard and Bernadette are married",
+   "Howard is launched to the space station, leading into season 6",
+   "Sheldon holds Amy's hand for the first time"
+  ],
+  "contradictions": [
+   "Penny says none of the people she knows married in Vegas are still married to the same person, ironic given S07E09 reveals she married Zack there",
+   "Raj speaks to Penny and Bernadette during the ceremony with no alcohol shown (wiki goof)",
+   "Howard says he wants to go to the Moon and Mars (S05E05) yet is terrified here"
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Married Bernadette on the apartment roof before his launch",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Call sign Froot Loops",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Married Howard on the roof; father walks her down the aisle",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Wants to wear a maid of honor dress and walk to The Way You Look Tonight",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an eidetic memory, shown with Pringles ingredients",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Stress-eats and wears fat pants",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Wedding and launch into space"
+   },
+   {
+    "character": "bernadette",
+    "why": "Wedding"
+   },
+   {
+    "character": "sheldon",
+    "why": "Takes Amy's hand"
+   },
+   {
+    "character": "amy",
+    "why": "Sheldon takes her hand"
+   }
+  ]
  }
 ]
