@@ -593,5 +593,12 @@
   "priority": "medium",
   "status": "open",
   "origin": "zz-assessment"
+ },
+ {
+  "id": "G086",
+  "gap": "How Melissa Rauch was cast as Bernadette is not covered by the sources used.",
+  "priority": "low",
+  "status": "open",
+  "origin": "press"
  }
 ]
