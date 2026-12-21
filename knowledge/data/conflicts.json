@@ -134,6 +134,45 @@
  },
  {
   "id": "C009",
+  "topic": "Penny's father's name",
+  "versions": [
+   "Bob (S02E15, per fan wiki reading)",
+   "Wyatt (S04E09 onward)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s02",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C010",
+  "topic": "Sheldon's age when George Sr. died",
+  "versions": [
+   "14 (S07E09)",
+   "differs from S01E11 anecdote (fan wiki)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s07",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C011",
+  "topic": "Whose ring is the Cooper engagement ring",
+  "versions": [
+   "Meemaw calls it hers (S09E14)",
+   "Great-grandmother's (S09E01)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s09",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C012",
   "topic": "Sheldon's age when his father died / Germany trip",
   "versions": [
    "S01E11: father alive at home while Sheldon, 15, is in Heidelberg",
@@ -145,7 +184,7 @@
   ]
  },
  {
-  "id": "C010",
+  "id": "C013",
   "topic": "Sheldon's star sign",
   "versions": [
    "S01E16: Penny calls him a typical Taurus",
@@ -157,7 +196,7 @@
   ]
  },
  {
-  "id": "C011",
+  "id": "C014",
   "topic": "Leonard and Penny's first kiss",
   "versions": [
    "S01E06 Halloween kiss while Penny is drunk",
@@ -169,7 +208,7 @@
   ]
  },
  {
-  "id": "C012",
+  "id": "C015",
   "topic": "Air dates of S01E04 and S01E05",
   "versions": [
    "Metadata: S01E04 aired 2007-10-15",
@@ -182,7 +221,7 @@
   ]
  },
  {
-  "id": "C013",
+  "id": "C016",
   "topic": "Elevator breakdown duration",
   "versions": [
    "S01E14: broken for two years",
@@ -194,7 +233,7 @@
   ]
  },
  {
-  "id": "C014",
+  "id": "C017",
   "topic": "Mars rover news",
   "versions": [
    "Wikipedia says the stuck rover found water",
@@ -206,7 +245,7 @@
   ]
  },
  {
-  "id": "C015",
+  "id": "C018",
   "topic": "Leonard's dating history",
   "versions": [
    "S02E01 he mentions a woman with a French literature PhD",
@@ -218,7 +257,7 @@
   ]
  },
  {
-  "id": "C016",
+  "id": "C019",
   "topic": "Sheldon's birthplace",
   "versions": [
    "S02E09 says he was born at the hospital where Stephanie interned",
@@ -230,7 +269,7 @@
   ]
  },
  {
-  "id": "C017",
+  "id": "C020",
   "topic": "Sheldon's spot and work",
   "versions": [
    "S02E16 says he does not work in it",
@@ -242,7 +281,7 @@
   ]
  },
  {
-  "id": "C018",
+  "id": "C021",
   "topic": "Penny's age",
   "versions": [
    "S02E03 and S02E11 put her at 22",
@@ -254,7 +293,7 @@
   ]
  },
  {
-  "id": "C019",
+  "id": "C022",
   "topic": "Penny's father's name",
   "versions": [
    "S02E15 she appears to call him Bob",
@@ -266,7 +305,7 @@
   ]
  },
  {
-  "id": "C020",
+  "id": "C023",
   "topic": "Sheldon's takeout",
   "versions": [
    "S01E07 standard order included dumplings",
@@ -278,7 +317,7 @@
   ]
  },
  {
-  "id": "C021",
+  "id": "C024",
   "topic": "Elevator breakdown date",
   "versions": [
    "S01E14 implies about 2006",
@@ -290,7 +329,7 @@
   ]
  },
  {
-  "id": "C022",
+  "id": "C025",
   "topic": "Howard's cousin",
   "versions": [
    "S03E08 first says cousin",
@@ -302,7 +341,7 @@
   ]
  },
  {
-  "id": "C023",
+  "id": "C026",
   "topic": "Roommate Agreement girlfriend terms",
   "versions": [
    "S02E10 quotes girlfriend provisions",
@@ -314,7 +353,7 @@
   ]
  },
  {
-  "id": "C024",
+  "id": "C027",
   "topic": "Sheldon and crowds",
   "versions": [
    "He addresses large groups without trouble in S01E12 and S02E06",
@@ -326,7 +365,7 @@
   ]
  },
  {
-  "id": "C025",
+  "id": "C028",
   "topic": "Mrs. Cooper's drink",
   "versions": [
    "S03E01 has her offering cola",
@@ -338,7 +377,7 @@
   ]
  },
  {
-  "id": "C026",
+  "id": "C029",
   "topic": "Sheldon's birthday",
   "versions": [
    "S03E11 he claims Christmas Day like Newton",
@@ -350,7 +389,7 @@
   ]
  },
  {
-  "id": "C027",
+  "id": "C030",
   "topic": "Knocking habit origin",
   "versions": [
    "S03E22 shows Sheldon knocking until Leonard answers",
@@ -362,7 +401,7 @@
   ]
  },
  {
-  "id": "C028",
+  "id": "C031",
   "topic": "Sheldon's first date",
   "versions": [
    "S04E01: Sheldon treats the date with Amy as essentially his first",
@@ -374,7 +413,7 @@
   ]
  },
  {
-  "id": "C029",
+  "id": "C032",
   "topic": "Penny's father's name",
   "versions": [
    "S02E15: Bob",
@@ -386,7 +425,7 @@
   ]
  },
  {
-  "id": "C030",
+  "id": "C033",
   "topic": "Sheldon's cats and asthma",
   "versions": [
    "S01E03: cats give him asthma",
@@ -398,7 +437,7 @@
   ]
  },
  {
-  "id": "C031",
+  "id": "C034",
   "topic": "Family-tree ages",
   "versions": [
    "S04E02 on-screen tree lists Sheldon as 29 like Missy and George Jr. as 32",
@@ -410,7 +449,7 @@
   ]
  },
  {
-  "id": "C032",
+  "id": "C035",
   "topic": "Ankle in the stair fall",
   "versions": [
    "Wikipedia S04E02: Sheldon breaks an ankle",
@@ -422,7 +461,7 @@
   ]
  },
  {
-  "id": "C033",
+  "id": "C036",
   "topic": "Howard's engagement status",
   "versions": [
    "S04E23-S04E24: Howard and Bernadette are only engaged",
@@ -434,7 +473,7 @@
   ]
  },
  {
-  "id": "C034",
+  "id": "C037",
   "topic": "Why Wil Wheaton missed the 1995 signing",
   "versions": [
    "S05E05 attributes it to Hollywood Squares",
@@ -446,7 +485,7 @@
   ]
  },
  {
-  "id": "C035",
+  "id": "C038",
   "topic": "Puppies",
   "versions": [
    "S03E05 Bernadette says she does not like puppies",
@@ -458,7 +497,7 @@
   ]
  },
  {
-  "id": "C036",
+  "id": "C039",
   "topic": "Howard's mission crew",
   "versions": [
    "S05E15 names astronauts Johnson and Novachelic",
@@ -470,7 +509,7 @@
   ]
  },
  {
-  "id": "C037",
+  "id": "C040",
   "topic": "Sheldon and Kripke",
   "versions": [
    "S02E13 Sheldon says Kripke could not be his friend",
@@ -482,7 +521,7 @@
   ]
  },
  {
-  "id": "C038",
+  "id": "C041",
   "topic": "Howard and Feynman",
   "versions": [
    "S05E16 Sheldon calls Howard ignorant of Feynman",
@@ -494,7 +533,7 @@
   ]
  },
  {
-  "id": "C039",
+  "id": "C042",
   "topic": "Penny's acting jobs",
   "versions": [
    "S05E01 she says she has had none since moving",
@@ -506,7 +545,7 @@
   ]
  },
  {
-  "id": "C040",
+  "id": "C043",
   "topic": "Amy and costumes",
   "versions": [
    "S04E11 she disliked costumes",
@@ -518,7 +557,7 @@
   ]
  },
  {
-  "id": "C041",
+  "id": "C044",
   "topic": "Amy's first kiss",
   "versions": [
    "S06E11: Amy says she was first kissed at 22",
@@ -530,7 +569,7 @@
   ]
  },
  {
-  "id": "C042",
+  "id": "C045",
   "topic": "Why Leonard became a scientist",
   "versions": [
    "S06E18: his parents pushed him into science",
@@ -542,7 +581,7 @@
   ]
  },
  {
-  "id": "C043",
+  "id": "C046",
   "topic": "Amy and the Relationship Agreement",
   "versions": [
    "S05E13: Amy found it romantic",
@@ -554,7 +593,7 @@
   ]
  },
  {
-  "id": "C044",
+  "id": "C047",
   "topic": "Leonard's corn and lactose limits",
   "versions": [
    "Pilot: corn is a problem for Leonard",
@@ -566,7 +605,7 @@
   ]
  },
  {
-  "id": "C045",
+  "id": "C048",
   "topic": "Leonard's schooling timeline",
   "versions": [
    "S01E09: PhD at 24",
@@ -578,7 +617,7 @@
   ]
  },
  {
-  "id": "C046",
+  "id": "C049",
   "topic": "Sheldon's age when his father died",
   "versions": [
    "S01E11: at 15 his mother flew home from Germany to help his father",
@@ -590,7 +629,7 @@
   ]
  },
  {
-  "id": "C047",
+  "id": "C050",
   "topic": "Sheldon's retraction count",
   "versions": [
    "S07E10: he calls the element retraction only his second",
@@ -602,7 +641,7 @@
   ]
  },
  {
-  "id": "C048",
+  "id": "C051",
   "topic": "Raj and siblings",
   "versions": [
    "S07E10: Raj says he was raised an only child",
@@ -614,7 +653,7 @@
   ]
  },
  {
-  "id": "C049",
+  "id": "C052",
   "topic": "Amy and Girl Scouts",
   "versions": [
    "S04E22: Amy says she was in the Cub Scouts for two years",
@@ -626,7 +665,7 @@
   ]
  },
  {
-  "id": "C050",
+  "id": "C053",
   "topic": "Scavenger hunt coin",
   "versions": [
    "S07E03 (wiki): Sheldon later finds a coin and claims victory",
@@ -638,7 +677,7 @@
   ]
  },
  {
-  "id": "C051",
+  "id": "C054",
   "topic": "Sheldon's new research field",
   "versions": [
    "S07E24: inflationary cosmology",
@@ -651,7 +690,7 @@
   ]
  },
  {
-  "id": "C052",
+  "id": "C055",
   "topic": "Sheldon's star sign",
   "versions": [
    "S08E16: Penny calls him a Pisces",
@@ -664,7 +703,7 @@
   ]
  },
  {
-  "id": "C053",
+  "id": "C056",
   "topic": "Who knew Sheldon's birthday",
   "versions": [
    "S08E16: not even Amy knew it",
@@ -677,7 +716,7 @@
   ]
  },
  {
-  "id": "C054",
+  "id": "C057",
   "topic": "Age at the reactor attempt",
   "versions": [
    "S08E23: Mary says about 13",
@@ -690,7 +729,7 @@
   ]
  },
  {
-  "id": "C055",
+  "id": "C058",
   "topic": "Leonard's snoring",
   "versions": [
    "S08E09: Sheldon is used to his snoring",
@@ -703,7 +742,7 @@
   ]
  },
  {
-  "id": "C056",
+  "id": "C059",
   "topic": "Leonard's savings",
   "versions": [
    "S08E20: he has no savings to speak of and has college loans",
@@ -716,7 +755,7 @@
   ]
  },
  {
-  "id": "C057",
+  "id": "C060",
   "topic": "Source of Penny's ring stone",
   "versions": [
    "S08E23: Sheldon says a recut drill-bit diamond bought online",
@@ -729,7 +768,7 @@
   ]
  },
  {
-  "id": "C058",
+  "id": "C061",
   "topic": "Order of friendship among the guys",
   "versions": [
    "S08E11: Howard implies he and Leonard were best friends before Raj",
@@ -742,7 +781,7 @@
   ]
  },
  {
-  "id": "C059",
+  "id": "C062",
   "topic": "Whose ring it was",
   "versions": [
    "S09E01: Sheldon's great-grandmother's ring",
@@ -755,7 +794,7 @@
   ]
  },
  {
-  "id": "C060",
+  "id": "C063",
   "topic": "Amy's brittle ankles",
   "versions": [
    "Earlier: ankles stop her skating",
@@ -768,7 +807,7 @@
   ]
  },
  {
-  "id": "C061",
+  "id": "C064",
   "topic": "Penny and the pet pig",
   "versions": [
    "An earlier episode (per wiki) has her family eating a pet pig",
@@ -781,7 +820,7 @@
   ]
  },
  {
-  "id": "C062",
+  "id": "C065",
   "topic": "Amy's ears",
   "versions": [
    "S09E03: never pierced",
@@ -794,7 +833,7 @@
   ]
  },
  {
-  "id": "C063",
+  "id": "C066",
   "topic": "Penny and Leonard's birthday",
   "versions": [
    "S01E16: Penny organised a party for it",
@@ -807,7 +846,7 @@
   ]
  },
  {
-  "id": "C064",
+  "id": "C067",
   "topic": "Sheldon's fear of birds",
   "versions": [
    "S05E09: he got over it",
@@ -820,7 +859,7 @@
   ]
  },
  {
-  "id": "C065",
+  "id": "C068",
   "topic": "Money in the marriage",
   "versions": [
    "S08E20: Penny holds investments, Leonard has student loans",
@@ -833,7 +872,7 @@
   ]
  },
  {
-  "id": "C066",
+  "id": "C069",
   "topic": "Penny's knowledge of solder",
   "versions": [
    "The Proton Displacement: jewellery work",
@@ -846,7 +885,7 @@
   ]
  },
  {
-  "id": "C067",
+  "id": "C070",
   "topic": "Film at the line in the penultimate episode",
   "versions": [
    "Wikipedia: an Avengers screening",
@@ -859,7 +898,7 @@
   ]
  },
  {
-  "id": "C068",
+  "id": "C071",
   "topic": "Sheldon's father and another woman; origin of the three knocks",
   "versions": [
    "S10E05: at 13 Sheldon walked in on his father with another woman",
@@ -872,7 +911,7 @@
   ]
  },
  {
-  "id": "C069",
+  "id": "C072",
   "topic": "Age Leonard stopped wetting the bed",
   "versions": [
    "S10E09: until college",
@@ -884,7 +923,7 @@
   ]
  },
  {
-  "id": "C070",
+  "id": "C073",
   "topic": "Sheldon's eidetic memory",
   "versions": [
    "Earlier episodes: he forgets nothing",
@@ -896,7 +935,7 @@
   ]
  },
  {
-  "id": "C071",
+  "id": "C074",
   "topic": "Raj and Hindi",
   "versions": [
    "S10E22: Raj says he never learned it",
@@ -908,7 +947,7 @@
   ]
  },
  {
-  "id": "C072",
+  "id": "C075",
   "topic": "Leonard's doctorate",
   "versions": [
    "S10E23: Sheldon says it is from Princeton",
@@ -920,7 +959,7 @@
   ]
  },
  {
-  "id": "C073",
+  "id": "C076",
   "topic": "Zack's marriage",
   "versions": [
    "S10E22: engaged",
@@ -932,7 +971,7 @@
   ]
  },
  {
-  "id": "C074",
+  "id": "C077",
   "topic": "Death date used in Sheldon's wedding-date objections",
   "versions": [
    "S11E03: Sheldon gives May 19, 1996",
@@ -945,7 +984,7 @@
   ]
  },
  {
-  "id": "C075",
+  "id": "C078",
   "topic": "Who knows Sheldon drives",
   "versions": [
    "Wiki S11E04 trivia: only Amy and Howard",
@@ -958,7 +997,7 @@
   ]
  },
  {
-  "id": "C076",
+  "id": "C079",
   "topic": "When Penny first met Amy",
   "versions": [
    "S11E09 flashbacks imply Penny knew Amy before the S03 finale",
@@ -971,7 +1010,7 @@
   ]
  },
  {
-  "id": "C077",
+  "id": "C080",
   "topic": "Who escapes pinkeye",
   "versions": [
    "Wikipedia: only Penny",
@@ -984,7 +1023,7 @@
   ]
  },
  {
-  "id": "C078",
+  "id": "C081",
   "topic": "George's mean childhood vs protective account",
   "versions": [
    "S11E23 (Sheldon): George tormented him",
@@ -997,7 +1036,7 @@
   ]
  },
  {
-  "id": "C079",
+  "id": "C082",
   "topic": "Sheldon's siblings' intelligence",
   "versions": [
    "S01 (per wiki): Mary calls them 'dumb as soup'",
@@ -1010,7 +1049,7 @@
   ]
  },
  {
-  "id": "C080",
+  "id": "C083",
   "topic": "Sheldon and Amy's wedding venue",
   "versions": [
    "S11E17: Amy switches from the Athenaeum to the planetarium",
@@ -1023,7 +1062,7 @@
   ]
  },
  {
-  "id": "C081",
+  "id": "C084",
   "topic": "Penny and Leonard's first kiss that counts",
   "versions": [
    "Fan wiki plot: Penny prefers the kiss at Leonard's 'first birthday party' (S12E06)",
@@ -1036,7 +1075,7 @@
   ]
  },
  {
-  "id": "C082",
+  "id": "C085",
   "topic": "Penny's wish for children",
   "versions": [
    "S12E03 and S12E15: Penny does not want children",
@@ -1049,7 +1088,7 @@
   ]
  },
  {
-  "id": "C083",
+  "id": "C086",
   "topic": "Why Sheldon and Tam lost touch",
   "versions": [
    "S12E04 plot: Tam did not move to California as promised",
@@ -1062,7 +1101,7 @@
   ]
  },
  {
-  "id": "C084",
+  "id": "C087",
   "topic": "Sheldon and asparagus",
   "versions": [
    "S12E10: he dislikes asparagus",
@@ -1075,7 +1114,7 @@
   ]
  },
  {
-  "id": "C085",
+  "id": "C088",
   "topic": "First night of Leonard and Penny",
   "versions": [
    "S12E08: Leonard remembers it as awesome",
@@ -1088,7 +1127,7 @@
   ]
  },
  {
-  "id": "C086",
+  "id": "C089",
   "topic": "Halley and Neil on screen",
   "versions": [
    "Fan wiki trivia: the children are seen only in S12E24",
@@ -1101,7 +1140,7 @@
   ]
  },
  {
-  "id": "C087",
+  "id": "C090",
   "topic": "George Sr.'s affair",
   "versions": [
    "S10E05: Sheldon at 13 found his father with another woman",
@@ -1116,7 +1155,7 @@
   ]
  },
  {
-  "id": "C088",
+  "id": "C091",
   "topic": "George Sr.'s drinking and character",
   "versions": [
    "TBBT recollections stress heavy drinking and coarseness",
@@ -1129,7 +1168,7 @@
   ]
  },
  {
-  "id": "C089",
+  "id": "C092",
   "topic": "Graduation beer",
   "versions": [
    "S07E09: George tried to give 11-year-old Sheldon a beer and Mary stopped it",
@@ -1141,7 +1180,7 @@
   ]
  },
  {
-  "id": "C090",
+  "id": "C093",
   "topic": "Georgie's age relative to the twins",
   "versions": [
    "S04E02 family tree: about three years older (32 vs 29, fan wiki)",
@@ -1154,7 +1193,7 @@
   ]
  },
  {
-  "id": "C091",
+  "id": "C094",
   "topic": "Sheldon's siblings' ability",
   "versions": [
    "S01E04: Mary calls his siblings dim",
@@ -1167,7 +1206,7 @@
   ]
  },
  {
-  "id": "C092",
+  "id": "C095",
   "topic": "Twins sharing a room",
   "versions": [
    "S01E15: Sheldon at 8 built a robot to keep Missy out of his room",
@@ -1179,7 +1218,7 @@
   ]
  },
  {
-  "id": "C093",
+  "id": "C096",
   "topic": "Cooper family dog",
   "versions": [
    "S01E04: Mary mentions a family dog",
@@ -1191,7 +1230,7 @@
   ]
  },
  {
-  "id": "C094",
+  "id": "C097",
   "topic": "Age at the nuclear reactor episode",
   "versions": [
    "S08E23: Mary puts it at 13",
@@ -1203,7 +1242,7 @@
   ]
  },
  {
-  "id": "C095",
+  "id": "C098",
   "topic": "Sheldon's school path to college",
   "versions": [
    "S08E08 (fan wiki): college after fifth grade at 11",
@@ -1216,7 +1255,7 @@
   ]
  },
  {
-  "id": "C096",
+  "id": "C099",
   "topic": "Sheldon's time in Germany",
   "versions": [
    "S01E11: visiting professor in Heidelberg at 15",
@@ -1228,7 +1267,7 @@
   ]
  },
  {
-  "id": "C097",
+  "id": "C100",
   "topic": "Billy Sparks as bully",
   "versions": [
    "TBBT (S03E02, S03E05): childhood bully",
@@ -1241,7 +1280,7 @@
   ]
  },
  {
-  "id": "C098",
+  "id": "C101",
   "topic": "Meemaw's temperament",
   "versions": [
    "S09E14 and Sheldon's memories: sweet, protective",
@@ -1254,7 +1293,7 @@
   ]
  },
  {
-  "id": "C099",
+  "id": "C102",
   "topic": "Origin of the engagement ring",
   "versions": [
    "S11E24 trivia: Meemaw's ring",
@@ -1266,7 +1305,7 @@
   ]
  },
  {
-  "id": "C100",
+  "id": "C103",
   "topic": "Tam friendship",
   "versions": [
    "S12E04: Sheldon treats Tam as an enemy for staying behind; Leonard never heard of him",
@@ -1278,7 +1317,7 @@
   ]
  },
  {
-  "id": "C101",
+  "id": "C104",
   "topic": "Mandy's age gap with Georgie",
   "versions": [
    "11 years (wp-gm)",
@@ -1293,7 +1332,7 @@
   ]
  },
  {
-  "id": "C102",
+  "id": "C105",
   "topic": "Builders of the device Stuart damages",
   "versions": [
    "Sheldon, Leonard and Howard (series article)",
@@ -1306,7 +1345,7 @@
   ]
  },
  {
-  "id": "C103",
+  "id": "C106",
   "topic": "Total Emmy wins for TBBT",
   "versions": [
    "7 wins from 46 nominations",
@@ -1319,7 +1358,7 @@
   ]
  },
  {
-  "id": "C104",
+  "id": "C107",
   "topic": "Elevator out-of-order duration",
   "versions": [
    "S01E14: two years",
@@ -1331,7 +1370,7 @@
   ]
  },
  {
-  "id": "C105",
+  "id": "C108",
   "topic": "Roommate Agreement girlfriend clauses",
   "versions": [
    "S02E10 cites Cohabitation Rider for girlfriends",
@@ -1343,7 +1382,7 @@
   ]
  },
  {
-  "id": "C106",
+  "id": "C109",
   "topic": "Origin of Sheldon's knock",
   "versions": [
    "S10E05: father with another woman",
@@ -1356,7 +1395,7 @@
   ]
  },
  {
-  "id": "C107",
+  "id": "C110",
   "topic": "Sheldon's driving status",
   "versions": [
    "S10E16: licensed for two years",
@@ -1369,7 +1408,7 @@
   ]
  },
  {
-  "id": "C108",
+  "id": "C111",
   "topic": "Spot angle to television",
   "versions": [
    "S01E01: not a direct angle",
@@ -1381,7 +1420,7 @@
   ]
  },
  {
-  "id": "C109",
+  "id": "C112",
   "topic": "Soft Kitty after season 8",
   "versions": [
    "fan wiki: not performed after season 8",
@@ -1395,7 +1434,7 @@
   ]
  },
  {
-  "id": "C110",
+  "id": "C113",
   "topic": "Cheesecake Factory stage/bar and Cuoco leg injury season",
   "versions": [
    "fan wiki: season 2",
