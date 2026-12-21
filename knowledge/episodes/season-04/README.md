@@ -35,11 +35,13 @@
 
 ## S04E01 — The Robotic Manipulation
 
-Series no. 64 · aired 2010-09-23 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 64 · aired 2010-09-23 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon, prodded by Penny, takes Amy on a first date, with Penny driving and chaperoning, after revealing that he and Amy are considering having a child by in vitro fertilisation. The meal turns into a statistical audit of Penny's sexual history; Sheldon leaves still keen on a baby until Penny threatens to tell his mother.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Althea Davis
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Mayim Bialik as Amy Farrah Fowler; Vernee Watson as Althea
 
 **Secondary storylines:**
 
@@ -136,11 +138,13 @@ Series no. 64 · aired 2010-09-23 · status `summary` · confidence high · sour
 
 ## S04E02 — The Cruciferous Vegetable Amplification
 
-Series no. 65 · aired 2010-09-30 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 65 · aired 2010-09-30 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon calculates he will narrowly miss the technological singularity and tries to lengthen his life with cruciferous vegetables and jogging. After flatulence and a tumble on the stairs, he retreats to his bedroom and interacts through a wheeled remote-presence unit, the Mobile Virtual Presence Device, which Penny calls Shelbot. A chance to have Steve Wozniak sign his Apple II ends with him falling on the stairs and wrecking it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Steve Wozniak
+
+**Guest cast:** Steve Wozniak as Himself
 
 **Secondary storylines:**
 
@@ -225,11 +229,13 @@ Series no. 65 · aired 2010-09-30 · status `summary` · confidence high · sour
 
 ## S04E03 — The Zazzy Substitution
 
-Series no. 66 · aired 2010-10-07 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 66 · aired 2010-10-07 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy prove so alike that the friends find the pair unbearable, then they split when Amy ranks neurobiology above theoretical physics. Sheldon fills the gap by acquiring cats until there are 25, so Leonard summons Mary Cooper, who uses reverse psychology to push him back to Amy.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Mary Cooper
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; Mayim Bialik as Amy Farrah Fowler
 
 **Secondary storylines:**
 
@@ -317,11 +323,13 @@ Series no. 66 · aired 2010-10-07 · status `summary` · confidence high · sour
 
 ## S04E04 — The Hot Troll Deviation
 
-Series no. 67 · aired 2010-10-14 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 67 · aired 2010-10-14 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny learns that Howard and Bernadette split after Bernadette caught Howard having cybersex with a troll in World of Warcraft. Penny sets up a talk; Howard admits he felt rejected over their lack of sex, Bernadette says she was waiting for his move, and they start again slowly.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, George Takei, Katee Sackhoff
+
+**Guest cast:** Melissa Rauch as Bernadette; Carol Ann Susi as Mrs. Wolowitz; Katee Sackhoff as Herself; George Takei as Himself
 
 **Secondary storylines:**
 
@@ -408,11 +416,13 @@ Series no. 67 · aired 2010-10-14 · status `summary` · confidence high · sour
 
 ## S04E05 — The Desperation Emanation
 
-Series no. 68 · aired 2010-10-21 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 68 · aired 2010-10-21 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy asks Sheldon to meet her mother and he reads it as a step to boyfriend status, so he tries to vanish: scrubbing his online traces, altering the building number and leaving in disguise. Amy explains she only wants her mother off her back, and over Skype they claim to be sexually active.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Amy Farrah Fowler, Stuart Bloom, Joy, Mrs. Fowler
+
+**Guest cast:** Melissa Rauch as Bernadette; Mayim Bialik as Amy Farrah Fowler; Kevin Sussman as Stuart Bloom; Carol Ann Susi as Mrs. Wolowitz; Charlotte Newhouse as Joy; Annie O'Donnell as Mrs. Fowler
 
 **Secondary storylines:**
 
@@ -493,11 +503,13 @@ Series no. 68 · aired 2010-10-21 · status `summary` · confidence high · sour
 
 ## S04E06 — The Irish Pub Formulation
 
-Series no. 69 · aired 2010-10-28 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 69 · aired 2010-10-28 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj's sister Priya stops over in Pasadena and spends the night with Leonard, secretly repeating a liaison from about five years earlier despite his 2005 pinkie swear with Howard never to pursue her. Sheldon builds an absurdly detailed cover story about a bartender named Maggie McGarry, but Leonard confesses to Raj.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Priya Koothrappali
+
+**Guest cast:** Aarti Mann as Priya
 
 **Secondary storylines:**
 
@@ -582,11 +594,13 @@ Series no. 69 · aired 2010-10-28 · status `summary` · confidence high · sour
 
 ## S04E07 — The Apology Insufficiency
 
-Series no. 70 · aired 2010-11-04 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 70 · aired 2010-11-04 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard needs security clearance for a Department of Defense project, and FBI agent Angela Page interviews his friends. Sheldon lets slip that Howard crashed the Mars rover to impress a woman, which sinks the clearance. Howard rejects every apology until Sheldon offers him his couch spot, then reclaims it 94 seconds later.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Angela Page, Neil deGrasse Tyson, Gorn
+
+**Guest cast:** Eliza Dushku as Angela; Dr. Neil deGrasse Tyson as Himself
 
 **Secondary storylines:**
 
@@ -674,11 +688,13 @@ Series no. 70 · aired 2010-11-04 · status `summary` · confidence high · sour
 
 ## S04E08 — The 21-Second Excitation
 
-Series no. 71 · aired 2010-11-11 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 71 · aired 2010-11-11 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** The men queue for a screening of Raiders of the Lost Ark with 21 extra seconds, but Wil Wheaton and friends are waved in ahead and the guys are shut out. Sheldon steals the film print and is chased by the audience in a parody of the film.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, Captain Sweatpants, Lonely Larry
+
+**Guest cast:** Melissa Rauch as Bernadette; Mayim Bialik as Amy Farrah Fowler; Wil Wheaton as Himself; Eric Andre as Joey
 
 **Secondary storylines:**
 
@@ -763,11 +779,13 @@ Series no. 71 · aired 2010-11-11 · status `summary` · confidence high · sour
 
 ## S04E09 — The Boyfriend Complexity
 
-Series no. 72 · aired 2010-11-18 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 72 · aired 2010-11-18 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny's father Wyatt visits, and because he adores Leonard she asks Leonard to pose as her boyfriend again. Leonard milks it until Penny confesses; Wyatt is hurt by the lie, then privately begs Leonard not to give up on her.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Wyatt
+
+**Guest cast:** Melissa Rauch as Bernadette; Keith Carradine as Wyatt
 
 **Secondary storylines:**
 
@@ -852,11 +870,13 @@ Series no. 72 · aired 2010-11-18 · status `summary` · confidence high · sour
 
 ## S04E10 — The Alien Parasite Hypothesis
 
-Series no. 73 · aired 2010-12-09 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 73 · aired 2010-12-09 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy reacts with involuntary arousal to Penny's ex Zack and does not recognise the feeling. Sheldon prefers an alien-parasite diagnosis, then arranges for her to sleep with Zack after misreading Penny's advice. Zack's slowness puts Amy off, and holding Sheldon's hand afterwards does nothing for her.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Zack Johnson
+
+**Guest cast:** Melissa Rauch as Bernadette; Mayim Bialik as Amy Farrah Fowler; Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -936,11 +956,13 @@ Series no. 73 · aired 2010-12-09 · status `summary` · confidence high · sour
 
 ## S04E11 — The Justice League Recombination
 
-Series no. 74 · aired 2010-12-16 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 74 · aired 2010-12-16 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny is dating Zack again; after the guys mock Zack and apologise, they recruit him as Superman for a Justice League group costume at Stuart's New Year's Eve contest. Penny balks at being Wonder Woman until a talk with Leonard reveals she is with Zack mainly to avoid being alone on the holiday.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Zack Johnson, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -1021,7 +1043,7 @@ Series no. 74 · aired 2010-12-16 · status `summary` · confidence high · sour
 
 ## S04E12 — The Bus Pants Utilization
 
-Series no. 75 · aired 2011-01-06 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 75 · aired 2011-01-06 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard proposes a smartphone app that solves differential equations with Howard and Raj. Sheldon takes over, is voted out, sabotages them with a theremin and loses his rides. Penny gets him to apologise by letting him do it sarcastically, but he is soon ejected again and ends up coding her shoe app.
 
@@ -1098,11 +1120,13 @@ Series no. 75 · aired 2011-01-06 · status `summary` · confidence high · sour
 
 ## S04E13 — The Love Car Displacement
 
-Series no. 76 · aired 2011-01-20 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 76 · aired 2011-01-20 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** The group attends a science symposium with a Big Sur spa, with Penny along as Amy's guest. Bernadette's tall ex, Glenn, triggers Howard's insecurity, leading to bed-swapping in which Penny and Leonard nearly hook up until Raj interrupts. The next day's panel collapses into personal attacks.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Glenn (Season 4)
+
+**Guest cast:** Rick Fox as Glenn
 
 **Secondary storylines:**
 
@@ -1190,7 +1214,7 @@ Series no. 76 · aired 2011-01-20 · status `summary` · confidence high · sour
 
 ## S04E14 — The Thespian Catalyst
 
-Series no. 77 · aired 2011-02-03 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 77 · aired 2011-02-03 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's condescending lecture on topological insulators is mocked on Twitter, so at Amy's suggestion he pays Penny for acting lessons. Working through a Star Trek fan-fiction script he wrote at ten, with Penny as Spock and himself as his mother, he breaks down crying and Penny phones Mary.
 
@@ -1267,11 +1291,13 @@ Series no. 77 · aired 2011-02-03 · status `summary` · confidence high · sour
 
 ## S04E15 — The Benefactor Factor
 
-Series no. 78 · aired 2011-02-10 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 78 · aired 2011-02-10 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** President Siebert needs the physicists at a donor fundraiser; Sheldon refuses until Amy warns him money might go to other departments, then offends the benefactors. Wealthy Mrs. Latham takes a liking to Leonard, who first refuses to trade sex for funding, then sleeps with her after she promises the donation regardless.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Mrs. Latham, President Siebert
+
+**Guest cast:** Jessica Walter as Mrs. Latham; Joshua Malina as President Siebert
 
 **Secondary storylines:**
 
@@ -1341,11 +1367,13 @@ Series no. 78 · aired 2011-02-10 · status `summary` · confidence high · sour
 
 ## S04E16 — The Cohabitation Formulation
 
-Series no. 79 · aired 2011-02-17 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 79 · aired 2011-02-17 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Priya returns and she and Leonard openly start dating despite Raj's ban. Bernadette makes Howard choose between her and his mother; he moves in with her, expects to be mothered and is soon thrown out, going home to a brisket.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Aarti Mann as Priya
 
 **Secondary storylines:**
 
@@ -1427,11 +1455,13 @@ Series no. 79 · aired 2011-02-17 · status `summary` · confidence high · sour
 
 ## S04E17 — The Toast Derivation
 
-Series no. 80 · aired 2011-02-24 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 80 · aired 2011-02-24 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Leonard now dining at Raj's, Amy tells Sheldon that Leonard, not he, is the group's nucleus. Sheldon assembles a new circle of Stuart, Kripke, Zack and, by Twitter, LeVar Burton, but they ignore his agenda and he returns to the old friends, who have missed him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali, Stuart Bloom, Barry Kripke, Zack Johnson, LeVar Burton
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; John Ross Bowie as Barry Kripke; Brian Thomas Smith as Zack; Aarti Mann as Priya; LeVar Burton as Himself
 
 **Secondary storylines:**
 
@@ -1507,11 +1537,13 @@ Series no. 80 · aired 2011-02-24 · status `summary` · confidence high · sour
 
 ## S04E18 — The Prestidigitation Approximation
 
-Series no. 81 · aired 2011-03-10 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 81 · aired 2011-03-10 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Priya reshapes Leonard with contacts and new clothes and makes him promise to cut ties with Penny. He botches it, Penny crashes their dinner, and when he finally tells her the truth she agrees to keep her distance and kisses him goodbye.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Priya Koothrappali
+
+**Guest cast:** Aarti Mann as Priya
 
 **Secondary storylines:**
 
@@ -1593,11 +1625,13 @@ Series no. 81 · aired 2011-03-10 · status `summary` · confidence high · sour
 
 ## S04E19 — The Zarnecki Incursion
 
-Series no. 82 · aired 2011-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 82 · aired 2011-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's World of Warcraft account is hacked and stripped. Howard traces the thief, Todd Zarnecki, to Carlsbad, but Todd refuses and seizes Sheldon's bat'leth. After the car breaks down, Penny drives them back, kicks Todd in the groin and gets everything restored.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali, Todd Zarnecki
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Aarti Mann as Priya; Christopher Douglas Reed as Todd; Lanny Joon as Officer Shin
 
 **Secondary storylines:**
 
@@ -1684,11 +1718,13 @@ Series no. 82 · aired 2011-03-31 · status `summary` · confidence high · sour
 
 ## S04E20 — The Herb Garden Germination
 
-Series no. 83 · aired 2011-04-07 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 83 · aired 2011-04-07 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny tells Amy that Bernadette may break up with Howard, and the rumour runs through the group just as Howard decides to propose. Raj, who has a crush on Bernadette, hopes for rejection, but she accepts.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali, Brian Greene, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali; Aarti Mann as Priya; Brian Greene as Himself
 
 **Secondary storylines:**
 
@@ -1769,11 +1805,13 @@ Series no. 83 · aired 2011-04-07 · status `summary` · confidence high · sour
 
 ## S04E21 — The Agreement Dissection
 
-Series no. 84 · aired 2011-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 84 · aired 2011-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Priya uses legal skill to void Sheldon's Roommate Agreement charges. Sheldon joins the women's night out, dances with them and takes a drunk Amy home, where she urges him to fight dirty and kisses him. He then forces Leonard to sign a new agreement by threatening to tell Priya's parents about them.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali
+
+**Guest cast:** Aarti Mann as Priya; Arnold Chun as Ho-Jun; Jeff Blum as Waiter; Tom Yi as Dispatcher (V.O.)
 
 **Secondary storylines:**
 
@@ -1859,11 +1897,13 @@ Series no. 84 · aired 2011-04-28 · status `summary` · confidence high · sour
 
 ## S04E22 — The Wildebeest Implementation
 
-Series no. 85 · aired 2011-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 85 · aired 2011-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Priya invites Howard and Bernadette to dinner, and Amy and Penny use Bernadette as a spy code-named Wildebeest to plant false news about Penny. The lies about a film with Angelina Jolie and an astronaut boyfriend unravel and Bernadette cracks.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali, Angela (Season 4)
+
+**Guest cast:** Aarti Mann as Priya; Tiffany Dupont as Angela; Whitney Avalon as Elsie
 
 **Secondary storylines:**
 
@@ -1939,11 +1979,13 @@ Series no. 85 · aired 2011-05-05 · status `summary` · confidence high · sour
 
 ## S04E23 — The Engagement Reaction
 
-Series no. 86 · aired 2011-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 86 · aired 2011-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard's mother likes Bernadette over lunch, but collapses in the bathroom as he tells her of the engagement. It proves to be food poisoning, not a heart attack; Bernadette, who blamed herself, yells at Howard in a voice like his mother's.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Aarti Mann as Priya; Phil Abrams as Dr. Bernstein; Sharon Omi as Nurse in Biohazard Suit
 
 **Secondary storylines:**
 
@@ -2026,11 +2068,13 @@ Series no. 86 · aired 2011-05-12 · status `summary` · confidence high · sour
 
 ## S04E24 — The Roommate Transmogrification
 
-Series no. 87 · aired 2011-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes
+Series no. 87 · aired 2011-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette earns her PhD and a lucrative drug-company job. With Leonard and Priya loud at Raj's, Raj moves in with Sheldon. Leonard learns Priya is returning to India and reveals their relationship to her parents, and Penny, after admitting regret over Leonard, wakes in bed with Raj.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Priya Koothrappali, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Aarti Mann as Priya; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
