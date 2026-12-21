@@ -23,12 +23,12 @@
 | [S11E16](#s11e16) | The Neonatal Nomenclature | 2018-03-01 | summary |
 | [S11E17](#s11e17) | The Athenaeum Allocation | 2018-03-08 | summary |
 | [S11E18](#s11e18) | The Gates Excitation | 2018-03-29 | summary |
-| [S11E19](#s11e19) | The Tenant Disassociation | 2018-04-05 | metadata |
-| [S11E20](#s11e20) | The Reclusive Potential | 2018-04-12 | metadata |
-| [S11E21](#s11e21) | The Comet Polarization | 2018-04-19 | metadata |
-| [S11E22](#s11e22) | The Monetary Insufficiency | 2018-04-26 | metadata |
-| [S11E23](#s11e23) | The Sibling Realignment | 2018-05-03 | metadata |
-| [S11E24](#s11e24) | The Bow Tie Asymmetry | 2018-05-10 | metadata |
+| [S11E19](#s11e19) | The Tenant Disassociation | 2018-04-05 | summary |
+| [S11E20](#s11e20) | The Reclusive Potential | 2018-04-12 | summary |
+| [S11E21](#s11e21) | The Comet Polarization | 2018-04-19 | summary |
+| [S11E22](#s11e22) | The Monetary Insufficiency | 2018-04-26 | summary |
+| [S11E23](#s11e23) | The Sibling Realignment | 2018-05-03 | summary |
+| [S11E24](#s11e24) | The Bow Tie Asymmetry | 2018-05-10 | summary |
 
 
 <a id="s11e01"></a>
@@ -1620,39 +1620,536 @@ Series no. 249 · aired 2018-03-29 · status `summary` · confidence high · sou
 
 ## S11E19 — The Tenant Disassociation
 
-Series no. 250 · aired 2018-04-05 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 250 · aired 2018-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** After Sheldon gets a sandwich truck moved, Leonard and Penny learn he is president and sole member of the building's Tenants' Association and try to unseat him. Lease technicalities fly both ways, Amy finally votes for Leonard, and Sheldon accepts defeat by becoming the new president's vocal opposition.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Secondary storylines:**
+
+- Howard repairs a drone found in the yard; Bernadette makes him and Raj trace the owner, Cynthia, via her Comic Center pin. She gives Raj her number, then sees footage of his creepy remarks and is put off.
+
+**Character interactions:**
+
+- Sheldon mocks the spelling in Penny's emailed complaint as it arrives on his phone.
+- Amy first sides with Sheldon when he ties the vote to their relationship, then secretly advises Leonard and Penny and raids their food as cover.
+- Neighbors refuse Leonard over an unattended housewarming and a Sheldon restraining order; Mrs. Petrescu does not understand the vote.
+
+**Relationship developments:**
+
+- Amy treats Sheldon's behavior as normal and picks her battles, then withdraws support over the laundry-room height rule.
+
+**Emotional developments:**
+
+- Sheldon longs for a sandwich his schedule forbids.
+- Leonard starts to regret winning once Sheldon vows opposition.
+
+**Important decisions:**
+
+- Leonard runs for president, seconded by Penny.
+- Sheldon steps out of the race and becomes the opposition.
+- Raj returns the drone.
+
+**Scientific concepts:**
+
+- Drone repair and re-syncing.
+
+**Pop culture references:**
+
+- Spider-Man 'great power' line (Amy).
+- Ant-Man reference (Leonard).
+- William Tell.
+
+**Running jokes:**
+
+- Friday is Chinese food night.
+- Sheldon talks in his sleep.
+- Sheldon's abuse of minor authority.
+- Raj's small dog Cinnamon scratching him.
+
+**Character facts established:**
+
+- **sheldon:** Was self-appointed president and only member of the Tenants' Association and issued the fines the Hofstadters got. (CONFIRMED)
+- **amy:** Is the only signer on the 4B lease. (CONFIRMED)
+- **sheldon:** Argues California residency after thirty days protects his standing. (CONFIRMED)
+- **stuart:** Scared Cynthia off with a creepy new smile. (CONFIRMED)
+- **raj:** Says on drone video he will skip underwear on a first date. (CONFIRMED)
+
+**Objects and locations:**
+
+- lunch truck
+- Howard and Bernadette's hot tub
+- crashed drone
+- building leases
+- comic book store mailing list
+
+**Continuity and callbacks:**
+
+- Sheldon's move across the hall (S10) left him off the 4A lease in the friends' argument.
+- Stuart's mailing list identifies Cynthia.
+
+**Long-term consequences:**
+
+- Leonard becomes Tenants' Association president with Sheldon as opposition.
+
+**Contradictions:**
+
+- Wikipedia says Stuart helps Raj return the drone; fandom has Stuart only identify Cynthia and give her address.
+
+**Key episode for:**
+
+- Leonard Hofstadter: Wins building office over Sheldon.
 
 
 <a id="s11e20"></a>
 
 ## S11E20 — The Reclusive Potential
 
-Series no. 251 · aired 2018-04-12 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 251 · aired 2018-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** Reclusive mathematical physicist Dr. Robert Wolcott invites Sheldon to his off-grid cabin, and Leonard, Howard and Raj go along. Sheldon admires the work but, faced with Wolcott's isolation and long-distance marriage, decides he will not give up Amy and his friends, and the group slips away.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Robert Wolcott
+
+**Secondary storylines:**
+
+- Penny and Bernadette throw Amy a quilting bee for a bachelorette party; she demands bad decisions, passes out at a bar after twelve minutes, and the others invent a wild night of river dancing and shirtless firemen.
+
+**Character interactions:**
+
+- Wolcott confiscates the visitors' phones and shows them chairs for thinking and for brooding over wrongs.
+- Raj enjoys a tomato until told it was fertilized with Wolcott's own manure.
+- Leonard reminds Sheldon that he has Amy and good friends.
+
+**Relationship developments:**
+
+- Sheldon and Amy say they would love each other even if he were not a scientific recluse or she a wild dancer.
+- Penny and Bernadette lie to protect Amy's pride.
+
+**Emotional developments:**
+
+- Amy is hurt that her friends think her dull.
+- Sheldon misses Amy at the cabin.
+- Amy is pleased that Sheldon worries about her party.
+
+**Important decisions:**
+
+- Sheldon rejects the recluse life and leaves.
+- Amy insists on a wild night.
+
+**Scientific concepts:**
+
+- String theory.
+- Nonlinear time theory.
+- Non-abelian group theory; topology.
+- Wolcott writes notebooks backwards with mixed letters and numbers.
+
+**Pop culture references:**
+
+- Bruce Banner and Hulk rental car insurance.
+- Riverdance.
+
+**Running jokes:**
+
+- Sheldon burning coded directions.
+- Raj excluded from the girls' party to keep him occupied.
+- Amy crowing that she is getting married.
+
+**Character facts established:**
+
+- **sheldon:** Refuses to have a bachelor party. (CONFIRMED)
+- **amy:** Passes out after only a little alcohol. (CONFIRMED)
+- **amy:** Wanted a bachelorette party with wildness and bad decisions. (CONFIRMED)
+- **sheldon:** Finds he will not trade Amy and friends for isolation. (CONFIRMED)
+
+**Objects and locations:**
+
+- Wolcott's mountain cabin
+- quilting squares and sewing machine
+- bar with body shots
+- Wolcott's rifle
+
+**Continuity and callbacks:**
+
+- Raj recalls Leonard's bachelor party trip to Mexico (S09/S10 era).
+- Sheldon's string-theory work continues into S11E22 and S11E24.
+
+**Long-term consequences:**
+
+- Wolcott's ideas feed Sheldon's string theory work toward super-asymmetry.
+
+**Contradictions:**
+
+- Amy's account and the friends' story of the party are invented; fandom says she had two drinks while another passage implies shots.
+- Fandom goof: phones were locked away, so the guys may have left without them.
+
+**Key episode for:**
+
+- Sheldon Cooper: Chooses love and friends over solitary genius.
+- Amy Farrah Fowler: Bachelorette party.
 
 
 <a id="s11e21"></a>
 
 ## S11E21 — The Comet Polarization
 
-Series no. 252 · aired 2018-04-19 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 252 · aired 2018-04-19 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** Neil Gaiman's tweet makes Stuart's store busy, upsetting Sheldon, until new assistant manager Denise wins him over with a recommendation. Raj meanwhile claims sole credit for a comet Penny spotted through his telescope, and she forces him to share it after Leonard gives in.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Neil Gaiman
+
+**Secondary storylines:**
+
+- Amy, jealous of Sheldon's comic talk with Denise, gets coaching from her, only to find Sheldon is now talked out.
+- Howard and Bernadette's date night collapses when Stuart is too busy to babysit, and then he turns up at their date at home.
+
+**Character interactions:**
+
+- Raj argues that a monkey taking the photo would not be the discoverer, and Penny throws him out.
+- Raj calls himself a bad scientist until Leonard sides with him.
+- Denise at first doubts Amy is real.
+
+**Relationship developments:**
+
+- Penny feels Leonard failed to back her.
+- Amy says Sheldon should treat Denise as a friend he has not yet berated.
+- Sheldon compliments Amy as the whole package and smelling of books.
+
+**Emotional developments:**
+
+- Penny feels people assume she does not know what she is talking about.
+- Sheldon fears strangers and change at the store.
+
+**Important decisions:**
+
+- Raj agrees to add Penny's name despite professional embarrassment.
+- Stuart hires Denise.
+
+**Scientific concepts:**
+
+- Mercury at greatest elongation.
+- Comet discovery and credit.
+
+**Pop culture references:**
+
+- Neil Gaiman and his '1602' story.
+- DC alternate-history comic (fandom names Arrowsmith).
+- Black Panther.
+- Katy Perry's 'Roar'.
+
+**Running jokes:**
+
+- Sheldon's hatred of change.
+- Leonard caving to whoever he talks to.
+- Stuart depending on the Wolowitzes.
+
+**Character facts established:**
+
+- **penny:** Is co-discoverer of a comet. (CONFIRMED)
+- **raj:** Is nicknamed 'Dr. Doughnuts' by his boss, briefly 'Captain Comet'. (CONFIRMED)
+- **sheldon:** Has spent thousands of dollars at the comic book store. (CONFIRMED)
+- **stuart:** Hires Denise as assistant manager. (CONFIRMED)
+
+**Objects and locations:**
+
+- apartment building roof
+- telescope
+- comic book store
+- DC Universe: Rebirth omnibus
+
+**Continuity and callbacks:**
+
+- First appearance of Denise, later Stuart's girlfriend.
+- Howard's son Neil is named partly for Neil Gaiman (fandom); Howard misses meeting him.
+- Raj's comet success follows earlier discovery ambitions.
+
+**Long-term consequences:**
+
+- The comet is credited to both Raj and Penny.
+- The store becomes successful and Denise joins the group's circle.
+
+**Contradictions:**
+
+- Fandom trivia claims the roof set was unused since the S03 lunar laser; not checked.
+
+**Key episode for:**
+
+- Penny: Stands up for her own credit.
+- Stuart Bloom: Store takes off and Denise arrives.
+- Rajesh Koothrappali: Comet credit dispute.
 
 
 <a id="s11e22"></a>
 
 ## S11E22 — The Monetary Insufficiency
 
-Series no. 253 · aired 2018-04-26 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 253 · aired 2018-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** Sheldon needs about $500 million to build a laser experiment testing his string theory idea and tries President Siebert, Kickstarter, selling comics and finally Las Vegas, where casino security ejects him for analyzing the roulette wheel before he bets.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, President Siebert
+
+**Secondary storylines:**
+
+- Amy falls in love with an overdone, frilly, long-sleeved wedding dress; Penny and Bernadette blame each other over telling her, Penny concedes the wedding is Amy's, and Sheldon is dazzled by the dress.
+
+**Character interactions:**
+
+- Sheldon opens with $20 million and keeps raising the request until Siebert loses patience.
+- Penny gives an honest opinion and Bernadette then calls the dress beautiful, leaving Penny exposed.
+- Bernadette jabs Penny's Cookie Monster tattoo.
+
+**Relationship developments:**
+
+- Amy hints at Sheldon when she says big things are achieved slowly over eight years.
+- Amy says Penny is the best-dressed person she knows and calls her a good maid of honor.
+- Sheldon says Amy looks beautiful and he cannot wait to marry her.
+
+**Emotional developments:**
+
+- Amy feels beautiful, then deflates at Penny's dislike.
+- Sheldon can hardly bear to part with his comics.
+
+**Important decisions:**
+
+- Sheldon sells valuable comics for research.
+- Penny resolves the wedding should be about Amy.
+
+**Scientific concepts:**
+
+- Black hole entropy and quantum decoherence.
+- 2,148 lasers aimed at 20 micrograms of gold to make a microscopic black hole.
+- Higgs waited about fifty years for proof.
+
+**Pop culture references:**
+
+- Higgs boson.
+- Kickstarter.
+- Cookie Monster.
+
+**Running jokes:**
+
+- Sheldon obeying traffic lights in a crime video game.
+- Sheldon mistaking a dress train for a railway train.
+- Mary no longer shipping him tuna sandwiches.
+
+**Character facts established:**
+
+- **sheldon:** Offers to design custom bathroom schedules and flags as crowdfunding rewards. (CONFIRMED)
+- **sheldon:** Is removed from a casino for studying odds. (CONFIRMED)
+- **amy:** Chooses a frilly long-sleeved dress. (CONFIRMED)
+- **penny:** Has a Cookie Monster tattoo. (CONFIRMED)
+- **penny:** Is Amy's maid of honor. (CONFIRMED)
+
+**Objects and locations:**
+
+- wedding dress shop
+- comic book store
+- Las Vegas casino
+- Amy's ruffled wedding dress
+
+**Continuity and callbacks:**
+
+- Penny's Cookie Monster tattoo was mentioned earlier (S03 'The Launch Acceleration' per fandom title).
+- President Siebert returns after S05E17 (fandom).
+- The dress is worn in S11E24, without gloves.
+
+**Long-term consequences:**
+
+- Sheldon raises only about $65,000.
+- Amy's dress is chosen.
+
+**Contradictions:**
+
+- Fandom cites a Cookie Monster tattoo reference under 'The Launch Acceleration'; episode id not verified.
+
+**Key episode for:**
+
+- Amy Farrah Fowler: Picks her wedding dress.
 
 
 <a id="s11e23"></a>
 
 ## S11E23 — The Sibling Realignment
 
-Series no. 254 · aired 2018-05-03 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** Mary will skip the wedding unless Sheldon invites his estranged brother George, so Sheldon and Leonard fly to Texas. George, who runs a tire store chain, explains he protected Sheldon and carried the family after their father died; Sheldon apologizes and George agrees to come.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, George Cooper Jr., Halley Wolowitz
+
+**Secondary storylines:**
+
+- Halley and Neil's pinkeye spreads through the friends a week before the wedding, to Amy's fury; Penny escapes it.
+- Raj, hunting a wedding date, finds a woman in a pharmacy line who also has pinkeye.
+
+**Character interactions:**
+
+- George first makes Sheldon ask nicely and then refuses anyway.
+- Leonard returns alone and hears George's side.
+- Penny blocks Howard on the stairs to protect the bride.
+
+**Relationship developments:**
+
+- The Cooper brothers reconcile after about ten years without speaking.
+- Leonard bonds with George over being the less praised son.
+- Amy extends their Texas stay to hide her eye.
+
+**Emotional developments:**
+
+- George resents never being thanked while their mother was proudest of Sheldon.
+- Sheldon realizes hardship was not only his.
+
+**Important decisions:**
+
+- Sheldon apologizes and sincerely invites George.
+- George agrees to attend.
+
+**Scientific concepts:**
+
+- Viral versus bacterial conjunctivitis.
+
+**Pop culture references:**
+
+- The Walking Dead as a backup wedding theme.
+- Marie Curie costume.
+- VR goggles.
+
+**Running jokes:**
+
+- George's 'Dr. Tire' title against Sheldon's insistence on being the only doctor.
+- Howard's pinkeye.
+
+**Character facts established:**
+
+- **sheldon:** Was not speaking to his brother George for about ten years. (CONFIRMED)
+- **sheldon:** Dressed as a sheet ghost after George threw out his Marie Curie costume. (CONFIRMED)
+- **sheldon:** Family money went to his college and study in Germany. (STRONGLY SUPPORTED)
+- **leonard:** His mother is also prouder of Sheldon than of him. (CONFIRMED)
+
+**Objects and locations:**
+
+- Dr. Tire store in Dallas
+- motel room
+- pediatrician's office
+- wedding gift bags
+- train museum
+
+**Continuity and callbacks:**
+
+- First on-screen appearance of adult George in TBBT.
+- George cites money spent on Sheldon's college and study in Germany.
+- Leads into the wedding in S11E24.
+
+**Long-term consequences:**
+
+- George attends the wedding.
+
+**Contradictions:**
+
+- Who escapes pinkeye: Wikipedia says only Penny; fandom trivia says Leonard, Sheldon and Penny.
+- Fandom: all cases are bacterial and 'not contagious', despite spreading through the group.
+- Fandom says Howard does not know pinkeye symptoms although earlier episodes call him prone to it.
+
+**Key episode for:**
+
+- Sheldon Cooper: Reconciles with his brother.
 
 
 <a id="s11e24"></a>
 
 ## S11E24 — The Bow Tie Asymmetry
 
-Series no. 255 · aired 2018-05-10 · status `metadata` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+
+**Main storyline:** Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Mary's remark about imperfection inspires super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper, Missy Cooper, George Cooper Jr., Barry Kripke, Bert Kibbler, Wil Wheaton, Mark Hamill, Mrs. Fowler, Larry Fowler, Denise
+
+**Secondary storylines:**
+
+- Amy's controlling mother dominates her silent father, who finally thanks Penny for telling her off.
+- Stuart asks Denise to the wedding.
+- Missy arrives pregnant and separated, catching Raj's interest.
+
+**Character interactions:**
+
+- Mary tells Sheldon imperfections can make things perfect.
+- Leonard hugs Sheldon, who says he will always be Leonard's problem.
+- Howard has to tell Wil Wheaton he has been replaced.
+- Penny orders both mothers to sit.
+
+**Relationship developments:**
+
+- Sheldon and Amy marry.
+- Mr. Fowler defies his wife.
+- Denise finds Stuart attractive when he answers Star Wars questions.
+
+**Emotional developments:**
+
+- Sheldon and Mary wish his father could be there.
+- Amy's vows leave Sheldon overwhelmed.
+- Mark Hamill chokes up.
+
+**Important decisions:**
+
+- The couple postpone the science to marry.
+- Mark Hamill replaces Wil Wheaton.
+
+**Scientific concepts:**
+
+- Super-asymmetry: allowing imperfection (knot asymmetry) into string theory; they find no prior work.
+
+**Pop culture references:**
+
+- Mark Hamill and Star Wars Holiday Special.
+- Lord of the Rings analogy.
+- Avengers: Infinity War.
+- 'At Last'.
+- Amelia Earhart.
+
+**Running jokes:**
+
+- Mrs. Fowler answering for her husband.
+- Barry Kripke's speech impediment in his song.
+- Raj's enthusiasm and Stuart's trivia.
+
+**Character facts established:**
+
+- **sheldon:** Marries Amy and co-discovers super-asymmetry with her. (CONFIRMED)
+- **amy:** Played Amelia Earhart at home, not at school, in eighth grade. (CONFIRMED)
+- **amy:** Says she knew he was special from their first meeting in the coffee shop. (CONFIRMED)
+- **howard:** Found Mark Hamill's dog, named Bark Hamill. (CONFIRMED)
+- **sheldon:** Has a twin, Missy, pregnant with a second child and separated. (CONFIRMED)
+
+**Objects and locations:**
+
+- wedding venue (disputed, see contradictions)
+- asymmetrical bow tie
+- Amy's mirror used with lipstick for equations
+- apartments 4A and 4B
+
+**Continuity and callbacks:**
+
+- Wedding party set in an earlier S11 episode; dress chosen in S11E22.
+- Missy last appeared on screen in S01; heard in S07.
+- Super-asymmetry drives Season 12 to the Nobel Prize.
+
+**Long-term consequences:**
+
+- Sheldon and Amy are married.
+- Super-asymmetry is born.
+
+**Contradictions:**
+
+- Fandom trivia: Mrs. Fowler was recast (Kathy Bates for Annie O'Donnell).
+- S01 had Mary call Sheldon's siblings dim; here George is a successful businessman (tension only).
+- Venue: fandom trivia calls it the Caltech Athenaeum with Kripke singing as arranged, but the S11E17 record has Amy moving the wedding to the planetarium rather than accept Kripke's singing.
+
+**Key episode for:**
+
+- Sheldon Cooper: Wedding and super-asymmetry.
+- Amy Farrah Fowler: Wedding and super-asymmetry.
+- Penny: Holds the wedding together as maid of honor.
