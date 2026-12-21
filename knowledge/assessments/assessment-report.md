@@ -21,12 +21,24 @@ A fresh agent answered 91 questions using only `kb.py` and the files it pointed 
 | Season it became CBS's top show | Not covered; Wikipedia only partly supports the quiz answer | Added what Wikipedia says, logged as a gap |
 | Nut that harms Howard | Ambiguous question: peanuts in S01E16, pistachios in S09E21 | Question reworded |
 
+## Round 2: 2026-12-21
+
+Forty questions from three independent JetPunk quizzes, which publish how many players answered each one correctly. A different fresh agent answered under the same rules.
+
+| Set | Asked | Correct | Partial | Not found | Human average |
+|---|---|---|---|---|---|
+| JetPunk, three quizzes | 40 | 39 (98%) | 1 | 0 | about 54% |
+
+- **Partial:** the number of celebrities with restraining orders against Sheldon. No record gives a total, so the agent counted the names.
+- All ten questions that fewer than 40% of players got right were answered correctly.
+
 ## How far to trust these scores
 
 - The 98% shows that records can be found again. It does **not** show they are right, because the questions came from the same records.
-- The independent score is the better signal, but it rests on 36 mostly easy questions from one site of modest reliability.
+- The independent scores are the better signal: 71 of 76 across both rounds. The questions come from fan and trivia sites of modest reliability, and were reworded for this base.
 - The rule against using memory was an instruction, not something enforced. Some easy independent answers could reflect the model's own knowledge.
-- No difficult independent set has been used yet.
+- Quiz questions favour memorable facts. They do not test nuance, tone or long-range continuity.
+- The comparison with human players is loose: they answered from memory against a clock, while the agent could search.
 - Interpretive questions (psychology, predictions) were graded for agreement with the base, not against an outside expert.
 
 This is evidence of good coverage and retrieval. It is not evidence of mastery.
