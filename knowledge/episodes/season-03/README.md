@@ -34,11 +34,13 @@
 
 ## S03E01 — The Electric Can Opener Fluctuation
 
-Series no. 41 · aired 2009-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 41 · aired 2009-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Back from three months at the North Pole, Sheldon believes he has found magnetic monopoles, until Howard and Raj admit the positive readings were static faked with an electric can opener, a plan Leonard devised because Sheldon was unbearable. Having already announced the result, Sheldon must retract it, resigns and flees to his mother in Texas, and the guys follow to bring him home.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Mary Cooper, Barry Kripke
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; John Ross Bowie as Barry Kripke
 
 **Secondary storylines:**
 
@@ -133,11 +135,13 @@ Series no. 41 · aired 2009-09-21 · status `summary` · confidence high · sour
 
 ## S03E02 — The Jiminy Conjecture
 
-Series no. 42 · aired 2009-09-28 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 42 · aired 2009-09-28 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny's first night is merely 'fine', and after Sheldon repeats this in front of Penny they argue and get very drunk to loosen up, ending the night sick. Following Sheldon's advice that they can go back to being friends, they agree to, then immediately start kissing and sleep together again.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Professor Crawley
+
+**Guest cast:** Lewis Black as Professor Crawley
 
 **Secondary storylines:**
 
@@ -222,11 +226,13 @@ Series no. 42 · aired 2009-09-28 · status `summary` · confidence high · sour
 
 ## S03E03 — The Gothowitz Deviation
 
-Series no. 43 · aired 2009-10-05 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 43 · aired 2009-10-05 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** With her bed broken, Penny stays at the guys' apartment, and Sheldon secretly uses chocolates as positive reinforcement to train away habits he dislikes. Leonard catches on and objects, until Penny leads him back to her place and Sheldon notes that sex is a stronger reward than chocolate.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bethany, Sarah (Season 3)
+
+**Guest cast:** Molly Morgan as Bethany; Sarah Buehler as Sarah; Andy Mackenzie as Skeeter
 
 **Secondary storylines:**
 
@@ -306,11 +312,13 @@ Series no. 43 · aired 2009-10-05 · status `summary` · confidence high · sour
 
 ## S03E04 — The Pirate Solution
 
-Series no. 44 · aired 2009-10-12 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 44 · aired 2009-10-12 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj's trans-Neptunian object research has stalled and his grant is gone, so without a new job he must return to India. After he ruins an interview for Professor Laughlin's team by drinking sherry and making a crude remark to Dr. Millstone, he grudgingly goes to work for Sheldon on dark matter; they clash, Raj quits, and Sheldon concedes Raj was right so he will return.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Catherine Millstone, Professor Laughlin
+
+**Guest cast:** Elizabeth Bogush as Dr. Catherine Millstone; Oliver Muirhead as Professor Laughlin; Elena Campbell-Martinez as Cleaning Lady
 
 **Secondary storylines:**
 
@@ -394,11 +402,13 @@ Series no. 44 · aired 2009-10-12 · status `summary` · confidence high · sour
 
 ## S03E05 — The Creepy Candy Coating Corollary
 
-Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard invokes a 2004 pact requiring whoever first had a hot girlfriend to set the other up, so a reluctant Penny brings her coworker Bernadette on a double date. The two have nothing in common until they bond over overbearing mothers and agree to meet each other's families.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Wil Wheaton, Captain Sweatpants, Lonely Larry
+
+**Guest cast:** Wil Wheaton as Himself; Kevin Sussman as Stuart Bloom; Melissa Rauch as Bernadette Rostenkowski-Wolowitz
 
 **Secondary storylines:**
 
@@ -499,11 +509,13 @@ Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sour
 
 ## S03E06 — The Cornhusker Vortex
 
-Series no. 46 · aired 2009-11-02 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 46 · aired 2009-11-02 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny leaves Leonard out of her Nebraska football watch party, so he asks to come and has Sheldon, who learned football from his father, tutor him. Leonard is so awkward at the party that Penny sends him off to fly kites with Sheldon, and he gladly goes.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Zachary Abel as Todd; Jason Mesches as Denny
 
 **Secondary storylines:**
 
@@ -580,11 +592,13 @@ Series no. 46 · aired 2009-11-02 · status `summary` · confidence high · sour
 
 ## S03E07 — The Guitarist Amplification
 
-Series no. 47 · aired 2009-11-09 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 47 · aired 2009-11-09 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard objects when Penny lets Justin, a guitarist friend she dated once or twice, sleep on her couch without asking. Their fights, plus quarrels involving Howard and Raj, send Sheldon fleeing because they recall his parents' battles, and Leonard and Penny end up coaxing him home like parents, bribing him with a robot and a comic.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -665,7 +679,7 @@ Series no. 47 · aired 2009-11-09 · status `summary` · confidence high · sour
 
 ## S03E08 — The Adhesive Duck Deficiency
 
-Series no. 48 · aired 2009-11-16 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 48 · aired 2009-11-16 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there obeying every rule, fills in her forms, and brings her home drugged, ending with a two-part round of Soft Kitty.
 
@@ -767,11 +781,13 @@ Series no. 48 · aired 2009-11-16 · status `summary` · confidence high · sour
 
 ## S03E09 — The Vengeance Formulation
 
-Series no. 49 · aired 2009-11-23 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 49 · aired 2009-11-23 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette asks Howard where things are going; after a week of silence and a Katee Sackhoff bath fantasy, he abruptly proposes after three dates and no sex, and she refuses. He wins her back by singing a reworked 'Bernadette' at the Cheesecake Factory.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Barry Kripke, Katee Sackhoff, President Siebert
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Carol Ann Susi as Mrs. Wolowitz; Melissa Rauch as Bernadette Rostenkowski-Wolowitz; Katee Sackhoff as Herself; Ira Flatow as Himself
 
 **Secondary storylines:**
 
@@ -860,11 +876,13 @@ Series no. 49 · aired 2009-11-23 · status `summary` · confidence high · sour
 
 ## S03E10 — The Gorilla Experiment
 
-Series no. 50 · aired 2009-12-07 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 50 · aired 2009-12-07 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette's interest in Leonard's physics experiment makes Howard jealous, and Penny, unable to talk about Leonard's work, secretly asks Sheldon to teach her physics. Howard learns to own his jealousy and apologize, and Penny parrots a sharp critique of the experiment that stuns the table.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Melissa Rauch as Bernadette Rostenkowski-Wolowitz
 
 **Secondary storylines:**
 
@@ -945,11 +963,13 @@ Series no. 50 · aired 2009-12-07 · status `summary` · confidence high · sour
 
 ## S03E11 — The Maternal Congruence
 
-Series no. 51 · aired 2009-12-14 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 51 · aired 2009-12-14 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Beverly Hofstadter visits at Christmas, and Leonard finds he hasn't told Penny she was coming or told Beverly about Penny, while Sheldon knows more family news than he does: the divorce, her surgery and the dog's death. Penny and Beverly get drunk together, the relationship comes out, and Beverly kisses Sheldon.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter
 
 **Secondary storylines:**
 
@@ -1028,11 +1048,13 @@ Series no. 51 · aired 2009-12-14 · status `summary` · confidence high · sour
 
 ## S03E12 — The Psychic Vortex
 
-Series no. 52 · aired 2010-01-11 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 52 · aired 2010-01-11 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard mocks Penny for trusting a psychic who says a haircut will land her a national commercial, and the fight spills over a double date until he agrees to see the psychic. Meanwhile Raj bribes Sheldon to be his wingman at a university mixer, winning Abby for Raj and Martha for Sheldon.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Abby, Martha
+
+**Guest cast:** Melissa Rauch as Bernadette Rostenkowski-Wolowitz; Danica McKellar as Abby; Jen Drohan as Martha; David Trice as Waiter
 
 **Secondary storylines:**
 
@@ -1117,11 +1139,13 @@ Series no. 52 · aired 2010-01-11 · status `summary` · confidence high · sour
 
 ## S03E13 — The Bozeman Reaction
 
-Series no. 53 · aired 2010-01-18 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 53 · aired 2010-01-18 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** The apartment is burgled of TVs, computers, drives and consoles, and Sheldon, terrified, barricades himself, has a security system installed that ends up electrocuting him, and decides to move to Bozeman, Montana. He is robbed of his bags the moment he arrives and comes straight home.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Julio Oscar Mechoso as Officer Hackett; Artie O'Daly as Young Man
 
 **Secondary storylines:**
 
@@ -1207,11 +1231,13 @@ Series no. 53 · aired 2010-01-18 · status `summary` · confidence high · sour
 
 ## S03E14 — The Einstein Approximation
 
-Series no. 54 · aired 2010-02-01 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 54 · aired 2010-02-01 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Obsessed for days with why electrons behave as massless in graphene, Sheldon decides, like Einstein at the patent office, that menial work will free his mind, and ends up waiting tables unpaid at the Cheesecake Factory. A dropped stack of plates shows him the electrons act as waves and he rushes off to finish.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Melissa Rauch as Bernadette Rostenkowski-Wolowitz; Yeardley Smith as Sandy; Kevin Brief as Glen
 
 **Secondary storylines:**
 
@@ -1299,7 +1325,7 @@ Series no. 54 · aired 2010-02-01 · status `summary` · confidence high · sour
 
 ## S03E15 — The Large Hadron Collision
 
-Series no. 55 · aired 2010-02-08 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 55 · aired 2010-02-08 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard gets a trip to see the Large Hadron Collider with one guest and picks Penny for a Valentine's Day trip, though Sheldon invokes the roommate agreement and campaigns to go instead. Penny catches the flu, Leonard relents, but Sheldon has caught it too from hugging her, so Raj goes.
 
@@ -1390,11 +1416,13 @@ Series no. 55 · aired 2010-02-08 · status `summary` · confidence high · sour
 
 ## S03E16 — The Excelsior Acquisition
 
-Series no. 56 · aired 2010-03-01 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 56 · aired 2010-03-01 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon finds a summons: Penny told authorities he was driving when a camera caught her car running a red light in S03E08, and the court date clashes with Stan Lee's signing. He insults the judge and is jailed until he apologizes, then Penny gets Stan Lee's address and the visit ends in a restraining order, which delights him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom, Stan Lee, Judge J. Kirby, Captain Sweatpants
+
+**Guest cast:** Stan Lee as Himself; Kevin Sussman as Stuart Bloom; Steve Paymer as Judge Taylor; Marcus Folmar as Guard
 
 **Secondary storylines:**
 
@@ -1482,11 +1510,13 @@ Series no. 56 · aired 2010-03-01 · status `summary` · confidence high · sour
 
 ## S03E17 — The Precious Fragmentation
 
-Series no. 57 · aired 2010-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 57 · aired 2010-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** A garage-sale box turns up a One Ring said to be a real Lord of the Rings film prop, and the four fight over whether to return it, sell it or keep it, ending in a hours-long holding contest. Leonard claims he mailed it to Peter Jackson to save the friendships, but has actually hidden it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Venkatesh Koothrappali
+
+**Guest cast:** Frank Maharajh as Venkatesh
 
 **Secondary storylines:**
 
@@ -1577,7 +1607,7 @@ Series no. 57 · aired 2010-03-08 · status `summary` · confidence high · sour
 
 ## S03E18 — The Pants Alternative
 
-Series no. 58 · aired 2010-03-22 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 58 · aired 2010-03-22 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon wins the Chancellor's Award for Science but must give a speech to a large crowd, which terrifies him, so his friends coach him. At the banquet Penny's wine gets him drunk and he jokes, sings 'The Elements', drops his trousers and moons the audience, and the video spreads on YouTube.
 
@@ -1675,11 +1705,13 @@ Series no. 58 · aired 2010-03-22 · status `summary` · confidence high · sour
 
 ## S03E19 — The Wheaton Recurrence
 
-Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard tells Penny he loves her and she can only say 'thank you'. The awkwardness wrecks two bowling matches against Stuart's team with Wil Wheaton, who nudges Penny with a story of his own to split them and win; Penny walks out and the couple break up.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom, Wil Wheaton, Captain Sweatpants, Lonely Larry
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; Wil Wheaton as Himself
 
 **Secondary storylines:**
 
@@ -1763,7 +1795,7 @@ Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sour
 
 ## S03E20 — The Spaghetti Catalyst
 
-Series no. 60 · aired 2010-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 60 · aired 2010-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** After the breakup Sheldon keeps seeing Penny, sneaking over for hot-dog spaghetti despite Howard's warning that he cannot be friends with both. Leonard and Penny then agree to be friends and end up looking after Sheldon like divorced parents.
 
@@ -1841,11 +1873,13 @@ Series no. 60 · aired 2010-05-03 · status `summary` · confidence high · sour
 
 ## S03E21 — The Plimpton Stimulation
 
-Series no. 61 · aired 2010-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 61 · aired 2010-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's long-time correspondent, Princeton cosmologist Elizabeth Plimpton, stays at the apartment and seduces Leonard the first night, upsetting both Penny and Sheldon. She then moves on to Raj and proposes a foursome with him, Leonard and Howard, which falls through when Raj locks the others out.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Elizabeth Plimpton
+
+**Guest cast:** Judy Greer as Dr. Elizabeth Plimpton
 
 **Secondary storylines:**
 
@@ -1924,11 +1958,13 @@ Series no. 61 · aired 2010-05-10 · status `summary` · confidence high · sour
 
 ## S03E22 — The Staircase Implementation
 
-Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** A thermostat fight sends Leonard to Penny's couch, where he recounts moving in with Sheldon in 2003: the interview, the Roommate Agreement and the first meeting with Sheldon for Howard and Raj. He explains that a botched rocket-fuel experiment wrecked the elevator and that Sheldon saved his life and kept it secret.
 
 **Characters:** Leonard Hofstadter, Penny, Sheldon Cooper, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Ally Maki as Joyce Kim; Steven Yeun as Sebastian; Ajgie Kirkland as Louie; Ed Lieberman as Announcer (v.o)
 
 **Secondary storylines:**
 
@@ -2034,11 +2070,13 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 
 ## S03E23 — The Lunar Excitation
 
-Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** While the guys bounce a laser off a retroreflector on the Moon from the roof, Penny's dim date Zack embarrasses her, and she drunkenly blames Leonard for ruining her tolerance for idiots and sleeps with him. Meanwhile Howard and Raj secretly put Sheldon on a dating site and it matches him with Amy Farrah Fowler, who turns out to share his quirks.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Zack Johnson, Leslie Winkle, Mrs. Gunderson
+
+**Guest cast:** Sara Gilbert as Leslie Winkle; Mayim Bialik as Amy Farrah Fowler; Brian Thomas Smith as Zack; Lauri Johnson as Mrs. Gunderson
 
 **Secondary storylines:**
 
