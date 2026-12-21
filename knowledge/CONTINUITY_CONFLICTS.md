@@ -763,10 +763,10 @@ Contradictions are recorded, not resolved.
 
 ## C106 — Total Emmy wins for TBBT
 
-- 7 wins from 46 nominations
-- 10 wins
+- 7 wins from 46 nominations (wp-series)
+- 10 wins (press; THR: from 52 nominations)
 
-**Status:** unresolved · **Sources:** wp-series, cbs-tbbt-finale
+**Status:** unresolved · **Sources:** wp-series, hr-parsons-leaving, thewrap-finale, tvline-tbbt-origins
 
 ## C107 — Elevator out-of-order duration
 
@@ -816,3 +816,24 @@ Contradictions are recorded, not resolved.
 - fan wiki elsewhere dates injury to 2010
 
 **Status:** unresolved · **Sources:** fandom-topics
+
+## C114 — Saltzberg length of service
+
+- six seasons
+- seven seasons as of April 2014
+
+**Status:** unresolved · **Sources:** wp-series, ucla-saltzberg
+
+## C115 — Finale live+3 viewers
+
+- 23.44 million (body)
+- 24.4 million (subtitle)
+
+**Status:** unresolved · **Sources:** thewrap-finale
+
+## C116 — When Parsons told producers, relative to 22 August 2018
+
+- five days before (Deadline via Looper)
+- morning after the first table read, about six days before (Radloff via TVLine)
+
+**Status:** unresolved · **Sources:** looper-why-ending, tvline-ending-reactions
