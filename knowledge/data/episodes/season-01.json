@@ -10,7 +10,7 @@
   "writer": "Chuck Lorre & Bill Prady",
   "us_viewers_millions": "9.52",
   "production_code": "276023",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s01",
@@ -50,7 +50,7 @@
   ],
   "decisions": [
    "Leonard and Sheldon back out of donating: Sheldon argues they cannot guarantee gifted offspring",
-   "Leonard volunteers to retrieve Penny's TV and drags Sheldon along"
+   "Leonard agrees to Penny's request to fetch her TV and drags Sheldon along"
   ],
   "science": [
    "Sheldon's opening idea about the double-slit experiment with observed photons",
@@ -84,7 +84,8 @@
    "The doorway view of Penny is restaged in S05E13",
    "S08E05 confirms Penny's move-in date as 24 September 2007",
    "Sheldon later mentions Howard found Penny's film 'Serial-Apist' online right after this day (wiki note)",
-   "An earlier unaired pilot preceded this one"
+   "An earlier unaired pilot preceded this one",
+   "The previous tenant of 4B was Louie, whom Sheldon describes unflatteringly"
   ],
   "contradictions": [
    "Whiteboard shown does not match Sheldon's description of it (wiki goof)",
@@ -126,7 +127,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "As a child testing stair height he tripped his father, who broke his clavicle",
+    "fact": "Says testing what an uneven stair does ended in a broken clavicle in an incident involving his father",
     "class": "STRONGLY SUPPORTED"
    },
    {
@@ -172,7 +173,8 @@
   "guest_cast": [
    "Brian Patrick Wade as Kurt",
    "Vernee Watson as Althea"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S01E02",
@@ -342,7 +344,8 @@
   "secondary": [
    "World of Warcraft raid in which Sheldon takes the Sword of Azeroth and sells it on eBay to Howard",
    "Howard and Raj test whether Sheldon is a robot",
-   "Howard drags the group to salsa class"
+   "Howard drags the group to salsa class",
+   "A depressed Leonard considers getting a cat, and Sheldon, to head that off, points out that Penny has never actually rejected him"
   ],
   "characters": [
    "sheldon",
@@ -729,7 +732,7 @@
   "writer": "Story: Dave Goetsch; Teleplay: David Litt & Robert Cohen",
   "us_viewers_millions": "8.41",
   "production_code": "3T6605",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s01",
@@ -755,7 +758,7 @@
   "interactions": [
    "Sheldon acts as Leonard's wingman",
    "Leonard taunts Kurt and is lifted off the floor",
-   "Penny defends Leonard to Kurt as her little buddy"
+   "Penny tells Kurt to stop"
   ],
   "relationships": [
    "First Leonard-Penny kiss",
@@ -853,7 +856,8 @@
    "Rachel Cannon as Patty",
    "Kimberly Kevon Williams as Vicki",
    "Cynthia Holloway as Roberta"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S01E07",
@@ -2177,7 +2181,7 @@
   "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Lee Aronsohn & Steven Molaro",
   "us_viewers_millions": "7.34",
   "production_code": "3T6616",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s01",
@@ -2205,7 +2209,7 @@
   "relationships": [
    "Penny and Mike break up",
    "First official Leonard-Penny date",
-   "Both consult Sheldon as go-between"
+   "Both separately seek Sheldon's advice before the date"
   ],
   "emotional": [
    "Penny doubts her taste in men",
@@ -2299,6 +2303,7 @@
   ],
   "guest_cast": [
    "James Hong as Chen"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
