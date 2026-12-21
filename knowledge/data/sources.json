@@ -413,5 +413,14 @@
   "reliability": "low; used only to test the base",
   "accessed": "2026-12-21",
   "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "tbbt-guide",
+  "title": "The Big Bang Theory fan site: episode guide",
+  "url": "https://the-big-bang-theory.com/episodeguide/",
+  "type": "fan-run episode guide",
+  "reliability": "medium-high for dates, credits and guest cast",
+  "accessed": "2026-12-21",
+  "notes": "All 279 pages read. Used as a third source for dates, credits, viewers, guest cast and plot."
  }
 ]
