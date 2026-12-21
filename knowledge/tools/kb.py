@@ -184,7 +184,10 @@ def build_db(kb):
         rel = str(p.relative_to(ROOT))
         if rel.startswith("episodes/") or p.parent == ROOT:
             continue  # generated views would only duplicate records
-        for i, part in enumerate(re.split(r"(?m)^(?=## )", p.read_text())):
+        body = p.read_text()
+        if body.startswith(GEN):
+            continue
+        for i, part in enumerate(re.split(r"(?m)^(?=## )", body)):
             if part.strip():
                 rows.append(("doc", f"{rel}#{i}", part.strip().splitlines()[0], part))
     con.executemany("INSERT INTO docs VALUES (?,?,?,?)", rows)
@@ -363,7 +366,7 @@ def main(argv):
             build_db(kb)
         words = re.findall(r"\w+", " ".join(args))
         con = sqlite3.connect(DB)
-        sql = ("SELECT kind, id, title, snippet(docs,3,'[',']','…',30) FROM docs "
+        sql = ("SELECT kind, id, title, snippet(docs,3,'','','…',30) FROM docs "
                "WHERE docs MATCH ? ORDER BY bm25(docs,0,2,5,1) LIMIT 15")
         rows = []
         for joiner in (" AND ", " OR "):
