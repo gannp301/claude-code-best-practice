@@ -260,6 +260,8 @@ def render(kb):
                 out.append(f"**Main storyline:** {e['main_story']}\n")
             if e.get("characters"):
                 out.append("**Characters:** " + ", ".join(kb.ch[c]["name"] for c in e["characters"] if c in kb.ch) + "\n")
+            if e.get("guest_cast"):
+                out.append("**Guest cast:** " + "; ".join(e["guest_cast"]) + "\n")
             for key, label in EP_LISTS:
                 if e.get(key):
                     out.append(f"**{label}:**\n\n" + "\n".join("- " + render_item(x) for x in e[key]) + "\n")
