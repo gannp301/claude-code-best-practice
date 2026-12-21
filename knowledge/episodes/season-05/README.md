@@ -35,11 +35,13 @@
 
 ## S05E01 — The Skank Reflex Analysis
 
-Series no. 88 · aired 2011-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 88 · aired 2011-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Picking up hours after the Season 4 finale, Raj's apparent night with Penny sets Leonard and Howard against him, and Leonard retaliates by exposing Raj's earlier poems about Bernadette. Penny, sure she has wrecked the friend group and with her acting career stalled, plans to return to Nebraska until Raj admits they never had intercourse and her agent calls with a commercial role.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Stacey Travis as Sandy
 
 **Secondary storylines:**
 
@@ -135,11 +137,13 @@ Series no. 88 · aired 2011-09-22 · status `summary` · confidence high · sour
 
 ## S05E02 — The Infestation Hypothesis
 
-Series no. 89 · aired 2011-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 89 · aired 2011-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon enjoys Penny's new armchair until he learns she picked it up off the curb, and then campaigns relentlessly to get it out of the building, convinced it is infested. After Penny refuses, Amy sits in it and something alive bites her, so the chair is thrown out.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Priya Koothrappali, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Aarti Mann as Priya; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
@@ -225,11 +229,13 @@ Series no. 89 · aired 2011-09-22 · status `summary` · confidence high · sour
 
 ## S05E03 — The Pulled Groin Extrapolation
 
-Series no. 90 · aired 2011-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 90 · aired 2011-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette learns that Howard expects them to live with his mother after marriage, and agrees to a trial weekend at the Wolowitz house. Amy, meanwhile, takes Leonard rather than Sheldon as her date to a wedding of two scientists, and Sheldon goes to a model train shop and is talked into buying an HO set despite scorning that gauge.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -317,11 +323,13 @@ Series no. 90 · aired 2011-09-29 · status `summary` · confidence high · sour
 
 ## S05E04 — The Wiggly Finger Catalyst
 
-Series no. 91 · aired 2011-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 91 · aired 2011-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Raj miserable about being single, Penny introduces him to Emily, a deaf woman from her spin class, and Raj finds he can talk to her without alcohol, using Howard as interpreter. Raj showers her with gifts until his parents threaten to cut him off; when he gives up the money for love and takes the gifts back, Emily loses interest.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily (Season 5), V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Katie LeClerc as Emily; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
@@ -403,11 +411,13 @@ Series no. 91 · aired 2011-10-06 · status `summary` · confidence high · sour
 
 ## S05E05 — The Russian Rocket Reaction
 
-Series no. 92 · aired 2011-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 92 · aired 2011-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard learns he will fly to the International Space Station as a payload specialist to install a deep-field telescope his team designed. Bernadette, afraid for him, secretly tells his mother, which enrages Howard until she apologizes. At the same time Wil Wheaton invites the guys to a party, where he and Sheldon end their feud.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Wil Wheaton
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Kevin Sussman as Stuart Bloom; Wil Wheaton as Himself; Brent Spiner as Himself
 
 **Secondary storylines:**
 
@@ -502,11 +512,13 @@ Series no. 92 · aired 2011-10-13 · status `summary` · confidence high · sour
 
 ## S05E06 — The Rhinitis Revelation
 
-Series no. 93 · aired 2011-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 93 · aired 2011-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Mary Cooper visits Pasadena before a Christian cruise and spends her time with Sheldon's friends, not cooking or doting on him. Upset at being sidelined, Sheldon is told by Amy that his reaction is ordinary human emotion; caught in the rain, he falls ill and Mary nurses him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Mary Cooper
+
+**Guest cast:** Laurie Metcalf as Mary Cooper
 
 **Secondary storylines:**
 
@@ -590,11 +602,13 @@ Series no. 93 · aired 2011-10-20 · status `summary` · confidence high · sour
 
 ## S05E07 — The Good Guy Fluctuation
 
-Series no. 94 · aired 2011-10-27 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 94 · aired 2011-10-27 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard, still committed to Priya, is drawn to Alice, a comic-loving woman he meets at Stuart's store, and after advice from Penny and a Nietzsche quotation from Sheldon he goes to her apartment. He stops before sex and admits he has a girlfriend, is thrown out, then confesses to Priya, who reveals she slept with an ex; he ends the call and the relationship.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Priya Koothrappali
+
+**Guest cast:** Courtney Ford as Alice; Aarti Mann as Priya; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -677,7 +691,7 @@ Series no. 94 · aired 2011-10-27 · status `summary` · confidence high · sour
 
 ## S05E08 — The Isolation Permutation
 
-Series no. 95 · aired 2011-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 95 · aired 2011-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny and Bernadette shop for bridesmaid dresses without Amy, who learns of it from Howard, withdraws from everyone and turns to Sheldon for physical comfort; he negotiates her down from sex to cuddling. The women apologize and are rebuffed until Bernadette asks Amy to be maid of honor.
 
@@ -768,11 +782,13 @@ Series no. 95 · aired 2011-11-03 · status `summary` · confidence high · sour
 
 ## S05E09 — The Ornithophobia Diffusion
 
-Series no. 96 · aired 2011-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 96 · aired 2011-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny try a movie as friends, but with sex off the table Leonard stops deferring to her, insisting on a dam documentary and making her pay; they end up flirting with others and sniping at each other. Meanwhile Sheldon, terrified of birds, battles a jay on his windowsill, then grows attached to it once it gets inside.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Blake Berris as Kevin; Ashley Austin Morris as Laura
 
 **Secondary storylines:**
 
@@ -862,11 +878,13 @@ Series no. 96 · aired 2011-11-10 · status `summary` · confidence high · sour
 
 ## S05E10 — The Flaming Spittoon Acquisition
 
-Series no. 97 · aired 2011-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 97 · aired 2011-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stuart asks Amy out and she accepts. Sheldon insists he doesn't mind, asks Penny out to provoke Amy, then interrupts the movie date and asks Amy to be his girlfriend, afterwards presenting a 31-page Relationship Agreement.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dale
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; Josh Brener as Dale
 
 **Secondary storylines:**
 
@@ -965,11 +983,13 @@ Series no. 97 · aired 2011-11-17 · status `summary` · confidence high · sour
 
 ## S05E11 — The Speckerman Recurrence
 
-Series no. 98 · aired 2011-12-08 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 98 · aired 2011-12-08 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard's high school tormentor Jimmy Speckerman messages him on Facebook and wants help with an impossible invention, glasses that turn any film 3D. After Sheldon demands an apology, a drunk Speckerman apologizes and sleeps over, but reverts to bullying in the morning.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Jimmy Speckerman
+
+**Guest cast:** Lance Barber as Jimmy
 
 **Secondary storylines:**
 
@@ -1056,11 +1076,13 @@ Series no. 98 · aired 2011-12-08 · status `summary` · confidence high · sour
 
 ## S05E12 — The Shiny Trinket Maneuver
 
-Series no. 99 · aired 2012-01-12 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 99 · aired 2012-01-12 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's indifference to Amy's news that her paper will be on the cover of Neuron causes their first fight as a couple; advised to make amends, he takes Penny to a jewelry store and returns with a tiara that wins Amy over completely. Meanwhile Bernadette reveals she does not want children, upsetting Howard until she proposes that he stay home with them while she works.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Jonathan Schmock as Jonathan; Jadon Sand as Aaron; Dusan Brown as Jeremy; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -1155,11 +1177,13 @@ Series no. 99 · aired 2012-01-12 · status `summary` · confidence high · sour
 
 ## S05E13 — The Recombination Hypothesis
 
-Series no. 100 · aired 2012-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 100 · aired 2012-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** In the 100th episode, Leonard asks Penny to dinner; the date turns into a fight over getting back together, they sleep together, agree to a secret trial run and fight again. All of it turns out to be Leonard imagining the outcome while standing in the hallway; knowing he overthinks, he asks her out for real and she accepts.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Jim Turner as Reverend White
 
 **Secondary storylines:**
 
@@ -1251,11 +1275,13 @@ Series no. 100 · aired 2012-01-19 · status `summary` · confidence high · sou
 
 ## S05E14 — The Beta Test Initiation
 
-Series no. 101 · aired 2012-01-26 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 101 · aired 2012-01-26 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Now dating again, Leonard and Penny treat the relationship like software under test, filing 'bug reports' that quickly become insult lists; Leonard repairs things with a shooting-range date and ends up shooting his own shoe. Raj bonds with Siri, a female voice he can talk to sober, and Sheldon launches the web show Fun with Flags with Amy.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Becky O'Donohue as Siri
 
 **Secondary storylines:**
 
@@ -1354,11 +1380,13 @@ Series no. 101 · aired 2012-01-26 · status `summary` · confidence high · sou
 
 ## S05E15 — The Friendship Contraction
 
-Series no. 102 · aired 2012-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 102 · aired 2012-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** After a middle-of-the-night emergency drill, Leonard refuses to drive Sheldon to the dentist and invokes Clause 209 of the Roommate Agreement, demoting their friendship to acquaintance. Nobody else will help Sheldon, and after a power cut Leonard reinstates the agreement in exchange for appreciation and an annual 'Leonard's Day'.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mike Massimino
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Kevin Sussman as Stuart Bloom; Mike Massimino as Himself
 
 **Secondary storylines:**
 
@@ -1454,11 +1482,13 @@ Series no. 102 · aired 2012-02-02 · status `summary` · confidence high · sou
 
 ## S05E16 — The Vacation Solution
 
-Series no. 103 · aired 2012-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 103 · aired 2012-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Forced by President Siebert to take vacation, Sheldon follows Feynman's example and works in Amy's neurobiology lab, where he resents menial tasks, cuts his thumb on a brain sample and faints. Howard learns Bernadette's father wants a prenup, and then learns enough about the man to postpone confronting him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, President Siebert
+
+**Guest cast:** Joshua Malina as President Siebert; Nick Clifford as Phil
 
 **Secondary storylines:**
 
@@ -1550,11 +1580,13 @@ Series no. 103 · aired 2012-02-09 · status `summary` · confidence high · sou
 
 ## S05E17 — The Rothman Disintegration
 
-Series no. 104 · aired 2012-02-16 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 104 · aired 2012-02-16 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** When the deranged Professor Rothman is retired, Sheldon and Kripke both claim his office and settle it with a contest at the one thing both are bad at, sports; Sheldon wins a ball-bouncing tiebreak and finds the office full of problems. Amy gives Penny a huge portrait of the two of them, which Penny hates but ends up hanging again.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke, President Siebert
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Joshua Malina as President Siebert; Lynn Phillip Seibel as Professor Rothman
 
 **Secondary storylines:**
 
@@ -1642,11 +1674,13 @@ Series no. 104 · aired 2012-02-16 · status `summary` · confidence high · sou
 
 ## S05E18 — The Werewolf Transformation
 
-Series no. 105 · aired 2012-02-23 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 105 · aired 2012-02-23 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** With his barber in a coma and no haircut records he will trust elsewhere, Sheldon unravels and decides to embrace chaos, wearing the wrong pajamas and drumming bongos at 3 a.m. until he finally lets Penny cut his hair, and she accidentally shaves a patch. Howard goes to Houston for astronaut training and finds it miserable.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Althea Davis
+
+**Guest cast:** Vernee Watson as Althea; Peter Onorati as Angelo; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -1741,11 +1775,13 @@ Series no. 105 · aired 2012-02-23 · status `summary` · confidence high · sou
 
 ## S05E19 — The Weekend Vortex
 
-Series no. 106 · aired 2012-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 106 · aired 2012-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj organizes an all-weekend marathon of the new Star Wars online game, but Sheldon has already promised to attend Amy's aunt Flora's 93rd birthday. Sheldon gets out of going when Amy sarcastically tells him to stay if gaming matters more, and after a painful party Amy, coached by Penny, makes a scene.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1844,11 +1880,13 @@ Series no. 106 · aired 2012-03-08 · status `summary` · confidence high · sou
 
 ## S05E20 — The Transporter Malfunction
 
-Series no. 107 · aired 2012-03-29 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 107 · aired 2012-03-29 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny spends a residual check on vintage 1975 Mego Star Trek transporter toys for Sheldon and Leonard, who refuse to open them. Sheldon, urged by his Spock action figure in a dream, plays with his, breaks it and swaps it for Leonard's, then is haunted until the truth comes out.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Leonard Nimoy as Spock; Chriselle Almeida as Lakshmi; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
@@ -1948,11 +1986,13 @@ Series no. 107 · aired 2012-03-29 · status `summary` · confidence high · sou
 
 ## S05E21 — The Hawking Excitation
 
-Series no. 108 · aired 2012-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 108 · aired 2012-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard is hired to maintain Stephen Hawking's wheelchair during a Caltech visit, and Sheldon, having insulted Howard's job, must do humiliating tasks before Howard will pass Hawking his Higgs boson paper. Howard had already delivered it, and Hawking meets Sheldon only to point out an arithmetic error that sinks the paper, and Sheldon faints.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Bernadette Rostenkowski-Wolowitz, Stephen Hawking
+
+**Guest cast:** Stephen Hawking as Himself; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -2046,11 +2086,13 @@ Series no. 108 · aired 2012-04-05 · status `summary` · confidence high · sou
 
 ## S05E22 — The Stag Convergence
 
-Series no. 109 · aired 2012-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 109 · aired 2012-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** At Howard's bachelor party, a drunk Raj's toast reveals Howard's sexual past, and Wil Wheaton records it and posts it on YouTube. Bernadette is devastated and questions the marriage until Howard's heartfelt apology, relayed through Penny, wins her back.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Bernadette Rostenkowski-Wolowitz, Amy Farrah Fowler, Stuart Bloom, Barry Kripke, Wil Wheaton, Captain Sweatpants
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; John Ross Bowie as Barry Kripke; Wil Wheaton as Himself
 
 **Secondary storylines:**
 
@@ -2147,11 +2189,13 @@ Series no. 109 · aired 2012-04-26 · status `summary` · confidence high · sou
 
 ## S05E23 — The Launch Acceleration
 
-Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.
 
 **Characters:** Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Sheldon Cooper, Amy Farrah Fowler, Rajesh Koothrappali, Mike Rostenkowski
+
+**Guest cast:** Casey Sander as Mr. Rostenkowski; Karl T. Wright as Jimmy; Robert Clotworthy as Dave Roeger (v.o.)
 
 **Secondary storylines:**
 
@@ -2255,11 +2299,13 @@ Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sou
 
 ## S05E24 — The Countdown Reflection
 
-Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Waiting in the Soyuz capsule with Mike Massimino and Dimitri Rezinov, Howard recalls the rush to marry Bernadette before leaving. After City Hall runs out of slots, the friends get ordained online and marry the couple on the apartment roof, timed to a Google satellite pass, and then everyone watches the launch.
 
 **Characters:** Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Sheldon Cooper, Leonard Hofstadter, Penny, Rajesh Koothrappali, Amy Farrah Fowler, Mike Massimino, Dimitri Rezinov, Mike Rostenkowski, Mrs. Rostenkowski, Debbie Wolowitz
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Casey Sander as Mr. Rostenkowski; Mike Massimino as Himself; Pasha Lychnikoff as Dimitri
 
 **Secondary storylines:**
 
