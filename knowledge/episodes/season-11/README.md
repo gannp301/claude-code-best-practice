@@ -35,11 +35,13 @@
 
 ## S11E01 — The Proposal Proposal
 
-Series no. 232 · aired 2017-09-25 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 232 · aired 2017-09-25 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy says yes to Sheldon's proposal at Princeton, though only after he interrupts the moment to take Leonard and Penny's phone call. Sheldon then sulks when Amy's colleagues care about her research rather than him, and after consulting Stephen Hawking and thinking it over he concedes he can share the spotlight and brings her home to be celebrated.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Ramona Nowitzki, Mary Cooper, Stephen Hawking, Dr. Zane, Dr. Harris
+
+**Guest cast:** Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; Riki Lindhome as Ramona Nowitzki; Stephen Hawking as Himself (V.O.); George Wyer as Dr. Zhang; Susan Chuang as Dr. Harris
 
 **Secondary storylines:**
 
@@ -135,11 +137,13 @@ Series no. 232 · aired 2017-09-25 · status `summary` · confidence high · sou
 
 ## S11E02 — The Retraction Reaction
 
-Series no. 233 · aired 2017-10-02 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 233 · aired 2017-10-02 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** On Ira Flatow's public radio show Leonard admits physics research may have stalled, and Caltech's HR officer Janine Davis demands a retraction. Trying to write it depresses Leonard, Sheldon, Howard and Raj until a drunken visit to Richard Feynman's grave reminds them that physics lives while they stay excited about it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Janine Davis, Ira Flatow
+
+**Guest cast:** Regina King as Mrs. Davis; Ira Flatow as Himself
 
 **Secondary storylines:**
 
@@ -221,11 +225,13 @@ Series no. 233 · aired 2017-10-02 · status `summary` · confidence high · sou
 
 ## S11E03 — The Relaxation Integration
 
-Series no. 234 · aired 2017-10-09 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 234 · aired 2017-10-09 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon cannot find a flawless wedding date and starts talking in his sleep as a laid-back man who likes smooth jazz, pools and the beach. Told this may be a repressed side, he tries being relaxed in flip-flops, comes home battered and hands all wedding planning to Amy.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart; Swati Kapila as Ruchi
 
 **Secondary storylines:**
 
@@ -309,11 +315,13 @@ Series no. 234 · aired 2017-10-09 · status `summary` · confidence high · sou
 
 ## S11E04 — The Explosion Implosion
 
-Series no. 235 · aired 2017-10-16 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 235 · aired 2017-10-16 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Learning the new baby is a boy, Howard doubts he can raise a son. He and Sheldon try to launch an old model rocket in the desert, it explodes, and on the drive home Howard's patient coaching of Sheldon behind the wheel shows him he is a good teacher.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Dana L. Wilson as Dr. Samuels; Michael Patrick McGill as Police Officer
 
 **Secondary storylines:**
 
@@ -398,11 +406,13 @@ Series no. 235 · aired 2017-10-16 · status `summary` · confidence high · sou
 
 ## S11E05 — The Collaboration Contamination
 
-Series no. 236 · aired 2017-10-23 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 236 · aired 2017-10-23 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy and Howard team up on a neural-controlled robotics project and work long hours, leaving Sheldon and Raj jealous and Bernadette short of help. Sheldon and Raj finally fill the gap by spending time with each other.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Efrain Gomez as Employee
 
 **Secondary storylines:**
 
@@ -477,11 +487,13 @@ Series no. 236 · aired 2017-10-23 · status `summary` · confidence high · sou
 
 ## S11E06 — The Proton Regeneration
 
-Series no. 237 · aired 2017-11-02 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 237 · aired 2017-11-02 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** A reboot of the Professor Proton show needs a host, and Sheldon makes a stiff, hazardous audition tape and seeks acting help from Wil Wheaton. Wheaton lands the part instead, so Sheldon declares him an enemy again despite dream visits to the late Arthur Jeffries.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries, Wil Wheaton, Halley Wolowitz
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries; Wil Wheaton as Himself; Pamela Adlon as Halley (O.S.); Cat Hammons as Nurse
 
 **Secondary storylines:**
 
@@ -570,11 +582,13 @@ Series no. 237 · aired 2017-11-02 · status `summary` · confidence high · sou
 
 ## S11E07 — The Geology Methodology
 
-Series no. 238 · aired 2017-11-09 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 238 · aired 2017-11-09 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bert asks Sheldon to help hunt dark matter through neutrino signatures in meteorites, and Sheldon, who finds the work absorbing but is ashamed to be doing geology, keeps it secret. Bert ends the partnership when he sees that shame, and when Sheldon returns to apologize he finds Leonard has already taken his place.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bert Kibbler
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Posehn as Bert; Swati Kapila as Ruchi; Elka Rodriguez as Rose Lady
 
 **Secondary storylines:**
 
@@ -649,11 +663,13 @@ Series no. 238 · aired 2017-11-09 · status `summary` · confidence high · sou
 
 ## S11E08 — The Tesla Recoil
 
-Series no. 239 · aired 2017-11-16 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 239 · aired 2017-11-16 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Howard discover Sheldon has secretly taken their shared guidance work back to the Air Force as a neutrino communications idea, billing himself as team leader. Casting him as Edison and themselves as Teslas, they enlist Barry Kripke to beat him, and Kripke takes the improved project to the military himself, cutting out all three.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke, Richard Williams
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Dean Norris as Colonel Williams; Swati Kapila as Ruchi
 
 **Secondary storylines:**
 
@@ -728,11 +744,13 @@ Series no. 239 · aired 2017-11-16 · status `summary` · confidence high · sou
 
 ## S11E09 — The Bitcoin Entanglement
 
-Series no. 240 · aired 2017-11-30 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 240 · aired 2017-11-30 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Bitcoin now valuable, Leonard, Howard and Raj hunt for coins they mined in 2010 without Sheldon, which leads them to Leonard's old laptop, later given by Penny to Zack. The coins are not on it: Sheldon moved them to a Batman flash drive on Leonard's keychain to teach a lesson, not knowing Leonard lost it years ago.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Zack Johnson
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -823,11 +841,13 @@ Series no. 240 · aired 2017-11-30 · status `summary` · confidence high · sou
 
 ## S11E10 — The Confidence Erosion
 
-Series no. 241 · aired 2017-12-07 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 241 · aired 2017-12-07 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj bombs a planetarium job interview, and his father blames Howard's constant mockery for his low confidence. Raj 'breaks up' with Howard, straightens nothing anymore, returns confident and wins the job; Howard comes to his first show but slips away, thinking Raj is better off.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, V.M. Koothrappali
+
+**Guest cast:** Kevin Sussman as Stuart; Brian George as Dr. Koothrappali; Marissa Cuevas as Danielle; Brooke Baumer as Denise; Nicole Butler as Clerk
 
 **Secondary storylines:**
 
@@ -917,11 +937,13 @@ Series no. 241 · aired 2017-12-07 · status `summary` · confidence high · sou
 
 ## S11E11 — The Celebration Reverberation
 
-Series no. 242 · aired 2017-12-14 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 242 · aired 2017-12-14 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Still feuding with Raj, Howard must throw Halley's first birthday party, and when Stuart drops out he asks Raj, who does it for his goddaughter. The party flops, but a shoving match in the knock-off bounce house lets both air grievances and reconcile.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart; Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1006,11 +1028,13 @@ Series no. 242 · aired 2017-12-14 · status `summary` · confidence high · sou
 
 ## S11E12 — The Matrimonial Metric
 
-Series no. 243 · aired 2018-01-04 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 243 · aired 2018-01-04 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Unable to choose a maid of honor and best man without hurting feelings, Sheldon and Amy secretly run and score tests on their friends, ignoring gender. Once exposed, Sheldon takes Stuart, then switches to Leonard when told the choice is his alone, and Penny, realizing Amy is her best friend, claims the maid of honor spot.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart
 
 **Secondary storylines:**
 
@@ -1098,11 +1122,13 @@ Series no. 243 · aired 2018-01-04 · status `summary` · confidence high · sou
 
 ## S11E13 — The Solo Oscillation
 
-Series no. 244 · aired 2018-01-11 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 244 · aired 2018-01-11 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** With everyone else reporting achievements, Sheldon admits he has no important project and sends Amy out so he can think, but stalls and phones Mary for distraction. Penny's offhand questions make him see dark matter was a rebound from string theory, and explaining strings to her sparks a possible breakthrough involving knots.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, Mary Cooper
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; Brian Posehn as Bert; Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1188,11 +1214,13 @@ Series no. 244 · aired 2018-01-11 · status `summary` · confidence high · sou
 
 ## S11E14 — The Separation Triangulation
 
-Series no. 245 · aired 2018-01-18 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 245 · aired 2018-01-18 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon, buried in string theory, gets Leonard and Penny to rent him his old room as an evening study under a three-day trial. He is so considerate a tenant that Leonard is unnerved and tries to end it, only to be relieved when Sheldon imposes a longer lease and turns demanding again.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Nell, Oliver (Season 11)
+
+**Guest cast:** Walton Goggins as Oliver; Beth Behrs as Nell
 
 **Secondary storylines:**
 
@@ -1269,11 +1297,13 @@ Series no. 245 · aired 2018-01-18 · status `summary` · confidence high · sou
 
 ## S11E15 — The Novelization Correlation
 
-Series no. 246 · aired 2018-02-01 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 246 · aired 2018-02-01 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy find Wil Wheaton's Professor Proton show fun, especially after Howard guests on it, so Sheldon apologizes to Wheaton, who invites Amy instead. Learning that Amy and his friends tiptoe around his moods, Sheldon urges her to appear for the sake of girls in science while fighting his envy.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Wil Wheaton, Beverly Hofstadter
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; Wil Wheaton as Himself
 
 **Secondary storylines:**
 
@@ -1356,7 +1386,7 @@ Series no. 246 · aired 2018-02-01 · status `summary` · confidence high · sou
 
 ## S11E16 — The Neonatal Nomenclature
 
-Series no. 247 · aired 2018-03-01 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 247 · aired 2018-03-01 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette reaches her due date without labor and the friends try ways to bring it on, ending with Sheldon's enormous war game. Howard learns from Amy that Bernadette has already chosen her father's name, and after much arguing their son is born and named Neil Michael.
 
@@ -1444,11 +1474,13 @@ Series no. 247 · aired 2018-03-01 · status `summary` · confidence high · sou
 
 ## S11E17 — The Athenaeum Allocation
 
-Series no. 248 · aired 2018-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 248 · aired 2018-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** With May 12 chosen, Sheldon and Amy want the Caltech Athenaeum and find Leonard secretly a member who had told them it was too exclusive. Barry Kripke has the date booked for his birthday; Leonard scrubs radioactive sludge to free it, but Kripke's condition to sing makes Amy switch to the planetarium.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke, Kathleen, Jess (Season 11)
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Caleb Pierce as Jess; Rachna Khatau as Kathleen
 
 **Secondary storylines:**
 
@@ -1536,11 +1568,13 @@ Series no. 248 · aired 2018-03-08 · status `summary` · confidence high · sou
 
 ## S11E18 — The Gates Excitation
 
-Series no. 249 · aired 2018-03-29 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 249 · aired 2018-03-29 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny is chosen to escort Bill Gates around her drug company, and Leonard, Howard and Raj use her schedule to ambush Gates at his hotel, where Leonard cries on him. Leonard later fakes illness to avoid a repeat, but Gates recognizes him on Penny's video call and exposes him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bill Gates
+
+**Guest cast:** Kevin Sussman as Stuart; Bill Gates as Himself
 
 **Secondary storylines:**
 
@@ -1620,11 +1654,13 @@ Series no. 249 · aired 2018-03-29 · status `summary` · confidence high · sou
 
 ## S11E19 — The Tenant Disassociation
 
-Series no. 250 · aired 2018-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 250 · aired 2018-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** After Sheldon gets a sandwich truck moved, Leonard and Penny learn he is president and sole member of the building's Tenants' Association and try to unseat him. Lease technicalities fly both ways, Amy finally votes for Leonard, and Sheldon accepts defeat by becoming the new president's vocal opposition.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart; Michelle Arthur as Mrs. Petrescu; Parvesh Cheena as Marcus; Bob Stephenson as Wendell; Megan McGown as Cynthia
 
 **Secondary storylines:**
 
@@ -1706,11 +1742,13 @@ Series no. 250 · aired 2018-04-05 · status `summary` · confidence high · sou
 
 ## S11E20 — The Reclusive Potential
 
-Series no. 251 · aired 2018-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 251 · aired 2018-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Reclusive mathematical physicist Dr. Robert Wolcott invites Sheldon to his off-grid cabin, and Leonard, Howard and Raj go along. Sheldon admires the work but, faced with Wolcott's isolation and long-distance marriage, decides he will not give up Amy and his friends, and the group slips away.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Robert Wolcott
+
+**Guest cast:** Peter MacNicol as Doctor Wolcott; James Maslow as Bartender; Edward James Gage as Mailman
 
 **Secondary storylines:**
 
@@ -1794,11 +1832,13 @@ Series no. 251 · aired 2018-04-12 · status `summary` · confidence high · sou
 
 ## S11E21 — The Comet Polarization
 
-Series no. 252 · aired 2018-04-19 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 252 · aired 2018-04-19 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Neil Gaiman's tweet makes Stuart's store busy, upsetting Sheldon, until new assistant manager Denise wins him over with a recommendation. Raj meanwhile claims sole credit for a comet Penny spotted through his telescope, and she forces him to share it after Leonard gives in.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Denise, Neil Gaiman
+
+**Guest cast:** Kevin Sussman as Stuart; Neil Gaiman as Himself; Lauren Lapkus as Denise; Patrick Daniel as Grant
 
 **Secondary storylines:**
 
@@ -1885,11 +1925,13 @@ Series no. 252 · aired 2018-04-19 · status `summary` · confidence high · sou
 
 ## S11E22 — The Monetary Insufficiency
 
-Series no. 253 · aired 2018-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 253 · aired 2018-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon needs about $500 million to build a laser experiment testing his string theory idea and tries President Siebert, Kickstarter, selling comics and finally Las Vegas, where casino security ejects him for analyzing the roulette wheel before he bets.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, President Siebert
+
+**Guest cast:** Kevin Sussman as Stuart; Joshua Malina as President Siebert; Mark Berry as Pit Boss; Evan Charest as Croupier; D'Kia Anderson as Hostess; Seth Coltan as Earl
 
 **Secondary storylines:**
 
@@ -1974,11 +2016,13 @@ Series no. 253 · aired 2018-04-26 · status `summary` · confidence high · sou
 
 ## S11E23 — The Sibling Realignment
 
-Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Mary will skip the wedding unless Sheldon invites his estranged brother George, so Sheldon and Leonard fly to Texas. George, who runs a tire store chain, explains he protected Sheldon and carried the family after their father died; Sheldon apologizes and George agrees to come.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, George Cooper Jr., Halley Wolowitz
+
+**Guest cast:** Jerry O'Connell as Georgie; Lynn Andrews as Margaret; Ellie Reed as Jenna
 
 **Secondary storylines:**
 
@@ -2062,11 +2106,13 @@ Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sou
 
 ## S11E24 — The Bow Tie Asymmetry
 
-Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes
+Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Mary's remark about imperfection inspires super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper, Missy Cooper, George Cooper Jr., Barry Kripke, Bert Kibbler, Wil Wheaton, Mark Hamill, Mrs. Fowler, Larry Fowler, Denise
+
+**Guest cast:** Teller as Mr. Fowler; Kathy Bates as Mrs. Fowler; Mark Hamill as Himself; Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; John Ross Bowie as Barry Kripke; Wil Wheaton as Himself; Brian Posehn as Bert; Jerry O'Connell as Georgie; Courtney Henggeler as Missy; Lauren Lapkus as Denise
 
 **Secondary storylines:**
 
