@@ -37,11 +37,28 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 
 ## characters/family
 
+- [Dr. Alfred Hofstadter](characters/family/alfred-hofstadter.md)
+- [Dr. Beverly Hofstadter](characters/family/beverly-hofstadter.md)
+- [Debbie Wolowitz](characters/family/debbie-wolowitz.md)
 - [George "Georgie" Cooper Jr.](characters/family/george-cooper-jr.md)
 - [George Cooper Sr.](characters/family/george-cooper-sr.md)
+- [Halley Wolowitz](characters/family/halley-wolowitz.md)
+- [Josh Wolowitz](characters/family/josh-wolowitz.md)
 - [Mary Cooper](characters/family/mary-cooper.md)
 - [Meemaw (Constance "Connie" Tucker)](characters/family/meemaw.md)
+- [Mike Rostenkowski](characters/family/mike-rostenkowski.md)
 - [Missy Cooper](characters/family/missy-cooper.md)
+- [Mrs. Fowler (Amy's mother)](characters/family/mrs-fowler.md)
+- [Mrs. Koothrappali](characters/family/mrs-koothrappali.md)
+- [Priya Koothrappali](characters/family/priya-koothrappali.md)
+- [Sam Wolowitz](characters/family/sam-wolowitz.md)
+- [Susan (Penny's mother)](characters/family/susan.md)
+- [Dr. V.M. Koothrappali](characters/family/v-m-koothrappali.md)
+- [Wyatt (Penny's father)](characters/family/wyatt.md)
+
+## characters/guest-stars
+
+- [Real People Appearing as Themselves](characters/guest-stars/README.md)
 
 ## characters/main
 
@@ -53,6 +70,29 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 - [Rajesh Koothrappali](characters/main/rajesh-koothrappali.md)
 - [Sheldon Cooper](characters/main/sheldon-cooper.md)
 - [Stuart Bloom](characters/main/stuart-bloom.md)
+
+## characters/minor
+
+- [Notable Minor and Mentioned Characters](characters/minor/README.md)
+
+## characters/recurring
+
+- [Alex Jensen](characters/recurring/alex-jensen.md)
+- [Anu](characters/recurring/anu.md)
+- [Arthur Jeffries (Professor Proton)](characters/recurring/arthur-jeffries.md)
+- [Barry Kripke](characters/recurring/barry-kripke.md)
+- [Bert Kibbler](characters/recurring/bert-kibbler.md)
+- [Cinnamon](characters/recurring/cinnamon.md)
+- [Denise](characters/recurring/denise.md)
+- [Emily Sweeney](characters/recurring/emily-sweeney.md)
+- [Janine Davis](characters/recurring/janine-davis.md)
+- [Leslie Winkle](characters/recurring/leslie-winkle.md)
+- [Lucy](characters/recurring/lucy.md)
+- [President Siebert](characters/recurring/president-siebert.md)
+- [Ramona Nowitzki](characters/recurring/ramona-nowitzki.md)
+- [Dr. Stephanie Barnett](characters/recurring/stephanie-barnett.md)
+- [Wil Wheaton (fictional version)](characters/recurring/wil-wheaton.md)
+- [Zack Johnson](characters/recurring/zack-johnson.md)
 
 ## expanded-universe
 
