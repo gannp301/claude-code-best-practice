@@ -5838,5 +5838,27 @@
   "sources": [
    "fandom-characters"
   ]
+ },
+ {
+  "id": "nathan-fillion",
+  "name": "Nathan Fillion",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "summary": "Real performer, appears as self",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "sarah-michelle-gellar",
+  "name": "Sarah Michelle Gellar",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "summary": "Real performer, appears as self",
+  "sources": [
+   "fandom-episodes"
+  ]
  }
 ]
