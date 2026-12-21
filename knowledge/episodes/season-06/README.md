@@ -35,11 +35,13 @@
 
 ## S06E01 — The Date Night Variable
 
-Series no. 112 · aired 2012-09-27 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 112 · aired 2012-09-27 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Howard on the space station, Raj, lonely, is invited by Sheldon to join Amy and Sheldon's second-anniversary dinner, where Sheldon tries to outsource his Relationship Agreement duties to him. Raj is sent home and crashes Leonard and Penny's date night, while Amy finally demands that Sheldon say something heartfelt or lose her.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dimitri Rezinov
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Pasha Lychnikoff as Dimitri
 
 **Secondary storylines:**
 
@@ -130,11 +132,13 @@ Series no. 112 · aired 2012-09-27 · status `summary` · confidence high · sou
 
 ## S06E02 — The Decoupling Fluctuation
 
-Series no. 113 · aired 2012-10-04 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 113 · aired 2012-10-04 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny admits to Amy and Bernadette that her feelings for Leonard are not like earlier loves and she is unsure about the relationship. Amy tells Sheldon, who cannot keep the secret and confronts Penny, begging her not to hurt Leonard; Penny later tries to break it off but sleeps with him after seeing his sad eyes.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dimitri Rezinov, Mike Massimino
+
+**Guest cast:** Mike Massimino as Himself; Pasha Lychnikoff as Dimitri
 
 **Secondary storylines:**
 
@@ -226,11 +230,13 @@ Series no. 113 · aired 2012-10-04 · status `summary` · confidence high · sou
 
 ## S06E03 — The Higgs Boson Observation
 
-Series no. 114 · aired 2012-10-11 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 114 · aired 2012-10-11 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Hoping his childhood notebooks hold a Nobel-worthy idea, as Higgs's decades-old paper did for Higgs, Sheldon hires graduate student Alex Jensen to read them. Amy worries Alex will fall for him, but Alex flirts with Leonard instead, which stirs real jealousy in Penny, who drags Leonard off to bed.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Alex Jensen, Dimitri Rezinov
+
+**Guest cast:** Pasha Lychnikoff as Dimitri; Margo Harshman as Alex
 
 **Secondary storylines:**
 
@@ -315,11 +321,13 @@ Series no. 114 · aired 2012-10-11 · status `summary` · confidence high · sou
 
 ## S06E04 — The Re-Entry Minimization
 
-Series no. 115 · aired 2012-10-18 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 115 · aired 2012-10-18 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard lands back on Earth to a deflating homecoming: only Bernadette meets him, the press is there for Howie Mandel, Bernadette passes out from cold medicine, his mother is hiding a lover and Raj has Stuart living with him. Meanwhile Leonard and Sheldon, beaten by Penny and Amy at Pictionary, lose a whole series of challenges to them.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dimitri Rezinov, Mike Massimino, Dr. Schneider
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Pasha Lychnikoff as Dimitri; Mike Massimino as Himself; Jan Hoag as Lilian; Ken Lerner as Dr. Schneider; John Mendoza as Chauffer
 
 **Secondary storylines:**
 
@@ -408,11 +416,13 @@ Series no. 115 · aired 2012-10-18 · status `summary` · confidence high · sou
 
 ## S06E05 — The Holographic Excitation
 
-Series no. 116 · aired 2012-10-25 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 116 · aired 2012-10-25 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny, advised to share Leonard's interests, visits his lab, is turned on by his holograms and intellect, and starts having sex with him there and at Stuart's Halloween party. Sheldon and Amy fight over couple costumes, while Howard bores everyone with space talk until Bernadette shuts him down.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Buzz Aldrin, Claire
+
+**Guest cast:** Buzz Aldrin as Himself; Janelle Marra as Claire
 
 **Secondary storylines:**
 
@@ -499,11 +509,13 @@ Series no. 116 · aired 2012-10-25 · status `summary` · confidence high · sou
 
 ## S06E06 — The Extract Obliteration
 
-Series no. 117 · aired 2012-11-01 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 117 · aired 2012-11-01 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny secretly takes a history class at Pasadena City College; when Leonard reads her slavery paper he rewrites it entirely, offending her. She hands in her own version, helped by Amy and Bernadette, gets a B-minus and uses it to shame him. Sheldon plays Words with Friends with Stephen Hawking and fears losing the friendship by winning too often.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Stephen Hawking as Himself (V.O.)
 
 **Secondary storylines:**
 
@@ -592,11 +604,13 @@ Series no. 117 · aired 2012-11-01 · status `summary` · confidence high · sou
 
 ## S06E07 — The Habitation Configuration
 
-Series no. 118 · aired 2012-11-08 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 118 · aired 2012-11-08 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon tapes a Star Trek flag episode of Fun with Flags with guest Wil Wheaton, whom director Amy keeps criticising. Sheldon sides with Wil and dines with him; after Penny's advice and three or so Long Island iced teas he confronts Wil at home to defend Amy, gets an apology and throws up in the bushes.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, LeVar Burton
+
+**Guest cast:** Wil Wheaton as Himself; LeVar Burton as Himself; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -685,11 +699,13 @@ Series no. 118 · aired 2012-11-08 · status `summary` · confidence high · sou
 
 ## S06E08 — The 43 Peculiarity
 
-Series no. 119 · aired 2012-11-15 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 119 · aired 2012-11-15 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard grows jealous of Penny's English classmate Cole and warns him off, which infuriates her; in the argument that follows she reassures him that he knows she loves him, saying it for the first time. Howard and Raj investigate where Sheldon goes daily from 2:45 to 3:05 and find a storeroom with '43' chalked on a blackboard.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Alex Jensen, Cole
+
+**Guest cast:** Margo Harshman as Alex; Ryan Cartwright as Cole
 
 **Secondary storylines:**
 
@@ -778,11 +794,13 @@ Series no. 119 · aired 2012-11-15 · status `summary` · confidence high · sou
 
 ## S06E09 — The Parking Spot Escalation
 
-Series no. 120 · aired 2012-11-29 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 120 · aired 2012-11-29 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard buys a new car with his space money and is assigned the parking space Sheldon considers his despite not driving. A feud of theft, sabotage and naked squatting spreads to Amy and Bernadette and leaves Penny injured, until Sheldon 'lends' Howard the space until he learns to drive or gets a Batmobile.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** William Stanford Davis as Dry Cleaner
 
 **Secondary storylines:**
 
@@ -873,11 +891,13 @@ Series no. 120 · aired 2012-11-29 · status `summary` · confidence high · sou
 
 ## S06E10 — The Fish Guts Displacement
 
-Series no. 121 · aired 2012-12-06 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 121 · aired 2012-12-06 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette pushes Howard into a weekend fishing trip with her gruff father Mike, while Amy catches the flu and Sheldon nurses her under the Relationship Agreement. Amy fakes prolonged illness to keep the care coming; caught, she gets a spanking she plainly enjoys.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Mike Rostenkowski, Mrs. Rostenkowski
+
+**Guest cast:** Casey Sander as Mr. Rostenkowski; Meagen Fay as Mrs. Rostenkowski
 
 **Secondary storylines:**
 
@@ -969,11 +989,13 @@ Series no. 121 · aired 2012-12-06 · status `summary` · confidence high · sou
 
 ## S06E11 — The Santa Simulation
 
-Series no. 122 · aired 2012-12-13 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 122 · aired 2012-12-13 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard runs a Christmas-themed Dungeons & Dragons quest to rescue Santa from ogres, which Christmas-hating Sheldon resents. At the end Sheldon paralyses Howard and Stuart, rebukes Santa for never bringing back his dead grandfather Pop-Pop as he wished at five, and leaves him to the ogres; he then dreams Santa takes revenge with a cannon.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Santa
+
+**Guest cast:** Dakin Matthews as Santa
 
 **Secondary storylines:**
 
@@ -1054,11 +1076,13 @@ Series no. 122 · aired 2012-12-13 · status `summary` · confidence high · sou
 
 ## S06E12 — The Egg Salad Equivalency
 
-Series no. 123 · aired 2013-01-03 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 123 · aired 2013-01-03 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Alex asks Leonard to dinner after a Kip Thorne lecture and Leonard enjoys the flattery while staying loyal to Penny. Sheldon, upset that she is distracted, consults the women, then lectures Alex with demeaning remarks, and she files a harassment complaint that brings him, and then the other men, before HR's Janine Davis.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Alex Jensen, Janine Davis
+
+**Guest cast:** Regina King as Mrs. Davis; Margo Harshman as Alex
 
 **Secondary storylines:**
 
@@ -1143,11 +1167,13 @@ Series no. 123 · aired 2013-01-03 · status `summary` · confidence high · sou
 
 ## S06E13 — The Bakersfield Expedition
 
-Series no. 124 · aired 2013-01-10 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 124 · aired 2013-01-10 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** The men drive to the Bakersfield Comic-Con in Star Trek: The Next Generation costumes, stop for photos at Vasquez Rocks and have Leonard's car, clothes and phones stolen. Stranded in costume they give up and go home, while the women read comics and end up arguing about Thor's hammer just as the men would.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Captain Sweatpants, Lonely Larry
+
+**Guest cast:** Angela Sargeant as Lana; Matt Battaglia as Officer Reynolds; Craig Gellis as Car Thief #1; Frank Alvarez as Car Thief #2; Rick Gifford as Guy O.S.
 
 **Secondary storylines:**
 
@@ -1230,11 +1256,13 @@ Series no. 124 · aired 2013-01-10 · status `summary` · confidence high · sou
 
 ## S06E14 — The Cooper/Kripke Inversion
 
-Series no. 125 · aired 2013-01-31 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 125 · aired 2013-01-31 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Caltech forces Sheldon to merge his fusion reactor grant proposal with Barry Kripke's, and Sheldon is crushed to find Kripke's work far ahead of his. When Kripke assumes constant sex with Amy is distracting him, Sheldon gladly confirms the lie; he also tells Penny and Leonard that a physical relationship with Amy someday is a possibility.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke
+
+**Guest cast:** John Ross Bowie as Barry Kripke
 
 **Secondary storylines:**
 
@@ -1321,11 +1349,13 @@ Series no. 125 · aired 2013-01-31 · status `summary` · confidence high · sou
 
 ## S06E15 — The Spoiler Alert Segmentation
 
-Series no. 126 · aired 2013-02-07 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 126 · aired 2013-02-07 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon spoils Harry Potter for Leonard, who tears up the arguments and moves in with Penny; Amy then plans to replace him as Sheldon's flatmate. Sheldon and Penny, both unready, agree to confess, and the evening ends with Amy and Penny together and Leonard back home with Sheldon.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -1403,11 +1433,13 @@ Series no. 126 · aired 2013-02-07 · status `summary` · confidence high · sou
 
 ## S06E16 — The Tangible Affection Proof
 
-Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** On Valentine's Day, Leonard and Penny's double date with the bickering Wolowitzes sours when Penny sees an ex propose to the woman he cheated on her with. She admits commitment fears, and Leonard vows not to propose again, leaving it to her. Sheldon and Amy instead stay in, and he names her his emergency contact.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Alex Jensen, Lucy, Dale, Gretchen (The Big Bang Theory)
+
+**Guest cast:** Margo Harshman as Alex; Josh Brener as Dale; Kate Micucci as Lucy; Briana Cuoco as Gretchen
 
 **Secondary storylines:**
 
@@ -1498,11 +1530,13 @@ Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sou
 
 ## S06E17 — The Monster Isolation
 
-Series no. 128 · aired 2013-02-21 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 128 · aired 2013-02-21 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Lucy slips out of a restroom window on her first date with Raj, who barricades himself at home in underwear. After Howard gets a note from her, she explains she is very shy and working on it, Raj admits he needs alcohol to talk to women, and they agree to try again.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Lucy
+
+**Guest cast:** Kate Micucci as Lucy; Riccardo LeBron as Tom
 
 **Secondary storylines:**
 
@@ -1591,11 +1625,13 @@ Series no. 128 · aired 2013-02-21 · status `summary` · confidence high · sou
 
 ## S06E18 — The Contractual Obligation Implementation
 
-Series no. 129 · aired 2013-03-07 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 129 · aired 2013-03-07 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Contractually obliged to promote science to young women, Leonard, Sheldon and Howard bore a room of girls at Howard's old middle school until Sheldon phones Amy and Bernadette, who have skipped work for Disneyland with Penny and speak dressed as princesses. Raj arranges a texting date with Lucy in a library.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy, Bert Kibbler
+
+**Guest cast:** Kate Micucci as Lucy; Brian Posehn as Bert; Piper Mackenzie Harris as Girl #1; Diamond White as Girl #2; Dawson Fletcher as Justin
 
 **Secondary storylines:**
 
@@ -1679,7 +1715,7 @@ Series no. 129 · aired 2013-03-07 · status `summary` · confidence high · sou
 
 ## S06E19 — The Closet Reconfiguration
 
-Series no. 130 · aired 2013-03-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 130 · aired 2013-03-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon offends Bernadette by bringing take-out to dinner, so she and Howard set him loose on their junk closet, where he finds and reads a letter Howard's father sent for Howard's 18th birthday. Howard burns it unread, then regrets the loss; the friends solve this by each telling him a different version, only one of them true, so he never knows which.
 
@@ -1763,11 +1799,13 @@ Series no. 130 · aired 2013-03-14 · status `summary` · confidence high · sou
 
 ## S06E20 — The Tenure Turbulence
 
-Series no. 131 · aired 2013-04-04 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 131 · aired 2013-04-04 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Professor Tupperman dies, opening a tenured post, and Sheldon, Leonard, Raj and Kripke compete to impress tenure committee member Janine Davis. After a nasty fight at the memorial, Leonard decides friendship matters more, then they stay to stop Kripke winning; all three friends make the shortlist on merit.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke, Janine Davis, Cinnamon
+
+**Guest cast:** Regina King as Mrs. Davis; John Ross Bowie as Barry Kripke
 
 **Secondary storylines:**
 
@@ -1851,11 +1889,13 @@ Series no. 131 · aired 2013-04-04 · status `summary` · confidence high · sou
 
 ## S06E21 — The Closure Alternative
 
-Series no. 132 · aired 2013-04-25 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 132 · aired 2013-04-25 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Alphas is cancelled on a cliffhanger and Sheldon cannot cope, so Amy tries to cure his need for closure with exercises that stop tasks short of completion. He claims success, then secretly finishes every one after she leaves, and later phones the show's writer for the ending and dislikes it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy, Cinnamon
+
+**Guest cast:** Kate Micucci as Lucy
 
 **Secondary storylines:**
 
@@ -1943,11 +1983,13 @@ Series no. 132 · aired 2013-04-25 · status `summary` · confidence high · sou
 
 ## S06E22 — The Proton Resurgence
 
-Series no. 133 · aired 2013-05-02 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 133 · aired 2013-05-02 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Leonard hire their childhood TV hero, Arthur Jeffries (Professor Proton), now an 83-year-old scientist stuck doing children's parties. Disheartened, he is moved to learn he inspired their careers, is hospitalized with pacemaker trouble, and asks Sheldon to fill in at his next party as Professor Proton Jr.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries, Cinnamon
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries; Ian Reed Kesler as Paramedic #1; Troy Winbush as Paramedic #2
 
 **Secondary storylines:**
 
@@ -2034,11 +2076,13 @@ Series no. 133 · aired 2013-05-02 · status `summary` · confidence high · sou
 
 ## S06E23 — The Love Spell Potential
 
-Series no. 134 · aired 2013-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 134 · aired 2013-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** The women's Las Vegas trip is aborted after Amy breaks a TSA agent's nose, and they join the men's Dungeons & Dragons night run by Howard with celebrity impressions. When teasing about Sheldon and Amy's characters having sex upsets Amy, the two talk privately and he role-plays an intimate scene with the dice.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
+
+**Guest cast:** Kate Micucci as Lucy; David Trice as Waiter
 
 **Secondary storylines:**
 
@@ -2118,11 +2162,13 @@ Series no. 134 · aired 2013-05-09 · status `summary` · confidence high · sou
 
 ## S06E24 — The Bon Voyage Reaction
 
-Series no. 135 · aired 2013-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 135 · aired 2013-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Leonard leaves; Lucy breaks up with Raj, and Raj finds he can talk to women while sober.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
+
+**Guest cast:** Kate Micucci as Lucy
 
 **Secondary storylines:**
 
