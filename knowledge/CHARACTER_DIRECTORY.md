@@ -20,43 +20,43 @@
 
 | Name | ID | Performer | First episode | Who |
 |---|---|---|---|---|
-| Beverly Hofstadter | `beverly-hofstadter` | Christine Baranski | [S02E15](episodes/season-02/README.md#s02e15) | Analytical Neuroscientist  Psychiatrist  Author |
-| Alfred Hofstadter | `alfred-hofstadter` | Judd Hirsch | — | Anthropologist |
+| [Beverly Hofstadter](characters/family/beverly-hofstadter.md) | `beverly-hofstadter` | Christine Baranski | [S02E15](episodes/season-02/README.md#s02e15) | Analytical Neuroscientist  Psychiatrist  Author |
+| [Alfred Hofstadter](characters/family/alfred-hofstadter.md) | `alfred-hofstadter` | Judd Hirsch | — | Anthropologist |
 | Betty Wolowitz | `betty-wolowitz` | — | — | Unknown; mentioned only |
 | Adoot Koothrappali | `adoot-koothrappali` | — | — | Unknown; mentioned only |
 | Amanda McAllister | `amanda-mcallister` | Emily Osment | — | Weatherwoman |
 | Audrey McAllister | `audrey-mcallister` | Rachel Bay Jones | — | Tire Shop Owner |
-| Debbie Wolowitz | `debbie-wolowitz` | Carol Ann Susi (TBBT)Pamela Adlon (Young Sheldon) | — | Homemaker |
+| [Debbie Wolowitz](characters/family/debbie-wolowitz.md) | `debbie-wolowitz` | Carol Ann Susi (TBBT)Pamela Adlon (Young Sheldon) | — | Homemaker |
 | Cooper Dog | `cooper-dog` | — | — | mentioned only |
 | Connor McAllister | `connor-mcallister` | Dougie Baldwin (Georgie and Mandy's First Marriage) | — | Artist |
 | Dr. Randall | `dr-randall` | — | [S03E18](episodes/season-03/README.md#s03e18) | Geologist |
 | Floyd Hofstadter | `floyd-hofstadter` | — | — | Unknown; mentioned only |
-| George Cooper Jr. | `george-cooper-jr` | Montana Jordan (Young Sheldon, once in TBBT and Georgie & Mandy's First Marriage)Parker James Logie (Child Georgie in Young Sheldon)Jerry O'Connell (TBBT) | — | Student (Formerly; dropped out)Door-to-Door Salesman (Formerly)Mechanic at Herschel Sparks' auto body shop (Formerly; part-time)Salesman at Ballard's Sporting G |
+| [George Cooper Jr.](characters/family/george-cooper-jr.md) | `george-cooper-jr` | Montana Jordan (Young Sheldon, once in TBBT and Georgie & Mandy's First Marriage)Parker James Logie (Child Georgie in Young Sheldon)Jerry O'Connell (TBBT) | — | Student (Formerly; dropped out)Door-to-Door Salesman (Formerly)Mechanic at Herschel Sparks' auto body shop (Formerly; part-time)Salesman at Ballard's Sporting G |
 | Dr. Boots Hofstadter | `dr-boots-hofstadter` | — | — | None; mentioned only |
 | George Cooper Jr.'s girlfriend | `george-cooper-jr-s-girlfriend` | — | — | Unknown; mentioned only |
 | Fish Cooper | `fish-cooper` | — | — | — |
-| Halley Wolowitz | `halley-wolowitz` | Sailah Nicol | — | — |
+| [Halley Wolowitz](characters/family/halley-wolowitz.md) | `halley-wolowitz` | Sailah Nicol | — | — |
 | George Cooper Sr.'s Sister | `george-cooper-sr-s-sister` | — | — | mentioned only |
 | George Cooper Sr.'s Brother-in-law (Sister's Husband) | `george-cooper-sr-s-brother-in-law-sisters-husband` | — | — | mentioned only |
-| George Cooper Sr. | `george-cooper-sr` | Lance Barber | — | Football Coach |
-| Josh Wolowitz | `josh-wolowitz` | Matt Bennett | [S08E20](episodes/season-08/README.md#s08e20) | Student |
+| [George Cooper Sr.](characters/family/george-cooper-sr.md) | `george-cooper-sr` | Lance Barber | — | Football Coach |
+| [Josh Wolowitz](characters/family/josh-wolowitz.md) | `josh-wolowitz` | Matt Bennett | [S08E20](episodes/season-08/README.md#s08e20) | Student |
 | Larry Fowler | `larry-fowler` | Teller | — | Unknown |
 | Joey Rostenkowski | `joey-rostenkowski` | — | — | Unknown; mentioned only |
 | Leonard Cooper | `leonard-cooper` | — | — | Student (Sheldon mentioned that they threw a graduation party for him); mentioned only |
 | Jim McAllister | `jim-mcallister` | Will Sasso | — | Tire shop owner (formerly) |
-| Missy Cooper | `missy-cooper` | Courtney Henggeler (The Big Bang Theory)Raegan Revord (Young Sheldon/Georgie & Mandy’s First Marriage) | — | Student (formerly) |
-| Mary Cooper | `mary-cooper` | Laurie Metcalf Zoe Perry (Young Sheldon and Georgie & Mandy's First Marriage) | — | Babysitter (formerly) |
-| Meemaw | `meemaw` | June Squibb (The Big Bang Theory)  Annie Potts (Young Sheldon/Georgie & Mandy's First Marriage) | — | Housewife (formerly) |
-| Mike Rostenkowski | `mike-rostenkowski` | Casey Sander | — | Police officer (retired) |
+| [Missy Cooper](characters/family/missy-cooper.md) | `missy-cooper` | Courtney Henggeler (The Big Bang Theory)Raegan Revord (Young Sheldon/Georgie & Mandy’s First Marriage) | — | Student (formerly) |
+| [Mary Cooper](characters/family/mary-cooper.md) | `mary-cooper` | Laurie Metcalf Zoe Perry (Young Sheldon and Georgie & Mandy's First Marriage) | — | Babysitter (formerly) |
+| [Meemaw](characters/family/meemaw.md) | `meemaw` | June Squibb (The Big Bang Theory)  Annie Potts (Young Sheldon/Georgie & Mandy's First Marriage) | — | Housewife (formerly) |
+| [Mike Rostenkowski](characters/family/mike-rostenkowski.md) | `mike-rostenkowski` | Casey Sander | — | Police officer (retired) |
 | Mary Cooper's grandmother | `mary-coopers-grandmother` | — | — | Unknown |
 | Michael Hofstadter | `michael-hofstadter` | — | — | Law professor; mentioned only |
 | Missy Cooper's ex-husband | `missy-coopers-ex-husband` | — | — | Unknown; mentioned only |
 | Missy Cooper's son | `missy-coopers-son` | — | — | mentioned only |
 | Michael Hofstadter's Wife | `michael-hofstadters-wife` | }} | — | Judge; mentioned only |
 | Michael Hofstadter's Children | `michael-hofstadters-children` | — | — | mentioned only |
-| Mrs. Koothrappali | `mrs-koothrappali` | Alice Amter | [S01E08](episodes/season-01/README.md#s01e08) | Former health care employee |
+| [Mrs. Koothrappali](characters/family/mrs-koothrappali.md) | `mrs-koothrappali` | Alice Amter | [S01E08](episodes/season-01/README.md#s01e08) | Former health care employee |
 | Mrs. Rostenkowski | `mrs-rostenkowski` | Meagen Fay | — | Unknown |
-| Mrs. Fowler | `mrs-fowler` | Annie O'Donnell,Kathy Bates | — | Unknown |
+| [Mrs. Fowler](characters/family/mrs-fowler.md) | `mrs-fowler` | Annie O'Donnell,Kathy Bates | — | Unknown |
 | Mrs. Wolowitz II | `mrs-wolowitz-ii` | }} | — | mentioned only |
 | Mr. Cooper | `mr-cooper` | — | — | mentioned only |
 | Mrs. Cooper | `mrs-cooper` | — | — | mentioned only |
@@ -64,13 +64,13 @@
 | Mr. Sweeney | `mr-sweeney` | — | — | mentioned only |
 | Neil Michael Wolowitz | `neil-michael-wolowitz` | Nate Ash | — | — |
 | Neil Hofstadter | `neil-hofstadter` | — | — | mentioned only |
-| Priya Koothrappali | `priya-koothrappali` | Aarti Mann | [S04E06](episodes/season-04/README.md#s04e06) | Corporate Lawyer |
+| [Priya Koothrappali](characters/family/priya-koothrappali.md) | `priya-koothrappali` | Aarti Mann | [S04E06](episodes/season-04/README.md#s04e06) | Corporate Lawyer |
 | Randall | `randall` | Jack McBrayer}}Randall is Penny's brother. Apart from Penny, he has another sister named Lisa, and he is the only son of Wyatt and Susan. After spending the entire show as an unseen character, he finally appeared in person in Season 10. | — | Meth dealer |
-| Susan | `susan` | Katey Sagal | — | Housewife (possibly) |
-| Sam Wolowitz | `sam-wolowitz` | — | — | Custom; mentioned only |
+| [Susan](characters/family/susan.md) | `susan` | Katey Sagal | — | Housewife (possibly) |
+| [Sam Wolowitz](characters/family/sam-wolowitz.md) | `sam-wolowitz` | — | — | Custom; mentioned only |
 | Ruth Cooper | `ruth-cooper` | — | — | mentioned only |
-| V.M. Koothrappali | `v-m-koothrappali` | Brian George | [S01E08](episodes/season-01/README.md#s01e08) | Gynecologist |
-| Wyatt | `wyatt` | Keith Carradine | [S04E09](episodes/season-04/README.md#s04e09) | Farmer |
+| [V.M. Koothrappali](characters/family/v-m-koothrappali.md) | `v-m-koothrappali` | Brian George | [S01E08](episodes/season-01/README.md#s01e08) | Gynecologist |
+| [Wyatt](characters/family/wyatt.md) | `wyatt` | Keith Carradine | [S04E09](episodes/season-04/README.md#s04e09) | Farmer |
 | Venkatesh Koothrappali | `venkatesh-koothrappali` | Frank Maharajh | [S03E17](episodes/season-03/README.md#s03e17) | Lawyer |
 | Valentino Wolowitz | `valentino-wolowitz` | — | — | — |
 | V.M. Koothrappali's Girlfriend | `v-m-koothrappalis-girlfriend` | — | — | mentioned only |
@@ -79,32 +79,32 @@
 
 | Name | ID | Performer | First episode | Who |
 |---|---|---|---|---|
-| Barry Kripke | `barry-kripke` | John Ross Bowie | — | Physicist |
-| Alex Jensen | `alex-jensen` | Margo Harshman | [S06E03](episodes/season-06/README.md#s06e03) | Research Assistant |
-| Arthur Jeffries | `arthur-jeffries` | Bob Newhart | [S06E22](episodes/season-06/README.md#s06e22) | TV Science Educator/Children's Party Entertainer |
-| Bert Kibbler | `bert-kibbler` | Brian Posehn | — | Geologist |
-| Anu | `anu` | Rati Gupta | [S12E03](episodes/season-12/README.md#s12e03) | Hotel Concierge |
+| [Barry Kripke](characters/recurring/barry-kripke.md) | `barry-kripke` | John Ross Bowie | — | Physicist |
+| [Alex Jensen](characters/recurring/alex-jensen.md) | `alex-jensen` | Margo Harshman | [S06E03](episodes/season-06/README.md#s06e03) | Research Assistant |
+| [Arthur Jeffries](characters/recurring/arthur-jeffries.md) | `arthur-jeffries` | Bob Newhart | [S06E22](episodes/season-06/README.md#s06e22) | TV Science Educator/Children's Party Entertainer |
+| [Bert Kibbler](characters/recurring/bert-kibbler.md) | `bert-kibbler` | Brian Posehn | — | Geologist |
+| [Anu](characters/recurring/anu.md) | `anu` | Rati Gupta | [S12E03](episodes/season-12/README.md#s12e03) | Hotel Concierge |
 | Dale | `dale` | Josh Brener | [S05E10](episodes/season-05/README.md#s05e10) | Cashier at The Comic Center of Pasadena |
 | Captain Sweatpants | `captain-sweatpants` | Ian Scott Rudolph | [S02E20](episodes/season-02/README.md#s02e20) | Unknown |
 | Dimitri Rezinov | `dimitri-rezinov` | Pasha D. Lychnikoff | [S05E24](episodes/season-05/README.md#s05e24) | Cosmonaut |
-| Cinnamon | `cinnamon` | — | [S05E20](episodes/season-05/README.md#s05e20) | — |
+| [Cinnamon](characters/recurring/cinnamon.md) | `cinnamon` | — | [S05E20](episodes/season-05/README.md#s05e20) | — |
 | Claire | `claire` | Alessandra Torresani | [S09E14](episodes/season-09/README.md#s09e14) | Screenwriter and Bartender |
-| Denise | `denise` | Lauren Lapkus | — | Comic Book Store Assistant Manager |
+| [Denise](characters/recurring/denise.md) | `denise` | Lauren Lapkus | — | Comic Book Store Assistant Manager |
 | Eric Gablehauser | `eric-gablehauser` | Mark Harelik | [S01E04](episodes/season-01/README.md#s01e04) | Physics Department Chair, Caltech |
-| Emily Sweeney | `emily-sweeney` | Laura Spencer | [S07E17](episodes/season-07/README.md#s07e17) | Dermatologist |
-| Janine Davis | `janine-davis` | Regina King | [S06E12](episodes/season-06/README.md#s06e12) | Human Resources Administrator |
+| [Emily Sweeney](characters/recurring/emily-sweeney.md) | `emily-sweeney` | Laura Spencer | [S07E17](episodes/season-07/README.md#s07e17) | Dermatologist |
+| [Janine Davis](characters/recurring/janine-davis.md) | `janine-davis` | Regina King | [S06E12](episodes/season-06/README.md#s06e12) | Human Resources Administrator |
 | Greg Pemberton | `greg-pemberton` | Sean Astin | [S12E13](episodes/season-12/README.md#s12e13) | Fermi-Lab Staff Physicist |
-| Leslie Winkle | `leslie-winkle` | Sara Gilbert | [S01E03](episodes/season-01/README.md#s01e03) | Experimental Physicist |
+| [Leslie Winkle](characters/recurring/leslie-winkle.md) | `leslie-winkle` | Sara Gilbert | [S01E03](episodes/season-01/README.md#s01e03) | Experimental Physicist |
 | Kurt | `kurt` | Brian Patrick Wade | [S01E01](episodes/season-01/README.md#s01e01) | Businessman |
 | Kevin Campbell | `kevin-campbell` | Kal Penn | [S12E13](episodes/season-12/README.md#s12e13) | Fermi-Lab Staff Physicist |
-| Lucy | `lucy` | Kate Micucci | [S06E16](episodes/season-06/README.md#s06e16) | Website designer |
+| [Lucy](characters/recurring/lucy.md) | `lucy` | Kate Micucci | [S06E16](episodes/season-06/README.md#s06e16) | Website designer |
 | Lonely Larry | `lonely-larry` | Owen Thayer | [S03E05](episodes/season-03/README.md#s03e05) | Unknown - Comic Book Fan |
-| Ramona Nowitzki | `ramona-nowitzki` | Riki Lindhome | — | Caltech Grad Student (formerly)Caltech Postdoc (currently)Airport clerk (alternate universe) |
-| President Siebert | `president-siebert` | Joshua Malina | — | President of CaltechPhysicistArmy captain (alternate universe) |
+| [Ramona Nowitzki](characters/recurring/ramona-nowitzki.md) | `ramona-nowitzki` | Riki Lindhome | — | Caltech Grad Student (formerly)Caltech Postdoc (currently)Airport clerk (alternate universe) |
+| [President Siebert](characters/recurring/president-siebert.md) | `president-siebert` | Joshua Malina | — | President of CaltechPhysicistArmy captain (alternate universe) |
 | Richard Williams | `richard-williams` | Dean Norris | — | Air Force Officer/Engineer |
-| Stephanie Barnett | `stephanie-barnett` | Sara Rue | [S02E08](episodes/season-02/README.md#s02e08) | Medical Doctor |
-| Zack Johnson | `zack-johnson` | Brian Thomas Smith | — | Vice President of his father's Menu Designing Company (formerly) Retired (currently) |
-| Wil Wheaton | `wil-wheaton` | — | — | — |
+| [Stephanie Barnett](characters/recurring/stephanie-barnett.md) | `stephanie-barnett` | Sara Rue | [S02E08](episodes/season-02/README.md#s02e08) | Medical Doctor |
+| [Zack Johnson](characters/recurring/zack-johnson.md) | `zack-johnson` | Brian Thomas Smith | — | Vice President of his father's Menu Designing Company (formerly) Retired (currently) |
+| [Wil Wheaton](characters/recurring/wil-wheaton.md) | `wil-wheaton` | — | — | — |
 
 ## Guest-Stars
 
