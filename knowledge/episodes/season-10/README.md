@@ -35,11 +35,13 @@
 
 ## S10E01 — The Conjugal Conjecture
 
-Series no. 208 · aired 2016-09-19 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 208 · aired 2016-09-19 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny renew their vows before both families, after a night that left Sheldon and Leonard suspecting Mary slept with Alfred; both deny it, but say they plan to visit each other, which enrages Beverly. Penny's parents and brother arrive, with Susan anxious that Randall's prison record will make the family look like white trash. Bernadette officiates, and the ceremony succeeds despite the tensions.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Beverly Hofstadter, Alfred Hofstadter, Mary Cooper, Susan, Wyatt, Randall, Richard Williams
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; Laurie Metcalf as Mary Cooper; Judd Hirsch as Alfred; Keith Carradine as Wyatt; Katey Sagal as Susan; Jack McBrayer as Randall; Dean Norris as Colonel Williams
 
 **Secondary storylines:**
 
@@ -133,11 +135,13 @@ Series no. 208 · aired 2016-09-19 · status `summary` · confidence high · sou
 
 ## S10E02 — The Military Miniaturization
 
-Series no. 209 · aired 2016-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 209 · aired 2016-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard and Leonard fear the Air Force will turn their guidance system into a weapon or classify it, while Sheldon is delighted to join the military-industrial complex. Colonel Williams praises Howard as the main mind behind the project and asks for a cantaloupe-sized version, mentioning that MIT people think four months is possible. Sheldon, ordered to stay silent, bursts out promising two months.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Richard Williams, Marty
+
+**Guest cast:** Dean Norris as Colonel Williams; Josh Zuckerman as Marty
 
 **Secondary storylines:**
 
@@ -226,11 +230,13 @@ Series no. 209 · aired 2016-09-26 · status `summary` · confidence high · sou
 
 ## S10E03 — The Dependence Transcendence
 
-Series no. 210 · aired 2016-10-03 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 210 · aired 2016-10-03 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon, Leonard and Howard are exhausted by the deadline Sheldon set. After a dream in which The Flash pushes an energy drink on him, Sheldon tries one, then decides he is addicted. He finally breaks down, confessing he cannot solve the math, and the three tell Colonel Williams they need about two years, which he accepts calmly.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, V.M. Koothrappali, Richard Williams
+
+**Guest cast:** Brian George as Dr. Koothrappali; Dean Norris as Colonel Williams; Brian Posehn as Bert; Brandon Jones as The Flash
 
 **Secondary storylines:**
 
@@ -311,7 +317,7 @@ Series no. 210 · aired 2016-10-03 · status `summary` · confidence high · sou
 
 ## S10E04 — The Cohabitation Experimentation
 
-Series no. 211 · aired 2016-10-10 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 211 · aired 2016-10-10 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** A burst pipe makes Amy's apartment uninhabitable for five weeks. Leonard and Penny steer her toward 4A, and when Amy frames it as a compatibility experiment, Sheldon agrees to live with her in 4B while the Hofstadters get 4A to themselves. Night one is rough: Sheldon tosses, pushes Amy out of bed, and the next morning a fight about scientific integrity turns into making out.
 
@@ -392,11 +398,13 @@ Series no. 211 · aired 2016-10-10 · status `summary` · confidence high · sou
 
 ## S10E05 — The Hot Tub Contamination
 
-Series no. 212 · aired 2016-10-17 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 212 · aired 2016-10-17 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy quarrel over his bathroom schedule, and he talks of seeing other women. Over ice cream he tells Penny, his first confidant on the matter, that at 13 he found his father with another woman, which is why he knocks three times and why he fears their bickering will end with him hurting Amy. Leonard coaches Amy to hold firm; Sheldon returns, drops the schedule and invites her to share a toothbrush holder.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart
 
 **Secondary storylines:**
 
@@ -480,11 +488,13 @@ Series no. 212 · aired 2016-10-17 · status `summary` · confidence high · sou
 
 ## S10E06 — The Fetal Kick Catalyst
 
-Series no. 213 · aired 2016-10-27 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 213 · aired 2016-10-27 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon surprises Amy with a brunch after mocking her wish to have guests, inviting Stuart, Bert and a Romanian neighbor, Mrs. Petrescu. Stuart is hurt to learn it is a practice run for better guests; Sheldon apologizes, praises him, and the two get tipsy trading compliments while Amy cleans up.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bert Kibbler, Mrs. Petrescu
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Posehn as Bert; Michelle Arthur as Mrs. Petrescu; Joshua Banday as Nolan; Bryan Safi as Daniel; Tucker Albrizzi as Christopher; Jareb Dauplaise as Jeff
 
 **Secondary storylines:**
 
@@ -560,7 +570,7 @@ Series no. 213 · aired 2016-10-27 · status `summary` · confidence high · sou
 
 ## S10E07 — The Veracity Elasticity
 
-Series no. 214 · aired 2016-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 214 · aired 2016-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon learns, via Bernadette, Howard and Leonard, that Amy's apartment was repaired two weeks ago and she has been lying to keep living with him. He forgives her and agrees to stay, but is torn about which home is his, dreams that Leonard and Penny turned his old room into a sex dungeon, and chooses Amy after an absorbing discussion of Buridan's donkey.
 
@@ -647,11 +657,13 @@ Series no. 214 · aired 2016-11-03 · status `summary` · confidence high · sou
 
 ## S10E08 — The Brain Bowl Incubation
 
-Series no. 215 · aired 2016-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 215 · aired 2016-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy uses skin cells from herself and Sheldon to grow a primitive neural network by transdifferentiation. Seeing their joint DNA succeed, Sheldon decides they should have a child at once; Amy refuses. His seduction campaign of rose petals, jazz, brandy and flamenco fails until the dance nearly gets through to her.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Issabella
+
+**Guest cast:** Maria Canals-Barrera as Isabella
 
 **Secondary storylines:**
 
@@ -731,11 +743,13 @@ Series no. 215 · aired 2016-11-10 · status `summary` · confidence high · sou
 
 ## S10E09 — The Geology Elevation
 
-Series no. 216 · aired 2016-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 216 · aired 2016-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bert wins a MacArthur Fellowship (over $625,000) for endolith research, and Sheldon's professional jealousy drives him to injure himself repeatedly. Stephen Hawking tells him he envies others too, having no Nobel. Sheldon makes peace and goes with Bert to a taping of The Ellen DeGeneres Show.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, Barry Kripke, Stephen Hawking, Ellen DeGeneres
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Brian Posehn as Bert; Stephen Hawking as Himself; Kunal Dudheker as Tour Guide
 
 **Secondary storylines:**
 
@@ -817,11 +831,13 @@ Series no. 216 · aired 2016-11-17 · status `summary` · confidence high · sou
 
 ## S10E10 — The Property Division Collision
 
-Series no. 217 · aired 2016-12-01 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 217 · aired 2016-12-01 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Returning Amy's ugly painting of her and Penny, Sheldon and Leonard begin dividing their shared property. A fight over the apartment flag escalates into petty warfare, and Sheldon rents his old room to an elderly stranger, Theodore, who explains that their anger is grief at parting. Sheldon concedes the flag.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Theodore, Cinnamon
+
+**Guest cast:** Kevin Sussman as Stuart; Christopher Lloyd as Theodore
 
 **Secondary storylines:**
 
@@ -908,11 +924,13 @@ Series no. 217 · aired 2016-12-01 · status `summary` · confidence high · sou
 
 ## S10E11 — The Birthday Synchronicity
 
-Series no. 218 · aired 2016-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 218 · aired 2016-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette's labor coincides with Amy's birthday and Sheldon and Amy's annual sex date, which is repeatedly interrupted, first by a false alarm. At the hospital the friends reflect on ten years of change. Halley Wolowitz is born, and her parents make a discouraged Raj her godfather; the couple later celebrate after a Harry Potter theme park trip.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Althea Davis, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Vernee Watson as Althea; Pamela Adlon as Halley
 
 **Secondary storylines:**
 
@@ -1005,11 +1023,13 @@ Series no. 218 · aired 2016-12-15 · status `summary` · confidence high · sou
 
 ## S10E12 — The Holiday Summation
 
-Series no. 219 · aired 2017-01-05 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 219 · aired 2017-01-05 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** After the holidays, Sheldon and Amy recount a Texas visit where Sheldon told Mary they live together and she was thrilled, admitting she never expected him to find a partner. Hurt, Sheldon acted out as the oddball she imagined, even getting an ear pierced. Amy points out he is not alone.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1094,7 +1114,7 @@ Series no. 219 · aired 2017-01-05 · status `summary` · confidence high · sou
 
 ## S10E13 — The Romance Recalibration
 
-Series no. 220 · aired 2017-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 220 · aired 2017-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny, daydreaming of a romantic Leonard, sees instead a husband in his underwear playing games, and complains he has stopped trying; Leonard insists he alone has worked at the marriage. She takes Amy on the spa weekend meant for him. Sheldon and Leonard follow, and Sheldon drafts the Hofstadters their own Relationship Agreement.
 
@@ -1182,11 +1202,13 @@ Series no. 220 · aired 2017-01-19 · status `summary` · confidence high · sou
 
 ## S10E14 — The Emotion Detection Automation
 
-Series no. 221 · aired 2017-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 221 · aired 2017-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon beta-tests an MIT emotion detector (claimed 85% accuracy) to read people, and it exposes Leonard's anger that Penny invited her brother Randall to stay while he job-hunts at her company. Seeing what he misses upsets Sheldon until Amy reassures him. Penny calls off the visit, planning to blame it on Leonard.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney, Lucy, Claire
+
+**Guest cast:** Laura Spencer as Emily Sweeney; Kate Micucci as Lucy; Alessandra Torresani as Claire; Katie LeClerc as Emily
 
 **Secondary storylines:**
 
@@ -1269,11 +1291,13 @@ Series no. 221 · aired 2017-02-02 · status `summary` · confidence high · sou
 
 ## S10E15 — The Locomotion Reverberation
 
-Series no. 222 · aired 2017-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 222 · aired 2017-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** With the gyroscope finished to specification, Sheldon thinks it can be smaller still, so Leonard sends him on a train-driving day in Nevada to get him out of the way. Then Colonel Williams demands Sheldon's smaller version, but Sheldon, enamored of real engines, will not return until offered hands-on work building it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Richard Williams, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Dean Norris as Colonel Williams; Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1349,11 +1373,13 @@ Series no. 222 · aired 2017-02-09 · status `summary` · confidence high · sou
 
 ## S10E16 — The Allowance Evaporation
 
-Series no. 223 · aired 2017-02-16 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 223 · aired 2017-02-16 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** On date night, stood-up Bert envies Sheldon and Amy except that they have sex only once a year, revealing Sheldon told people, including a cafeteria lady. Amy is furious. Sheldon learns about privacy, shares a secret (he has had a driver's license for two years) and announces he will stop discussing personal habits, then overshares again.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bert Kibbler, V.M. Koothrappali, Halley Wolowitz
+
+**Guest cast:** Brian Posehn as Bert; Brian George as Dr. Koothrappali
 
 **Secondary storylines:**
 
@@ -1437,11 +1463,13 @@ Series no. 223 · aired 2017-02-16 · status `summary` · confidence high · sou
 
 ## S10E17 — The Comic-Con Conundrum
 
-Series no. 224 · aired 2017-02-23 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 224 · aired 2017-02-23 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj makes Sheldon his financial manager and is told debt and rent rule out San Diego Comic-Con. Penny decides to go to please Leonard, though both expect her to be miserable; Sheldon and Amy expose the truth, relieving everyone. Howard and Leonard finally skip it, leaving only Sheldon planning to go.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1504,11 +1532,13 @@ Series no. 224 · aired 2017-02-23 · status `summary` · confidence high · sou
 
 ## S10E18 — The Escape Hatch Identification
 
-Series no. 225 · aired 2017-03-09 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 225 · aired 2017-03-09 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Unable to pay rent, Raj moves into Sheldon's old room in 4A, unsettling Sheldon. Beverly, consulted by phone, says the room is Sheldon's escape hatch and that the Hofstadters use a roommate as a buffer. The friction drives Raj out in the night; the couples resolve their doubts and invite him back.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Beverly Hofstadter, Cinnamon
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter
 
 **Secondary storylines:**
 
@@ -1583,11 +1613,13 @@ Series no. 225 · aired 2017-03-09 · status `summary` · confidence high · sou
 
 ## S10E19 — The Collaboration Fluctuation
 
-Series no. 226 · aired 2017-03-30 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 226 · aired 2017-03-30 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon joins Amy's study of consciousness and decision timing to test the Copenhagen interpretation. Being politely cooperative produces poor work; insults spark real progress, so they set ground rules that encourage antagonism.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Cinnamon
+
+**Guest cast:** Pamela Adlon as Halley (O.S.)
 
 **Secondary storylines:**
 
@@ -1662,11 +1694,13 @@ Series no. 226 · aired 2017-03-30 · status `summary` · confidence high · sou
 
 ## S10E20 — The Recollection Dissipation
 
-Series no. 227 · aired 2017-04-06 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 227 · aired 2017-04-06 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Splitting himself between the Air Force project and Amy's, Sheldon catches a cold, takes medicine and wakes with no memory and a missing classified notebook. Phone location history leads to a cowboy bar where he bought a round and told everyone the secret after making them pinky-swear; he recovers the notebook.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Doug, Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Joel Murray as Doug
 
 **Secondary storylines:**
 
@@ -1745,11 +1779,13 @@ Series no. 227 · aired 2017-04-06 · status `summary` · confidence high · sou
 
 ## S10E21 — The Separation Agitation
 
-Series no. 228 · aired 2017-04-13 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 228 · aired 2017-04-13 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette returns to work, and she, Howard and Stuart all struggle to leave Halley at the Caltech daycare. Howard watches her there until Stuart turns up, and the two take her out to an aquarium, then claim they have just collected her, although the daycare had already phoned Bernadette.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bert Kibbler, Rebecca (Season 10), Halley Wolowitz
+
+**Guest cast:** Kevin Sussman as Stuart; Brian Posehn as Bert; April Bowlby as Rebecca
 
 **Secondary storylines:**
 
@@ -1836,11 +1872,13 @@ Series no. 228 · aired 2017-04-13 · status `summary` · confidence high · sou
 
 ## S10E22 — The Cognition Regeneration
 
-Series no. 229 · aired 2017-04-27 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 229 · aired 2017-04-27 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Humiliated when he can no longer fight in an online game, Sheldon tries 'super aging' exercises: baking croissants with Raj, juggling with Howard, riding a unicycle and finally stilts. Amy suggests a good life of solid research among loved ones would be enough, but he presses on; the stilt walk turns out to be a dream.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Zack Johnson
+
+**Guest cast:** Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -1930,11 +1968,13 @@ Series no. 229 · aired 2017-04-27 · status `summary` · confidence high · sou
 
 ## S10E23 — The Gyroscopic Collapse
 
-Series no. 230 · aired 2017-05-04 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 230 · aired 2017-05-04 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon, Leonard and Howard finish the Air Force gyroscope, only to find their lab stripped; Colonel Williams says the Department of Defense has taken over and everything further is classified. Amy is offered a summer research post at Princeton, and after first retreating Sheldon gives her a suitcase and his support, and they have unscheduled sex before she leaves.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Richard Williams, Halley Wolowitz
+
+**Guest cast:** Dean Norris as Colonel Williams; Kimberly D. Brooks as Computer Voice, V.O.
 
 **Secondary storylines:**
 
@@ -2026,11 +2066,13 @@ Series no. 230 · aired 2017-05-04 · status `summary` · confidence high · sou
 
 ## S10E24 — The Long Distance Dissonance
 
-Series no. 231 · aired 2017-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes
+Series no. 231 · aired 2017-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Amy at Princeton, Dr. Ramona Nowitzki, Sheldon's admirer from years earlier, returns to Caltech as a postdoc and attaches herself to him. Sheldon insists she is only a colleague until she kisses him; he goes straight to the airport, flies to New Jersey and proposes to Amy at her door.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Ramona Nowitzki
+
+**Guest cast:** Kevin Sussman as Stuart; Riki Lindhome as Ramona Nowitzki
 
 **Secondary storylines:**
 
