@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny marry at a Las Vegas chapel with a webcast, while Sheldon pushes Amy for an answer and insults her during the stream, so she formally breaks up with him. The newlyweds' wedding night collapses when Penny cannot let go of Leonard's kiss with Mandy Chow and learns he still sees Mandy at work, and they sleep in separate apartments.",
@@ -132,6 +133,12 @@
     "character": "amy",
     "why": "Ends the relationship"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laurie Metcalf as Mary Cooper",
+   "Jim Meskimen as Minister",
+   "Louise Claps as Receptionist"
   ]
  },
  {
@@ -149,7 +156,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny try to repair a marriage that is one day old: Leonard speaks to Mandy Chow, who neither remembers nor cares about the kiss and suggests he is sabotaging things. Both admit their fears (he feels unworthy, she fears he will leave her for someone smarter) and reconcile, with Leonard asking on one knee to stay married.",
@@ -254,6 +262,9 @@
     "character": "penny",
     "why": "Admits fear of being left"
    }
+  ],
+  "guest_cast": [
+   "Melissa Tang as Mandy"
   ]
  },
  {
@@ -271,7 +282,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard and Raj kidnap Leonard, plus Sheldon, for a belated bachelor weekend to Richard Feynman's Mexican house in Feynman's old van. A flat tyre with a stuck lug nut defeats them; after several science-based attempts, thermite frees the nut and sets the van ablaze.",
@@ -399,6 +411,9 @@
     "character": "penny",
     "why": "Tells her father she married; learns Moondance died"
    }
+  ],
+  "guest_cast": [
+   "Keith Carradine as Wyatt"
   ]
  },
  {
@@ -416,7 +431,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny tell Sheldon they are living together, and he takes it as abandonment. After failing to find a new roommate he resets his life to 2003, before he knew Leonard, Penny or Amy and before emotions; the couple agree to split their nights between apartments.",
@@ -530,6 +546,13 @@
     "character": "sheldon",
     "why": "Regresses to 2003 over fear of abandonment"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laura Spencer as Emily",
+   "Craig Welzbacher as Candidate #1",
+   "Kurt Koehler as Candidate #2",
+   "Arshad Aslam as Candidate #3"
   ]
  },
  {
@@ -547,7 +570,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The men try to get fit by joining Barry Kripke's fencing club, where Kripke learns Amy is single and Sheldon challenges him to a duel three years hence. Urged to move on, a tipsy Sheldon asks women out at a sports bar and is rejected, while Amy turns down both Stuart and Kripke.",
@@ -653,6 +677,13 @@
     "character": "stuart",
     "why": "Confesses deep loneliness"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "John Ross Bowie as Barry Kripke",
+   "Megan Heyn as Natalie",
+   "Patrika Darbo as Grace",
+   "Rebecca Ann Johnson as Attractive Red Head"
   ]
  },
  {
@@ -670,7 +701,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Swedish physicists are about to test Sheldon and Leonard's superfluid vortex theory, so the pair need liquid helium at once. Refused by Kripke, they buy it from Howard's black-market contact Kenny, panic that it is government property, pay him to take it back, then buy it again after Kripke demands authorship for his.",
@@ -771,6 +803,12 @@
     "fact": "Has had three coffee dates since the breakup",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "John Ross Bowie as Barry Kripke",
+   "Michael Rapaport as Kenny",
+   "Elena Campbell-Martinez as Maria"
   ]
  },
  {
@@ -788,7 +826,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Wil Wheaton and Adam Nimoy interview Sheldon for a Spock documentary. Displaying his treasures, he reveals a family engagement ring he meant to give Amy, denies being hurt, then erupts and resolves to propose, only to see her kiss Dave goodnight and walk away crushed.",
@@ -908,6 +947,12 @@
     "character": "howard",
     "why": "Declares he wants children"
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Casey Sander as Mr. Rostenkowski",
+   "Adam Nimoy as Himself",
+   "Stephen Merchant as Dave"
   ]
  },
  {
@@ -925,7 +970,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy dates Dave Gibbs, who turns out to be a fan of Sheldon and questions her about him all evening, while Bernadette and Penny spy with a reluctant Leonard. Bernadette backs into Dave's car, and Amy ends things. Sheldon has Howard and Raj post a puzzle challenge for a new girlfriend and shuts out the one winner for arriving seconds late.",
@@ -1024,6 +1070,10 @@
     "character": "amy",
     "why": "Ends it with Dave"
    }
+  ],
+  "guest_cast": [
+   "Stephen Merchant as Dave",
+   "Analeigh Tipton as Vanessa"
   ]
  },
  {
@@ -1041,7 +1091,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Thanksgiving: Sheldon offers Amy his aquarium dinner tickets and they go together as friends. She later says she is ready to be his girlfriend again, and he declines, saying getting over her was too hard; she agrees while fighting tears.",
@@ -1175,6 +1226,10 @@
     "character": "amy",
     "why": "Asks to reunite and is rejected"
    }
+  ],
+  "guest_cast": [
+   "Elon Musk as Himself",
+   "Wayne Wilderson as Travis"
   ]
  },
  {
@@ -1192,7 +1247,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon cannot place a tune he keeps humming and fears he is going mad despite his eidetic memory. After two days he identifies the Beach Boys' 'Darlin'', realises it is about how Amy improved him, interrupts her date with Dave and declares his love; they reunite and kiss.",
@@ -1302,6 +1358,10 @@
     "character": "amy",
     "why": "Reunites with Sheldon"
    }
+  ],
+  "guest_cast": [
+   "Stephen Merchant as Dave",
+   "Yoshi Barrigas as Trent"
   ]
  },
  {
@@ -1319,7 +1379,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The men get opening-night tickets to Star Wars: The Force Awakens, which falls on Amy's birthday. A Jedi-robed ghost of Arthur Jeffries persuades Sheldon to choose Amy, and he decides to offer her intimacy; they have sex for the first time and both enjoy it, while the guys see the film with Wil Wheaton.",
@@ -1434,6 +1495,11 @@
     "character": "amy",
     "why": "First sexual intimacy, on her birthday"
    }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Wil Wheaton as Himself",
+   "Jeff Witzke as Movie Goer (O.S.)"
   ]
  },
  {
@@ -1451,7 +1517,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny cannot get a pitch with psychiatrist Dr. Gallo, so Leonard poses as a patient and finds someone who finally validates him about his mother. Penny then talks with Gallo herself, is pushed to see she is mothering Leonard, and comes away with a prescription.",
@@ -1559,6 +1626,10 @@
     "character": "leonard",
     "why": "Feels heard about his upbringing"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Jane Kaczmarek as Dr. Gallo"
   ]
  },
  {
@@ -1576,7 +1647,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Recovered from a flu during which he was vile to everyone, Sheldon learns the others plan a Sheldon-free Vegas trip on a party bus. Amy coaches him in empathy, and he tours apologising, but an insult to dermatologists causes a Raj-Emily fight; he stays home, then turns up on the bus to make amends.",
@@ -1669,6 +1741,10 @@
     "character": "sheldon",
     "why": "Learns to apologise with empathy"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laura Spencer as Emily"
   ]
  },
  {
@@ -1686,7 +1762,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Meemaw visits Pasadena to size up Amy, whom she dislikes for hurting Sheldon, and lets slip that he has an engagement ring. Sheldon defends Amy, saying they make each other better as Meemaw did Pop-Pop, and Meemaw agrees not to stand in the way; Sheldon tells an eager Amy to slow down.",
@@ -1796,6 +1873,10 @@
     "character": "sheldon",
     "why": "Defends Amy to Meemaw"
    }
+  ],
+  "guest_cast": [
+   "June Squibb as Meemaw",
+   "Alessandra Torresani as Claire"
   ]
  },
  {
@@ -1813,7 +1894,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "On Valentine's Day, Raj breaks up with Emily to pursue Claire, who has just gone back to her boyfriend, and Emily will not take him back. Sheldon and Amy host a live Fun with Flags that turns into a relationship advice show, and Sheldon admits their breakup made them stronger.",
@@ -1926,6 +2008,13 @@
     "character": "bernadette",
     "why": "Learns (and hides) that she is pregnant"
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily",
+   "John Ross Bowie as Barry Kripke",
+   "Alessandra Torresani as Claire",
+   "Creagen Dow as Maitre D'",
+   "Shane Blades as Customer"
   ]
  },
  {
@@ -1943,7 +2032,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette tells Howard she is pregnant using a trail of notes. His joy turns to panic about money and fatherhood; over tiki drinks the men devise a patentable gyroscopic guidance system from the superfluid theory, a drunk Sheldon tells Howard he will be a great father, and the couple reassure each other at karaoke.",
@@ -2060,7 +2150,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "For his 36th birthday Sheldon lets Amy throw a party despite childhood trauma over Missy's friends promising Batman. Overwhelmed by the crowd, he hides in the bathroom until Penny tells him everyone came because they love him; friends toast him and Stephen Hawking joins in singing by video.",
@@ -2172,6 +2263,15 @@
     "character": "amy",
     "why": "Organises Sheldon's party"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "John Ross Bowie as Barry Kripke",
+   "Sara Gilbert as Leslie Winkle",
+   "Wil Wheaton as Himself",
+   "Adam West as Himself",
+   "Stephen Hawking as Himself"
   ]
  },
  {
@@ -2189,7 +2289,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon, Leonard and Howard learn Caltech takes 75% of patent proceeds and Howard, as a NASA employee, gets nothing, so they agree to split the remaining 25% among three by contract. Raj, warned off by the women, still ends up back with Emily despite Claire's competing call.",
@@ -2292,6 +2393,11 @@
     "character": "howard",
     "why": "Gains respect clause and a share"
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily",
+   "Alessandra Torresani as Claire",
+   "Jim Holmes as Tim"
   ]
  },
  {
@@ -2309,7 +2415,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny and Bernadette help Leonard and Howard build their prototype; sent for solder, the men sneak into a Suicide Squad preview and lie about a flat tyre, but Howard's gloating text to Raj exposes them. Amy replaces Sheldon's dead laptop and learns he keeps everything he has ever owned in a storage unit.",
@@ -2408,6 +2515,9 @@
     "character": "sheldon",
     "why": "Reveals hoarding secret"
    }
+  ],
+  "guest_cast": [
+   "H. Micheal Croner as Andre"
   ]
  },
  {
@@ -2425,7 +2535,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny borrows a client's cabin at Big Bear Lake, and Sheldon joins Leonard, Amy and her after hearing nature boosts reasoning. A rained-out hike leads to Never Have I Ever, where Sheldon exposes Leonard's secret bank account; Penny admits she hates her job but chooses to stick with it to clear debt.",
@@ -2547,7 +2658,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "A Game of Thrones viewing party splits over Sheldon's quarterly Roommate Agreement meeting: Penny sides with Sheldon, Amy with Leonard, and Raj's boasting about two girlfriends angers Howard. Leonard learns Penny quietly gets her way through the Agreement and Amy admits jealousy; the feud ends when Howard reacts to pistachios in the party sandwich.",
@@ -2630,6 +2742,9 @@
     "fact": "Makes spinach dip she calls famous",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart"
   ]
  },
  {
@@ -2647,7 +2762,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Most of the group go to a wine tasting Penny won, where Zack Johnson flirts with Claire, goads Raj into exposing that he sees others, and raises military uses for the gyroscope. Sheldon and pregnant Bernadette stay home, where trains, toast and a custom D&D game give her a break from pregnancy.",
@@ -2737,6 +2853,10 @@
     "fact": "Cannot smell the wine because of his sinuses",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Brian Thomas Smith as Zack",
+   "Alessandra Torresani as Claire"
   ]
  },
  {
@@ -2754,7 +2874,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny collects and tries to bond with Beverly, who keeps analysing and belittling her until Penny explodes; Beverly admits being hurt that she was not invited or told about the wedding, and Penny proposes a second ceremony. Sheldon hires Stuart to take his place with Amy, then to hold his spot in a movie line so he can apologise.",
@@ -2859,6 +2980,12 @@
     "character": "beverly-hofstadter",
     "why": "Admits hurt over the wedding"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Blake Anderson as Trevor",
+   "Amanda Payton as Ainsley"
   ]
  },
  {
@@ -2876,7 +3003,8 @@
   "sources": [
    "tvmaze",
    "wp-s09",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Ahead of Leonard and Penny's vow renewal, divorced Beverly and Alfred trade insults, while Sheldon's mother Mary and Alfred bond over disliking Beverly and leave together. An Air Force email about the gyroscope patent makes Howard paranoid; he flees what is only Leonard's car and gets a sobriety test.",
@@ -2988,6 +3116,12 @@
     "character": "howard",
     "why": "Air Force contact begins"
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Laurie Metcalf as Mary Cooper",
+   "Judd Hirsch as Alfred",
+   "Marcus Folmar as Police Officer"
   ]
  }
 ]
