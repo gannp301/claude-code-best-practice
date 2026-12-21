@@ -1165,7 +1165,7 @@
   "writer": "Story: Bill Prady & Richard Rosenstock; Teleplay: Stephen Engel & Eric Kaplan",
   "us_viewers_millions": "11.22",
   "production_code": "3T7361",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s02",
@@ -1249,8 +1249,8 @@
    },
    {
     "character": "penny",
-    "fact": "Served Leonard Nimoy and got him to sign a napkin for Sheldon (napkin given; how obtained not detailed).",
-    "class": "INFERRED"
+    "fact": "Gives Sheldon a napkin autographed and used by Leonard Nimoy.",
+    "class": "CONFIRMED"
    },
    {
     "character": "leonard",
@@ -1271,7 +1271,7 @@
   "continuity": [
    "Echoes Penny's S02E01 fear that Leonard is too smart for her.",
    "Napkin referenced often later, especially around Wil Wheaton (wiki).",
-   "Wiki: Bottle City of Kandor turns up in Leonard's closet in a later episode."
+   "Wiki: the Bottle City of Kandor had earlier turned up in Leonard's closet in S01E09."
   ],
   "consequences": [
    "Leonard and Penny reach a warmer truce."
@@ -1279,7 +1279,8 @@
   "guest_cast": [
    "Michael Trucco as David",
    "Michael Hyatt as Charlotte"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S02E12",
@@ -2569,7 +2570,7 @@
   "writer": "Eric Kaplan & Richard Rosenstock",
   "us_viewers_millions": "9.76",
   "production_code": "3T7372",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s02",
@@ -2579,7 +2580,7 @@
   "confidence": "high",
   "main_story": "Sheldon's National Science Foundation grant to seek magnetic monopoles at the magnetic North Pole for three months is approved, and he persuades Leonard, Howard and Raj to come as support. Cold-training in the Cheesecake Factory freezer proves pointless. Penny gives Leonard a sleeved blanket and a long hug, denies it means anything, and privately admits she wishes he weren't going.",
   "secondary": [
-   "Raj argues with his parents and Howard with his mother about the trip.",
+   "Raj argues with his parents about the trip, and Howard puts his mother on the phone with them.",
    "Sheldon pulls 'Bazinga' pranks on Leonard."
   ],
   "characters": [
@@ -2607,7 +2608,7 @@
   ],
   "decisions": [
    "Leonard goes despite Penny.",
-   "The three join the expedition for career gain."
+   "The three agree to go: Leonard and Raj see a career boost, Howard gives in to peer pressure."
   ],
   "science": [
    "Magnetic monopoles and string theory",
@@ -2682,6 +2683,7 @@
    "Carol Ann Susi as Mrs. Wolowitz",
    "Brian George as Dr. Koothrappali",
    "Alice Amter as Mrs. Koothrappali"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
