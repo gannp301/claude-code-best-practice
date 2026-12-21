@@ -6,12 +6,12 @@ regenerates the Markdown views and the SQLite search database (git-ignored).
 
   kb.py search WORDS...            full-text search over everything
   kb.py episode S01E01             one episode record
-  kb.py character sheldon          character card, facts, key episodes
+  kb.py character sheldon [WORD]   card, key episodes, facts (first 25, or all matching WORD)
   kb.py relationship sheldon penny one pairing (either order)
   kb.py relationships sheldon      every pairing for a character
   kb.py preference sheldon [WORD]  preference facts
   kb.py timeline [WORD]            dated events
-  kb.py conflicts                  recorded contradictions
+  kb.py conflicts [WORD]           contradictions: topics, or full detail for WORD
   kb.py stats | validate | build
 """
 import json, re, sqlite3, sys
@@ -380,11 +380,25 @@ def main(argv):
     elif cmd == "episode":
         show(kb.ep.get(args[0].upper()) or sys.exit("unknown episode"))
     elif cmd == "character":
-        c = kb.resolve(" ".join(args))
-        show({**kb.ch[c], "facts": [f for f in kb.facts if f["character"] == c],
-              "key_episodes": [{"episode": e["id"], "title": e["title"], "why": k["why"]}
-                               for e in kb.episodes for k in e.get("key_for", []) if k["character"] == c],
-              "relationships": [r["id"] for r in kb.relationships if c in (r["a"], r["b"])]})
+        # "character sheldon food" filters; "character wil wheaton" is a full name
+        try:
+            c, word_filter = kb.resolve(" ".join(args)), False
+        except SystemExit:
+            c, word_filter = kb.resolve(args[0]), True
+        show({k: v for k, v in kb.ch[c].items() if v})
+        keys = [(e, k["why"]) for e in kb.episodes for k in e.get("key_for", []) if k["character"] == c]
+        facts = [f for f in kb.facts if f["character"] == c]
+        word = " ".join(args[1:]).lower() if word_filter else ""
+        limit = None if word_filter else 25
+        for label, rows in [
+                ("Key episodes", [f"{e['id']} {e['title']}: {why}" for e, why in keys]),
+                ("Facts", [f"{f['topic']}: {f['value']} [{f.get('episode', '-')}] {f['class']}" for f in facts])]:
+            rows = [r for r in rows if word in r.lower()]
+            print(f"\n{label} ({len(rows)}):")
+            print("\n".join(rows[:limit]))
+            if limit and len(rows) > limit:
+                print(f"... {len(rows) - limit} more: kb.py character {c} WORD ('' lists all)")
+        print("\nRelationships:", ", ".join(r["id"] for r in kb.relationships if c in (r["a"], r["b"])))
     elif cmd == "relationship":
         pair = {kb.resolve(args[0]), kb.resolve(args[1])}
         show([r for r in kb.relationships if {r["a"], r["b"]} == pair])
@@ -402,7 +416,12 @@ def main(argv):
             if word in text_of(t).lower():
                 print(f"{t['date']}: {t['event']} [{t.get('episode') or '-'}] {t['class']}/{t['canon']}")
     elif cmd == "conflicts":
-        show(kb.conflicts)
+        word = " ".join(args).lower()
+        for c in kb.conflicts:
+            if word in text_of(c).lower():
+                print(f"{c['id']} {c['topic']} ({c['status']})")
+                if word:
+                    print("".join(f"    - {v}\n" for v in c["versions"]), end="")
     else:
         sys.exit(__doc__)
 
