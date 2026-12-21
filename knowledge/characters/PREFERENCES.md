@@ -3,6 +3,14 @@
 
 [Back to index](../MASTER_INDEX.md)
 
+## Bernadette Rostenkowski-Wolowitz
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| children | Does not want children and earns much more than Howard | [S05E12](../episodes/season-05/README.md#s05e12) | CONFIRMED | fandom-episodes, wp-s05 |
+| console | Prefers the Wii | [S07E19](../episodes/season-07/README.md#s07e19) | CONFIRMED | fandom-episodes, wp-s07 |
+| children | Is the reluctant one about having children until she agrees to consider it | [S09E07](../episodes/season-09/README.md#s09e07) | CONFIRMED | fandom-episodes, wp-s09 |
+
 ## Amy Farrah Fowler
 
 | Topic | Preference | Episode | Class | Sources |
@@ -36,18 +44,85 @@
 | Elevator | Once pushed all the buttons | [S09E20](../episodes/season-09/README.md#s09e20) | CONFIRMED | fandom-episodes, wp-s09 |
 | Quilting | Expected bachelorette treat bores her | [S11E20](../episodes/season-11/README.md#s11e20) | CONFIRMED | fandom-episodes, wp-s11 |
 | Wardrobe | Cardigans, layered blouses, long skirts, sturdy shoes; restyled after the Nobel news | [S12E23](../episodes/season-12/README.md#s12e23) | CONFIRMED | fandom-episodes, wp-s12 |
+| cats | Likes cats for their indifference | [S04E03](../episodes/season-04/README.md#s04e03) | CONFIRMED | fandom-episodes, wp-s04 |
+| wedding | Longs to wear a maid of honor dress and walk down the aisle | [S05E24](../episodes/season-05/README.md#s05e24) | CONFIRMED | fandom-episodes |
+| salt | Says salt makes her retain water | [S06E05](../episodes/season-06/README.md#s06e05) | CONFIRMED | fandom-episodes, wp-s06 |
+| favourites | Likes harps, Little House on the Prairie, medieval literature and Neil Diamond | [S07E03](../episodes/season-07/README.md#s07e03) | CONFIRMED | fandom-episodes, wp-s07 |
+| Barry Manilow | Likes Barry Manilow enough to want to see a tribute act | [S08E05](../episodes/season-08/README.md#s08e05) | CONFIRMED | fandom-episodes, wp-s08 |
+| tastes | Likes Chaucer, medieval literature, old French films and harp music | [S08E11](../episodes/season-08/README.md#s08e11) | CONFIRMED | fandom-episodes, wp-s08 |
+| wedding | Long wanted a June wedding on a cliff at sunset | [S11E03](../episodes/season-11/README.md#s11e03) | CONFIRMED | fandom-episodes, wp-s11 |
+| television | Loves Little House on the Prairie | [S11E11](../episodes/season-11/README.md#s11e11) | CONFIRMED | fandom-episodes, wp-s11 |
+| children | Wants two children and likes the name Elliot | [S11E16](../episodes/season-11/README.md#s11e16) | CONFIRMED | fandom-episodes, wp-s11 |
+| own career | Wants a professional identity separate from Sheldon's | [S12E05](../episodes/season-12/README.md#s12e05) | CONFIRMED | fandom-episodes, wp-s12 |
+| food | Puts ketchup on eggs, as her father does | [S12E08](../episodes/season-12/README.md#s12e08) | CONFIRMED | fandom-episodes, wp-s12 |
+
+## Anu
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| thrills | Enjoys snowboarding and roller coasters | [S12E15](../episodes/season-12/README.md#s12e15) | CONFIRMED | fandom-episodes, wp-s12 |
+
+## Emily Sweeney
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| film | Favourite horror film is House of 1000 Corpses | [S07E21](../episodes/season-07/README.md#s07e21) | CONFIRMED | fandom-episodes, wp-s07 |
+| taste | Likes the macabre, including graveyard settings | [S08E24](../episodes/season-08/README.md#s08e24) | CONFIRMED | fandom-episodes, wp-s08 |
+
+## Howard Wolowitz
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| ringtone | Uses the Four Tops' 'Bernadette' as her ringtone | [S04E05](../episodes/season-04/README.md#s04e05) | CONFIRMED | fandom-episodes, wp-s04 |
+| fatherhood | Always wanted to be a father and accepts staying home | [S05E12](../episodes/season-05/README.md#s05e12) | CONFIRMED | fandom-episodes |
+| hobbies | Likes card tricks and Neil Sedaka songs | [S11E05](../episodes/season-11/README.md#s11e05) | CONFIRMED | fandom-episodes, wp-s11 |
+
+## Leonard Hofstadter
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| self-image | Regards being a good guy as his superpower | [S05E07](../episodes/season-05/README.md#s05e07) | CONFIRMED | fandom-episodes |
+| drink | Drinks diet Dr Pepper | [S06E02](../episodes/season-06/README.md#s06e02) | CONFIRMED | fandom-episodes, wp-s06 |
+| childhood book | The Hitchhiker's Guide to the Galaxy; already owns a first edition | [S07E06](../episodes/season-07/README.md#s07e06) | CONFIRMED | fandom-episodes, wp-s07 |
+
+## Mary Cooper
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| Leonard | Says Leonard has a special place in her heart for looking after Sheldon | [S09E24](../episodes/season-09/README.md#s09e24) | CONFIRMED | fandom-episodes, wp-s09 |
+
+## Meemaw
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| drink | Drinks tall glasses of whiskey | [S09E14](../episodes/season-09/README.md#s09e14) | CONFIRMED | fandom-episodes, wp-s09 |
 
 ## Penny
 
 | Topic | Preference | Episode | Class | Sources |
 |---|---|---|---|---|
 | diet | Vegetarian except for fish and the occasional steak | [S01E01](../episodes/season-01/README.md#s01e01) | CONFIRMED | fandom-episodes |
+| sport | Follows Nebraska Cornhuskers football | [S03E06](../episodes/season-03/README.md#s03e06) | CONFIRMED | fandom-episodes |
+| beliefs | Believes in psychics, ghosts, astrology and voodoo but not healing crystals | [S03E12](../episodes/season-03/README.md#s03e12) | CONFIRMED | fandom-episodes |
+| wine | Drinks Sauvignon Blanc and objects to hearing it called Chardonnay | [S08E03](../episodes/season-08/README.md#s08e03) | CONFIRMED | fandom-episodes, wp-s08 |
+| insecurity | Secretly wishes she were as smart as her friends | [S08E16](../episodes/season-08/README.md#s08e16) | CONFIRMED | fandom-episodes, wp-s08 |
+| wedding wishes | Wants a church wedding with butterflies | [S08E24](../episodes/season-08/README.md#s08e24) | CONFIRMED | fandom-episodes, wp-s08 |
+| music | Favorite song is by NSYNC; likes rose wine (from her daydream) | [S10E13](../episodes/season-10/README.md#s10e13) | STRONGLY SUPPORTED | fandom-episodes, wp-s10 |
+| television | Watches The Vampire Diaries | [S12E01](../episodes/season-12/README.md#s12e01) | CONFIRMED | fandom-episodes, wp-s12 |
+| children | Says she does not want children (stance as of early Season 12) | [S12E03](../episodes/season-12/README.md#s12e03) | CONFIRMED | fandom-episodes, wp-s12 |
+| spirituality | Calls herself spiritual because she does yoga | [S12E03](../episodes/season-12/README.md#s12e03) | CONFIRMED | fandom-episodes, wp-s12 |
 
 ## Rajesh Koothrappali
 
 | Topic | Preference | Episode | Class | Sources |
 |---|---|---|---|---|
 | drink | Grasshopper cocktail | [S01E08](../episodes/season-01/README.md#s01e08) | CONFIRMED | fandom-episodes |
+| drinks | Grasshopper is his signature drink | [S02E20](../episodes/season-02/README.md#s02e20) | CONFIRMED | fandom-episodes |
+| insects | Frightened of insects | [S03E02](../episodes/season-03/README.md#s03e02) | CONFIRMED | fandom-episodes |
+| roller disco | Loves disco roller skating | [S03E14](../episodes/season-03/README.md#s03e14) | CONFIRMED | fandom-episodes |
+| books | Reads Twilight novels | [S04E07](../episodes/season-04/README.md#s04e07) | CONFIRMED | fandom-episodes, wp-s04 |
+| filk | Forms the filk duo Footprints on the Moon with Howard | [S09E04](../episodes/season-09/README.md#s09e04) | CONFIRMED | fandom-episodes, wp-s09 |
+| cricket | A devoted cricket fan | [S11E07](../episodes/season-11/README.md#s11e07) | CONFIRMED | fandom-episodes, wp-s11 |
 
 ## Sheldon Cooper
 
@@ -99,3 +174,46 @@
 | dessert | Mary's peach cobbler draws him out of a sulk | [S01E04](../episodes/season-01/README.md#s01e04) | CONFIRMED | fandom-episodes |
 | burger | Former favourite Big Boy; switches to Cheesecake Factory burger on Tuesdays | [S01E05](../episodes/season-01/README.md#s01e05) | CONFIRMED | fandom-episodes |
 | drink | Rum and Coke without the rum | [S01E08](../episodes/season-01/README.md#s01e08) | CONFIRMED | fandom-episodes |
+| Catwomen | Ranks Julie Newmar first among Catwomen | [S02E01](../episodes/season-02/README.md#s02e01) | CONFIRMED | fandom-episodes |
+| gifts | Believes a gift obliges an equal-value return | [S02E11](../episodes/season-02/README.md#s02e11) | CONFIRMED | fandom-episodes, wp-s02 |
+| seat | Calls his spot the origin of his life's coordinate system | [S02E16](../episodes/season-02/README.md#s02e16) | CONFIRMED | fandom-episodes |
+| travel | Prefers trains to flying and tags packed clothes with RFID | [S02E17](../episodes/season-02/README.md#s02e17) | CONFIRMED | fandom-episodes, wp-s02 |
+| takeout | Orders Chinese to exact specifications | [S02E19](../episodes/season-02/README.md#s02e19) | CONFIRMED | fandom-episodes |
+| enemy | Has resented Wil Wheaton since a missed 1995 convention appearance | [S03E05](../episodes/season-03/README.md#s03e05) | CONFIRMED | fandom-episodes |
+| dinner | Orders General Tso's Chicken and frets over menu changes | [S03E13](../episodes/season-03/README.md#s03e13) | CONFIRMED | fandom-episodes |
+| CERN | Has wanted to see the Large Hadron Collider since age nine | [S03E15](../episodes/season-03/README.md#s03e15) | CONFIRMED | fandom-episodes |
+| food | Loves spaghetti with cut-up hot dogs | [S03E20](../episodes/season-03/README.md#s03e20) | CONFIRMED | fandom-episodes, wp-s03 |
+| Disneyland | Afraid of Goofy but fine with Pluto | [S03E20](../episodes/season-03/README.md#s03e20) | CONFIRMED | fandom-episodes |
+| cats | Named his 25 cats after Manhattan Project physicists; Zazzles is the favourite | [S04E03](../episodes/season-04/README.md#s04e03) | CONFIRMED | fandom-episodes, wp-s04 |
+| number | Considers 73 the best number | [S04E10](../episodes/season-04/README.md#s04e10) | CONFIRMED | fandom-episodes, wp-s04 |
+| food | Hates haggis and blood pudding | [S04E17](../episodes/season-04/README.md#s04e17) | STRONGLY SUPPORTED | fandom-episodes, wp-s04 |
+| harp | Dislikes harp music because it suggests a sitcom flashback | [S05E02](../episodes/season-05/README.md#s05e02) | CONFIRMED | fandom-episodes |
+| illness | Wants tea with honey and crustless toast when ill | [S05E06](../episodes/season-05/README.md#s05e06) | CONFIRMED | fandom-episodes |
+| travel | Refuses Hawaii, citing volcanoes, the leper colony and the Lost finale | [S05E16](../episodes/season-05/README.md#s05e16) | CONFIRMED | fandom-episodes |
+| barber | Trusts only his barber Mr. D'Onofrio | [S05E18](../episodes/season-05/README.md#s05e18) | CONFIRMED | fandom-episodes |
+| idol | Regards Stephen Hawking as perhaps his only intellectual equal | [S05E21](../episodes/season-05/README.md#s05e21) | STRONGLY SUPPORTED | fandom-episodes |
+| favorites | Spaghetti with hot dogs, strawberry Quik and the Super Mario Bros. theme | [S05E23](../episodes/season-05/README.md#s05e23) | CONFIRMED | fandom-episodes |
+| shampoo | Preferred Penny's green apple shampoo to coconut | [S06E02](../episodes/season-06/README.md#s06e02) | CONFIRMED | fandom-episodes, wp-s06 |
+| childhood wish | Has wanted a bed with a slide since age six | [S06E06](../episodes/season-06/README.md#s06e06) | CONFIRMED | fandom-episodes, wp-s06 |
+| parking spot | Prizes a corner spot 28 steps from the entrance, shaded, with a squirrel | [S06E09](../episodes/season-06/README.md#s06e09) | CONFIRMED | fandom-episodes, wp-s06 |
+| cartoon theme | Spider-Man ranks third after Inspector Gadget and Teenage Mutant Ninja Turtles | [S06E10](../episodes/season-06/README.md#s06e10) | CONFIRMED | fandom-episodes, wp-s06 |
+| eggnog | Drinks eggnog all year | [S06E11](../episodes/season-06/README.md#s06e11) | CONFIRMED | fandom-episodes, wp-s06 |
+| Muppet | Calls the Swedish Chef his favourite | [S07E05](../episodes/season-07/README.md#s07e05) | CONFIRMED | fandom-episodes, wp-s07 |
+| fears | Fears chickens and dinosaurs | [S08E04](../episodes/season-08/README.md#s08e04) | CONFIRMED | fandom-episodes, wp-s08 |
+| favourite cookies | Loves cookies made from his Meemaw's recipe | [S08E11](../episodes/season-08/README.md#s08e11) | CONFIRMED | fandom-episodes, wp-s08 |
+| fears | Fears Zambonis | [S08E12](../episodes/season-08/README.md#s08e12) | CONFIRMED | fandom-episodes, wp-s08 |
+| music | Likes Taylor Swift's music | [S08E13](../episodes/season-08/README.md#s08e13) | CONFIRMED | fandom-episodes, wp-s08 |
+| Mars | Applies to colonize Mars, then makes it a joint application with Amy | [S08E17](../episodes/season-08/README.md#s08e17) | CONFIRMED | fandom-episodes, wp-s08 |
+| favourite dish | His favourite dish is spaghetti with cut-up hot dogs | [S08E23](../episodes/season-08/README.md#s08e23) | CONFIRMED | fandom-episodes, wp-s08 |
+| food | Loves Swedish meatballs | [S09E06](../episodes/season-09/README.md#s09e06) | CONFIRMED | fandom-episodes, wp-s09 |
+| thermostat | Holds that the ideal thermostat setting is 72 degrees | [S09E10](../episodes/season-09/README.md#s09e10) | CONFIRMED | fandom-episodes, wp-s09 |
+| the Beach Boys | Claims to dislike them, yet hums Darlin' before reuniting with Amy | [S09E10](../episodes/season-09/README.md#s09e10) | CONFIRMED | fandom-episodes, wp-s09 |
+| birthday cake | Wants three-layer chocolate cake with strawberry frosting | [S09E17](../episodes/season-09/README.md#s09e17) | CONFIRMED | fandom-episodes, wp-s09 |
+| ice cream | Favorite ice cream flavor is strawberry | [S10E05](../episodes/season-10/README.md#s10e05) | CONFIRMED | fandom-episodes, wp-s10 |
+| bedtime music | Finds the 2001: A Space Odyssey theme soothing at bedtime | [S10E07](../episodes/season-10/README.md#s10e07) | CONFIRMED | fandom-episodes, wp-s10 |
+| cake | Dislikes sugary flowers on birthday cakes | [S11E11](../episodes/season-11/README.md#s11e11) | CONFIRMED | fandom-episodes, wp-s11 |
+| children | Imagines having fifteen children | [S11E16](../episodes/season-11/README.md#s11e16) | CONFIRMED | fandom-episodes, wp-s11 |
+| dislikes | Dislikes asparagus and jazz | [S12E10](../episodes/season-12/README.md#s12e10) | CONFIRMED | fandom-episodes, wp-s12 |
+| drink | Calls champagne with a packet of Splenda a 'Dr. Cooper' | [S12E11](../episodes/season-12/README.md#s12e11) | CONFIRMED | fandom-episodes, wp-s12 |
+| children | Wants many children, in a number divisible by three | [S12E17](../episodes/season-12/README.md#s12e17) | CONFIRMED | fandom-episodes, wp-s12 |
+| sensory deprivation | Loves the float tank | [S12E19](../episodes/season-12/README.md#s12e19) | CONFIRMED | fandom-episodes, wp-s12 |
