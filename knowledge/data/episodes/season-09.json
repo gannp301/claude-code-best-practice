@@ -10,7 +10,7 @@
   "writer": "Story: Chuck Lorre & Jim Reynolds & Maria Ferrari; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
   "us_viewers_millions": "18.20",
   "production_code": "4X7201",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s09",
@@ -39,7 +39,7 @@
    "Sheldon phones Leonard at the chapel to warn him against marrying.",
    "Sheldon corners Amy at her door hours after their last talk and tries to walk with her.",
    "Stuart puts a consoling hand on Amy's shoulder and is rebuffed.",
-   "Penny invites herself into Amy's troubles by phone and admits she is in Vegas getting married."
+   "Penny phones Amy to check on her and admits she is in Vegas getting married."
   ],
   "relationships": [
    "Leonard and Penny become husband and wife.",
@@ -49,7 +49,8 @@
   "emotional": [
    "Amy is hurt at not being invited to the wedding.",
    "Sheldon swings from wanting Amy upset to being stunned by the breakup.",
-   "Leonard admits real guilt over the kiss."
+   "Leonard admits real guilt over the kiss.",
+   "Sheldon briefly considers dating Mandy to hurt Amy."
   ],
   "decisions": [
    "Penny and Leonard go ahead with the elopement.",
@@ -74,7 +75,7 @@
    "Howard and Bernadette's living room"
   ],
   "continuity": [
-   "Picks up directly from S08E24, recapped in a voice-over by Simon Helberg's Howard.",
+   "Picks up directly from S08E24, recapped in a voice-over by Simon Helberg.",
    "The Mandy Chow kiss dates to Leonard's North Sea trip two years earlier; Mandy appears in S09E02.",
    "The ring was introduced in the S08E24 finale.",
    "Sheldon earlier mentioned the Toy Story song during a friendship break."
@@ -139,7 +140,8 @@
    "Laurie Metcalf as Mary Cooper",
    "Jim Meskimen as Minister",
    "Louise Claps as Receptionist"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S09E02",
@@ -1243,7 +1245,7 @@
   "writer": "Story: Eric Kaplan & Jim Reynolds & Saladin K. Patterson; Teleplay: Steven Molaro & Steve Holland & Jeremy Howe",
   "us_viewers_millions": "15.27",
   "production_code": "4X7210",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s09",
@@ -1268,10 +1270,11 @@
    "trent-monaco"
   ],
   "interactions": [
-   "Penny confiscates Sheldon's keyboard at night; he switches to a tuba.",
+   "Penny confiscates Sheldon's piano keyboard at night; he switches to a tuba.",
    "Amy asks Dave for another try and they apologise to each other.",
    "Dave translates Sheldon's speech and urges him to kiss her.",
-   "Bernadette warns Amy about sleeping with a very tall man."
+   "Bernadette warns Amy about sleeping with a very tall man.",
+   "Dave kisses Amy, who pulls back; they are about to try again when Sheldon knocks."
   ],
   "relationships": [
    "Sheldon and Amy reunite, both saying 'I love you'.",
@@ -1342,11 +1345,6 @@
     "character": "sheldon",
     "fact": "Calls Leonard his best friend, trusted with his life",
     "class": "CONFIRMED"
-   },
-   {
-    "character": "howard",
-    "fact": "Works on projects for the UN's outer space affairs (per wiki recap)",
-    "class": "INFERRED"
    }
   ],
   "key_for": [
@@ -1362,7 +1360,8 @@
   "guest_cast": [
    "Stephen Merchant as Dave",
    "Yoshi Barrigas as Trent"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S09E11",
@@ -1375,7 +1374,7 @@
   "writer": "Story: Steven Molaro & Eric Kaplan & Tara Hernandez; Teleplay: Steve Holland & Jim Reynolds & Maria Ferrari",
   "us_viewers_millions": "17.23",
   "production_code": "4X7211",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s09",
@@ -1386,7 +1385,8 @@
   "main_story": "The men get opening-night tickets to Star Wars: The Force Awakens, which falls on Amy's birthday. A Jedi-robed ghost of Arthur Jeffries persuades Sheldon to choose Amy, and he decides to offer her intimacy; they have sex for the first time and both enjoy it, while the guys see the film with Wil Wheaton.",
   "secondary": [
    "Penny and Bernadette help Sheldon pick a present and warn Amy, who rushes off for a wax.",
-   "Wheaton attends in a Spock costume and enjoys being booed."
+   "Wheaton attends in a Spock costume and enjoys being booed.",
+   "With Sheldon out, the guys consider giving his ticket to Stuart, reject the idea and invite Wil Wheaton instead."
   ],
   "characters": [
    "sheldon",
@@ -1500,7 +1500,8 @@
    "Bob Newhart as Professor Proton - Arthur Jeffries",
    "Wil Wheaton as Himself",
    "Jeff Witzke as Movie Goer (O.S.)"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S09E12",
