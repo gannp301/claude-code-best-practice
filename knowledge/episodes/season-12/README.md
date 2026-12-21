@@ -2090,7 +2090,7 @@ Series no. 279 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 **Main storyline:** Two months later the gang flies to Stockholm for Sheldon and Amy's Nobel ceremony; Penny is secretly pregnant and Howard and Bernadette have left their kids for the first time. Sheldon's self-centred reaction to the pregnancy and the parents' worries drive friends to talk of leaving, until Amy tells him he broke their hearts. He discards his long, egotistical speech to honor his friends and family.
 
-**Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, Stuart Bloom, Halley Wolowitz, Neil Michael Wolowitz
+**Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Bert Kibbler, Stuart Bloom, Halley Wolowitz, Neil Michael Wolowitz, Sarah Michelle Gellar
 
 **Secondary storylines:**
 
