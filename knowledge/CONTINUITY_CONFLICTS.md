@@ -79,420 +79,441 @@ Contradictions are recorded, not resolved.
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C009 — Sheldon's age when his father died / Germany trip
+## C009 — Penny's father's name
+
+- Bob (S02E15, per fan wiki reading)
+- Wyatt (S04E09 onward)
+
+**Status:** unresolved · **Sources:** wp-s02, fandom-episodes
+
+## C010 — Sheldon's age when George Sr. died
+
+- 14 (S07E09)
+- differs from S01E11 anecdote (fan wiki)
+
+**Status:** unresolved · **Sources:** wp-s07, fandom-episodes
+
+## C011 — Whose ring is the Cooper engagement ring
+
+- Meemaw calls it hers (S09E14)
+- Great-grandmother's (S09E01)
+
+**Status:** unresolved · **Sources:** wp-s09, fandom-episodes
+
+## C012 — Sheldon's age when his father died / Germany trip
 
 - S01E11: father alive at home while Sheldon, 15, is in Heidelberg
 - S07E09 and S07E22 (per wiki): father died when Sheldon was 14
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C010 — Sheldon's star sign
+## C013 — Sheldon's star sign
 
 - S01E16: Penny calls him a typical Taurus
 - S08E16 (per wiki): he is a Pisces
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C011 — Leonard and Penny's first kiss
+## C014 — Leonard and Penny's first kiss
 
 - S01E06 Halloween kiss while Penny is drunk
 - Later treated as S01E16 birthday kiss being the official first (per wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C012 — Air dates of S01E04 and S01E05
+## C015 — Air dates of S01E04 and S01E05
 
 - Metadata: S01E04 aired 2007-10-15
 - Fan wiki: S01E04 aired Oct 22 and S01E05 Oct 15
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s01
 
-## C013 — Elevator breakdown duration
+## C016 — Elevator breakdown duration
 
 - S01E14: broken for two years
 - Later flashback (per wiki): five years
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C014 — Mars rover news
+## C017 — Mars rover news
 
 - Wikipedia says the stuck rover found water
 - The wiki says possible life
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C015 — Leonard's dating history
+## C018 — Leonard's dating history
 
 - S02E01 he mentions a woman with a French literature PhD
 - S02E02 his list omits this person
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C016 — Sheldon's birthplace
+## C019 — Sheldon's birthplace
 
 - S02E09 says he was born at the hospital where Stephanie interned
 - Mary's later account has him born at a K-Mart
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C017 — Sheldon's spot and work
+## C020 — Sheldon's spot and work
 
 - S02E16 says he does not work in it
 - S02E06 shows otherwise
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C018 — Penny's age
+## C021 — Penny's age
 
 - S02E03 and S02E11 put her at 22
 - Wiki says this strains a season 9 remark
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C019 — Penny's father's name
+## C022 — Penny's father's name
 
 - S02E15 she appears to call him Bob
 - He is Wyatt later
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C020 — Sheldon's takeout
+## C023 — Sheldon's takeout
 
 - S01E07 standard order included dumplings
 - S02E19 he is horrified by steamed dumplings
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C021 — Elevator breakdown date
+## C024 — Elevator breakdown date
 
 - S01E14 implies about 2006
 - S03E22 dates it to the 2003 explosion
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C022 — Howard's cousin
+## C025 — Howard's cousin
 
 - S03E08 first says cousin
 - S03E08 and later episodes say second cousin
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C023 — Roommate Agreement girlfriend terms
+## C026 — Roommate Agreement girlfriend terms
 
 - S02E10 quotes girlfriend provisions
 - S03E15 Sheldon says there are none
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C024 — Sheldon and crowds
+## C027 — Sheldon and crowds
 
 - He addresses large groups without trouble in S01E12 and S02E06
 - S03E18 shows him terrified of a big audience
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C025 — Mrs. Cooper's drink
+## C028 — Mrs. Cooper's drink
 
 - S03E01 has her offering cola
 - S03E17 describes a mild Dr Pepper addiction
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C026 — Sheldon's birthday
+## C029 — Sheldon's birthday
 
 - S03E11 he claims Christmas Day like Newton
 - The claim is not supported elsewhere in the season records
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C027 — Knocking habit origin
+## C030 — Knocking habit origin
 
 - S03E22 shows Sheldon knocking until Leonard answers
 - S10E05 ties three knocks to catching his father with another woman
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C028 — Sheldon's first date
+## C031 — Sheldon's first date
 
 - S04E01: Sheldon treats the date with Amy as essentially his first
 - Earlier episodes show him dining with women, including Ramona and the S03E12 double date
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C029 — Penny's father's name
+## C032 — Penny's father's name
 
 - S02E15: Bob
 - S04E09: Wyatt
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C030 — Sheldon's cats and asthma
+## C033 — Sheldon's cats and asthma
 
 - S01E03: cats give him asthma
 - S04E03: he keeps 25 cats
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C031 — Family-tree ages
+## C034 — Family-tree ages
 
 - S04E02 on-screen tree lists Sheldon as 29 like Missy and George Jr. as 32
 - Young Sheldon birth years do not match (per wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C032 — Ankle in the stair fall
+## C035 — Ankle in the stair fall
 
 - Wikipedia S04E02: Sheldon breaks an ankle
 - Fan wiki mentions only the broken computer
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C033 — Howard's engagement status
+## C036 — Howard's engagement status
 
 - S04E23-S04E24: Howard and Bernadette are only engaged
 - Fan-wiki plot of S04E24 calls her his wife
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C034 — Why Wil Wheaton missed the 1995 signing
+## C037 — Why Wil Wheaton missed the 1995 signing
 
 - S05E05 attributes it to Hollywood Squares
 - S03E05 attributes it to the Dixie-Trek convention
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C035 — Puppies
+## C038 — Puppies
 
 - S03E05 Bernadette says she does not like puppies
 - S05E20 she hands Raj a puppy without unease
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C036 — Howard's mission crew
+## C039 — Howard's mission crew
 
 - S05E15 names astronauts Johnson and Novachelic
 - S05E24 shows Massimino and Rezinov
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C037 — Sheldon and Kripke
+## C040 — Sheldon and Kripke
 
 - S02E13 Sheldon says Kripke could not be his friend
 - S05E17 he is upset Kripke does not see him as one
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C038 — Howard and Feynman
+## C041 — Howard and Feynman
 
 - S05E16 Sheldon calls Howard ignorant of Feynman
 - S01E16 Howard gave Leonard a signed Feynman book
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C039 — Penny's acting jobs
+## C042 — Penny's acting jobs
 
 - S05E01 she says she has had none since moving
 - S07E01 reveals Serial Ape-ist
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C040 — Amy and costumes
+## C043 — Amy and costumes
 
 - S04E11 she disliked costumes
 - S05E14 she dresses as a pretzel
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C041 — Amy's first kiss
+## C044 — Amy's first kiss
 
 - S06E11: Amy says she was first kissed at 22
 - Earlier account: she had kissed no one before Sheldon (per wiki); she may have been exaggerating
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C042 — Why Leonard became a scientist
+## C045 — Why Leonard became a scientist
 
 - S06E18: his parents pushed him into science
 - S06E22: he suggests Professor Proton inspired children like him
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C043 — Amy and the Relationship Agreement
+## C046 — Amy and the Relationship Agreement
 
 - S05E13: Amy found it romantic
 - S06E15: Amy calls it ridiculous
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C044 — Leonard's corn and lactose limits
+## C047 — Leonard's corn and lactose limits
 
 - Pilot: corn is a problem for Leonard
 - S06E17: he shows interest in corn on the cob (per wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C045 — Leonard's schooling timeline
+## C048 — Leonard's schooling timeline
 
 - S01E09: PhD at 24
 - S06E06: four years of college plus five of graduate school
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C046 — Sheldon's age when his father died
+## C049 — Sheldon's age when his father died
 
 - S01E11: at 15 his mother flew home from Germany to help his father
 - S07E09 and S07E22: his father died when he was 14 (Young Sheldon agrees, per wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C047 — Sheldon's retraction count
+## C050 — Sheldon's retraction count
 
 - S07E10: he calls the element retraction only his second
 - Earlier retractions, including the monopole one (S03E01), make it at least the third (per wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C048 — Raj and siblings
+## C051 — Raj and siblings
 
 - S07E10: Raj says he was raised an only child
 - Other episodes give him siblings, including Priya
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C049 — Amy and Girl Scouts
+## C052 — Amy and Girl Scouts
 
 - S04E22: Amy says she was in the Cub Scouts for two years
 - S07E22: her mother would not let her join the Girl Scouts (the two may be compatible)
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C050 — Scavenger hunt coin
+## C053 — Scavenger hunt coin
 
 - S07E03 (wiki): Sheldon later finds a coin and claims victory
 - Wikipedia: no coin at Sheldon's spot
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C051 — Sheldon's new research field
+## C054 — Sheldon's new research field
 
 - S07E24: inflationary cosmology
 - S08E02: dark matter
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C052 — Sheldon's star sign
+## C055 — Sheldon's star sign
 
 - S08E16: Penny calls him a Pisces
 - S01E16: he is treated as a Taurus
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C053 — Who knew Sheldon's birthday
+## C056 — Who knew Sheldon's birthday
 
 - S08E16: not even Amy knew it
 - S06E16: Amy had seen his employee record (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C054 — Age at the reactor attempt
+## C057 — Age at the reactor attempt
 
 - S08E23: Mary says about 13
 - Young Sheldon shows a much younger Sheldon
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C055 — Leonard's snoring
+## C058 — Leonard's snoring
 
 - S08E09: Sheldon is used to his snoring
 - Earlier episodes describe Leonard as not snoring (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C056 — Leonard's savings
+## C059 — Leonard's savings
 
 - S08E20: he has no savings to speak of and has college loans
 - S09E20: he has a secret account
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C057 — Source of Penny's ring stone
+## C060 — Source of Penny's ring stone
 
 - S08E23: Sheldon says a recut drill-bit diamond bought online
 - Leonard first says it came from Tiffany's
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C058 — Order of friendship among the guys
+## C061 — Order of friendship among the guys
 
 - S08E11: Howard implies he and Leonard were best friends before Raj
 - S03E22 and other accounts differ (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s08
 
-## C059 — Whose ring it was
+## C062 — Whose ring it was
 
 - S09E01: Sheldon's great-grandmother's ring
 - S09E14: Meemaw calls it her ring
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C060 — Amy's brittle ankles
+## C063 — Amy's brittle ankles
 
 - Earlier: ankles stop her skating
 - S09E02: a shared ice-skating outing (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C061 — Penny and the pet pig
+## C064 — Penny and the pet pig
 
 - An earlier episode (per wiki) has her family eating a pet pig
 - S09E03: she is offended at the idea
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C062 — Amy's ears
+## C065 — Amy's ears
 
 - S09E03: never pierced
 - S08E08: she wore earrings, possibly clip-ons (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C063 — Penny and Leonard's birthday
+## C066 — Penny and Leonard's birthday
 
 - S01E16: Penny organised a party for it
 - S09E09: she does not know the date (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C064 — Sheldon's fear of birds
+## C067 — Sheldon's fear of birds
 
 - S05E09: he got over it
 - S09E11: he speaks of fearing birds
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C065 — Money in the marriage
+## C068 — Money in the marriage
 
 - S08E20: Penny holds investments, Leonard has student loans
 - S09E20: Leonard has savings and Penny card debt
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C066 — Penny's knowledge of solder
+## C069 — Penny's knowledge of solder
 
 - The Proton Displacement: jewellery work
 - S09E19: she asks what solder is (wiki trivia)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C067 — Film at the line in the penultimate episode
+## C070 — Film at the line in the penultimate episode
 
 - Wikipedia: an Avengers screening
 - Fan wiki: Captain America: Civil War
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s09
 
-## C068 — Sheldon's father and another woman; origin of the three knocks
+## C071 — Sheldon's father and another woman; origin of the three knocks
 
 - S10E05: at 13 Sheldon walked in on his father with another woman
 - Young Sheldon (per wiki): the woman was Mary role-playing
@@ -500,133 +521,133 @@ Contradictions are recorded, not resolved.
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C069 — Age Leonard stopped wetting the bed
+## C072 — Age Leonard stopped wetting the bed
 
 - S10E09: until college
 - S05E11 (per wiki): age 14
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C070 — Sheldon's eidetic memory
+## C073 — Sheldon's eidetic memory
 
 - Earlier episodes: he forgets nothing
 - S10E20: cold medicine erases a whole night
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C071 — Raj and Hindi
+## C074 — Raj and Hindi
 
 - S10E22: Raj says he never learned it
 - Earlier episodes (per wiki): Raj speaks it
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C072 — Leonard's doctorate
+## C075 — Leonard's doctorate
 
 - S10E23: Sheldon says it is from Princeton
 - Other episodes (per wiki) give an inconsistent history
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C073 — Zack's marriage
+## C076 — Zack's marriage
 
 - S10E22: engaged
 - Season 12 (per wiki): married to a different woman
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C074 — Death date used in Sheldon's wedding-date objections
+## C077 — Death date used in Sheldon's wedding-date objections
 
 - S11E03: Sheldon gives May 19, 1996
 - Wiki: Jon Pertwee died May 20, 1996
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C075 — Who knows Sheldon drives
+## C078 — Who knows Sheldon drives
 
 - Wiki S11E04 trivia: only Amy and Howard
 - S03E08: Sheldon drove Penny
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C076 — When Penny first met Amy
+## C079 — When Penny first met Amy
 
 - S11E09 flashbacks imply Penny knew Amy before the S03 finale
 - Neither recalls it in S03-era episodes (wiki)
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C077 — Who escapes pinkeye
+## C080 — Who escapes pinkeye
 
 - Wikipedia: only Penny
 - Wiki trivia: Leonard, Sheldon and Penny
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C078 — George's mean childhood vs protective account
+## C081 — George's mean childhood vs protective account
 
 - S11E23 (Sheldon): George tormented him
 - S11E23 (George): he was protecting his brother
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C079 — Sheldon's siblings' intelligence
+## C082 — Sheldon's siblings' intelligence
 
 - S01 (per wiki): Mary calls them 'dumb as soup'
 - S11E23: George runs a successful tire chain
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C080 — Sheldon and Amy's wedding venue
+## C083 — Sheldon and Amy's wedding venue
 
 - S11E17: Amy switches from the Athenaeum to the planetarium
 - Fandom S11E24 trivia: held at the Athenaeum with Kripke singing
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s11
 
-## C081 — Penny and Leonard's first kiss that counts
+## C084 — Penny and Leonard's first kiss that counts
 
 - Fan wiki plot: Penny prefers the kiss at Leonard's 'first birthday party' (S12E06)
 - Wikipedia: the kiss was on Leonard's 28th birthday
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C082 — Penny's wish for children
+## C085 — Penny's wish for children
 
 - S12E03 and S12E15: Penny does not want children
 - S12E24: she is pregnant and keeping the news, after doubts admitted in S12E15
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C083 — Why Sheldon and Tam lost touch
+## C086 — Why Sheldon and Tam lost touch
 
 - S12E04 plot: Tam did not move to California as promised
 - Fan wiki trivia: they went to different colleges
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C084 — Sheldon and asparagus
+## C087 — Sheldon and asparagus
 
 - S12E10: he dislikes asparagus
 - 'The White Asparagus Triangulation': he claimed to crave it, which the wiki notes was a ruse
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C085 — First night of Leonard and Penny
+## C088 — First night of Leonard and Penny
 
 - S12E08: Leonard remembers it as awesome
 - 'The Jiminy Conjecture' (S03, per wiki goof): both found it underwhelming
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C086 — Halley and Neil on screen
+## C089 — Halley and Neil on screen
 
 - Fan wiki trivia: the children are seen only in S12E24
 - Earlier episode summaries describe them playing on screen
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C087 — George Sr.'s affair
+## C090 — George Sr.'s affair
 
 - S10E05: Sheldon at 13 found his father with another woman
 - YS season 7: the woman was Mary role-playing
@@ -634,98 +655,98 @@ Contradictions are recorded, not resolved.
 
 **Status:** unresolved · **Sources:** wp-ys, fandom-topics, tvline-ys-holland
 
-## C088 — George Sr.'s drinking and character
+## C091 — George Sr.'s drinking and character
 
 - TBBT recollections stress heavy drinking and coarseness
 - YS: a drinker but a caring, trying father
 
 **Status:** unresolved · **Sources:** fandom-characters, wp-ys
 
-## C089 — Graduation beer
+## C092 — Graduation beer
 
 - S07E09: George tried to give 11-year-old Sheldon a beer and Mary stopped it
 - YS 'Graduation': no offer shown (fan wiki)
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C090 — Georgie's age relative to the twins
+## C093 — Georgie's age relative to the twins
 
 - S04E02 family tree: about three years older (32 vs 29, fan wiki)
 - YS: born 1975, about five years older
 
 **Status:** unresolved · **Sources:** fandom-topics, fandom-characters
 
-## C091 — Sheldon's siblings' ability
+## C094 — Sheldon's siblings' ability
 
 - S01E04: Mary calls his siblings dim
 - S11E23 and YS: Georgie a successful seller and chain owner
 
 **Status:** unresolved · **Sources:** fandom-topics, wp-ys
 
-## C092 — Twins sharing a room
+## C095 — Twins sharing a room
 
 - S01E15: Sheldon at 8 built a robot to keep Missy out of his room
 - YS: twins share a room until 12
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C093 — Cooper family dog
+## C096 — Cooper family dog
 
 - S01E04: Mary mentions a family dog
 - Elsewhere Sheldon is terrified of dogs; fan wiki calls it inconsistent
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C094 — Age at the nuclear reactor episode
+## C097 — Age at the nuclear reactor episode
 
 - S08E23: Mary puts it at 13
 - YS: about 9 or 10
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C095 — Sheldon's school path to college
+## C098 — Sheldon's school path to college
 
 - S08E08 (fan wiki): college after fifth grade at 11
 - YS: high school from 9 to 11
 
 **Status:** unresolved · **Sources:** fandom-topics, wp-ys
 
-## C096 — Sheldon's time in Germany
+## C099 — Sheldon's time in Germany
 
 - S01E11: visiting professor in Heidelberg at 15
 - YS: summer study trip to Germany at a younger age
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C097 — Billy Sparks as bully
+## C100 — Billy Sparks as bully
 
 - TBBT (S03E02, S03E05): childhood bully
 - YS: nemesis in pilot, later friendlier
 
 **Status:** unresolved · **Sources:** fandom-topics, wp-ys
 
-## C098 — Meemaw's temperament
+## C101 — Meemaw's temperament
 
 - S09E14 and Sheldon's memories: sweet, protective
 - YS: sarcastic, gambling, fun-loving
 
 **Status:** unresolved · **Sources:** wp-ys, fandom-characters
 
-## C099 — Origin of the engagement ring
+## C102 — Origin of the engagement ring
 
 - S11E24 trivia: Meemaw's ring
 - S09E01 trivia: Mary's grandmother's ring, not Meemaw's
 
 **Status:** unresolved · **Sources:** fandom-topics
 
-## C100 — Tam friendship
+## C103 — Tam friendship
 
 - S12E04: Sheldon treats Tam as an enemy for staying behind; Leonard never heard of him
 - YS: Sheldon's main childhood friend
 
 **Status:** unresolved · **Sources:** wp-ys
 
-## C101 — Mandy's age gap with Georgie
+## C104 — Mandy's age gap with Georgie
 
 - 11 years (wp-gm)
 - 12 years (wp-ys)
@@ -733,63 +754,63 @@ Contradictions are recorded, not resolved.
 
 **Status:** unresolved · **Sources:** wp-gm, wp-ys, fandom-characters
 
-## C102 — Builders of the device Stuart damages
+## C105 — Builders of the device Stuart damages
 
 - Sheldon, Leonard and Howard (series article)
 - Sheldon and Leonard (parent series article)
 
 **Status:** unresolved · **Sources:** wp-sf, wp-series
 
-## C103 — Total Emmy wins for TBBT
+## C106 — Total Emmy wins for TBBT
 
 - 7 wins from 46 nominations
 - 10 wins
 
 **Status:** unresolved · **Sources:** wp-series, cbs-tbbt-finale
 
-## C104 — Elevator out-of-order duration
+## C107 — Elevator out-of-order duration
 
 - S01E14: two years
 - S03E22: since 2003
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C105 — Roommate Agreement girlfriend clauses
+## C108 — Roommate Agreement girlfriend clauses
 
 - S02E10 cites Cohabitation Rider for girlfriends
 - S03E15 says nothing about girlfriends
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C106 — Origin of Sheldon's knock
+## C109 — Origin of Sheldon's knock
 
 - S10E05: father with another woman
 - Young Sheldon: Mary role-playing
 
 **Status:** unresolved · **Sources:** wp-s10, fandom-episodes
 
-## C107 — Sheldon's driving status
+## C110 — Sheldon's driving status
 
 - S10E16: licensed for two years
 - S08E12/S11E04: being taught or coached
 
 **Status:** unresolved · **Sources:** wp-s08, wp-s10
 
-## C108 — Spot angle to television
+## C111 — Spot angle to television
 
 - S01E01: not a direct angle
 - S03E22 lawn chair: direct angle
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C109 — Soft Kitty after season 8
+## C112 — Soft Kitty after season 8
 
 - fan wiki: not performed after season 8
 - S10E20 and S12E19 performances
 
 **Status:** unresolved · **Sources:** fandom-topics, wp-s10, wp-s12
 
-## C110 — Cheesecake Factory stage/bar and Cuoco leg injury season
+## C113 — Cheesecake Factory stage/bar and Cuoco leg injury season
 
 - fan wiki: season 2
 - fan wiki elsewhere dates injury to 2010
