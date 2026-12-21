@@ -463,23 +463,107 @@
  },
  {
   "id": "G067",
+  "gap": "No Young Sheldon or Georgie & Mandy episode records; spin-off detail rests on Wikipedia and fan wiki",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G068",
+  "gap": "Stuart Fails to Save the Universe: plot, episode list and canon effect unknown",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G069",
+  "gap": "How Bialik and Rauch were cast",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G070",
+  "gap": "Whether child Sheldon meets Arthur Jeffries in Young Sheldon and how that fits S06E22",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G071",
+  "gap": "Span of David Saltzberg's consulting (Wikipedia says six seasons)",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G072",
+  "gap": "Emmy total: 7 vs 10",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G073",
+  "gap": "TBBT production designer, costumes, editors and casting directors not researched",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G074",
+  "gap": "Real-science background lines in knowledge/science are not backed by a cited source",
+  "priority": "medium",
+  "status": "open",
+  "origin": "universe-production-science"
+ },
+ {
+  "id": "G075",
   "gap": "No verified floor plans for residences",
   "priority": "medium",
   "status": "open",
   "origin": "world"
  },
  {
-  "id": "G068",
+  "id": "G076",
   "gap": "Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D",
   "priority": "medium",
   "status": "open",
   "origin": "world"
  },
  {
-  "id": "G069",
+  "id": "G077",
   "gap": "First-use episodes of several running jokes rest on fan-wiki notes",
   "priority": "medium",
   "status": "open",
   "origin": "world"
+ },
+ {
+  "id": "G078",
+  "gap": "Wording of the sign in the building's laundry room (missed in the independent test; not in the sources used).",
+  "priority": "medium",
+  "status": "open",
+  "origin": "zz-assessment"
+ },
+ {
+  "id": "G079",
+  "gap": "Whether the food eaten on set was real (independent quiz claim; no reliable source found yet).",
+  "priority": "medium",
+  "status": "open",
+  "origin": "zz-assessment"
+ },
+ {
+  "id": "G080",
+  "gap": "Which franchise Jim Parsons said he had never watched (independent quiz says Star Wars; unverified).",
+  "priority": "medium",
+  "status": "open",
+  "origin": "zz-assessment"
+ },
+ {
+  "id": "G081",
+  "gap": "When the show first became CBS's top-rated comedy: the quiz says season 3, Wikipedia supports only the season 3 premiere evening and says season 4 made it television's highest-rated comedy.",
+  "priority": "medium",
+  "status": "open",
+  "origin": "zz-assessment"
  }
 ]
