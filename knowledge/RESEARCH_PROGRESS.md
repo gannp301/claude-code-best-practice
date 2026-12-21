@@ -12,15 +12,15 @@ Counted from the data files, not estimated.
 | episodes summarised | 279 |
 | episodes full | 0 |
 | characters cataloged | 473 |
-| characters with dossier | 8 |
+| characters with dossier | 42 |
 | relationships | 65 |
-| facts | 680 |
+| facts | 733 |
 | timeline events | 147 |
-| conflicts | 112 |
+| conflicts | 115 |
 | sources | 46 |
 | questions | 576 |
 | independent questions | 36 |
-| open gaps | 81 |
+| open gaps | 85 |
 
 ## Episodes by season
 
