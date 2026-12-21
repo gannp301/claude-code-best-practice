@@ -10,7 +10,7 @@
   "writer": "Story: Bill Prady, Lee Aronsohn & Steve Holland; Teleplay: Chuck Lorre, Jim Reynolds & Steven Molaro",
   "us_viewers_millions": "12.96",
   "production_code": "3X5551",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -71,7 +71,7 @@
    "Sheldon's spot",
    "Soft Kitty",
    "Raj's selective mutism",
-   "Mary's religious conviction versus Sheldon's atheist logic"
+   "Mary's religious conviction versus Sheldon's scepticism"
   ],
   "objects_locations": [
    "North Pole expedition",
@@ -104,7 +104,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "Runs home to his mother in Texas when humiliated",
+    "fact": "Flees to his mother in Texas after this humiliation",
     "class": "CONFIRMED"
    },
    {
@@ -135,7 +135,8 @@
   "guest_cast": [
    "Laurie Metcalf as Mary Cooper",
    "John Ross Bowie as Barry Kripke"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S03E02",
@@ -505,7 +506,7 @@
   "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Lee Aronsohn & Steven Molaro",
   "us_viewers_millions": "13.47",
   "production_code": "3X5556",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -536,11 +537,12 @@
    "Sheldon refuses Leonard one of his four napkins",
    "Howard and Bernadette trade stories about their mothers and first sexual experiences",
    "Sheldon quotes Khan at Wheaton, including in Klingon",
-   "Raj and Sheldon beat Captain Sweatpants and Lonely Larry, then face Wheaton and Stuart"
+   "Raj and Sheldon beat Captain Sweatpants and Lonely Larry, then face Wheaton and Stuart",
+   "Leonard admits to Penny that he Googled his bedroom technique"
   ],
   "relationships": [
    "Howard and Bernadette meet and connect",
-   "Wil Wheaton becomes Sheldon's enemy and rival"
+   "Sheldon's old grudge against Wil Wheaton becomes a face-to-face rivalry"
   ],
   "emotional": [
    "Sheldon's childhood idol worship turned to long-held grievance, then guilt, then fury",
@@ -578,15 +580,14 @@
    "First appearance of Bernadette",
    "First appearance of Wil Wheaton and of Mystic Warlords of Ka'a",
    "Billy Sparks is named directly",
-   "Howard and Bernadette's bonding over mothers is echoed by Sheldon and Amy in S03E23"
+   "Howard and Bernadette's bonding over mothers is echoed by Sheldon and Amy in S03E23",
+   "Fan wiki: Bernadette's name is not spoken aloud here and appears only in the credits"
   ],
   "consequences": [
    "Howard and Bernadette begin seeing each other",
    "Sheldon's feud with Wheaton deepens (continues S03E19)"
   ],
-  "contradictions": [
-   "source may be wrong: the fan wiki says Bernadette's name is not spoken aloud in this episode and only appears in credits"
-  ],
+  "contradictions": [],
   "character_info": [
    {
     "character": "howard",
@@ -667,7 +668,8 @@
    "Wil Wheaton as Himself",
    "Kevin Sussman as Stuart Bloom",
    "Melissa Rauch as Bernadette Rostenkowski-Wolowitz"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S03E06",
@@ -912,7 +914,7 @@
   "writer": "Story: Chuck Lorre & Bill Prady & Dave Goetsch; Teleplay: Steven Molaro & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "13.23",
   "production_code": "3X5558",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -920,7 +922,7 @@
    "tbbt-guide"
   ],
   "confidence": "high",
-  "main_story": "Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there obeying every rule, fills in her forms, and brings her home drugged, ending with a two-part round of Soft Kitty.",
+  "main_story": "Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there with exaggerated caution, fills in her forms, and brings her home drugged, ending with Soft Kitty sung in a round.",
   "secondary": [
    "Camping in the desert to watch the Leonid meteor shower, Leonard, Howard and Raj eat drugged cookies from Grateful Dead-shirted campers, blurt secrets, binge on food and miss the meteors",
    "Howard reveals he lost his virginity to his cousin Jeanie"
@@ -985,11 +987,11 @@
   ],
   "consequences": [
    "Howard's cousin secret is now known to his friends",
-   "Sheldon gets a traffic-camera violation that surfaces later"
+   "Sheldon's unshown red-light violation surfaces later (fan wiki)"
   ],
   "contradictions": [
    "Fan wiki notes Sheldon's usual germ anxiety is absent in the ER",
-   "Howard says 'cousin', then 'second cousin'"
+   "Fan wiki: Sheldon had not noticed the check engine light in S01E04, though Penny says it has been on since she bought the car"
   ],
   "character_info": [
    {
@@ -1046,7 +1048,8 @@
     "character": "howard",
     "why": "Cousin Jeanie confession"
    }
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S03E09",
@@ -2310,7 +2313,7 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Nicole (Nikki) Lorre & Jessica Ambrosetti; Teleplay: Bill Prady & Dave Goetsch & Jim Reynolds & Maria Ferrari",
   "us_viewers_millions": "13.39",
   "production_code": "3X5569",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -2351,9 +2354,7 @@
   "decisions": [
    "Penny leaves Leonard at the rematch"
   ],
-  "science": [
-   "square-cube law relevance to giant ants (fan-wiki note)"
-  ],
+  "science": [],
   "pop_culture": [
    "Yoda / The Empire Strikes Back",
    "Batmobile",
@@ -2377,7 +2378,7 @@
   "continuity": [
    "Builds on Wheaton's lie in S03E05",
    "Fan wiki: Bernadette is absent from the rest of the season",
-   "Sheldon's Catwoman remark ties to S01E06"
+   "Raj dresses as the Halle Berry Catwoman, a costume Sheldon disparaged in S01E06 (fan wiki)"
   ],
   "consequences": [
    "Leonard and Penny break up",
@@ -2423,7 +2424,8 @@
   "guest_cast": [
    "Kevin Sussman as Stuart Bloom",
    "Wil Wheaton as Himself"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S03E20",
@@ -2663,7 +2665,7 @@
   "writer": "Story: Lee Aronsohn & Steven Molaro & Steve Holland; Teleplay: Chuck Lorre & Dave Goetsch & Maria Ferrari",
   "us_viewers_millions": "15.02",
   "production_code": "3X5572",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -2682,7 +2684,10 @@
    "penny",
    "sheldon",
    "howard",
-   "raj"
+   "raj",
+   "joyce-kim",
+   "sebastian",
+   "louie"
   ],
   "interactions": [
    "Departing roommate Sebastian warns Leonard that Sheldon is crazy",
@@ -2703,7 +2708,7 @@
   ],
   "decisions": [
    "Leonard moves in despite two warnings and a threatening message painted on the bedroom wall",
-   "Sheldon grabs the smoking fuel situation and saves Leonard, then tells no landlord, police or Homeland Security",
+   "Sheldon pushes Leonard clear of the smoking fuel, then tells neither the landlord, the police nor Homeland Security",
    "Leonard apologizes over the thermostat"
   ],
   "science": [
@@ -2734,7 +2739,7 @@
   ],
   "continuity": [
    "Explains why the elevator has been broken since the series began; it is repaired in S12E23",
-   "Shows the first meeting referred to in S01E12, where Howard says they liked Leonard",
+   "Bears on S01E12, where Howard says the group liked Leonard, explaining how Sheldon came to have friends",
    "Sheldon later tells Amy his Microsoft player prediction in S07E19",
    "Sheldon says he can drive but chooses not to, against his poor simulator driving in S02E05",
    "First view of Penny's old bedroom in Nebraska, per the wiki"
@@ -2746,7 +2751,7 @@
   "contradictions": [
    "S01E14 has Leonard saying the elevator has been broken for two years, this episode dates it to 2003",
    "S10E05 ties Sheldon's three knocks to catching his father with another woman, unlike the knocking scene here (wiki)",
-   "Sheldon bursting in on Leonard here sits awkwardly with S02 'Hamburger Postulate' claim of never facing such a situation (wiki, S01E05)",
+   "Sheldon bursting in on Leonard here sits awkwardly with S01E05, where he says he has never faced such a situation (wiki)",
    "Flashback numbering of Roommate Agreement section 8 covers both television and visitors (wiki)"
   ],
   "character_info": [
@@ -2792,7 +2797,7 @@
    },
    {
     "character": "howard",
-    "fact": "Built a model rocket he hoped would break the sound barrier",
+    "fact": "Had a model rocket he claimed could break the sound barrier on the right fuel",
     "class": "CONFIRMED"
    }
   ],
@@ -2812,7 +2817,8 @@
    "Steven Yeun as Sebastian",
    "Ajgie Kirkland as Louie",
    "Ed Lieberman as Announcer (v.o)"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S03E23",
@@ -2825,7 +2831,7 @@
   "writer": "Story: Chuck Lorre & Bill Prady & Maria Ferrari; Teleplay: Lee Aronsohn & Steven Molaro & Steve Holland",
   "us_viewers_millions": "15.02",
   "production_code": "3X5573",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s03",
@@ -2889,16 +2895,13 @@
   "running_jokes": [
    "Sheldon dismisses dating algorithms as hokum",
    "Sheldon's hosiery aversion",
-   "Sheldon's rules (hot chocolate only in months containing an r)",
-   "Howard's insult-prone view of Leonard and Sheldon"
+   "Sheldon's rules (hot chocolate only in months containing an r)"
   ],
   "objects_locations": [
    "building roof (first time shown)",
-   "apartment 5 floor roof access",
    "telescope and laser",
    "dirty sock",
-   "coffee shop",
-   "Leslie Winkle's lab"
+   "coffee shop"
   ],
   "continuity": [
    "First appearances of Amy Farrah Fowler and Zack Johnson",
@@ -2912,10 +2915,7 @@
    "Sheldon and Amy's acquaintance begins and leads to marriage in S11E24",
    "Leslie Winkle does not return as a guest until the 200th episode"
   ],
-  "contradictions": [
-   "Amy's profession is not yet stated in this episode",
-   "Wiki dates the next Leslie appearance to 2016 (episode 200) as nearly six years later; wiki trivia also calls Leslie a main character"
-  ],
+  "contradictions": [],
   "character_info": [
    {
     "character": "sheldon",
@@ -2929,7 +2929,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "Has an agreement with his mother about dating-type obligations",
+    "fact": "Has an agreement with his mother, one of the things he and Amy connect over",
     "class": "STRONGLY SUPPORTED"
    },
    {
@@ -2991,6 +2991,7 @@
    "Mayim Bialik as Amy Farrah Fowler",
    "Brian Thomas Smith as Zack",
    "Lauri Johnson as Mrs. Gunderson"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
