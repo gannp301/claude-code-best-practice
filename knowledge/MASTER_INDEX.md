@@ -75,6 +75,7 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 ## relationships
 
 - [Relationship Database](relationships/README.md)
+- [Non-Romantic Bonds and What Goes Unsaid](relationships/analysis-non-romantic-bonds.md)
 
 ## timeline
 
