@@ -25,10 +25,10 @@
 | [S07E18](#s07e18) | The Mommy Observation | 2014-03-13 | summary |
 | [S07E19](#s07e19) | The Indecision Amalgamation | 2014-04-03 | summary |
 | [S07E20](#s07e20) | The Relationship Diremption | 2014-04-10 | summary |
-| [S07E21](#s07e21) | The Anything Can Happen Recurrence | 2014-04-24 | metadata |
-| [S07E22](#s07e22) | The Proton Transmogrification | 2014-05-01 | metadata |
-| [S07E23](#s07e23) | The Gorilla Dissolution | 2014-05-08 | metadata |
-| [S07E24](#s07e24) | The Status Quo Combustion | 2014-05-15 | metadata |
+| [S07E21](#s07e21) | The Anything Can Happen Recurrence | 2014-04-24 | summary |
+| [S07E22](#s07e22) | The Proton Transmogrification | 2014-05-01 | summary |
+| [S07E23](#s07e23) | The Gorilla Dissolution | 2014-05-08 | summary |
+| [S07E24](#s07e24) | The Status Quo Combustion | 2014-05-15 | summary |
 
 
 <a id="s07e01"></a>
@@ -1978,25 +1978,364 @@ Series no. 155 · aired 2014-04-10 · status `summary` · confidence high · sou
 
 ## S07E21 — The Anything Can Happen Recurrence
 
-Series no. 156 · aired 2014-04-24 · status `metadata` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 156 · aired 2014-04-24 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+
+**Main storyline:** With Sheldon hunting a new research field and Penny unhappy on her film, Anything Can Happen Thursday is revived and the group catches Amy and Bernadette out after they lied to dodge the complaining. Penny takes Sheldon to a psychic who says committing to Amy will solve his problems, and Amy later tries to make amends in a schoolgirl uniform.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Secondary storylines:**
+
+- Howard and Raj preview House of 1000 Corpses so Raj can look cool for Emily; she finds it disturbing too, but it turns her on
+- Leonard stays on for dinner with Amy and Bernadette
+
+**Character interactions:**
+
+- Sheldon bangs on the bar window demanding why they lied
+- Penny calls Howard to report Bernadette's lie
+- Penny and Sheldon trade fortune cookies
+- Sheldon storms out of the psychic calling it malarkey
+
+**Relationship developments:**
+
+- Amy tells Leonard she envies how at ease Sheldon is with Penny
+- Leonard claims his relationship with Penny is built on honesty though the others know she lies to him
+- Raj and Emily continue dating
+
+**Emotional developments:**
+
+- Sheldon is unsettled by the psychic's accurate description of Amy
+- Amy and Bernadette feel guilty
+
+**Important decisions:**
+
+- Penny leaves the others to have her own night with Sheldon
+- Raj watches the film with Emily
+
+**Scientific concepts:**
+
+- Candidate fields after string theory: cosmology, dark matter, CP violation in neutrinos, proton decay, axions
+
+**Pop culture references:**
+
+- House of 1000 Corpses
+- The Sound of Music
+- Star Trek
+- Gravity
+- Lord of the Rings re-enactment in Griffith Park
+
+**Running jokes:**
+
+- Anything Can Happen Thursday
+- Sheldon's scorn for psychics
+- Debbie's shouting from offstage
+
+**Character facts established:**
+
+- **raj:** Gets Cinnamon to take pills by hiding them in food. (CONFIRMED)
+- **emily-sweeney:** Favorite horror film is House of 1000 Corpses, which disturbs and arouses her; was once a nanny. (CONFIRMED)
+- **penny:** Took money from Leonard's wallet to buy his birthday watch. (CONFIRMED)
+- **sheldon:** Fortune cookies: only Oreos or Nutter Butters would contain anything that solves problems. (CONFIRMED)
+
+**Objects and locations:**
+
+- Asian fusion restaurant
+- Psychic's parlor
+- Bar
+- Mrs. Wolowitz's house
+- Catholic schoolgirl uniform
+- Watch for Leonard's birthday
+
+**Continuity and callbacks:**
+
+- Anything Can Happen Thursday began in S02E20
+- Penny consulted a psychic in S03E12
+- Sheldon dismissed psychics in S01E17
+
+**Long-term consequences:**
+
+- Sheldon is told to commit to Amy to resolve his troubles
+- Bernadette reveals Penny bought Leonard's birthday watch with his own money
+
+**Key episode for:**
+
+- Sheldon Cooper: Psychic pushes him toward committing to Amy.
 
 
 <a id="s07e22"></a>
 
 ## S07E22 — The Proton Transmogrification
 
-Series no. 157 · aired 2014-05-01 · status `metadata` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 157 · aired 2014-05-01 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+
+**Main storyline:** Arthur Jeffries dies just before the guys' Star Wars Day marathon. Sheldon insists he is unaffected, then dreams of Arthur as a Jedi ghost who advises him to cherish the people still with him; he wakes and hugs Leonard.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries
+
+**Secondary storylines:**
+
+- Leonard and Penny attend the funeral; he regrets turning down her proposal, and she proposes again so he can reject her and even the score
+- Amy and Bernadette bake a Death Star cake and say what drew them to science
+
+**Character interactions:**
+
+- Leonard breaks the news and tries to hug Sheldon
+- Leonard mourns aloud so Penny can cry
+- Dream Arthur swings a lightsaber and cuts himself
+- Howard and Raj start the films at Episode IV without Sheldon
+
+**Relationship developments:**
+
+- Leonard and Penny: proposals now counted 2 to 1; he says he loves her but not to marry yet
+- Sheldon sees Arthur as his Obi-Wan
+- Amy sees the death hit Sheldon harder than he admits
+
+**Emotional developments:**
+
+- Sheldon mourns the men he looked up to: his Pop-Pop, his father and past Doctors
+- Penny realizes she has lost almost no one and struggles to cry
+- Leonard reflects on regrets
+
+**Important decisions:**
+
+- Sheldon skips the funeral
+- Leonard declines the new proposal for now
+
+**Scientific concepts:**
+
+- Amy's and Bernadette's routes into science
+
+**Pop culture references:**
+
+- Star Wars Day, May the Fourth
+- Star Wars Holiday Special / Life Day
+- The Phantom Menace
+- Dagobah
+- Doctor Who
+- Klingon
+
+**Running jokes:**
+
+- Penny annoyed she understands Star Wars references
+- Arguments over viewing order
+- Proposal tally
+
+**Character facts established:**
+
+- **arthur-jeffries:** Dies; funeral held on Star Wars Day. He had an ex-wife. (CONFIRMED)
+- **penny:** Had never been to a funeral; her pet pig ended up in a barbecue. (CONFIRMED)
+- **amy:** Mother forbade Girl Scouts; Amy found science after borrowing a biology book to look up a slur. (CONFIRMED)
+- **bernadette:** Became interested in science hoping to cure shortness. (CONFIRMED)
+- **leonard:** Regrets not travelling, not taking risks, not learning a language and refusing Penny. (CONFIRMED)
+- **sheldon:** Lost his father at 14 and Pop-Pop. (CONFIRMED)
+
+**Objects and locations:**
+
+- Funeral memorial room
+- Death Star cake
+- Lightsaber
+
+**Continuity and callbacks:**
+
+- Third appearance of Arthur Jeffries (after S06E22)
+- Sheldon gives his age at his father's death as 14, as in S07E09
+- Penny's proposal from S07E12
+
+**Long-term consequences:**
+
+- Arthur is dead but continues to appear to Sheldon in dreams
+- Sheldon resolves to appreciate those around him
+
+**Contradictions:**
+
+- Father's death at 14 conflicts with S01E11, where at 15 in Germany his mother flew home to help his father
+- Amy says her mother barred her from Girl Scouts, while S04E22 has her saying she spent two years in the Cub Scouts
+
+**Key episode for:**
+
+- Sheldon Cooper: Loses Professor Proton and learns to value the living.
+- Leonard Hofstadter: Rethinks regrets about marriage.
 
 
 <a id="s07e23"></a>
 
 ## S07E23 — The Gorilla Dissolution
 
-Series no. 158 · aired 2014-05-08 · status `metadata` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+
+**Main storyline:** Penny is fired from Serial Ape-ist 2 after Leonard defends her against the director, and Wil Wheaton loses his job too. Deciding she needs Leonard rather than fame, she says they should marry; he produces a ring he has carried for years and they become engaged.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, Emily Sweeney
+
+**Secondary storylines:**
+
+- A treadmill slides down the stairs and breaks Debbie's leg; Howard and Bernadette care for her and then get a nurse
+- Sheldon and Raj see Emily at the movies with her tattoo artist; she explains and spends the night with Raj
+
+**Character interactions:**
+
+- The British director Kenneth mocks the film and throws Leonard and Penny off set
+- Sheldon makes English breakfast tea instead of chai
+- Sheldon tells Raj to hold out against sex
+
+**Relationship developments:**
+
+- Leonard and Penny engaged
+- Raj and Emily sleep together for the first time
+- Sheldon feels secure because the Relationship Agreement bars Amy from touching other men
+
+**Emotional developments:**
+
+- Penny reassesses her life
+- Leonard fears she is settling out of self-pity
+- Raj is jealous
+
+**Important decisions:**
+
+- Penny chooses Leonard over fame
+- Howard and Bernadette hire help
+
+**Pop culture references:**
+
+- Spider-Man film
+- Sharknado 2
+- Schindler's List
+
+**Running jokes:**
+
+- Putz (Howard and Bernadette as 'Team Putz')
+- Penny's gorilla movie
+- Sheldon's 3-D glasses hygiene
+
+**Character facts established:**
+
+- **leonard:** Has carried an engagement ring in his wallet for a couple of years, from around his first proposal. (CONFIRMED)
+- **penny:** Fired from Serial Ape-ist 2; concludes fame and money will not make her happy. (CONFIRMED)
+- **emily-sweeney:** Has three tattoos; dated her tattoo artist once to end his asking. (CONFIRMED)
+- **raj:** Has a pierced belly button. (CONFIRMED)
+
+**Objects and locations:**
+
+- Treadmill
+- Movie set
+- Diamond ring kept in Leonard's wallet
+- Bar
+
+**Continuity and callbacks:**
+
+- Earlier proposals: S05E23, S06E16, S07E12, S07E22
+- Bernadette called Howard a putz in S04E23
+- Howard's old bedroom
+
+**Long-term consequences:**
+
+- Penny's film role and income end
+- Debbie is laid up for six to eight weeks
+- Wheaton goes to audition for Sharknado 2
+
+**Contradictions:**
+
+- Howard and Bernadette end with a nurse here, and S07E24 says more than one has since quit
+
+**Key episode for:**
+
+- Leonard Hofstadter: Becomes engaged to Penny.
+- Penny: Career setback and engagement.
+- Rajesh Koothrappali: Relationship with Emily becomes sexual.
 
 
 <a id="s07e24"></a>
 
 ## S07E24 — The Status Quo Combustion
 
-Series no. 159 · aired 2014-05-15 · status `metadata` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 159 · aired 2014-05-15 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+
+**Main storyline:** After Leonard and Penny announce their engagement, a run of changes overwhelms Sheldon: the university refuses his switch to inflationary cosmology, Leonard wants to live with Penny, Amy floats moving in, and the comic book store burns. He leaves town by train despite Leonard finding him at the station.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Beverly Hofstadter
+
+**Secondary storylines:**
+
+- Howard and Bernadette keep losing nurses for Debbie; Penny quits almost at once and Stuart, homeless after the fire, takes the job and loves it
+- Raj celebrates having slept with Emily
+
+**Character interactions:**
+
+- Leonard tells Beverly, who already heard from Sheldon
+- Penny phones her mother
+- Leonard tracks Sheldon's phone to the station
+- Amy attacks Leonard with a pillow
+
+**Relationship developments:**
+
+- Beverly accepts Penny because Sheldon is fond of her
+- Sheldon rejects Amy's cohabitation idea
+- Stuart and Debbie quickly become close
+- Leonard and Sheldon admit they will miss each other
+
+**Emotional developments:**
+
+- Sheldon hits a breaking point from change
+- Amy is distraught
+- Stuart is at rock bottom
+- Leonard wants Beverly's approval
+
+**Important decisions:**
+
+- Sheldon takes a sabbatical and boards a train
+- Penny urges letting him go
+- Stuart accepts the caregiver job and lodging
+
+**Scientific concepts:**
+
+- String theory versus inflationary cosmology
+
+**Pop culture references:**
+
+- Freaky Friday
+- Padawan from Star Wars
+
+**Running jokes:**
+
+- Sheldon's resistance to change
+- Strawberry Quik as comfort
+- Debbie's abuse of caregivers
+- The balloon Sheldon once chased
+
+**Character facts established:**
+
+- **stuart:** Store and apartment above it burned in a hot-plate fire; becomes Debbie's caregiver. (CONFIRMED)
+- **howard:** His mother's first name is Debbie. (CONFIRMED)
+- **penny:** Her brother is in prison, with 12 to 18 months to go. (CONFIRMED)
+- **sheldon:** Siebert refuses his field change because he was hired and funded for string theory. (CONFIRMED)
+- **sheldon:** Leonard knows his phone password ever since Sheldon wandered off after a balloon. (CONFIRMED)
+- **penny:** Cannot cook well; Leonard cooks. (INFERRED)
+
+**Objects and locations:**
+
+- Burned comic book store
+- Union Station
+- Strawberry Quik
+- Wolowitz house
+
+**Continuity and callbacks:**
+
+- Sheldon tried to leave Pasadena in S03E13
+- Train trip relates to S07E15
+- Coconut suggestion echoes S05E20
+- Third season finale in a row with a departure
+
+**Long-term consequences:**
+
+- Stuart moves in with Mrs. Wolowitz
+- Comic book store closed by fire
+- Sheldon leaves indefinitely
+
+**Contradictions:**
+
+- Penny speaks of her brother's prison release window, to be checked against other mentions of him
+
+**Key episode for:**
+
+- Sheldon Cooper: Leaves Pasadena after mounting change.
+- Stuart Bloom: Loses store and gains a new home.
