@@ -887,7 +887,7 @@
   "writer": "Story: Chuck Lorre & Maria Ferrari & Anthony Del Broccolo; Teleplay: Steven Molaro & Eric Kaplan & Jim Reynolds",
   "us_viewers_millions": "16.89",
   "production_code": "4X5307",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s07",
@@ -916,7 +916,8 @@
    "Sheldon triple-knocks at Arthur's door at 7:30 pm",
    "Leonard tells Arthur that Sheldon is loyal, brilliant, a bit broken and that they need each other",
    "Arthur snaps at Bill Nye over copying his show",
-   "Arthur stays for tea when he sees Penny."
+   "Arthur stays for tea when he sees Penny.",
+   "Arthur asks Penny whether she has a single grandmother."
   ],
   "relationships": [
    "Leonard articulates his friendship with Sheldon",
@@ -926,7 +927,7 @@
   "emotional": [
    "Sheldon is hurt at being passed over and at being called annoying",
    "Raj feels mocked for feminine hobbies",
-   "Arthur feels forgotten and aged."
+   "Arthur is bitter that Bill Nye copied his show and weary of still being called Professor Proton at 83."
   ],
   "decisions": [
    "Arthur invites Sheldon to review the paper",
@@ -946,8 +947,7 @@
   "running_jokes": [
    "Sheldon's restraining orders",
    "Howard and Raj's intimacy",
-   "Penny's clumsiness with glue",
-   "Restock Your Medicine Cabinet Day."
+   "Penny's clumsiness with glue"
   ],
   "objects_locations": [
    "Drugstore",
@@ -958,8 +958,7 @@
   ],
   "continuity": [
    "Arthur first appeared in S06E22",
-   "Sheldon admitted to biting in S05E15",
-   "Sheldon had read Arthur's email by hacking it."
+   "Sheldon admitted to biting in S05E15"
   ],
   "consequences": [
    "Sheldon gains a restraining order from Bill Nye; Arthur and Sheldon reconcile."
@@ -990,7 +989,7 @@
    },
    {
     "character": "arthur-jeffries",
-    "fact": "Is 83 and stopped expecting to be called Professor Proton.",
+    "fact": "Is 83 and jokes that he would not have quit smoking had he known he would still be called Professor Proton.",
     "class": "CONFIRMED"
    },
    {
@@ -1021,7 +1020,8 @@
   "guest_cast": [
    "Bob Newhart as Professor Proton - Arthur Jeffries",
    "Bill Nye as Himself"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S07E08",
@@ -1463,7 +1463,7 @@
    "tbbt-guide"
   ],
   "confidence": "high",
-  "main_story": "Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group imagines how their lives would look had he not been part of them, in a series of fantasy scenarios. He returns with a nephew, and Leonard shows Amy that her photo is on Sheldon's screensaver.",
+  "main_story": "Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group, decorating the apartment's Christmas tree, imagines how their lives would look had they never met him, and Leonard shows Amy that her photo is on Sheldon's screensaver. Sheldon, now with a newborn nephew, comes home and tells Amy he wishes she had been with him.",
   "secondary": [
    "Sheldon video-calls with squeamish complaints from the birthing room.",
    "The final Cheesecake Factory fantasy, with a suave Stuart dating Penny, turns out to be Stuart's lonely daydream."
@@ -1998,7 +1998,7 @@
   "writer": "Story: Jim Reynolds & Steve Holland & Tara Hernandez; Teleplay: Steven Molaro & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "17.53",
   "production_code": "4X5314",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s07",
@@ -2017,7 +2017,10 @@
    "bernadette",
    "leonard",
    "penny",
-   "raj"
+   "raj",
+   "yvette",
+   "eric-season-7",
+   "cinnamon"
   ],
   "interactions": [
    "Amy and Sheldon hold an annual relationship summit over pet names",
@@ -2025,11 +2028,12 @@
    "Amy mimes shooting herself to Howard and Bernadette",
    "Sheldon downs wine and stares at Amy before kissing her",
    "Raj berates Leonard and Penny",
-   "Yvette shows Raj to the kennel."
+   "Yvette shows Raj to the kennel.",
+   "Back home, Sheldon tells Leonard about his new friend, the kiss and the conductor's banjo, and Leonard calls him 'you dog'."
   ],
   "relationships": [
    "Sheldon and Amy have their first kiss that he initiates",
-   "Howard and Bernadette, who had bet on Sheldon not coming",
+   "Bernadette reveals she bet Howard that Sheldon would not come, and takes it as proof of his feelings for Amy",
    "Raj and Yvette connect over dogs."
   ],
   "emotional": [
@@ -2069,7 +2073,7 @@
    "The group double date was imagined in S05E13."
   ],
   "consequences": [
-   "The kiss becomes a lasting step referenced in S07E16."
+   "Amy tells Penny about the kiss, which unsettles Sheldon in S07E16."
   ],
   "contradictions": [
    "Sheldon says Amy's lips tasted of brownie though the dessert shown was pie (wiki).",
@@ -2083,7 +2087,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "Initiates a kiss with Amy for the first time and calls it something he needs more data on.",
+    "fact": "Initiates a kiss with Amy for the first time.",
     "class": "CONFIRMED"
    },
    {
@@ -2098,7 +2102,7 @@
    },
    {
     "character": "penny",
-    "fact": "Gets Leonard chocolates and flowers that she got for free.",
+    "fact": "Gives Leonard flowers and chocolates for Valentine's Day, and says the chocolates were free.",
     "class": "CONFIRMED"
    },
    {
@@ -2125,7 +2129,8 @@
    "Tania Raymonde as Yvette",
    "Eric Petersen as Eric",
    "Alex Ball as Waiter"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S07E16",
@@ -3110,7 +3115,7 @@
   "writer": "Story: Chuck Lorre & Jim Reynolds & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
   "us_viewers_millions": "14.42",
   "production_code": "4X5323",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s07",
@@ -3137,7 +3142,9 @@
   "interactions": [
    "The British director Kenneth mocks the film and throws Leonard and Penny off set",
    "Sheldon makes English breakfast tea instead of chai",
-   "Sheldon tells Raj to hold out against sex"
+   "Sheldon tells Raj to hold out against sex",
+   "Penny resolves to stop complaining about the film; on set Leonard recites her lines and speaks up for her.",
+   "Sheldon advises Raj to overcome his fear of being alone."
   ],
   "relationships": [
    "Leonard and Penny engaged",
@@ -3172,17 +3179,15 @@
   ],
   "continuity": [
    "Earlier proposals: S05E23, S06E16, S07E12, S07E22",
-   "Bernadette called Howard a putz in S04E23",
-   "Howard's old bedroom"
+   "Bernadette called Howard a putz in S04E23"
   ],
   "consequences": [
    "Penny's film role and income end",
    "Debbie is laid up for six to eight weeks",
-   "Wheaton goes to audition for Sharknado 2"
+   "Wheaton goes to audition for Sharknado 2",
+   "Per S07E24, Mrs. Wolowitz goes on to drive away the hired nurses."
   ],
-  "contradictions": [
-   "Howard and Bernadette end with a nurse here, and S07E24 says more than one has since quit"
-  ],
+  "contradictions": [],
   "character_info": [
    {
     "character": "leonard",
@@ -3226,7 +3231,8 @@
    "Steve Valentine as Kenneth",
    "Beau Casper Smart as Travis",
    "Kalika Kauahi as Marta"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S07E24",
