@@ -5,21 +5,21 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S08E01](#s08e01) | The Locomotion Interruption | 2014-09-22 | summary |
+| [S08E01](#s08e01) | The Locomotion Interruption | 2014-09-22 | full |
 | [S08E02](#s08e02) | The Junior Professor Solution | 2014-09-22 | summary |
 | [S08E03](#s08e03) | The First Pitch Insufficiency | 2014-09-29 | summary |
 | [S08E04](#s08e04) | The Hook-Up Reverberation | 2014-10-06 | summary |
 | [S08E05](#s08e05) | The Focus Attenuation | 2014-10-13 | summary |
 | [S08E06](#s08e06) | The Expedition Approximation | 2014-10-20 | summary |
 | [S08E07](#s08e07) | The Misinterpretation Agitation | 2014-10-30 | summary |
-| [S08E08](#s08e08) | The Prom Equivalency | 2014-11-06 | summary |
+| [S08E08](#s08e08) | The Prom Equivalency | 2014-11-06 | full |
 | [S08E09](#s08e09) | The Septum Deviation | 2014-11-13 | summary |
 | [S08E10](#s08e10) | The Champagne Reflection | 2014-11-20 | summary |
 | [S08E11](#s08e11) | The Clean Room Infiltration | 2014-12-11 | summary |
 | [S08E12](#s08e12) | The Space Probe Disintegration | 2015-01-08 | summary |
 | [S08E13](#s08e13) | The Anxiety Optimization | 2015-01-29 | summary |
 | [S08E14](#s08e14) | The Troll Manifestation | 2015-02-05 | summary |
-| [S08E15](#s08e15) | The Comic Book Store Regeneration | 2015-02-19 | summary |
+| [S08E15](#s08e15) | The Comic Book Store Regeneration | 2015-02-19 | full |
 | [S08E16](#s08e16) | The Intimacy Acceleration | 2015-02-26 | summary |
 | [S08E17](#s08e17) | The Colonization Application | 2015-03-05 | summary |
 | [S08E18](#s08e18) | The Leftover Thermalization | 2015-03-12 | summary |
@@ -28,14 +28,14 @@
 | [S08E21](#s08e21) | The Communication Deterioration | 2015-04-16 | summary |
 | [S08E22](#s08e22) | The Graduation Transmission | 2015-04-23 | summary |
 | [S08E23](#s08e23) | The Maternal Combustion | 2015-04-30 | summary |
-| [S08E24](#s08e24) | The Commitment Determination | 2015-05-07 | summary |
+| [S08E24](#s08e24) | The Commitment Determination | 2015-05-07 | full |
 
 
 <a id="s08e01"></a>
 
 ## S08E01 — The Locomotion Interruption
 
-Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
+Series no. 160 · aired 2014-09-22 · status `full` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Forty-five days into his solo train journey, Sheldon is stranded in Kingman, Arizona after all his belongings, including his pants, are stolen. He phones Leonard, who drives out with Amy; on the way back Sheldon admits he avoided calling Amy because he was ashamed he could not manage alone.
 
@@ -46,7 +46,7 @@ Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sou
 **Secondary storylines:**
 
 - Bernadette gets Penny an interview for a pharmaceutical sales job with Dan; Penny flounders, but the two bond over their shared fear of Bernadette and she is hired.
-- Howard finds Stuart still living with Howard's recovered mother, and their pet names for each other make Howard feel replaced.
+- Howard finds Stuart still living with Howard's recovered mother, and their pet names and closeness unsettle him.
 - Penny debuts a short pixie haircut, which Sheldon cannot face on his return.
 
 **Character interactions:**
@@ -97,9 +97,9 @@ Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sou
 
 - **sheldon:** His trip took in New York, Chicago, Atlanta, Denver, Seattle and other cities, but he never left the train stations. (CONFIRMED)
 - **sheldon:** Took Imodium to avoid using train toilets; reports nearly dying in a Des Moines fire. (CONFIRMED)
-- **sheldon:** Calls 'shotgun' only covertly when in a police station. (CONFIRMED)
+- **sheldon:** Whispers his claim to ride shotgun to Amy because he will not yell it in a police station. (CONFIRMED)
 - **penny:** Wears a short pixie cut from this episode; her earlier sales experience includes a bikini car wash and upselling cheesecake. (CONFIRMED)
-- **penny:** Now does yoga in her spare time. (CONFIRMED)
+- **penny:** Is seen doing yoga in apartment 4A. (CONFIRMED)
 
 **Objects and locations:**
 
@@ -119,10 +119,6 @@ Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sou
 
 - Penny starts a career in pharmaceutical sales.
 - Stuart's residency with Debbie continues.
-
-**Contradictions:**
-
-- source may be wrong: the wiki extended plot has Howard untinting his car windows to show off a 'hot girlfriend'; the speaker is probably Raj (who is dating Emily).
 
 **Key episode for:**
 
@@ -673,7 +669,7 @@ Series no. 166 · aired 2014-10-30 · status `summary` · confidence medium · s
 
 ## S08E08 — The Prom Equivalency
 
-Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
+Series no. 167 · aired 2014-11-06 · status `full` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Finding Penny's old prom dress, the women stage a do-over prom on the roof. Sheldon panics about expected post-prom sex, then tells Amy he loves her for the first time, leaving her panicking.
 
@@ -691,6 +687,7 @@ Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sou
 - Sheldon proposes attending as aliens, then plays along with Penny's description of post-prom rituals.
 - Emily and Bernadette spar over dark versus sanitized fairy tales.
 - Howard chokes Stuart for involving more of his family.
+- Leonard jokes that all their friends are having sex, and Penny's 'alien organs' teasing at the door sets off Sheldon's panic.
 
 **Relationship developments:**
 
@@ -738,7 +735,7 @@ Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sou
 - **bernadette:** Her prom date spent the night talking about her friend. (CONFIRMED)
 - **sheldon:** Never went to prom, having skipped ahead in school. (CONFIRMED)
 - **leonard:** Went to his high school prom alone. (CONFIRMED)
-- **leonard:** Was much shorter than Penny would have been at prom age and had a chess club. (CONFIRMED)
+- **leonard:** Says he was much shorter in his prom years, and mentions old chess club buddies. (CONFIRMED)
 - **raj:** Wanted a prom since seeing Pretty in Pink. (CONFIRMED)
 - **howard:** Lost his virginity to second cousin Jeanie at about fifteen. (CONFIRMED)
 - **howard:** Took his mother, a chaperone, onto the dance floor at his prom. (STRONGLY SUPPORTED)
@@ -1328,7 +1325,7 @@ Series no. 173 · aired 2015-02-05 · status `summary` · confidence high · sou
 
 ## S08E15 — The Comic Book Store Regeneration
 
-Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
+Series no. 174 · aired 2015-02-19 · status `full` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stuart reopens the comic book store, furnished partly with Debbie Wolowitz's den furniture, to Howard's anger. Howard then learns by phone that his mother died in her sleep while visiting his aunt in Florida, and the friends rally round him.
 
@@ -1347,6 +1344,7 @@ Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sou
 - Penny teaches Sheldon to picture a pen and let go.
 - Amy offers Penny cash to make up for the experiment.
 - Sheldon tells Howard that unlike him at his father's death, Howard has friends to help.
+- Before the toast, Stuart, Raj, Penny and Sheldon each share what they will remember about Mrs. Wolowitz.
 
 **Relationship developments:**
 
@@ -1374,7 +1372,6 @@ Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sou
 - Nathan Fillion, Firefly, Dr. Horrible
 - Game of Thrones
 - Edison
-- Let it go
 
 **Running jokes:**
 
@@ -1388,8 +1385,8 @@ Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sou
 - **howard:** Made clown art as a child. (CONFIRMED)
 - **sheldon:** Had no friends to help him when his father died. (CONFIRMED)
 - **raj:** Debbie mistook him for the gardener during his first years in America. (CONFIRMED)
-- **penny:** Solved puzzles faster than Leonard and than the monkeys, except one on Adderall (the comparison covered both of them). (STRONGLY SUPPORTED)
-- **sheldon:** Owns the email address sheldon@bazinga.biz. (CONFIRMED)
+- **penny:** Opened a puzzle box Leonard found hard; Amy and Sheldon report faster times than the monkeys, apart from one monkey on Adderall (covering both Penny and Leonard). (CONFIRMED)
+- **sheldon:** As a joke, tells Kripke to send his paper to sheldon@bazinga.biz. (CONFIRMED)
 - **leonard:** A Firefly fan who worries a rude actor would spoil the show. (CONFIRMED)
 
 **Objects and locations:**
@@ -1990,7 +1987,7 @@ Series no. 181 · aired 2015-04-23 · status `summary` · confidence high · sou
 **Secondary storylines:**
 
 - Raj's expensive quadcopter leads his father to cut his allowance, which Raj replaces by playing his divorcing parents against each other.
-- Howard dismantles the drone and finally calls tech support, after which it goes haywire.
+- Howard, who with Sheldon is trying to get the drone working, takes it apart and finally calls tech support, after which it goes haywire.
 
 **Character interactions:**
 
@@ -2163,7 +2160,7 @@ Series no. 182 · aired 2015-04-30 · status `summary` · confidence high · sou
 
 ## S08E24 — The Commitment Determination
 
-Series no. 183 · aired 2015-05-07 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
+Series no. 183 · aired 2015-05-07 · status `full` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** On the fifth anniversary of their first date, Sheldon interrupts making out to ask about watching The Flash, and Amy asks for time apart; alone, he takes out an engagement ring. Leonard and Penny decide to elope to Las Vegas, but on the way he confesses kissing another woman on the North Sea expedition.
 
@@ -2197,7 +2194,7 @@ Series no. 183 · aired 2015-05-07 · status `summary` · confidence high · sou
 
 **Important decisions:**
 
-- Leonard and Penny elope.
+- Penny suggests driving to Las Vegas that night to marry, and Leonard agrees.
 - Leonard confesses.
 - Amy steps back.
 
@@ -2239,7 +2236,7 @@ Series no. 183 · aired 2015-05-07 · status `summary` · confidence high · sou
 
 - North Sea expedition (S06E24/S07E01).
 - Kiss confession echoes S05E07.
-- The ring and break continue into Season 9.
+- The season ends on the cliffhanger of the break and the ring.
 
 **Long-term consequences:**
 
