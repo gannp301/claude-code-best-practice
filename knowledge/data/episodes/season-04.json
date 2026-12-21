@@ -2328,7 +2328,7 @@
   "writer": "Story: Chuck Lorre & Eric Kaplan & Eddie Gorodetsky; Teleplay: Bill Prady & Steven Molaro & Steve Holland",
   "us_viewers_millions": "11.40",
   "production_code": "3X6670",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s04",
@@ -2389,7 +2389,6 @@
   "objects_locations": [
    "Book store",
    "Caltech cafeteria",
-   "Herb garden rumour",
    "Wedding ring from Howard's cousin"
   ],
   "continuity": [
@@ -2441,7 +2440,8 @@
    "Alice Amter as Mrs. Koothrappali",
    "Aarti Mann as Priya",
    "Brian Greene as Himself"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S04E21",
@@ -2818,7 +2818,7 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Eddie Gorodetsky; Teleplay: Bill Prady & Eric Kaplan & Jim Reynolds",
   "us_viewers_millions": "11.30",
   "production_code": "3X6674",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s04",
@@ -2847,11 +2847,12 @@
    "Raj signs a temporary roommate agreement and lays out an elegant Thai dinner.",
    "Sheldon changes the Wi-Fi password to mock Penny.",
    "Leonard sits on Raj in his own bed.",
-   "Amy belittles microbiology."
+   "Amy belittles microbiology.",
+   "The morning after, Raj cannot answer Penny because he is sober again."
   ],
   "relationships": [
    "Penny says she should not have broken up with Leonard.",
-   "Priya had hidden Leonard from her parents until a sibling's bigger scandal.",
+   "Priya keeps Leonard hidden from her parents, saying she will tell them when a sibling causes a bigger scandal.",
    "Howard and Bernadette quarrel over money."
   ],
   "emotional": [
@@ -2898,8 +2899,7 @@
    "Cliffhanger: Penny caught leaving Leonard's room with Raj."
   ],
   "contradictions": [
-   "Fan-wiki plot calls Bernadette Howard's wife although they are only engaged.",
-   "Bernadette dismisses heart research although Howard cited family heart disease in S04E23."
+   "Fan wiki: Bernadette dismisses heart research although Howard cited family heart disease in S04E23."
   ],
   "character_info": [
    {
@@ -2952,6 +2952,7 @@
    "Aarti Mann as Priya",
    "Brian George as Dr. Koothrappali",
    "Alice Amter as Mrs. Koothrappali"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
