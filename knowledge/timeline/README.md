@@ -5,10 +5,21 @@
 
 | Date | Event | Episode | Class | Canon |
 |---|---|---|---|---|
+| 1952 | George Cooper Sr. born | — | STRONGLY SUPPORTED | expanded |
+| 13 January 1956 | Mary born to Constance and Charlie Tucker | — | STRONGLY SUPPORTED | expanded |
+| c. 1974 | Mary and George meet; Mary becomes pregnant and they marry | — | STRONGLY SUPPORTED | expanded |
+| 1975 | Georgie born | — | STRONGLY SUPPORTED | expanded |
 | 1979-12-17 | Amy born (year inferred by reference pages) | — | INFERRED | uncertain |
+| 26 February 1980 | Twins Sheldon and Missy born | — | STRONGLY SUPPORTED | tbbt |
 | 1980-02-26 | Sheldon and Missy born in Galveston | — | DISPUTED | tbbt |
+| c. 1985 | Pop-Pop (Meemaw's husband) dies; Sheldon asks Santa to bring him back | [S06E11](../episodes/season-06/README.md#s06e11) | STRONGLY SUPPORTED | tbbt |
 | c. 1985 | Pop-Pop dies when Sheldon is five | [S06E11](../episodes/season-06/README.md#s06e11) | STRONGLY SUPPORTED | tbbt |
+| autumn 1989 | Young Sheldon opens: Sheldon, nine, starts high school in Medford | — | CONFIRMED | expanded |
+| c. 1993 | Sheldon's Thanksgiving memory of his father and a Dallas football game | [S07E09](../episodes/season-07/README.md#s07e09) | STRONGLY SUPPORTED | tbbt |
 | c. 1994 | George Cooper Sr. dies; Sheldon said to be 14 | [S07E22](../episodes/season-07/README.md#s07e22) | DISPUTED | tbbt |
+| 1994 | George Sr. dies of a heart attack after a Rice University job offer (YS version) | — | STRONGLY SUPPORTED | expanded |
+| c. 1994 | Sheldon, 14, leaves for graduate study at Caltech (YS finale) | — | CONFIRMED | expanded |
+| mid-1990s | Georgie and Mandy raise CeeCee while living with her parents | — | CONFIRMED | expanded |
 | 2003 | Leonard moves into 4A | [S03E22](../episodes/season-03/README.md#s03e22) | CONFIRMED | tbbt |
 | 2003 | Leonard moves into 4A, signs the Roommate Agreement; elevator destroyed | [S03E22](../episodes/season-03/README.md#s03e22) | CONFIRMED | tbbt |
 | May 2010 | Sheldon meets Amy | [S03E23](../episodes/season-03/README.md#s03e23) | CONFIRMED | tbbt |
@@ -17,8 +28,11 @@
 | Late 2015 | Sheldon and Amy reunite | [S09E10](../episodes/season-09/README.md#s09e10) | CONFIRMED | tbbt |
 | 17 December 2015 | First time Sheldon and Amy have sex | [S09E11](../episodes/season-09/README.md#s09e11) | STRONGLY SUPPORTED | tbbt |
 | 2017 | Sheldon proposes; Amy accepts in S11E01 | [S10E24](../episodes/season-10/README.md#s10e24) | CONFIRMED | tbbt |
+| 2018 | Sheldon reconciles with adult Georgie, owner of Dr. Tire stores | [S11E23](../episodes/season-11/README.md#s11e23) | CONFIRMED | tbbt |
 | 12 May 2018 | Sheldon and Amy marry | [S11E24](../episodes/season-11/README.md#s11e24) | STRONGLY SUPPORTED | tbbt |
 | 2019 | Sheldon and Amy awarded the Nobel Prize | [S12E24](../episodes/season-12/README.md#s12e24) | CONFIRMED | tbbt |
+| 2019 | Sheldon gets texts from Meemaw, Mary, Missy, George and George's two ex-wives after the Nobel news | [S12E23](../episodes/season-12/README.md#s12e23) | STRONGLY SUPPORTED | tbbt |
+| unnamed later year | Adult Sheldon writes a memoir; he and Amy have son Leonard and a daughter | — | CONFIRMED | expanded |
 | 2007-09-24 | Penny moves into the apartment across from Leonard and Sheldon (date confirmed by S08E05) | [S01E01](../episodes/season-01/README.md#s01e01) | STRONGLY SUPPORTED | tbbt |
 | Season 1 | Sheldon is fired by Gablehauser and reinstated after apologizing | [S01E04](../episodes/season-01/README.md#s01e04) | CONFIRMED | tbbt |
 | Season 1 | Leonard has a one-night stand with Leslie Winkle | [S01E05](../episodes/season-01/README.md#s01e05) | CONFIRMED | tbbt |
