@@ -1,0 +1,1998 @@
+[
+ {
+  "id": "F00001",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Couch spot",
+  "value": "One fixed seat, defended",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00002",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Knock",
+  "value": "Three sets of knock and name; linked to walking in on a sex scene at 13",
+  "episode": "S10E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "F00003",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Soft Kitty",
+  "value": "Sick-day song learned from his mother",
+  "episode": "S01E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00004",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Hot beverage",
+  "value": "Offered to anyone upset",
+  "episode": "S05E06",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00005",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Saturday mornings",
+  "value": "Doctor Who in his spot",
+  "episode": "S01E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00006",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Laundry night",
+  "value": "Saturday",
+  "episode": "S07E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "F00007",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Halo night",
+  "value": "Weekly, strictly timed; Wednesday per reference page",
+  "episode": "S01E07",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00008",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Pizza night",
+  "value": "Thursday",
+  "episode": "S04E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00009",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Oatmeal day",
+  "value": "Will bin fresh French toast on it",
+  "episode": "S03E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "F00010",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Perfect day",
+  "value": "Starts with French toast, ends saving humanity through a wormhole",
+  "episode": "S08E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "F00011",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Chinese order",
+  "value": "Diced not shredded, brown rice, low-sodium soy, specific mustard",
+  "episode": "S02E19",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "F00012",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Onion rings",
+  "value": "A touched ring contaminates the order",
+  "episode": "S02E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "F00013",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Hot chocolate",
+  "value": "Only in months containing an R",
+  "episode": "S03E23",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00014",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Strawberry Quik",
+  "value": "Calms him despite his protest",
+  "episode": "S07E24",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00015",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Yoo-hoo",
+  "value": "Accepted from Amy; later part of a mock funeral",
+  "episode": "S04E21",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00016",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Haggis, blood pudding",
+  "value": "Dislikes",
+  "episode": "S04E17",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00017",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Forks",
+  "value": "Three tines is a \"trident\"; avoids unfamiliar restaurants",
+  "episode": "S02E06",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00018",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Coffee, alcohol",
+  "value": "Normally refuses; coffee makes him manic",
+  "episode": "S02E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "F00019",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Number 73",
+  "value": "Favourite: 21st prime, mirrored properties, binary palindrome",
+  "episode": "S04E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00020",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Trains",
+  "value": "Lifelong passion; buys a model set",
+  "episode": "S05E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00021",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Flags",
+  "value": "Hosts the web series Fun with Flags",
+  "episode": "S05E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00022",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Spock",
+  "value": "Childhood model of logic",
+  "episode": "S09E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "F00023",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Nimoy napkin",
+  "value": "Treasured signed, used napkin from Penny",
+  "episode": "S02E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "F00024",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Babylon 5",
+  "value": "Loathes it",
+  "episode": "S03E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "F00025",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Green Lantern film",
+  "value": "Dislikes",
+  "episode": "S05E12",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00026",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Professor Proton",
+  "value": "Childhood television hero",
+  "episode": "S06E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "F00027",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Theremin",
+  "value": "Plays it, loudly when excluded",
+  "episode": "S04E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00028",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Bongos",
+  "value": "Stress-era night playing",
+  "episode": "S05E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00029",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Tuvan throat singing",
+  "value": "Practises; restricted by agreement with Leonard",
+  "episode": "S03E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "F00030",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Hacky sack",
+  "value": "Secret daily break; record 43",
+  "episode": "S06E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "F00031",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Notary public",
+  "value": "Obtains the commission",
+  "episode": "S05E04",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00032",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Koala face",
+  "value": "His attempt at a supportive smile",
+  "episode": "S05E12",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00033",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Synaesthesia",
+  "value": "Associates numbers with colours and smells",
+  "episode": "S09E12",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00034",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Birthday cake",
+  "value": "Three-layer chocolate, strawberry frosting, no capital-letter messages",
+  "episode": "S09E17",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00035",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Birthdays, gifts",
+  "value": "Avoids both; childhood Batman hoax",
+  "episode": "S08E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "F00036",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Christmas",
+  "value": "Hostile since childhood",
+  "episode": "S06E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "F00037",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Bus pants",
+  "value": "Special garment for riding the bus",
+  "episode": "S04E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00038",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Storage unit",
+  "value": "Holds everything he ever owned, down to toothbrushes and pine cones",
+  "episode": "S09E19",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "F00039",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Driving",
+  "value": "Holds a licence he hid so he could be chauffeured",
+  "episode": "S10E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "F00040",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Restraining orders",
+  "value": "From idols including Stan Lee",
+  "episode": "S03E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "F00041",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "Bee allergy",
+  "value": "Noted early",
+  "episode": "S01E02",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00042",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Harp",
+  "value": "Plays; early repertoire said to be two songs",
+  "episode": "S05E02",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00043",
+  "character": "amy",
+  "category": "preference",
+  "topic": "\"Everybody Hurts\"",
+  "value": "Played while crying",
+  "episode": "S05E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00044",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Little House on the Prairie",
+  "value": "Favourite television show",
+  "episode": "S07E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "F00045",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Fan fiction",
+  "value": "Romantic Little House story casting Sheldon and herself",
+  "episode": "S08E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "F00046",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Neil Diamond",
+  "value": "Bonds with Howard over him",
+  "episode": "S07E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "F00047",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Chaucer",
+  "value": "Recites The Miller's Tale in Middle English",
+  "episode": "S04E08",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00048",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Medieval poetry, old French films",
+  "value": "Named interests",
+  "episode": "S07E03",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00049",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Tiara",
+  "value": "Instantly wins forgiveness",
+  "episode": "S05E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "F00050",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Penicillin allergy",
+  "value": "Wears a bracelet she also loves",
+  "episode": "S05E12",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00051",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Avocado allergy",
+  "value": "Why she cannot share his burger",
+  "episode": "S08E03",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00052",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Narrow pelvis",
+  "value": "Rules out horse riding after a pony fall",
+  "episode": "S08E12",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00053",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Night terrors, sleep biting",
+  "value": "Warns Penny",
+  "episode": "S04E13",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00054",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Travel",
+  "value": "Constipates her",
+  "episode": "S04E13",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00055",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Yoo-hoo",
+  "value": "Keeps it to offer guests",
+  "episode": "S04E21",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00056",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Smoking monkey",
+  "value": "Brought home from her study",
+  "episode": "S04E21",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00057",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Toes",
+  "value": "Cut her own toe webbing at 14",
+  "episode": "S05E10",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00058",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Secret language",
+  "value": "\"Op\" language; also Ubbi Dubbi with Penny",
+  "episode": "S05E01",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00059",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Electric toothbrush",
+  "value": "Nicknamed Gerard; sexual use",
+  "episode": "S04E17",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00060",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Brain-stimulation studies",
+  "value": "Volunteered; orgasms induced experimentally",
+  "episode": "S04E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00061",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Annual date deal",
+  "value": "With her mother, in exchange for silence and use of a grill",
+  "episode": "S04E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "F00062",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Invented boyfriend",
+  "value": "\"Arman\", a miniature horse breeder",
+  "episode": "S05E19",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00063",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Saudi prince",
+  "value": "Described as a funder to whom she is nominally engaged",
+  "episode": "S04E15",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00064",
+  "character": "amy",
+  "category": "preference",
+  "topic": "School nicknames",
+  "value": "Mocked for hairy knuckles after a tampered lotion",
+  "episode": "S05E11",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00065",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Yearbook",
+  "value": "Only her mother signed it",
+  "episode": "S05E03",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00066",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Amelia Earhart",
+  "value": "Played her in eighth grade, at home",
+  "episode": "S11E24",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00067",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Pierced ears",
+  "value": "Penny does it at the bachelorette night",
+  "episode": "S09E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "F00068",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Elevator",
+  "value": "Once pushed all the buttons",
+  "episode": "S09E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "F00069",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Quilting",
+  "value": "Expected bachelorette treat bores her",
+  "episode": "S11E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "F00070",
+  "character": "amy",
+  "category": "preference",
+  "topic": "Wardrobe",
+  "value": "Cardigans, layered blouses, long skirts, sturdy shoes; restyled after the Nobel news",
+  "episode": "S12E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "F00071",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "birth",
+  "value": "Born 26 February 1980 in Galveston, Texas, with twin Missy",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-sheldon"
+  ]
+ },
+ {
+  "id": "F00072",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "family",
+  "value": "Older brother George Jr., twin Missy, mother Mary, father George Sr.",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-sheldon"
+  ]
+ },
+ {
+  "id": "F00073",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "grandfather",
+  "value": "Pop-Pop encouraged his science; died when Sheldon was five",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s06",
+   "fandom-episodes"
+  ],
+  "episode": "S06E11"
+ },
+ {
+  "id": "F00074",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "nickname",
+  "value": "Meemaw calls him Moon Pie",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09",
+   "fandom-episodes"
+  ],
+  "episode": "S09E14"
+ },
+ {
+  "id": "F00075",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "iq",
+  "value": "States an IQ of 187",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "episode": "S01E01"
+ },
+ {
+  "id": "F00076",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "roommate",
+  "value": "Leonard moved in during 2003 under a Roommate Agreement",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s03",
+   "fandom-episodes"
+  ],
+  "episode": "S03E22"
+ },
+ {
+  "id": "F00077",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "football",
+  "value": "Learned football because his father made him watch",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s03",
+   "fandom-episodes"
+  ],
+  "episode": "S03E06"
+ },
+ {
+  "id": "F00078",
+  "character": "sheldon",
+  "category": "career",
+  "topic": "germany",
+  "value": "Visiting professor in Germany at 15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "episode": "S01E11"
+ },
+ {
+  "id": "F00079",
+  "character": "sheldon",
+  "category": "career",
+  "topic": "junior professor",
+  "value": "Allowed to study dark matter in exchange for teaching",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s08",
+   "fandom-episodes"
+  ],
+  "episode": "S08E02"
+ },
+ {
+  "id": "F00080",
+  "character": "sheldon",
+  "category": "career",
+  "topic": "nobel",
+  "value": "Shares Nobel Prize in Physics with Amy for super-asymmetry",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s12",
+   "fandom-episodes"
+  ],
+  "episode": "S12E23"
+ },
+ {
+  "id": "F00081",
+  "character": "sheldon",
+  "category": "skill",
+  "topic": "rule of acting",
+  "value": "Performs a childhood fan-fiction script with real emotion",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "episode": "S04E14"
+ },
+ {
+  "id": "F00082",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "comfort song",
+  "value": "Soft Kitty from his mother",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "episode": "S01E11"
+ },
+ {
+  "id": "F00083",
+  "character": "amy",
+  "category": "biography",
+  "topic": "origin",
+  "value": "From Glendale, California",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "F00084",
+  "character": "amy",
+  "category": "biography",
+  "topic": "birthday",
+  "value": "17 December",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09",
+   "fandom-episodes"
+  ],
+  "episode": "S09E11"
+ },
+ {
+  "id": "F00085",
+  "character": "amy",
+  "category": "biography",
+  "topic": "only child",
+  "value": "No siblings",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "F00086",
+  "character": "amy",
+  "category": "biography",
+  "topic": "education",
+  "value": "Studied at Harvard",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s07",
+   "fandom-episodes"
+  ],
+  "episode": "S07E03"
+ },
+ {
+  "id": "F00087",
+  "character": "amy",
+  "category": "biography",
+  "topic": "degree",
+  "value": "PhD in neurobiology",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-amy"
+  ]
+ },
+ {
+  "id": "F00088",
+  "character": "amy",
+  "category": "biography",
+  "topic": "parents",
+  "value": "Controlling mother; quiet father Larry",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s11",
+   "fandom-episodes"
+  ],
+  "episode": "S11E24"
+ },
+ {
+  "id": "F00089",
+  "character": "amy",
+  "category": "biography",
+  "topic": "childhood punishment",
+  "value": "Mother used a 'sin closet'",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09",
+   "fandom-episodes"
+  ],
+  "episode": "S09E03"
+ },
+ {
+  "id": "F00090",
+  "character": "amy",
+  "category": "biography",
+  "topic": "cousin",
+  "value": "Cousin Irene and wedding party died of carbon monoxide",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s05",
+   "fandom-episodes"
+  ],
+  "episode": "S05E08"
+ },
+ {
+  "id": "F00091",
+  "character": "amy",
+  "category": "career",
+  "topic": "publication",
+  "value": "Paper on the cover of Neuron",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s05",
+   "fandom-episodes"
+  ],
+  "episode": "S05E12"
+ },
+ {
+  "id": "F00092",
+  "character": "amy",
+  "category": "career",
+  "topic": "princeton",
+  "value": "Summer guest research post at Princeton",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s10",
+   "fandom-episodes"
+  ],
+  "episode": "S10E23"
+ },
+ {
+  "id": "F00093",
+  "character": "amy",
+  "category": "career",
+  "topic": "nobel",
+  "value": "Fellow Nobel laureate in Physics",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s12",
+   "fandom-episodes"
+  ],
+  "episode": "S12E23"
+ },
+ {
+  "id": "F00094",
+  "character": "amy",
+  "category": "possession",
+  "topic": "alternate versions",
+  "value": "Appears as alternate versions in Stuart Fails to Save the Universe",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-sf"
+  ]
+ },
+ {
+  "id": "F00095",
+  "character": "penny",
+  "category": "biography",
+  "topic": "home state",
+  "value": "From Nebraska; moved to Pasadena hoping to act",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00096",
+  "character": "penny",
+  "category": "career",
+  "topic": "day job",
+  "value": "Waitress at the Cheesecake Factory",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00097",
+  "character": "penny",
+  "category": "career",
+  "topic": "writing",
+  "value": "Working on a screenplay about a Nebraska girl who moves to be an actress",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00098",
+  "character": "penny",
+  "category": "preference",
+  "topic": "diet",
+  "value": "Vegetarian except for fish and the occasional steak",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00099",
+  "character": "penny",
+  "category": "biography",
+  "topic": "star sign",
+  "value": "Sagittarius",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00100",
+  "character": "penny",
+  "category": "habit",
+  "topic": "housekeeping",
+  "value": "Very untidy apartment",
+  "episode": "S01E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00101",
+  "character": "penny",
+  "category": "habit",
+  "topic": "breakups",
+  "value": "Weekend flings to get over relationships",
+  "episode": "S01E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00102",
+  "character": "penny",
+  "category": "biography",
+  "topic": "siblings",
+  "value": "Has a brother; a sister and brother-in-law are also mentioned",
+  "episode": "S01E07",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00103",
+  "character": "penny",
+  "category": "skill",
+  "topic": "gaming",
+  "value": "Naturally good at Halo",
+  "episode": "S01E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00104",
+  "character": "penny",
+  "category": "skill",
+  "topic": "bartending",
+  "value": "Takes on bartender shifts and mixes cocktails",
+  "episode": "S01E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00105",
+  "character": "penny",
+  "category": "career",
+  "topic": "theatre",
+  "value": "Played Mimi in a production of Rent; sings off key",
+  "episode": "S01E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00106",
+  "character": "penny",
+  "category": "possession",
+  "topic": "collectibles",
+  "value": "Stuffed animals, Beanie Babies, My Little Ponies, Care Bears, Hello Kitty items",
+  "episode": "S01E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00107",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "couch spot",
+  "value": "Claims one spot for its temperature, airflow and TV angle",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00108",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "twin",
+  "value": "Twin sister Missy",
+  "episode": "S01E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00109",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "birthplace",
+  "value": "Born in a K-mart, per Mary",
+  "episode": "S01E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00110",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "college start",
+  "value": "Went to college after fifth grade, about age 11",
+  "episode": "S01E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00111",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "graduate school",
+  "value": "Began graduate school at 14",
+  "episode": "S01E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00112",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "doctorate",
+  "value": "First doctorate at 16",
+  "episode": "S01E09",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00113",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "IQ",
+  "value": "187",
+  "episode": "S01E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00114",
+  "character": "sheldon",
+  "category": "career",
+  "topic": "award",
+  "value": "Stevenson Award at 14 and a half",
+  "episode": "S01E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00115",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "Germany",
+  "value": "Visiting professor in Heidelberg at 15",
+  "episode": "S01E11",
+  "class": "DISPUTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00116",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "comfort song",
+  "value": "Soft Kitty, sung by his mother when he was sick",
+  "episode": "S01E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00117",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "sick-day soup",
+  "value": "Split pea with hot dog slices and croutons",
+  "episode": "S01E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00118",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "dessert",
+  "value": "Mary's peach cobbler draws him out of a sulk",
+  "episode": "S01E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00119",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "burger",
+  "value": "Former favourite Big Boy; switches to Cheesecake Factory burger on Tuesdays",
+  "episode": "S01E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00120",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "Saturday routine",
+  "value": "Watches Doctor Who every Saturday morning",
+  "episode": "S01E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00121",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "sandwich order",
+  "value": "Cheese against the bread as a moisture barrier",
+  "episode": "S01E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00122",
+  "character": "sheldon",
+  "category": "preference",
+  "topic": "drink",
+  "value": "Rum and Coke without the rum",
+  "episode": "S01E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00123",
+  "character": "sheldon",
+  "category": "skill",
+  "topic": "driving",
+  "value": "Does not drive",
+  "episode": "S01E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00124",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "childhood gift",
+  "value": "Wanted a titanium centrifuge at 12; got a motorized dirt bike",
+  "episode": "S01E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00125",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "allergy",
+  "value": "Allergic to bees",
+  "episode": "S01E02",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00126",
+  "character": "leonard",
+  "category": "biography",
+  "topic": "middle name",
+  "value": "Leakey, after Louis Leakey",
+  "episode": "S01E06",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00127",
+  "character": "leonard",
+  "category": "biography",
+  "topic": "birthdays",
+  "value": "No birthday parties as a child; only achievements celebrated",
+  "episode": "S01E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00128",
+  "character": "leonard",
+  "category": "skill",
+  "topic": "music",
+  "value": "Plays the cello",
+  "episode": "S01E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00129",
+  "character": "leonard",
+  "category": "biography",
+  "topic": "lactose",
+  "value": "Lactose intolerant",
+  "episode": "S01E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00130",
+  "character": "leonard",
+  "category": "possession",
+  "topic": "comics",
+  "value": "Owns over 2,600 comic books",
+  "episode": "S01E02",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00131",
+  "character": "leonard",
+  "category": "biography",
+  "topic": "height",
+  "value": "Stopped growing around eighth grade",
+  "episode": "S01E09",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00132",
+  "character": "leonard",
+  "category": "biography",
+  "topic": "ex",
+  "value": "Joyce Kim, a North Korean spy, was a past girlfriend",
+  "episode": "S01E01",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00133",
+  "character": "leonard",
+  "category": "possession",
+  "topic": "time machine",
+  "value": "Full-size Time Machine prop bought for $800 split four ways",
+  "episode": "S01E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00134",
+  "character": "howard",
+  "category": "biography",
+  "topic": "allergy",
+  "value": "Peanut allergy",
+  "episode": "S01E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00135",
+  "character": "howard",
+  "category": "biography",
+  "topic": "home",
+  "value": "Lives with his mother",
+  "episode": "S01E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00136",
+  "character": "howard",
+  "category": "career",
+  "topic": "degree",
+  "value": "Master's in engineering; designs space shuttle payload hardware",
+  "episode": "S01E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00137",
+  "character": "howard",
+  "category": "skill",
+  "topic": "languages",
+  "value": "Knows enough Mandarin to tutor Sheldon",
+  "episode": "S01E17",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00138",
+  "character": "howard",
+  "category": "possession",
+  "topic": "accessories",
+  "value": "Alien pins and novelty belt buckles",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00139",
+  "character": "raj",
+  "category": "biography",
+  "topic": "selective mutism",
+  "value": "Cannot speak in front of women",
+  "episode": "S01E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00140",
+  "character": "raj",
+  "category": "habit",
+  "topic": "alcohol",
+  "value": "Can talk to women after drinking",
+  "episode": "S01E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00141",
+  "character": "raj",
+  "category": "preference",
+  "topic": "drink",
+  "value": "Grasshopper cocktail",
+  "episode": "S01E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00142",
+  "character": "mary-cooper",
+  "category": "biography",
+  "topic": "faith",
+  "value": "Devout Christian and caring mother from Texas",
+  "episode": "S01E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "F00143",
+  "character": "missy-cooper",
+  "category": "biography",
+  "topic": "nickname for Sheldon",
+  "value": "Calls Sheldon 'Shelly'",
+  "episode": "S01E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00144",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "knock",
+  "value": "Three knocks and name, three times; S10E05 explains it as giving people time to dress",
+  "episode": "S10E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "F00145",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "daily retreat",
+  "value": "Hacky sack 2:45-3:05 in storage room",
+  "episode": "S06E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "F00146",
+  "character": "sheldon",
+  "category": "biography",
+  "topic": "driver's license",
+  "value": "Reveals he obtained a license two years earlier",
+  "episode": "S10E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "F00147",
+  "character": "sheldon",
+  "category": "habit",
+  "topic": "hot beverage",
+  "value": "Offers a hot drink to upset people, learned from Mary",
+  "episode": "S05E06",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "F00148",
+  "character": "sheldon",
+  "category": "possession",
+  "topic": "storage unit",
+  "value": "Keeps everything he has owned",
+  "episode": "S09E19",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09"
+  ]
+ }
+]
