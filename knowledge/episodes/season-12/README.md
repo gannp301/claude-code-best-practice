@@ -7,14 +7,14 @@
 |---|---|---|---|
 | [S12E01](#s12e01) | The Conjugal Configuration | 2018-09-24 | summary |
 | [S12E02](#s12e02) | The Wedding Gift Wormhole | 2018-09-27 | summary |
-| [S12E03](#s12e03) | The Procreation Calculation | 2018-10-04 | summary |
+| [S12E03](#s12e03) | The Procreation Calculation | 2018-10-04 | full |
 | [S12E04](#s12e04) | The Tam Turbulence | 2018-10-11 | summary |
 | [S12E05](#s12e05) | The Planetarium Collision | 2018-10-18 | summary |
 | [S12E06](#s12e06) | The Imitation Perturbation | 2018-10-25 | summary |
 | [S12E07](#s12e07) | The Grant Allocation Derivation | 2018-11-01 | summary |
 | [S12E08](#s12e08) | The Consummation Deviation | 2018-11-08 | summary |
 | [S12E09](#s12e09) | The Citation Negation | 2018-11-15 | summary |
-| [S12E10](#s12e10) | The VCR Illumination | 2018-12-06 | summary |
+| [S12E10](#s12e10) | The VCR Illumination | 2018-12-06 | full |
 | [S12E11](#s12e11) | The Paintball Scattering | 2019-01-03 | summary |
 | [S12E12](#s12e12) | The Propagation Proposition | 2019-01-10 | summary |
 | [S12E13](#s12e13) | The Confirmation Polarization | 2019-01-17 | summary |
@@ -26,9 +26,9 @@
 | [S12E19](#s12e19) | The Inspiration Deprivation | 2019-04-18 | summary |
 | [S12E20](#s12e20) | The Decision Reverberation | 2019-04-25 | summary |
 | [S12E21](#s12e21) | The Plagiarism Schism | 2019-05-02 | summary |
-| [S12E22](#s12e22) | The Maternal Conclusion | 2019-05-09 | summary |
-| [S12E23](#s12e23) | The Change Constant | 2019-05-16 | summary |
-| [S12E24](#s12e24) | The Stockholm Syndrome | 2019-05-16 | summary |
+| [S12E22](#s12e22) | The Maternal Conclusion | 2019-05-09 | full |
+| [S12E23](#s12e23) | The Change Constant | 2019-05-16 | full |
+| [S12E24](#s12e24) | The Stockholm Syndrome | 2019-05-16 | full |
 
 
 <a id="s12e01"></a>
@@ -228,7 +228,7 @@ Series no. 257 · aired 2018-09-27 · status `summary` · confidence high · sou
 
 ## S12E03 — The Procreation Calculation
 
-Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
+Series no. 258 · aired 2018-10-04 · status `full` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj meets Anu, the hotel concierge his father found, whose blunt, practical view of marriage startles him; he calls it off on the first planning date and she wins him back by proposing on one knee. Raj's compatibility questionnaire exposes that Penny does not want children while Leonard does. Leonard is hurt but decides having Penny matters more, and she rents him a 1966-style Batmobile for a day.
 
@@ -276,14 +276,14 @@ Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sou
 
 **Running jokes:**
 
-- Sheldon once bit Leonard (per Leonard's pet joke)
 - Leonard unable to make a dramatic exit
 - Howard and Bernadette's kids interrupting intimacy
+- 'Smooth Operator' starting up from Stuart's room.
 
 **Character facts established:**
 
 - **leonard:** Built many models growing up, which he credits for his nail-painting skill. (CONFIRMED)
-- **leonard:** Has five nephews through his older sister, per Sheldon. (DISPUTED)
+- **leonard:** Has five nephews through his older sister, per Sheldon. (STRONGLY SUPPORTED)
 - **penny:** Considers herself spiritual because she does yoga; lists no religious preference. (CONFIRMED)
 - **penny:** Does not want children at this point. (CONFIRMED)
 - **leonard:** Wants a Nobel Prize and a working Batmobile; wants a house with a yard. (CONFIRMED)
@@ -294,23 +294,23 @@ Series no. 258 · aired 2018-10-04 · status `summary` · confidence high · sou
 
 - Raj's marriage questionnaire
 - Rented Batmobile (one day, uninsured)
-- Cheesecake-free takeout dinner in 4A
+- Takeout dinner in 4A
 - House for sale near the Wolowitzes
 
 **Continuity and callbacks:**
 
 - Penny's pregnancy in the finale S12E24 reverses the no-children stance.
 - Anu returns in S12E04, S12E06.
-- Wyatt's previous appearance was 'The Conjugal Conjecture' (S11).
+- Wyatt's previous appearance was 'The Conjugal Conjecture' (S10E01).
 
 **Long-term consequences:**
 
-- Penny's stance hangs over the season (S12E07, S12E24).
+- Penny's stance hangs over the season (through S12E24).
 - Raj is engaged.
 
 **Contradictions:**
 
-- source may be wrong: fan wiki says Leonard's five nephews come via his older sister and carry on the family name; the wiki trivia elsewhere refers to Leonard's siblings plural having kids.
+- source may be garbled: the fan wiki recap says Leonard's five nephews come through his older sister yet continue the family name, which would be unusual.
 
 **Key episode for:**
 
@@ -843,7 +843,7 @@ Series no. 264 · aired 2018-11-15 · status `summary` · confidence high · sou
 
 ## S12E10 — The VCR Illumination
 
-Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
+Series no. 265 · aired 2018-12-06 · status `full` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** A despondent Sheldon reexamines every opinion he holds until Leonard produces an emergency pep talk Sheldon taped as a boy. His late father had recorded a high school football game over it, but George's halftime speech about learning from defeat moves Sheldon, and Amy's remark about symmetry between father and son leads her to propose that symmetry and asymmetry are observer-relative, reviving the theory.
 
@@ -907,7 +907,7 @@ Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sou
 - **bernadette:** Has beauty pageant experience; her mother was a pageant mom. (CONFIRMED)
 - **leonard:** Eats chicken fried steak for breakfast. (CONFIRMED)
 - **raj:** Has seen every episode of America's Got Talent. (CONFIRMED)
-- **howard:** Kept a VHS test tape of Jeopardy! recorded for his mother. (CONFIRMED)
+- **howard:** A tape he expected to be an old Jeopardy! recording for his mother turned out to show his childhood magic act. (CONFIRMED)
 
 **Objects and locations:**
 
@@ -932,7 +932,6 @@ Series no. 265 · aired 2018-12-06 · status `summary` · confidence high · sou
 **Contradictions:**
 
 - Wiki trivia: Sheldon's dislike of asparagus conflicts with his claimed craving in 'The White Asparagus Triangulation' (a ruse).
-- Wiki trivia: the childhood Howdini speech says he has no siblings; he met half-brother Josh later, so it may date to childhood (not a real conflict).
 
 **Key episode for:**
 
@@ -1500,7 +1499,7 @@ Series no. 272 · aired 2019-03-07 · status `summary` · confidence high · sou
 
 **Secondary storylines:**
 
-- Beverly confirms by phone or visit that the experiments continue, yet calls watching Leonard grow a fond memory.
+- Beverly admits the experiments are still going on, yet calls watching Leonard grow a fond memory.
 - Raj suspects Amy planted the book to warm Sheldon to babies; Sheldon later says he pictured their own future children.
 
 **Character interactions:**
@@ -1940,7 +1939,7 @@ Series no. 276 · aired 2019-05-02 · status `summary` · confidence high · sou
 
 ## S12E22 — The Maternal Conclusion
 
-Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
+Series no. 277 · aired 2019-05-09 · status `full` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Beverly visits and seems genuinely warm, taking interest in Leonard's photon entanglement lab, until Leonard learns she is researching a book on how her parenting affected her adult children. Furious, he plans to list her failures but instead forgives her and himself, and Beverly is moved to hug him.
 
@@ -1950,7 +1949,7 @@ Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sou
 
 **Secondary storylines:**
 
-- Anu is offered a management job in London; Raj flies out to propose and Howard stops him at the airport, saying a better match is waiting.
+- Anu is offered a management job in London; Raj sets off to fly to London and propose, and Howard stops him at the airport, saying a better match is waiting.
 - Denise practically lives at the Wolowitzes' to avoid creepy roommate Mitch; Stuart and Denise decide to move in together and say they love each other.
 
 **Character interactions:**
@@ -2000,7 +1999,7 @@ Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sou
 - **raj:** Says he has not been happy for a long time. (CONFIRMED)
 - **howard:** Paid about $1,300 for a plane ticket to get through security to stop Raj. (CONFIRMED)
 - **beverly-hofstadter:** Is writing a book on how her parenting affected her grown children. (CONFIRMED)
-- **stuart:** Had been told he could bring girls home only when the Wolowitzes were teasing him. (CONFIRMED)
+- **stuart:** Says the Wolowitzes' permission to bring girls home was given while they were making fun of him. (CONFIRMED)
 
 **Objects and locations:**
 
@@ -2036,7 +2035,7 @@ Series no. 277 · aired 2019-05-09 · status `summary` · confidence high · sou
 
 ## S12E23 — The Change Constant
 
-Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
+Series no. 278 · aired 2019-05-16 · status `full` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** After a prank call from Kripke, Sheldon and Amy learn they have won the Nobel Prize in Physics. Press attention rattles Sheldon, and unflattering photos upset Amy, who gets a Raj-guided makeover that Sheldon begs her to undo. At the Cheesecake Factory, Penny's point that change is constant helps him accept it, and she pushes him into the newly fixed elevator.
 
@@ -2051,7 +2050,7 @@ Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 **Character interactions:**
 
-- Sheldon sings about radium's half-life while waiting; Leonard slaps him awake to the news.
+- Sheldon sings about radium's half-life while waiting; after the winning call Leonard slaps him when he says he might be dreaming.
 - Siebert urges friends to call the couple 'quirky'.
 - Sheldon hides under his desk from a reporter.
 - Penny drinks each time Sheldon says 'change'.
@@ -2093,7 +2092,7 @@ Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 - **leonard:** Wears hoodies because Sheldon keeps the apartment cold and bars him from the thermostat, even after moving out. (CONFIRMED)
 - **sheldon:** Kept a DNA model no one could touch; it falls apart into balls when moved. (CONFIRMED)
-- **sheldon:** By this time has had sex twelve times (Penny jokes it is about as many as her fingers plus two). (CONFIRMED)
+- **sheldon:** By this time has had sex twelve times (Penny says almost as many as her fingers; it is two more). (CONFIRMED)
 - **sheldon:** Gets congratulatory texts from Meemaw, his mother, Missy, George and both of George's ex-wives. (CONFIRMED)
 - **amy:** Updates to a shorter haircut, larger glasses and a sleeveless dress. (CONFIRMED)
 - **howard:** Calls himself Sheldon's best friend to a reporter. (CONFIRMED)
@@ -2117,10 +2116,6 @@ Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 - The DNA model is destroyed; Amy's new style stays.
 
-**Contradictions:**
-
-- The wiki states Sheldon has had sex twelve times; the dialogue summary's finger-count phrasing is ambiguous.
-
 **Key episode for:**
 
 - Sheldon Cooper: Wins the Nobel and accepts change.
@@ -2132,7 +2127,7 @@ Series no. 278 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 ## S12E24 — The Stockholm Syndrome
 
-Series no. 279 · aired 2019-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
+Series no. 279 · aired 2019-05-16 · status `full` · confidence high · sources: tvmaze, wp-s12, fandom-episodes, tbbt-guide
 
 **Main storyline:** Two months later the gang flies to Stockholm for Sheldon and Amy's Nobel ceremony; Penny is secretly pregnant and Howard and Bernadette have left their kids for the first time. Sheldon's self-centred reaction to the pregnancy and the parents' worries drive friends to talk of leaving, until Amy tells him he broke their hearts. He discards his long, egotistical speech to honor his friends and family.
 
@@ -2224,8 +2219,7 @@ Series no. 279 · aired 2019-05-16 · status `summary` · confidence high · sou
 
 **Contradictions:**
 
-- Wiki: Leonard says they rebuilt the model in 139.5 hours, a nod to episode runtime.
-- Wiki trivia says Halley and Neil are only seen in this episode, though earlier episodes' briefs describe them playing on screen (source may be wrong).
+- Wiki trivia says Halley and Neil are only seen in this episode, though accounts of earlier episodes such as S12E03 describe them on screen (source may be wrong).
 
 **Key episode for:**
 
