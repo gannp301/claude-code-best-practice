@@ -1,0 +1,2530 @@
+[
+ {
+  "id": "sheldon--leonard",
+  "a": "sheldon",
+  "b": "leonard",
+  "type": "platonic, professional, family",
+  "first_meeting": "Flatmate interview in 2003, shown in flashback: Leonard answers the room advert and accepts Sheldon's conditions (S03E22).",
+  "a_to_b": "Sheldon treats Leonard first as a qualified tenant, then as infrastructure: driver, audience, translator of social rules and the person expected to absorb his routines. He ranks Leonard's work below his own and moralises at him through agreements, yet each threat of losing him exposes dependence: he tries to block the Switzerland trip and the expedition (S03E15, S06E24), tries to live as if 2003 never ended when Leonard moves out (S09E04), and picks Leonard as best man (S11E12). The attachment shows mostly as behaviour, such as panic at Leonard's surgery (S08E09). He is slowest to credit Leonard as a peer; the Nobel speech thanks arrive only at the end (S12E24).",
+  "b_to_a": "Leonard sees a brilliant, exhausting person who does not mean most of the harm (S07E07). He complains, mocks and periodically escapes (S05E15, S06E15), but keeps managing: he calls Mary when Sheldon spirals (S01E04), fetches him from Kingman (S08E01) and keeps negotiating shared space after marrying. His stated view is that each needs the other (S07E07). Resentment has a second source: Sheldon gets the warmth from Beverly that Leonard never did (S08E23). (INFERRED) Caring for Sheldon lets Leonard be the competent adult, a role he lacked as a son.",
+  "shared": "Caltech physics, joint superfluid paper (S08E14), comics, games, takeaway schedule, the flat itself.",
+  "tension": "Credit and status (S08E18), the car, the flat, Sheldon's honesty without tact, and Leonard's partner competing with the roommate arrangement (S10E10).",
+  "influence": "Leonard pushes Sheldon toward compromise and apology; Sheldon supplies the structure, the social group's centre and much of Leonard's daily irritation and material for growth. Penny's arrival and Leonard's marriage steadily move the pair from flatmates to something like siblings (INFERRED).",
+  "trust_power": "High trust, unequal deference. Sheldon holds procedural power through the Roommate Agreement; Leonard holds practical power because Sheldon cannot easily replace him. Leonard can downgrade the friendship contractually (S05E15), which works because Sheldon feels it.",
+  "jokes": "The Roommate Agreement and Friendship clauses; Leonard as chauffeur; thermostat disputes; three knocks are for Penny's door but Leonard lives with the habit.",
+  "by_season": {
+   "S1": "Leonard breaks from Sheldon to present their research alone (S01E09).",
+   "S3": "Flashback fixes the origin (S03E22); Leonard ends the friendship briefly over the LHC (S03E15).",
+   "S5": "Contractual downgrade to acquaintance and return (S05E15).",
+   "S8": "Sheldon tearfully faces what Leonard gives up for him (S08E12); joint paper (S08E14, S08E18).",
+   "S9": "Marriage forces part-time cohabitation (S09E04).",
+   "S10": "Sheldon moves across the hall and both feel it (S10E10).",
+   "S12": "Leonard backs the Nobel effort and hides then shares the Russian rebuttal (S12E09); speech thanks (S12E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S01E04",
+    "text": "Leonard calls Mary, taking on the caretaker role."
+   },
+   {
+    "episode": "S03E22",
+    "text": "Origin of the arrangement."
+   },
+   {
+    "episode": "S08E12",
+    "text": "Sheldon admits he is difficult and fears Leonard leaving."
+   },
+   {
+    "episode": "S09E04",
+    "text": "Sheldon cannot tolerate full separation."
+   },
+   {
+    "episode": "S12E24",
+    "text": "Public acknowledgement in the Nobel speech."
+   }
+  ],
+  "end_status": "Intact at the finale: neighbours and close friends; Sheldon publicly thanks him (S12E24).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s03",
+   "wp-s05",
+   "wp-s06",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--penny",
+  "a": "sheldon",
+  "b": "penny",
+  "type": "platonic, family (chosen sibling)",
+  "first_meeting": "Penny moves into 4B; Sheldon and Leonard find her on the landing (S01E01).",
+  "a_to_b": "Sheldon begins by classifying Penny as a source of disorder: he cleans her flat unasked (S01E02), polices his spot and banishes her (S02E07). Unlike the other men he never wants her romantically, so he judges, corrects and confides without performing. He insults her education and career while relying on her for comfort when ill (S01E11), locked out (S02E21) or overwhelmed (S09E17). His concern is practical: a rent loan with no pressure (S02E14), driving her to hospital although he does not drive (S03E08), backing her decision to quit waitressing when Leonard hesitates (S07E13). By the end he counts her among his dearest friends (S12E24), while still capable of thinking of himself first when she announces her pregnancy (S12E24).",
+  "b_to_a": "Penny moves from bewildered neighbour to the person who can actually handle him. Her method is not logic but plain rules, mockery, bribes (chocolate conditioning is his trick on her, S03E03), blunt refusal (S02E07) and, when needed, tenderness: Soft Kitty (S01E11). She enjoys beating him, then protects him. She spots what he misses, from Amy's needs (S04E01, S05E12) to Ramona's intentions (S10E24). She tells him he is one of her favourite people (S09E17). Irritation never fully goes; affection stops needing to justify itself (INFERRED).",
+  "shared": "Soft Kitty, Age of Conan (S02E03), Penny Blossoms (S02E18), physics lessons (S03E10), a haircut crisis (S05E18), the intimacy experiment (S08E16), string theory talk (S11E13).",
+  "tension": "His contempt for her schooling and her carelessness with his order; keeping secrets for her (S02E01); Amy's jealousy of their ease (S07E21).",
+  "influence": "Penny is his main tutor in feelings, compromise and ordinary adulthood; he gives her money, unfiltered truth, occasional belief in her and a sense that she is needed. Her out-of-field questions help him rethink his work (S11E13).",
+  "trust_power": "Near-total trust with no courtship agenda. In science he holds the higher status and says so; in people he defers to her more than he admits. She can override him with tone or with his mother's number (S02E07, S04E01). Neither can easily shame the other away, which makes honesty safe (INFERRED).",
+  "jokes": "Triple knock on her door; Soft Kitty; 'your spot' violations; his habit of opening a request with a backhanded compliment.",
+  "by_season": {
+   "S1": "Cleaning raid and first nursing (S01E02, S01E11).",
+   "S2": "Open warfare (S02E07), loan (S02E14) and first real hug over a Nimoy napkin (S02E11).",
+   "S3": "Hospital run (S03E08); he fights to keep her after her breakup with Leonard (S03E20).",
+   "S4": "She steers his early relationship with Amy (S04E01).",
+   "S7": "They share Leonard's absence (S07E01); Amy names her jealousy (S07E21).",
+   "S8": "Intimacy experiment ends in affection, not romance (S08E16).",
+   "S9": "Bathroom talk at his party (S09E17).",
+   "S11": "She becomes his sounding board on science (S11E13).",
+   "S12": "Change talk after the Nobel news (S12E23); her pregnancy and his speech (S12E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S01E11",
+    "text": "First Soft Kitty: caretaking begins."
+   },
+   {
+    "episode": "S02E11",
+    "text": "Sheldon's gift-exchange collapse into a hug."
+   },
+   {
+    "episode": "S03E08",
+    "text": "He breaks his own limits for her."
+   },
+   {
+    "episode": "S08E16",
+    "text": "They test for romance and find sibling-like intimacy."
+   },
+   {
+    "episode": "S12E23",
+    "text": "Penny helps him accept change."
+   }
+  ],
+  "end_status": "Intact and deep: platonic, sibling-like, named in the Nobel speech (S12E24).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10",
+   "wp-s11",
+   "wp-s12",
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "sheldon--howard",
+  "a": "sheldon",
+  "b": "howard",
+  "type": "platonic, professional, antagonistic",
+  "first_meeting": "Before the series, through Leonard. Sheldon's later account has Howard mocking his look and sabotaging a lecture early on (S07E17).",
+  "a_to_b": "Sheldon's dismissal is systematic: engineer, master's degree, lesser field. He labels Howard a treasured acquaintance rather than a close friend (S03E13) and humiliates him as his teacher (S08E02). His account of old pranks shows the contempt is partly a remembered grievance (S07E17). Care appears when the frame changes from rank to loss: he offers Howard his spot after costing him a clearance (S04E07), and after Debbie dies he says Howard has friends, which he lacked when his own father died (S08E15). On the patent he accepts a respect clause (S09E18).",
+  "b_to_a": "Howard answers with needling, pranks and feigned indifference, but the exclusions sting. He uses leverage when he has it (the Hawking introduction, S05E21; a parking space, S06E09) and then keeps making overtures: the Houston trip to repair things (S07E17), letting Sheldon speak after his mother's death (S08E15). He reads Sheldon's distress well and mocks him as a performance (S12E06). (INFERRED) He wants to be respected by the one person whose respect is hardest to get.",
+  "shared": "Team projects (gyroscope, S09E18), Trek and games, fatherless or absent-father histories.",
+  "tension": "Doctorate snobbery, pranks, credit, parking, and Howard's success outside Sheldon's ranking (space flight).",
+  "influence": "Howard forces Sheldon to practise reciprocity and contracts for decency; Sheldon's scorn feeds Howard's need to prove himself. Shared father-loss gives them their most honest exchanges (S08E15, S09E16, S11E04).",
+  "trust_power": "Low everyday trust in tact, higher trust in a crisis. Sheldon claims intellectual rank; Howard has social and practical advantages. Respect has to be negotiated in writing (S09E18).",
+  "jokes": "Doctorate jibes; 'engineers' as lesser; 'treasured acquaintance'.",
+  "by_season": {
+   "S3": "Ranked as acquaintance (S03E13).",
+   "S4": "Apology bought with the couch spot (S04E07).",
+   "S6": "Parking war (S06E09).",
+   "S7": "Houston trip and mutual confession in turbulence (S07E17).",
+   "S8": "Comfort after Debbie's death (S08E15).",
+   "S9": "Profit split and respect clause (S09E18); drunk reassurance about fatherhood (S09E16).",
+   "S11": "Rocket launch and fatherhood pep talk (S11E04).",
+   "S12": "Halloween impression hurts (S12E06); Sheldon chooses friendship over code (S12E14)."
+  },
+  "turning_points": [
+   {
+    "episode": "S07E17",
+    "text": "First deliberate repair effort."
+   },
+   {
+    "episode": "S08E15",
+    "text": "Sheldon gives real comfort."
+   },
+   {
+    "episode": "S09E18",
+    "text": "Respect written into a contract."
+   },
+   {
+    "episode": "S12E14",
+    "text": "Sheldon bends a rule for the Wolowitzes."
+   }
+  ],
+  "end_status": "Friends with a standing rivalry; warmer than at the start but never equal in Sheldon's telling.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s06",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--raj",
+  "a": "sheldon",
+  "b": "raj",
+  "type": "platonic, professional",
+  "first_meeting": "Before the pilot, through Caltech and Leonard (S01E01); the flashback of the group's early days is in S03E22.",
+  "a_to_b": "Sheldon tolerates Raj better than most because Raj challenges him less and shares some tastes. He can be casually superior: he hires Raj to save his visa and then insists Raj works for him (S03E04), and trims his friend list at Raj's expense when annoyed. Raj's arrival as a temporary flatmate shows Sheldon values anyone who honours his systems (S04E24). He trusts Raj with his finances being in good hands the other way round: he accepts the role of Raj's money manager and applies it without mercy (S10E17).",
+  "b_to_a": "Raj is the most accommodating of the friends, often to keep the peace, yet he defends his science when pushed (S03E04) and fights over office space (S04E04). He goes out of his way to please Sheldon as a flatmate (S04E24) and at times uses Sheldon's rigidity as a handrail, appointing him to control his spending (S10E17).",
+  "shared": "Astrophysics adjacency, trains, games, late-night projects such as dark matter shifts (S08E06).",
+  "tension": "Who is whose employee; office space; Sheldon's rankings.",
+  "influence": "Modest and mostly practical: each gets the other through specific problems.",
+  "trust_power": "Moderate trust; Sheldon dominates, Raj yields but has a limit.",
+  "jokes": "Friend-list demotions; Raj whispering in ears to get around mutism in early seasons.",
+  "by_season": {
+   "S3": "Raj works for Sheldon (S03E04).",
+   "S4": "Office feud (S04E04); model flatmate (S04E24).",
+   "S9": "Asteroid argument (S09E12).",
+   "S10": "Money management (S10E17)."
+  },
+  "turning_points": [
+   {
+    "episode": "S03E04",
+    "text": "Employment sharpens the hierarchy."
+   },
+   {
+    "episode": "S04E24",
+    "text": "Raj proves a flatmate Sheldon likes."
+   }
+  ],
+  "end_status": "Friends at the finale.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s03",
+   "wp-s04",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "sheldon--amy",
+  "a": "sheldon",
+  "b": "amy",
+  "type": "romantic, professional",
+  "first_meeting": "Online-dating match arranged by Howard and Raj; they meet at a coffee shop (S03E23).",
+  "a_to_b": "Sheldon first values Amy as a like mind with no demands, then as a girlfriend defined by contract (S05E10), then, unevenly, as someone whose feelings can hurt him. Jealousy moves him when words will not (S05E10). He initiates a kiss (S07E15), says he loves her (S08E08), is shattered by the break (S08E24, S09E01), returns (S09E10, S09E11), proposes (S10E24) and marries (S11E24). He repeatedly has to learn that her career and identity are hers (S12E05).",
+  "b_to_a": "Amy sees both the genius and the frightened rule-maker. She accepts slow pacing and uses his rules as a route in, sometimes by stratagem (S05E23, S07E04). She wants physical and emotional reciprocity and eventually says so by stepping away (S08E24). Back together, she remains patient but stops disappearing into him (S12E05). She fights for him and he, for her, when the Nobel credit is threatened (S12E13).",
+  "shared": "Neuroscience and physics, Fun with Flags, the super-asymmetry theory and Nobel (S12E23, S12E24).",
+  "tension": "Pace of intimacy, his self-absorption, field rivalry, her wish for recognition.",
+  "influence": "Amy is the largest single driver of Sheldon's change; he gives her belonging and intellectual partnership. Meemaw's test frames it as each making the other better (S09E14).",
+  "trust_power": "Deep trust after S9. His rules give him control early; her ability to leave rebalances it (INFERRED). At the end they are co-equal scientific authors.",
+  "jokes": "Relationship Agreement; date nights; pet names.",
+  "by_season": {
+   "S4": "Label contested and accepted (S04E03, S04E05).",
+   "S5": "Agreement signed (S05E10).",
+   "S7": "First initiated kiss (S07E15).",
+   "S8": "Love declared; break (S08E08, S08E24).",
+   "S9": "Breakup and reunion (S09E01, S09E10, S09E11).",
+   "S10": "Cohabitation and proposal (S10E04, S10E24).",
+   "S11": "Wedding (S11E24).",
+   "S12": "Nobel (S12E23, S12E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E10",
+    "text": "Relationship formalised."
+   },
+   {
+    "episode": "S08E24",
+    "text": "Amy asks for time."
+   },
+   {
+    "episode": "S09E11",
+    "text": "Intimacy after reconciliation."
+   },
+   {
+    "episode": "S10E24",
+    "text": "Proposal."
+   },
+   {
+    "episode": "S12E13",
+    "text": "Sheldon refuses a prize that cuts her out."
+   }
+  ],
+  "end_status": "Married; joint Nobel laureates (S12E24).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--bernadette",
+  "a": "sheldon",
+  "b": "bernadette",
+  "type": "platonic",
+  "first_meeting": "Through Howard's blind date set up by Penny (S03E05); Sheldon meets her as the group widens.",
+  "a_to_b": "Sheldon is warier of Bernadette than of most: her sweet voice with a sharp edge gets obedience that argument would not. He accepts her instructions, seeks her help when other routes close, and can still insult her or Howard and regret it (S09E13, S12E06).",
+  "b_to_a": "Bernadette handles him like a stubborn child, firm and practical, and will defend him when Howard goes too far (S05E21). She also exploits his need for order to get chores done (S11E05). Her protectiveness toward Howard is her limit: she challenges Sheldon over habitual put-downs (S07E17, S09E18).",
+  "shared": "A day in together during her pregnancy (S09E22); shared memory of being small and picked on (S12E06).",
+  "tension": "His belittling of Howard and his rudeness when sick.",
+  "influence": "She shows him that kindness and fear can both enforce manners; he is a useful test of her managerial streak (INFERRED).",
+  "trust_power": "Respect with a little fear on his side; she rarely needs his approval.",
+  "jokes": "Bernadette's mother-voice working on him.",
+  "by_season": {
+   "S5": "Defends him against Howard's payback (S05E21); helps with his fear of birds (S05E09).",
+   "S9": "Pleasant evening alone together (S09E22).",
+   "S11": "She redirects his jealousy into chores (S11E05).",
+   "S12": "Bond over childhood (S12E06)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E21",
+    "text": "She frames his cruelty as blindness and stops the revenge."
+   },
+   {
+    "episode": "S12E06",
+    "text": "Mutual sympathy after a costume feud."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s05",
+   "wp-s07",
+   "wp-s09",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--stuart",
+  "a": "sheldon",
+  "b": "stuart",
+  "type": "platonic",
+  "first_meeting": "At Stuart's comic book store; Stuart is introduced when he asks Penny out and then argues Batman with Sheldon (S02E20).",
+  "a_to_b": "Sheldon treats Stuart mainly as the shopkeeper and as a fallback: companion, stand-in, or buyer of last resort (S09E23, S11E22). He can be startlingly careless, as when a brunch invitation turns out to be a rehearsal, then apologises (S10E06). Jealousy flares when Stuart dates Amy (S05E10).",
+  "b_to_a": "Stuart accepts low status for inclusion and income, puts up with being second choice and occasionally states that he minds (S10E06). He is willing to work for Sheldon's odd errands (S09E23).",
+  "shared": "Comics, gaming, the store.",
+  "tension": "Being treated as a substitute; Amy (S05E10).",
+  "influence": "Limited; Stuart's date with Amy helps push Sheldon to commit (S05E10).",
+  "trust_power": "Asymmetric: Sheldon needs the shop more than the man; Stuart wants belonging.",
+  "jokes": "Stuart as the understudy friend.",
+  "by_season": {
+   "S2": "Batman argument (S02E20).",
+   "S5": "Rivalry over Amy (S05E10).",
+   "S10": "Drunken compliments after the brunch insult (S10E06).",
+   "S11": "Briefly chosen as best man before Leonard (S11E12)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E10",
+    "text": "Stuart's interest in Amy triggers Sheldon's commitment."
+   },
+   {
+    "episode": "S11E12",
+    "text": "Stuart is willing when others are not."
+   }
+  ],
+  "end_status": "Friendly acquaintance within the group.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s05",
+   "wp-s09",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "leonard--penny",
+  "a": "leonard",
+  "b": "penny",
+  "type": "romantic",
+  "first_meeting": "Penny moves in across the hall (S01E01).",
+  "a_to_b": "Leonard's interest is immediate and idealising; he runs errands for her at once (S01E01). Once together he wants definition and reassurance: he says love first (S03E19), proposes mid-intimacy (S05E23), grows jealous (S06E08) and doubts her acting prospects (S07E12). He learns to wait and to let her choose, declining a drunken proposal (S07E12). Insecurity never wholly leaves, and his kiss with another woman damages the start of the marriage (S09E01). He ends wanting a child and prepared to accept she may not (S12E03).",
+  "b_to_a": "Penny starts seeing a kind neighbour, not a partner (S01E03). Affection grows through his steadiness and refusal to exploit her drunk (S01E06). She fears the gap in education (S02E01), backs away from declarations (S03E19), returns (S05E13), says she loves him (S06E08) and agrees to marry (S07E23). She tests whether he believes in her and dislikes being managed. Over time she raises his nerve (S12E20) and expects effort (S10E13).",
+  "shared": "Home, friends, marriage, his science and her acting then sales career.",
+  "tension": "Jealousy, class and education anxiety, ambition, money (S08E06), children (S12E03).",
+  "influence": "She draws him into confidence and ordinary social life; he offers security, patience and an entry into a group that becomes her family (S06E21).",
+  "trust_power": "Early power sits with Penny as the pursued; marriage evens it. Trust is repeatedly tested by lies and jealousy and repaired by blunt talk.",
+  "jokes": "Relationship 'beta test' (S05E14); two weddings; repeated re-proposals.",
+  "by_season": {
+   "S1": "First date agreed (S01E17).",
+   "S2": "Date fails over her lie (S02E01).",
+   "S3": "Dating then split after 'I love you' (S03E01, S03E19).",
+   "S4": "Apart; Priya (S04E06).",
+   "S5": "Back together; proposal refused (S05E13, S05E23).",
+   "S6": "Penny says love (S06E08).",
+   "S7": "Engagement (S07E23).",
+   "S9": "Las Vegas wedding (S09E01).",
+   "S10": "Second ceremony (S10E01).",
+   "S12": "Children dispute, then pregnancy (S12E03, S12E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S01E17",
+    "text": "First date offered."
+   },
+   {
+    "episode": "S03E19",
+    "text": "Love unreturned; breakup."
+   },
+   {
+    "episode": "S05E13",
+    "text": "Restart."
+   },
+   {
+    "episode": "S07E23",
+    "text": "Engagement."
+   },
+   {
+    "episode": "S09E01",
+    "text": "Marriage."
+   },
+   {
+    "episode": "S12E24",
+    "text": "Expecting a child."
+   }
+  ],
+  "end_status": "Married and expecting (S12E24).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s06",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "leonard--howard",
+  "a": "leonard",
+  "b": "howard",
+  "type": "platonic, professional",
+  "first_meeting": "Before the series at Caltech; early shared history appears in the 2003 flashback (S03E22).",
+  "a_to_b": "Leonard treats Howard as a peer in fun and a liability around women: he joins schemes, mocks him, and holds him to the pact to set the single one up (S03E05). He will help when it matters, such as taking him to Las Vegas after a breakup (S02E21).",
+  "b_to_a": "Howard sees an ally with whom to outnumber Sheldon. He faked an allergic crisis as part of getting Leonard his first birthday party and then ate the real thing (S01E16), pushes Leonard on favours and needles him about Penny.",
+  "shared": "Gaming, engineering projects, bitcoin mining (S11E09), the gyroscope (S09E18).",
+  "tension": "Credit and teasing; Howard's crudeness.",
+  "influence": "Howard's marriage and fatherhood give Leonard a comparison couple (S08E06).",
+  "trust_power": "Easy, roughly equal; Leonard's doctorate rarely becomes a weapon.",
+  "jokes": "The girlfriend pact.",
+  "by_season": {
+   "S1": "Party distraction goes medical (S01E16).",
+   "S3": "Pact invoked (S03E05).",
+   "S9": "Shared patent project (S09E18, S09E19).",
+   "S11": "Both pushed aside on military work (S11E08)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E21",
+    "text": "Leonard organises a cheer-up trip."
+   },
+   {
+    "episode": "S03E05",
+    "text": "Pact produces Howard and Bernadette."
+   }
+  ],
+  "end_status": "Friends and co-workers.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s08",
+   "wp-s09",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "leonard--raj",
+  "a": "leonard",
+  "b": "raj",
+  "type": "platonic",
+  "first_meeting": "Before the series at Caltech (S03E22).",
+  "a_to_b": "Leonard likes Raj but can take him for a spare: he brings him to Switzerland only when others fall ill (S03E15). Priya puts Raj's trust under strain (S04E06, S04E16). Later he shelters Raj in the flat (S10E18) and feels shut out when Raj and Penny bond (S10E19).",
+  "b_to_a": "Raj teases Leonard about Penny, objects to him with his sister (S04E16) and can feel used. He also turns to Leonard for work help when others grab control (S08E21) and campaigns for a grant Leonard controls (S12E07).",
+  "shared": "Trivia, games, projects, Priya.",
+  "tension": "Priya; being second choice; the grant (S12E07).",
+  "influence": "Mild; each is the other's dependable second.",
+  "trust_power": "Fair trust, damaged briefly by secrecy.",
+  "jokes": "Raj as the understudy for road trips.",
+  "by_season": {
+   "S3": "Substitute trip (S03E15).",
+   "S4": "Secret with Priya (S04E06).",
+   "S8": "Communication proposal (S08E21).",
+   "S10": "Raj moves in (S10E18).",
+   "S12": "Grant refused to all (S12E07)."
+  },
+  "turning_points": [
+   {
+    "episode": "S04E06",
+    "text": "Leonard and Priya strain the friendship."
+   },
+   {
+    "episode": "S10E18",
+    "text": "Leonard and Penny take Raj in."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s08",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "leonard--amy",
+  "a": "leonard",
+  "b": "amy",
+  "type": "platonic",
+  "first_meeting": "After Sheldon and Amy's coffee-shop match (S03E23); regular contact from S4.",
+  "a_to_b": "Leonard is grateful that someone else shares the work of Sheldon and can be an ally or a doubter. He reassures and advises, and resents being made a research subject (S08E15).",
+  "b_to_a": "Amy treats Leonard as fellow Sheldon-handler and as a confidant: she takes him to a wedding when Sheldon will not (S05E03) and admits her jealousy of Penny to him (S07E21). She will side with him in household disputes (S09E21).",
+  "shared": "Caring for Sheldon; home experiments as children (S11E13).",
+  "tension": "Her experiments (S08E15); choosing sides between him and Sheldon (S07E16).",
+  "influence": "Quietly supportive: two people comparing notes on the same hard person.",
+  "trust_power": "Practical trust.",
+  "jokes": "Co-parents of Sheldon (INFERRED).",
+  "by_season": {
+   "S5": "Wedding date stand-in (S05E03).",
+   "S7": "Confession of jealousy (S07E21).",
+   "S8": "Fetching Sheldon together (S08E01).",
+   "S12": "Leonard researches citations for her paper (S12E09)."
+  },
+  "turning_points": [
+   {
+    "episode": "S07E21",
+    "text": "Amy confides."
+   },
+   {
+    "episode": "S08E01",
+    "text": "They collect Sheldon together."
+   }
+  ],
+  "end_status": "Friends and neighbours.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s05",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "leonard--bernadette",
+  "a": "leonard",
+  "b": "bernadette",
+  "type": "platonic",
+  "first_meeting": "When Penny brings her into Howard's life (S03E05).",
+  "a_to_b": "Leonard finds her easy to talk to about work, which unsettles Howard (S03E10); he also learns to fear her temper.",
+  "b_to_a": "Bernadette is curious about his research (S03E10), teams with him competitively (S07E03) and is fond of him (S10E01).",
+  "shared": "Science, couple dinners, the second wedding, which she officiates (S10E01, STRONGLY SUPPORTED).",
+  "tension": "Howard's jealousy (S03E10); her competitiveness.",
+  "influence": "Light; a reliable couple-friend.",
+  "trust_power": "Cordial; she is often the more forceful.",
+  "jokes": "None prominent.",
+  "by_season": {
+   "S3": "Interest in his work (S03E10).",
+   "S7": "Scavenger hunt team (S07E03).",
+   "S8": "Money talk as couples (S08E06)."
+  },
+  "turning_points": [
+   {
+    "episode": "S03E10",
+    "text": "Her interest triggers Howard's jealousy."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s07",
+   "wp-s08",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "leonard--stuart",
+  "a": "leonard",
+  "b": "stuart",
+  "type": "platonic, rival (early)",
+  "first_meeting": "At the comic book store, around Stuart asking Penny out (S02E20).",
+  "a_to_b": "Leonard likes Stuart as a fellow collector but acted badly as a rival, giving poor advice about Penny (S02E22). Later he helps fund the reopened store (S08E04).",
+  "b_to_a": "Stuart is friendly and forgiving, accepting that Leonard and Penny had unfinished feelings (S02E22).",
+  "shared": "Comics, shop, Dungeons & Dragons.",
+  "tension": "Penny early on; Stuart's neediness.",
+  "influence": "Small.",
+  "trust_power": "Friendly, unequal in security.",
+  "jokes": "Stuart's bad luck.",
+  "by_season": {
+   "S2": "Rivalry over Penny (S02E20, S02E22).",
+   "S8": "Investment in the store (S08E04).",
+   "S12": "Celebrity game drama (S12E16)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E22",
+    "text": "Stuart learns where Penny's feelings lie."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s08",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "penny--howard",
+  "a": "penny",
+  "b": "howard",
+  "type": "platonic (after harassment)",
+  "first_meeting": "Pilot: Howard hits on her at once while she is in a towel (S01E01).",
+  "a_to_b": "Penny finds him creepy and says so, hard enough to send him to bed in despair, then goes to mend it and ends up hitting him when he tries to kiss her (S02E12). After she introduces him to Bernadette (S03E05) she becomes his blunt coach: fix things (S04E04), sign what she asks (S05E16). She comes to count him a friend (S04E23).",
+  "b_to_a": "Howard first treats her as a target. With Bernadette in his life the pursuit fades and he turns to her as go-between and sounding board (S04E04, S05E22), and she is visibly moved by his growth.",
+  "shared": "Bernadette; the group.",
+  "tension": "Harassment in early seasons; she is blamed for the match when his past surfaces (S05E22).",
+  "influence": "Her match and lectures are a main route out of his worst behaviour.",
+  "trust_power": "Low early trust; later conditional warmth. Penny holds the moral upper hand.",
+  "jokes": "Her disgust at his lines.",
+  "by_season": {
+   "S2": "Insult, apology, punch (S02E12).",
+   "S3": "Blind date set-up (S03E05).",
+   "S4": "Penny brokers reconciliation (S04E04).",
+   "S5": "Lecture on luck (S05E16); apology she witnesses (S05E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E12",
+    "text": "Blunt confrontation and partial repair."
+   },
+   {
+    "episode": "S03E05",
+    "text": "She introduces Bernadette."
+   }
+  ],
+  "end_status": "Friends, rarely alone together.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "penny--raj",
+  "a": "penny",
+  "b": "raj",
+  "type": "platonic (briefly sexualised)",
+  "first_meeting": "Pilot; Raj cannot speak to her (S01E01).",
+  "a_to_b": "Penny is kind and a bit teasing toward a man who cannot talk to her. She accepts his company, corrects his fantasy of romance after the People event (S02E04) and after the night they share (S05E01), tries to find him partners (S05E04), and demands fair credit when he claims her comet (S11E21).",
+  "b_to_a": "Raj idealises any warmth: he calls her his girlfriend to his parents (S02E04) and after S04E24 believes it is love, though no intercourse occurred (S05E01). Once able to talk to her sober (S06E24) he becomes a confidant with shared tastes (S10E19).",
+  "shared": "Girls' nights (S06E11), self-care and gossip in S10, living together (S10E18).",
+  "tension": "His misreadings; her embarrassment over that night; credit (S11E21).",
+  "influence": "She is central to his practising friendship with a woman as a woman rather than a prize.",
+  "trust_power": "Trust grows after honesty; she is the stronger.",
+  "jokes": "His whispering and mutism early on.",
+  "by_season": {
+   "S2": "Misread date (S02E04).",
+   "S4": "Drunken night (S04E24).",
+   "S5": "Truth and reset (S05E01).",
+   "S6": "He speaks to her sober (S06E24).",
+   "S10": "Close flatmate bond (S10E19)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E01",
+    "text": "They settle on friendship."
+   },
+   {
+    "episode": "S06E24",
+    "text": "Mutism lifts in front of her."
+   }
+  ],
+  "end_status": "Friends and confidants.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s04",
+   "wp-s05",
+   "wp-s06",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "penny--amy",
+  "a": "penny",
+  "b": "amy",
+  "type": "platonic",
+  "first_meeting": "Penny tags along on an early Sheldon-Amy date (S04E01).",
+  "a_to_b": "Penny starts polite and uneasy, a pity-tinged mentor who includes Amy and then finds her clinging. She coaches Amy on Sheldon (S05E10, S05E12), lies to spare her feelings over a huge painting (S05E17), sometimes excludes her (S05E08) and is slow to admit the title Amy gave her. The turn is self-discovery: she realises Amy is her best friend and asks to be maid of honour (S11E12). She still tells Amy when their tastes differ (S11E22).",
+  "b_to_a": "Amy adopts Penny as best friend almost at once (S04E08, S04E13) with devotion, envy of her looks (S10E09), physical fascination (S04E21) and no sense of proportion. Penny is her doorway to the adolescence she missed. She is also capable of judging and experimenting on her (S08E15) and of jealousy over Sheldon (S07E21). With confidence she needs less to copy Penny and says so (S08E12, S11E22).",
+  "shared": "Girls' nights, shopping, drinking games (S05E19), spa weekend (S10E13), weddings.",
+  "tension": "Unequal investment (S05E17), exclusion (S05E08), Sheldon (S07E21), experiments (S08E15).",
+  "influence": "Penny teaches social play and self-assertion; Amy supplies loyalty, candour and an example that Penny is valued for more than looks or acting.",
+  "trust_power": "Penny held nearly all the power at first; Amy's independence and Penny's admission even it out (INFERRED).",
+  "jokes": "'Bestie'; the oversized painting; Amy taking Penny too literally.",
+  "by_season": {
+   "S4": "Amy declares the friendship (S04E08).",
+   "S5": "Exclusion and painting crises (S05E08, S05E17).",
+   "S7": "Jealousy over Sheldon (S07E21).",
+   "S8": "Penny tells her she can lead now (S08E12).",
+   "S11": "Maid of honour (S11E12, S11E24).",
+   "S12": "Couples and friendship continue through the Nobel (S12E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S04E08",
+    "text": "Amy invites herself in."
+   },
+   {
+    "episode": "S05E17",
+    "text": "Painting shows the imbalance and Penny chooses the friendship."
+   },
+   {
+    "episode": "S08E12",
+    "text": "Amy is told she can decide things."
+   },
+   {
+    "episode": "S11E12",
+    "text": "Penny claims the title herself."
+   }
+  ],
+  "end_status": "Best friends, acknowledged on both sides (S11E12).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s04",
+   "wp-s05",
+   "wp-s07",
+   "wp-s08",
+   "wp-s10",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "penny--bernadette",
+  "a": "penny",
+  "b": "bernadette",
+  "type": "platonic, professional",
+  "first_meeting": "Coworkers as waitresses at the Cheesecake Factory before Bernadette meets Howard (S03E05).",
+  "a_to_b": "Penny sees a sweet colleague who turns out to be competitive, ambitious and frightening. She is matchmaker (S03E05), bridesmaid and ally, but envies or resents Bernadette's money and pressure at times (S07E24, S08E02). She is willing to tell Bernadette she bullies people (S08E10). Later she works for her, hesitantly, and proves good at it (S12E13).",
+  "b_to_a": "Bernadette is protective and pushy: she reads Penny's lack of direction as something to fix, gets her into pharmaceutical sales (S08E01), drills her (S08E02), recruits her (S12E13) and fights to keep her (S12E17). She values Penny as her equal in nerve even while condescending about schooling.",
+  "shared": "Waitressing, girls' nights with Amy, pharma careers, motherhood talk.",
+  "tension": "Bernadette's bossiness and earnings; blame after Howard's secrets came out (S05E22).",
+  "influence": "Bernadette changes Penny's career; Penny checks Bernadette's cruelty (S08E10).",
+  "trust_power": "Strong trust; authority shifts to Bernadette as employer, while Penny keeps the social authority she had at the start.",
+  "jokes": "Bernadette's sweet voice turning sharp.",
+  "by_season": {
+   "S3": "Set-up with Howard (S03E05).",
+   "S5": "Bridesmaid planning (S05E08); upset after the video (S05E22).",
+   "S8": "Job and study fight (S08E01, S08E02); bullying talk (S08E10).",
+   "S12": "Manager and recruit (S12E13, S12E17)."
+  },
+  "turning_points": [
+   {
+    "episode": "S03E05",
+    "text": "The match that binds the group."
+   },
+   {
+    "episode": "S08E01",
+    "text": "Bernadette opens a new career."
+   },
+   {
+    "episode": "S08E10",
+    "text": "Penny confronts her bullying."
+   },
+   {
+    "episode": "S12E17",
+    "text": "Bernadette says how much she values her."
+   }
+  ],
+  "end_status": "Close friends and colleagues (S12E17).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s05",
+   "wp-s07",
+   "wp-s08",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "penny--stuart",
+  "a": "penny",
+  "b": "stuart",
+  "type": "platonic (briefly romantic)",
+  "first_meeting": "Comic book store gift run for her nephew; he asks her out (S02E20).",
+  "a_to_b": "Penny gives Stuart a chance, then calls him Leonard while kissing (S02E22); afterwards she is casually friendly.",
+  "b_to_a": "Stuart is hopeful and then philosophical; he accepts he was second to Leonard.",
+  "shared": "The store, group events.",
+  "tension": "Her unresolved feelings for Leonard.",
+  "influence": "Minor.",
+  "trust_power": "Low stakes; Stuart has little leverage.",
+  "jokes": "The wrong-name kiss.",
+  "by_season": {
+   "S2": "Two dates (S02E20, S02E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E22",
+    "text": "Wrong name ends the romance."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "howard--raj",
+  "a": "howard",
+  "b": "raj",
+  "type": "platonic (quasi-marital), professional",
+  "first_meeting": "Before the series; already inseparable in the pilot (S01E01).",
+  "a_to_b": "Howard takes Raj as a permanent wingman and audience: affectionate, dismissive, quick to drop him when a woman appears (S03E06) and slow to notice hurt. He mocks Raj's loneliness, spending and dependence on family money, yet shows up when it is serious: he gets Lucy's number to the hermit Raj (S06E17) and runs to the airport (S12E22). After marriage and fatherhood he has less time; he learns, late, that his jokes damage (S11E10).",
+  "b_to_a": "Raj is more openly attached. He complains like a neglected partner, fills the gap with Stuart while Howard is in space (S06E02, S06E04), covets Howard's marriage and once fixed on Bernadette (S04E20), and toasts Howard with too much truth (S05E22). He tolerates the insults until he decides they cost him confidence and ends contact (S11E10), then returns (S11E11). At the airport he lets Howard's friendship decide where his life is (S12E22).",
+  "shared": "Weekly routines, games, sci-fi, holidays at Howard's mother's house, home projects.",
+  "tension": "Howard's partner taking priority; Raj's crush on Bernadette; put-downs; who is sidekick (S04E10).",
+  "influence": "Each delays and then forces the other's adulthood. Howard's marriage leaves Raj behind; Raj's withdrawal teaches Howard the friendship is not automatic (S11E10, S11E11).",
+  "trust_power": "Deep trust with uneven respect. Howard usually leads; Raj's power is withdrawal. Beverly names the dynamic an ersatz marriage (S02E15), and the show plays the label repeatedly (S03E11).",
+  "jokes": "The ersatz-marriage joke; 'Emily or Cinnamon' (S08E13); Raj's belt buckle gift (S07E07).",
+  "by_season": {
+   "S2": "Beverly labels them (S02E15).",
+   "S4": "Sidekick contest (S04E10); crush and accidental kiss fallout (S04E09, S04E20).",
+   "S5": "Toast at bachelor party; launch (S05E22, S05E24).",
+   "S6": "Stuart as replacement; Howard rallies him (S06E02, S06E17).",
+   "S11": "Breakup and reconciliation (S11E10, S11E11).",
+   "S12": "Scooter nostalgia; airport (S12E19, S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E22",
+    "text": "Raj's toast exposes Howard and declares Raj's need."
+   },
+   {
+    "episode": "S06E17",
+    "text": "Howard acts when Raj collapses."
+   },
+   {
+    "episode": "S11E10",
+    "text": "Raj leaves."
+   },
+   {
+    "episode": "S11E11",
+    "text": "Bounce-house fight ends in repair."
+   },
+   {
+    "episode": "S12E22",
+    "text": "Raj stays; both say they love each other."
+   }
+  ],
+  "end_status": "Together as best friends; the series' last big crisis for Raj resolves with Howard (S12E22).",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s06",
+   "wp-s07",
+   "wp-s08",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "howard--amy",
+  "a": "howard",
+  "b": "amy",
+  "type": "platonic, professional",
+  "first_meeting": "Howard and Raj set up the dating profile that produces her (S03E23).",
+  "a_to_b": "Howard is wary of her bluntness and her doctorate-based condescension, then finds a companion in music and lab work (S07E03, S11E05).",
+  "b_to_a": "Amy initially looks down on his degree; paired with him she finds shared enthusiasm and later depends on him as a collaborator (S11E05, S11E16).",
+  "shared": "Neil Diamond (S07E03), neuroprosthetics (S11E05), magic.",
+  "tension": "Partners feeling neglected (S11E05).",
+  "influence": "He gives her playfulness Sheldon does not; she gives him scientific respect (INFERRED).",
+  "trust_power": "Warm and fairly equal by S11.",
+  "jokes": "Car sing-alongs.",
+  "by_season": {
+   "S7": "Scavenger hunt breaks the ice (S07E03).",
+   "S11": "Lab partnership (S11E05, S11E16)."
+  },
+  "turning_points": [
+   {
+    "episode": "S07E03",
+    "text": "Common ground found."
+   },
+   {
+    "episode": "S11E05",
+    "text": "Collaboration makes others jealous."
+   }
+  ],
+  "end_status": "Friends and collaborators.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s07",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "howard--bernadette",
+  "a": "howard",
+  "b": "bernadette",
+  "type": "romantic",
+  "first_meeting": "Penny's blind date (S03E05).",
+  "a_to_b": "Howard begins with little to say, then rushes (S03E09), sabotages with online sex (S04E04), proposes (S04E20) and marries before launch (S05E24). He expects mothering (S04E16) and grows into partnership and fatherhood with visible fear (S09E16, S11E04).",
+  "b_to_a": "Bernadette likes him despite himself, bonds over mothers (S03E05), refuses to be taken for granted (S04E16), is shaken by his past (S05E22) and leads on money and decisions while remaining devoted.",
+  "shared": "Home, two children, mothers, careers.",
+  "tension": "Her salary, chores, his immaturity.",
+  "influence": "She is the main force in his maturing; he gives her loyalty and play.",
+  "trust_power": "Trust is solid after S5; she often holds the financial and practical upper hand.",
+  "jokes": "Her mother-like shout; his pet names.",
+  "by_season": {
+   "S3": "Set-up and early proposal (S03E05, S03E09).",
+   "S4": "Split, repair, engagement (S04E04, S04E20).",
+   "S5": "Wedding (S05E24).",
+   "S9": "Pregnancy (S09E16).",
+   "S10": "Halley (S10E11).",
+   "S11": "Neil (S11E16)."
+  },
+  "turning_points": [
+   {
+    "episode": "S04E04",
+    "text": "Second start."
+   },
+   {
+    "episode": "S05E24",
+    "text": "Marriage."
+   },
+   {
+    "episode": "S10E11",
+    "text": "First child."
+   }
+  ],
+  "end_status": "Married with two children.",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s09",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "howard--stuart",
+  "a": "howard",
+  "b": "stuart",
+  "type": "platonic, antagonistic (at times)",
+  "first_meeting": "Through the comic book store (from S02E20).",
+  "a_to_b": "Howard mocks Stuart and resents him as a rival son once he nurses Debbie (S08E08), yet houses him and misses him when he goes.",
+  "b_to_a": "Stuart needs shelter and a family; he accepts the jokes, helps with the baby (S10E10) and stays long past welcome.",
+  "shared": "Debbie, the house, the children.",
+  "tension": "Jeanie at the prom (S08E08); furniture and lodging (S08E15); overstaying (S12E22).",
+  "influence": "Stuart becomes part of the household; Howard practises reluctant generosity.",
+  "trust_power": "Howard holds the house; Stuart holds a childcare usefulness.",
+  "jokes": "Trying to evict him.",
+  "by_season": {
+   "S8": "Caregiver conflict (S08E08, S08E15).",
+   "S10": "Returns as baby help (S10E10).",
+   "S12": "Moves in with Denise (S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S08E15",
+    "text": "Debbie dies; the reason for Stuart being there is gone but he stays."
+   },
+   {
+    "episode": "S12E22",
+    "text": "He finally leaves."
+   }
+  ],
+  "end_status": "Friends; Stuart babysits at the finale (S12E24).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s08",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "raj--amy",
+  "a": "raj",
+  "b": "amy",
+  "type": "platonic",
+  "first_meeting": "Raj and Howard create the profile that finds her (S03E23).",
+  "a_to_b": "Raj comes late to liking her as more than Sheldon's partner: loneliness talk (S06E11) and then a protective makeover friend (S12E23).",
+  "b_to_a": "Amy can be brisk with him, then listens to his humiliations (S06E11) and lets him comfort her.",
+  "shared": "Outsider histories.",
+  "tension": "His intrusions; her bluntness.",
+  "influence": "He helps her confidence about appearance (S12E23).",
+  "trust_power": "Gentle trust, mostly secondary.",
+  "jokes": "Her use of his full name.",
+  "by_season": {
+   "S6": "Lonely talk at girls' night (S06E11).",
+   "S12": "Makeover (S12E23)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E11",
+    "text": "First real closeness."
+   },
+   {
+    "episode": "S12E23",
+    "text": "He steadies her after press photos."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s06",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "raj--bernadette",
+  "a": "raj",
+  "b": "bernadette",
+  "type": "platonic (one-sided crush early)",
+  "first_meeting": "When she joins Howard (S03E05 onward).",
+  "a_to_b": "Raj projects romance onto her kindness: tries to kiss her and hits Howard (S04E09), nurses a crush (S04E20). Later she is the frank adult in his love life and his employer of sorts when he spies for her (S11E08).",
+  "b_to_a": "Bernadette is kind, then angry on learning of the crush and his poems (S05E01), then firm, mothering and often exasperated.",
+  "shared": "Howard; the household; Halley, who has Raj as godfather (S10E11).",
+  "tension": "The crush; rivalry for Howard's time; Ruchi (S11E08).",
+  "influence": "She sets limits he needs.",
+  "trust_power": "She has the upper hand.",
+  "jokes": "His closeness to her husband.",
+  "by_season": {
+   "S4": "Kiss attempt and crush (S04E09, S04E20).",
+   "S5": "Truth comes out (S05E01).",
+   "S10": "Godfather (S10E11).",
+   "S11": "Spying quarrel (S11E08)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E01",
+    "text": "The crush is exposed."
+   },
+   {
+    "episode": "S10E11",
+    "text": "He is trusted with the godfather role."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s05",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "raj--stuart",
+  "a": "raj",
+  "b": "stuart",
+  "type": "platonic",
+  "first_meeting": "Through the store (from S02E20).",
+  "a_to_b": "Raj picks Stuart up as substitute best friend when Howard is away (S06E02) and as co-wingman, then drops back when he can.",
+  "b_to_a": "Stuart is glad to be chosen, lives with him at times and competes with him for usefulness to the Wolowitzes (S10E10) and for Ruchi (S11E03).",
+  "shared": "Loneliness, dating schemes, parties.",
+  "tension": "Both want the same place in others' lives.",
+  "influence": "Mutual comfort; little growth forced.",
+  "trust_power": "Roughly equal, both insecure (INFERRED).",
+  "jokes": "Two lonely men planning.",
+  "by_season": {
+   "S6": "Stand-in friendship (S06E01, S06E02).",
+   "S10": "Babysitting rivalry (S10E10).",
+   "S11": "Both like Ruchi (S11E03)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E02",
+    "text": "Stuart fills Howard's space."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s06",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "amy--bernadette",
+  "a": "amy",
+  "b": "bernadette",
+  "type": "platonic",
+  "first_meeting": "Amy joins the women's nights (S04E08).",
+  "a_to_b": "Amy likes her but ranks her below Penny, competes and can be jealous (S08E07); they share science talk.",
+  "b_to_a": "Bernadette is kind but less patient, excludes her over dress shopping (S05E08), tires of her intensity and later keeps her in the dark about career success to protect feelings (S11E02).",
+  "shared": "Science, Penny, weddings, husbands who work together.",
+  "tension": "Exclusion, competition, partisanship in their partners' feuds (S06E09), children talk (S11E18).",
+  "influence": "Two scientists giving each other a peer Penny cannot.",
+  "trust_power": "Fairly equal; Bernadette more assertive.",
+  "jokes": "Amy as overeager bridesmaid.",
+  "by_season": {
+   "S5": "Dress shopping hurt (S05E08).",
+   "S6": "Feud on behalf of partners (S06E09).",
+   "S8": "Beauty article jealousy (S08E07).",
+   "S12": "Retaliation and truce around costumes (S12E06)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E08",
+    "text": "Amy withdraws; apology follows."
+   },
+   {
+    "episode": "S12E06",
+    "text": "Loyalty to husbands collides."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s04",
+   "wp-s05",
+   "wp-s06",
+   "wp-s08",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "amy--stuart",
+  "a": "amy",
+  "b": "stuart",
+  "type": "platonic (one date)",
+  "first_meeting": "Comic store; he asks her out (S05E10).",
+  "a_to_b": "Amy accepts a date partly because Sheldon's interest is uncertain; later she even pays Stuart to act against Sheldon (S09E23).",
+  "b_to_a": "Stuart is genuinely interested, takes the interruption gracefully and stays friendly.",
+  "shared": "Store, group.",
+  "tension": "Sheldon's jealousy.",
+  "influence": "His attention shows Amy she has options and moves Sheldon (S05E10).",
+  "trust_power": "Low stakes.",
+  "jokes": "Stuart as proxy.",
+  "by_season": {
+   "S5": "Date (S05E10).",
+   "S9": "Hired proxy (S09E23)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E10",
+    "text": "Date forces Sheldon's commitment."
+   }
+  ],
+  "end_status": "Friends.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s05",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "bernadette--stuart",
+  "a": "bernadette",
+  "b": "stuart",
+  "type": "platonic",
+  "first_meeting": "Through Howard and the store (after S03E05).",
+  "a_to_b": "Bernadette is practical and fairly kind: smooths Howard's anger, uses Stuart's help and eventually wants her house back.",
+  "b_to_a": "Stuart relies on her home and responds to her encouragement about dating (S12E02).",
+  "shared": "The house, childcare.",
+  "tension": "Boundaries and lodging (S12E22).",
+  "influence": "Her push helps him go on his date with Denise (S12E02).",
+  "trust_power": "She holds the household authority.",
+  "jokes": "Failed attempts to ask him to leave.",
+  "by_season": {
+   "S10": "Lodger again (S10E10).",
+   "S12": "Dating advice and departure (S12E02, S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E02",
+    "text": "Encouragement before the date."
+   }
+  ],
+  "end_status": "Friendly; he babysits for them (S12E24).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--mary-cooper",
+  "a": "sheldon",
+  "b": "mary-cooper",
+  "type": "family",
+  "first_meeting": "Mother; first on screen in TBBT when Leonard calls for help (S01E04).",
+  "a_to_b": "Sheldon mocks her faith and calls her hypocritical (S07E18) yet obeys her and seeks her when stuck (S11E13). She is the one authority that ends arguments.",
+  "b_to_a": "Mary handles him with affection, manipulation and firm commands (S01E04, S04E03). She is frank that she doubted he would find a partner (S10E12) and sets a price for attending his wedding (S11E23).",
+  "shared": "Comfort food, childhood habits, Soft Kitty's origin.",
+  "tension": "Religion versus science, her sex life (S07E18), George Jr. (S11E23).",
+  "influence": "Her manners and pressure remain his behavioural base code.",
+  "trust_power": "He defers to her; her power comes from love and will, not argument.",
+  "jokes": "Her Texas sayings; 'Lord' talk.",
+  "by_season": {
+   "S1": "Forces an apology to save his job (S01E04).",
+   "S4": "Steers him back to Amy (S04E03).",
+   "S7": "Catches her with a man (S07E18).",
+   "S11": "Conditions on the wedding (S11E23, S11E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S01E04",
+    "text": "She resolves what friends cannot."
+   },
+   {
+    "episode": "S11E23",
+    "text": "She makes him face his brother."
+   }
+  ],
+  "end_status": "Close; attends wedding (S11E24).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s04",
+   "wp-s07",
+   "wp-s10",
+   "wp-s11",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "sheldon--meemaw",
+  "a": "sheldon",
+  "b": "meemaw",
+  "type": "family",
+  "first_meeting": "Grandmother; long mentioned, first seen in TBBT when she visits (S09E14).",
+  "a_to_b": "Sheldon gives her uncritical adoration that no one else gets and allows her the pet name Moonpie.",
+  "b_to_a": "Meemaw is protective and sharp with whoever threatens him; she tests Amy, then steps aside (S09E14).",
+  "shared": "Cookies from her recipe (S08E11), letters.",
+  "tension": "His jealous guarding of her name; her suspicion of Amy.",
+  "influence": "Her acceptance clears a family obstacle to marriage.",
+  "trust_power": "Total trust from him.",
+  "jokes": "Moonpie.",
+  "by_season": {
+   "S9": "Visit and approval (S09E14)."
+  },
+  "turning_points": [
+   {
+    "episode": "S09E14",
+    "text": "She accepts Amy."
+   }
+  ],
+  "end_status": "Affectionate. Young Sheldon material on her is expanded universe.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s08",
+   "wp-s09",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "sheldon--missy-cooper",
+  "a": "sheldon",
+  "b": "missy-cooper",
+  "type": "family (twin)",
+  "first_meeting": "Twins from birth; first seen in TBBT visiting with estate papers (S01E15).",
+  "a_to_b": "Sheldon barely notices her as a person, then plays gatekeeper over suitors (S01E15). His birthday dread traces to a trick by Missy and friends (S09E17).",
+  "b_to_a": "Missy is teasing, socially deft and unimpressed, and dislikes being managed (S01E15).",
+  "shared": "Childhood, Mary.",
+  "tension": "His superiority; old cruelties.",
+  "influence": "Her childhood teasing left a lasting mark (INFERRED).",
+  "trust_power": "Little contact; low daily trust, real family tie.",
+  "jokes": "Batman story.",
+  "by_season": {
+   "S1": "Visit (S01E15).",
+   "S7": "Home birth, he is no help (S07E11).",
+   "S11": "At the wedding (S11E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S01E15",
+    "text": "He finally judges who suits her."
+   }
+  ],
+  "end_status": "Connected; attends wedding.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s07",
+   "wp-s09",
+   "wp-s11",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "sheldon--george-cooper-jr",
+  "a": "sheldon",
+  "b": "george-cooper-jr",
+  "type": "family",
+  "first_meeting": "Older brother; first seen in TBBT at his tyre business (S11E23).",
+  "a_to_b": "Sheldon remembers torment and holds a grudge, unaware of what George carried (S11E23).",
+  "b_to_a": "George resents that the family sacrificed for Sheldon and that he was left to support them without thanks (S11E23).",
+  "shared": "Loss of their father.",
+  "tension": "Decades of grievance on both sides.",
+  "influence": "Sheldon's apology reframes his childhood as costing others.",
+  "trust_power": "Broken then repaired; George held the unseen burden.",
+  "jokes": "The abusive voicemail number (S11E23).",
+  "by_season": {
+   "S11": "Estrangement and reconciliation (S11E23, S11E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S11E23",
+    "text": "Sheldon apologises; George agrees to come."
+   }
+  ],
+  "end_status": "Reconciled.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s11",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "sheldon--george-cooper-sr",
+  "a": "sheldon",
+  "b": "george-cooper-sr",
+  "type": "family (memory)",
+  "first_meeting": "Father, died in Sheldon's youth; never met on screen in TBBT, known through memory.",
+  "a_to_b": "Early references stress conflict, drink and football forced on him (S03E06). Later memories are more complex: a distressing discovery (S10E05) and a taped pep talk that shows likeness between them (S12E10).",
+  "b_to_a": "George's view is visible in TBBT only indirectly, mainly through the halftime speech on tape (S12E10) (INFERRED).",
+  "shared": "Football knowledge.",
+  "tension": "Parents' quarrels; what he thought he saw (S10E05).",
+  "influence": "His absence shapes Sheldon's knocking rule and his sympathy for Howard (S08E15, S10E05).",
+  "trust_power": "One-sided, posthumous.",
+  "jokes": "Football trivia from an unlikely source.",
+  "by_season": {
+   "S3": "Football expertise surfaces (S03E06).",
+   "S10": "Origin of the knocking habit (S10E05).",
+   "S12": "Tape changes his view (S12E10)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E10",
+    "text": "Sheldon recognises himself in his father."
+   }
+  ],
+  "end_status": "Sheldon reassesses him more kindly. The S10E05 memory is revised by Young Sheldon (expanded universe; DISPUTED).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s08",
+   "wp-s10",
+   "wp-s12",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "sheldon--barry-kripke",
+  "a": "sheldon",
+  "b": "barry-kripke",
+  "type": "professional, antagonistic",
+  "first_meeting": "Caltech colleague; first seen at the robot contest (S02E12).",
+  "a_to_b": "Sheldon courts him for computer access (S02E13), otherwise sees an irritant whose success threatens him (S06E14).",
+  "b_to_a": "Kripke teases and pranks (S03E09), pries for gossip (S06E14), yet at times offers help (S12E21).",
+  "shared": "Physics, university resources.",
+  "tension": "Office, tenure, helium, credit.",
+  "influence": "Kripke's better work pushes Sheldon into a lie about intimacy (S06E14).",
+  "trust_power": "Low trust; rivals of similar rank.",
+  "jokes": "His speech impediment and crude jibes.",
+  "by_season": {
+   "S2": "Forced friendship (S02E13).",
+   "S3": "Prank war (S03E09).",
+   "S5": "Office contest (S05E17).",
+   "S6": "Superior paper (S06E14).",
+   "S12": "Offers dirt on a rival (S12E21)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E14",
+    "text": "Professional jealousy."
+   },
+   {
+    "episode": "S12E21",
+    "text": "Sheldon declines to use the dirt."
+   }
+  ],
+  "end_status": "Colleagues; needling.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s03",
+   "wp-s05",
+   "wp-s06",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--wil-wheaton",
+  "a": "sheldon",
+  "b": "wil-wheaton",
+  "type": "antagonistic then platonic",
+  "first_meeting": "Grievance from a missed convention appearance in childhood; face to face at a card tournament (S03E05).",
+  "a_to_b": "Sheldon declares enmity, forgives after a gift (S05E05), turns hostile again over the Professor Proton role (S11E06) and mends it (S11E15).",
+  "b_to_a": "Wheaton first enjoys baiting him (S03E05, S03E19), then behaves as a generous friend with boundaries.",
+  "shared": "Star Trek, Fun with Flags (S06E07), Proton reboot.",
+  "tension": "Idol disappointment; jealousy.",
+  "influence": "Idol becomes a person he has to share the world with.",
+  "trust_power": "Wheaton has the social upper hand.",
+  "jokes": "The enemies list.",
+  "by_season": {
+   "S3": "Tournament and bowling (S03E05, S03E19).",
+   "S5": "Peace (S05E05).",
+   "S11": "Proton role war and repair (S11E06, S11E15).",
+   "S12": "Shatner and the dice game (S12E16)."
+  },
+  "turning_points": [
+   {
+    "episode": "S05E05",
+    "text": "Apology and gift."
+   },
+   {
+    "episode": "S11E15",
+    "text": "Second reconciliation."
+   }
+  ],
+  "end_status": "Friendly.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s05",
+   "wp-s06",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--leslie-winkle",
+  "a": "sheldon",
+  "b": "leslie-winkle",
+  "type": "professional, antagonistic",
+  "first_meeting": "Colleague who corrects his equation; seen with him from S01E05.",
+  "a_to_b": "Sheldon calls her an enemy and attacks her field and mind, especially when she dates Leonard (S02E02).",
+  "b_to_a": "Leslie insults him cheerfully, loves beating him (S01E13) and is unintimidated.",
+  "shared": "Physics.",
+  "tension": "String theory versus loop quantum gravity (S02E02).",
+  "influence": "She shows that Sheldon can be matched.",
+  "trust_power": "No trust; equal combatants.",
+  "jokes": "Her nicknames for him.",
+  "by_season": {
+   "S1": "Physics bowl (S01E13).",
+   "S2": "String-theory breakup (S02E02)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E02",
+    "text": "Leonard sides with Sheldon and Leslie ends it."
+   }
+  ],
+  "end_status": "Unresolved rivalry; she fades from the series.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "sheldon--arthur-jeffries",
+  "a": "sheldon",
+  "b": "arthur-jeffries",
+  "type": "mentor (idealised), platonic",
+  "first_meeting": "Childhood TV idol; in person when Sheldon and Leonard hire him (S06E22).",
+  "a_to_b": "Sheldon worships Professor Proton, misses his weariness, and after his death consults him in dreams as a mentor (S09E11, S11E06, S12E05).",
+  "b_to_a": "Arthur is baffled and irritated, then moved that he inspired them and willing to help (S06E22, S07E07).",
+  "shared": "Science television.",
+  "tension": "Sheldon's clinging; Arthur's regrets.",
+  "influence": "The dream Arthur voices Sheldon's better judgement (INFERRED).",
+  "trust_power": "Sheldon grants him rare authority.",
+  "jokes": "Jedi-ghost visits.",
+  "by_season": {
+   "S6": "Meeting (S06E22).",
+   "S7": "Paper review and death (S07E07, S07E22).",
+   "S9": "Dream guidance (S09E11).",
+   "S12": "Marriage advice in a dream (S12E05)."
+  },
+  "turning_points": [
+   {
+    "episode": "S07E22",
+    "text": "Arthur's death."
+   },
+   {
+    "episode": "S09E11",
+    "text": "Dream steers him to Amy."
+   }
+  ],
+  "end_status": "Arthur dead; survives as inner adviser.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s06",
+   "wp-s07",
+   "wp-s09",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--beverly-hofstadter",
+  "a": "sheldon",
+  "b": "beverly-hofstadter",
+  "type": "platonic",
+  "first_meeting": "Leonard's mother's first visit (S02E15).",
+  "a_to_b": "Sheldon admires her rigour and finds in her someone like himself.",
+  "b_to_a": "Beverly enjoys his precision and reads him professionally (S10E18); once kisses him while drunk (S03E11).",
+  "shared": "Analysis, shared reticence.",
+  "tension": "The drunken kiss; insults to Mary (S10E01).",
+  "influence": "Her remarks on child-rearing and insight into his escape-hatch feelings (S10E18).",
+  "trust_power": "High mutual regard; Leonard feels displaced (S08E23).",
+  "jokes": "Both ignore social cues together.",
+  "by_season": {
+   "S2": "Instant rapport (S02E15).",
+   "S3": "Kiss (S03E11).",
+   "S8": "She prefers him publicly (S08E23).",
+   "S10": "Phone analysis (S10E18)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E15",
+    "text": "Rapport established."
+   },
+   {
+    "episode": "S10E01",
+    "text": "He defends his mother against her."
+   }
+  ],
+  "end_status": "Cordial.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s03",
+   "wp-s08",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "sheldon--president-siebert",
+  "a": "sheldon",
+  "b": "president-siebert",
+  "type": "professional",
+  "first_meeting": "University head; heard around the Arctic grant (S02E23) and seen by S03E09.",
+  "a_to_b": "Sheldon treats him as available at any hour or place and expects deference to his genius.",
+  "b_to_a": "Siebert is exasperated, uses funding and vacation orders (S05E16), then courts him once prestige is at stake (S12E11).",
+  "shared": "Caltech.",
+  "tension": "Behaviour before donors and media; meddling in Amy's work (S12E05).",
+  "influence": "Institutional pressure forces Sheldon to weigh Amy's interest.",
+  "trust_power": "Siebert has formal power; Sheldon has prestige leverage late.",
+  "jokes": "Ambushes in the men's room (S05E16).",
+  "by_season": {
+   "S5": "Forced vacation (S05E16).",
+   "S12": "Project removal and Nobel backing (S12E05, S12E13)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E13",
+    "text": "Siebert agrees to fight for Amy's credit."
+   }
+  ],
+  "end_status": "Working relationship.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s03",
+   "wp-s05",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--janine-davis",
+  "a": "sheldon",
+  "b": "janine-davis",
+  "type": "professional",
+  "first_meeting": "Human resources meeting after a harassment complaint (S06E12).",
+  "a_to_b": "Sheldon arrives sure the rules favour him and repeatedly says offensive things without grasping them (S06E12, S06E20).",
+  "b_to_a": "Davis is weary, procedural and occasionally sharp; she dreads his visits (S08E02).",
+  "shared": "Complaints.",
+  "tension": "Race and sex remarks.",
+  "influence": "She is the institutional brake on his speech.",
+  "trust_power": "She holds the authority.",
+  "jokes": "Her repeated refusals as he knocks.",
+  "by_season": {
+   "S6": "Complaint and tenure gaffes (S06E12, S06E20).",
+   "S8": "Class deal (S08E02).",
+   "S12": "Nobel conduct warning (S12E19)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E20",
+    "text": "A gift meant as apology offends again."
+   }
+  ],
+  "end_status": "Professional.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s06",
+   "wp-s08",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "sheldon--ramona-nowitzki",
+  "a": "sheldon",
+  "b": "ramona-nowitzki",
+  "type": "romantic (one-sided), professional",
+  "first_meeting": "A graduate student approaches him after a lecture (S02E06).",
+  "a_to_b": "Sheldon accepts free food and help, not seeing courtship, until control threatens his leisure.",
+  "b_to_a": "Ramona admires his work, takes over his life, and years later returns and kisses him (S10E24).",
+  "shared": "Research.",
+  "tension": "Control; Amy's alarm.",
+  "influence": "Her kiss precipitates the proposal (S10E24).",
+  "trust_power": "She seizes control; he ejects it only when clear.",
+  "jokes": "His obliviousness.",
+  "by_season": {
+   "S2": "Takeover (S02E06).",
+   "S10": "Return and kiss (S10E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S10E24",
+    "text": "Triggers proposal."
+   }
+  ],
+  "end_status": "Over; Sheldon chooses Amy.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "sheldon--alex-jensen",
+  "a": "sheldon",
+  "b": "alex-jensen",
+  "type": "professional",
+  "first_meeting": "Hired as his assistant (S06E03).",
+  "a_to_b": "He treats her as a tool for errands and grows possessive of her attention.",
+  "b_to_a": "Alex flatters him to get the job, then finds him demeaning and files a complaint (S06E12).",
+  "shared": "His childhood notebooks.",
+  "tension": "Sexist remarks; her interest in Leonard.",
+  "influence": "Sends him to HR and worries Amy and Penny.",
+  "trust_power": "He is boss; policy protects her.",
+  "jokes": "The gift-shopping errand (S06E16).",
+  "by_season": {
+   "S6": "Hired, complaint, last errand (S06E03, S06E12, S06E16)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E12",
+    "text": "Harassment complaint."
+   }
+  ],
+  "end_status": "Disappears after S6; fate UNKNOWN.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "sheldon--bert-kibbler",
+  "a": "sheldon",
+  "b": "bert-kibbler",
+  "type": "professional, platonic",
+  "first_meeting": "Caltech geologist; regular in the group from S7 (S07E13).",
+  "a_to_b": "Sheldon scorns geology, envies Bert's award (S10E09) and is embarrassed to enjoy working with him (S11E07).",
+  "b_to_a": "Bert likes company, but has pride and ends the collaboration when disrespected (S11E07).",
+  "shared": "Dark matter and meteorites.",
+  "tension": "Field snobbery.",
+  "influence": "Bert forces Sheldon to face jealousy and public respect.",
+  "trust_power": "Bert sets terms once he has something Sheldon wants.",
+  "jokes": "Rock jokes.",
+  "by_season": {
+   "S10": "MacArthur envy (S10E09).",
+   "S11": "Collaboration lost to Leonard (S11E07)."
+  },
+  "turning_points": [
+   {
+    "episode": "S11E07",
+    "text": "Shame costs him the project."
+   }
+  ],
+  "end_status": "Acquaintances.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s07",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "leonard--beverly-hofstadter",
+  "a": "leonard",
+  "b": "beverly-hofstadter",
+  "type": "family",
+  "first_meeting": "Mother; first seen on her visit (S02E15).",
+  "a_to_b": "Leonard dreads her, still wants praise, and relives childhood neglect (S01E16, S11E04). He finally lets the grievance go (S12E22).",
+  "b_to_a": "Beverly studies him as data, praises others, and reveals she was using him for a book again (S12E22); his forgiveness visibly touches her.",
+  "shared": "Psychology language, childhood.",
+  "tension": "No affection, comparisons with Sheldon and siblings.",
+  "influence": "His need for approval shapes how he loves (INFERRED).",
+  "trust_power": "She holds emotional power until he stops asking for it.",
+  "jokes": "Her clinical remarks.",
+  "by_season": {
+   "S2": "Visit (S02E15).",
+   "S3": "Divorce and dog news by surprise (S03E11).",
+   "S8": "Rivalry for her attention (S08E23).",
+   "S12": "Forgiveness and hug (S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E22",
+    "text": "He forgives her."
+   }
+  ],
+  "end_status": "Reconciled on his side; warmer.",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03",
+   "wp-s08",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "leonard--alfred-hofstadter",
+  "a": "leonard",
+  "b": "alfred-hofstadter",
+  "type": "family",
+  "first_meeting": "Father; first seen in TBBT before the second wedding (S09E24).",
+  "a_to_b": "Leonard recalls a distant father, gentler than Beverly but seldom present (S06E10).",
+  "b_to_a": "Alfred is warm toward Leonard and Penny and bitter toward Beverly (S09E24, S10E01).",
+  "shared": "Parents' divorce.",
+  "tension": "Old neglect; parents bickering.",
+  "influence": "Limited.",
+  "trust_power": "Friendly, shallow (INFERRED).",
+  "jokes": "Hostility to Beverly.",
+  "by_season": {
+   "S9": "Arrival (S09E24).",
+   "S10": "Ceremony (S10E01)."
+  },
+  "turning_points": [
+   {
+    "episode": "S10E01",
+    "text": "Parents agree they did well to make him."
+   }
+  ],
+  "end_status": "Cordial.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s06",
+   "wp-s09",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "leonard--leslie-winkle",
+  "a": "leonard",
+  "b": "leslie-winkle",
+  "type": "romantic (casual), professional",
+  "first_meeting": "Lab colleague; he asks her out (S01E03).",
+  "a_to_b": "Leonard turns to her as the sensible match when Penny seems out of reach, and wants more than she offers (S01E05).",
+  "b_to_a": "Leslie is experimental and unsentimental, seeks a relationship later (S02E02) and drops him over a physics loyalty.",
+  "shared": "Lab, quartet (S01E05).",
+  "tension": "Commitment mismatch; string theory.",
+  "influence": "Her interest sharpens Penny's (INFERRED).",
+  "trust_power": "She sets terms.",
+  "jokes": "Her test kiss.",
+  "by_season": {
+   "S1": "Kiss and one night (S01E03, S01E05).",
+   "S2": "Short relationship (S02E02).",
+   "S3": "Door shut on him (S03E23)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E02",
+    "text": "Breakup."
+   }
+  ],
+  "end_status": "Over.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s02",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "leonard--priya-koothrappali",
+  "a": "leonard",
+  "b": "priya-koothrappali",
+  "type": "romantic",
+  "first_meeting": "Raj's sister; an earlier encounter years before is disclosed on her visit (S04E06).",
+  "a_to_b": "Leonard hides it from Raj, then lets her manage his clothes and friendships, including cutting off Penny (S04E18).",
+  "b_to_a": "Priya is confident and controlling, uses legal skill to win his household fights (S04E21) and accepts his near-cheating (S05E07).",
+  "shared": "Secrecy, long distance.",
+  "tension": "Penny; Raj; distance.",
+  "influence": "Her presence makes Penny face her feelings (INFERRED).",
+  "trust_power": "She leads.",
+  "jokes": "Long-distance video calls.",
+  "by_season": {
+   "S4": "Affair and relationship (S04E06, S04E16).",
+   "S5": "Distance and end (S05E02, S05E07)."
+  },
+  "turning_points": [
+   {
+    "episode": "S04E18",
+    "text": "She asks him to stop seeing Penny."
+   },
+   {
+    "episode": "S05E07",
+    "text": "Confession; breakup follows by S05E08."
+   }
+  ],
+  "end_status": "Ended.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s04",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "leonard--stephanie-barnett",
+  "a": "leonard",
+  "b": "stephanie-barnett",
+  "type": "romantic",
+  "first_meeting": "Howard's date who prefers Leonard (S02E08).",
+  "a_to_b": "Leonard is flattered and swept along, then finds the pace too fast and cannot say so (S02E10).",
+  "b_to_a": "Stephanie takes initiative, stitches him up and effectively moves in (S02E09, S02E10).",
+  "shared": "Dating.",
+  "tension": "Speed; Sheldon's interference.",
+  "influence": "Shows his difficulty in refusing.",
+  "trust_power": "She leads.",
+  "jokes": "Sheldon gate-crashing dates.",
+  "by_season": {
+   "S2": "Relationship (S02E08-S02E10)."
+  },
+  "turning_points": [
+   {
+    "episode": "S02E10",
+    "text": "She has moved in."
+   }
+  ],
+  "end_status": "Ended; no on-screen breakup found (UNKNOWN).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "penny--zack-johnson",
+  "a": "penny",
+  "b": "zack-johnson",
+  "type": "romantic (past), platonic",
+  "first_meeting": "Before he is introduced to the group as her date (S03E23).",
+  "a_to_b": "Penny likes his ease but cannot unsee his slowness once she knows Leonard (S03E23); she returns briefly from loneliness (S04E11) and discovers a fake Vegas wedding was real (S07E09).",
+  "b_to_a": "Zack stays fond, reluctant to annul (S07E09), offers her a job (S10E22).",
+  "shared": "Past nights out, a brief marriage.",
+  "tension": "Leonard's jealousy.",
+  "influence": "He is the measure of the life she moved away from (INFERRED).",
+  "trust_power": "She leads.",
+  "jokes": "His misunderstandings.",
+  "by_season": {
+   "S3": "Introduced (S03E23).",
+   "S7": "Accidental marriage annulled (S07E09).",
+   "S12": "Donor request involves Leonard (S12E12, S12E15)."
+  },
+  "turning_points": [
+   {
+    "episode": "S07E09",
+    "text": "Annulment."
+   }
+  ],
+  "end_status": "Friendly; he is married to Marissa.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s04",
+   "wp-s07",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "penny--wyatt",
+  "a": "penny",
+  "b": "wyatt",
+  "type": "family",
+  "first_meeting": "Father; seen visiting (S04E09), discussed earlier (S02E15).",
+  "a_to_b": "Penny wants his approval enough to fake a reunion with Leonard (S04E09).",
+  "b_to_a": "Wyatt favours Leonard, is hurt by the deception and later says he will support her choice on children (S12E15).",
+  "shared": "Nebraska family.",
+  "tension": "Her choices; grandchildren (S12E03).",
+  "influence": "His reading of her draws out her doubts (S12E15).",
+  "trust_power": "Protective; growing acceptance.",
+  "jokes": "His rooting for Leonard.",
+  "by_season": {
+   "S4": "Visit (S04E09).",
+   "S10": "Ceremony (S10E01).",
+   "S12": "Children talk (S12E03, S12E15)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E15",
+    "text": "He sees she is conflicted."
+   }
+  ],
+  "end_status": "Close.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s04",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "penny--beverly-hofstadter",
+  "a": "penny",
+  "b": "beverly-hofstadter",
+  "type": "family (in-law)",
+  "first_meeting": "First visit; Penny ends up in tears after being analysed (S02E15).",
+  "a_to_b": "Penny is intimidated, then drinks with her (S03E11), then shouts back (S09E23) and becomes her confidant (S11E04).",
+  "b_to_a": "Beverly dismisses her as unaccomplished, is stung at missing the wedding (S09E23), then praises her above other in-laws (S11E04).",
+  "shared": "Leonard.",
+  "tension": "Condescension.",
+  "influence": "Penny becomes a bridge between mother and son.",
+  "trust_power": "Penny gains standing by refusing to be cowed.",
+  "jokes": "Instant analysis.",
+  "by_season": {
+   "S2": "Tears (S02E15).",
+   "S9": "Confrontation (S09E23).",
+   "S11": "Friendship (S11E04)."
+  },
+  "turning_points": [
+   {
+    "episode": "S09E23",
+    "text": "Honest fight leads to the second ceremony."
+   }
+  ],
+  "end_status": "Good.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s02",
+   "wp-s03",
+   "wp-s09",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "howard--debbie-wolowitz",
+  "a": "howard",
+  "b": "debbie-wolowitz",
+  "type": "family",
+  "first_meeting": "Mother; a voice through the house from the early episodes (S01E07).",
+  "a_to_b": "Howard shouts, complains and depends on her; leaving is hard (S04E16, S06E07). Her death devastates him (S08E15), and he shares the last food she cooked (S08E18).",
+  "b_to_a": "Debbie (voice only) feeds, nags and clings, fears his marriage and move (S06E01) and welcomes substitutes.",
+  "shared": "The house, food.",
+  "tension": "Independence.",
+  "influence": "His expectation of being mothered carries into marriage.",
+  "trust_power": "Mutual dependence; she controls.",
+  "jokes": "Shouting between rooms.",
+  "by_season": {
+   "S4": "Moving out fails (S04E16).",
+   "S6": "Move and calls from space (S06E01).",
+   "S8": "Death and last meal (S08E15, S08E18)."
+  },
+  "turning_points": [
+   {
+    "episode": "S08E15",
+    "text": "Her death."
+   }
+  ],
+  "end_status": "Ended by her death.",
+  "confidence": "CONFIRMED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s04",
+   "wp-s06",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "howard--sam-wolowitz",
+  "a": "howard",
+  "b": "sam-wolowitz",
+  "type": "family (absent)",
+  "first_meeting": "Left when Howard was 11; never appears.",
+  "a_to_b": "Howard carries abandonment, destroys an unread birthday letter and chooses to live with several possible versions (S06E19). Fatherhood raises fear of repeating him (S09E16).",
+  "b_to_a": "Sam's view is UNKNOWN; he signs over the house through lawyers without contact (S08E20).",
+  "shared": "Nothing direct.",
+  "tension": "Absence.",
+  "influence": "Shapes Howard's need for approval and his parenting fears (INFERRED).",
+  "trust_power": "None.",
+  "jokes": "The ALF doll (S03E17).",
+  "by_season": {
+   "S6": "Letter (S06E19).",
+   "S8": "House and half-brother (S08E20)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E19",
+    "text": "The group's invented contents comfort him."
+   }
+  ],
+  "end_status": "Never reconciled.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s03",
+   "wp-s06",
+   "wp-s08",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "howard--mike-rostenkowski",
+  "a": "howard",
+  "b": "mike-rostenkowski",
+  "type": "family (in-law)",
+  "first_meeting": "Feared by report before the first on-screen appearance (S05E23).",
+  "a_to_b": "Howard is afraid and tries to bond (S06E10, S07E09).",
+  "b_to_a": "Mike is gruff, unimpressed until space, then grudgingly warmer (S05E23).",
+  "shared": "Bernadette.",
+  "tension": "Politics, religion, masculinity.",
+  "influence": "Space flight earns some respect.",
+  "trust_power": "Mike dominant.",
+  "jokes": "Comfort that is not comforting.",
+  "by_season": {
+   "S5": "Approves the launch (S05E23).",
+   "S6": "Fishing (S06E10).",
+   "S7": "Football with Sheldon (S07E09)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E10",
+    "text": "Common ground."
+   }
+  ],
+  "end_status": "Wary acceptance.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s05",
+   "wp-s06",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "howard--josh-wolowitz",
+  "a": "howard",
+  "b": "josh-wolowitz",
+  "type": "family (half-brother)",
+  "first_meeting": "Josh arrives at the door (S08E20).",
+  "a_to_b": "Howard is hurt that his father had another family, then warms when admired.",
+  "b_to_a": "Josh is delighted to have an astronaut brother.",
+  "shared": "Father; similar humour.",
+  "tension": "What Josh represents.",
+  "influence": "Turns grievance into connection briefly.",
+  "trust_power": "Too new to judge.",
+  "jokes": "Shared crude humour.",
+  "by_season": {
+   "S8": "Single meeting (S08E20)."
+  },
+  "turning_points": [
+   {
+    "episode": "S08E20",
+    "text": "Hug."
+   }
+  ],
+  "end_status": "Never seen again.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "raj--emily-sweeney",
+  "a": "raj",
+  "b": "emily-sweeney",
+  "type": "romantic",
+  "first_meeting": "Met through online-dating contact; first appearance S07E17.",
+  "a_to_b": "Raj pursues eagerly, is uneasy with her darkness, hesitates to leave (S08E24) and ends it for Claire (S09E15).",
+  "b_to_a": "Emily is direct and macabre, resents Penny's history with him (S08E04) and refuses to take him back after the breakup.",
+  "shared": "Dating, shared nights.",
+  "tension": "His indecision; her edge.",
+  "influence": "Exposes his fear of being alone (INFERRED).",
+  "trust_power": "She is steadier.",
+  "jokes": "'Emily or Cinnamon' (S08E13).",
+  "by_season": {
+   "S7": "Start (S07E19, S07E24).",
+   "S9": "Break, overlap with Claire (S09E15, S09E21)."
+  },
+  "turning_points": [
+   {
+    "episode": "S09E15",
+    "text": "Raj ends it."
+   }
+  ],
+  "end_status": "Ended by S10.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s07",
+   "wp-s08",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "raj--lucy",
+  "a": "raj",
+  "b": "lucy",
+  "type": "romantic",
+  "first_meeting": "Meet at the comic store Valentine party (S06E16).",
+  "a_to_b": "Raj identifies with her shyness, then pushes her past her limits (S06E23, S06E24).",
+  "b_to_a": "Lucy likes him but flees pressure and ends it remotely (S06E24, STRONGLY SUPPORTED), later writes that she misses him (S07E19).",
+  "shared": "Social anxiety.",
+  "tension": "Pace.",
+  "influence": "The breakup coincides with Raj speaking to women sober (S06E24).",
+  "trust_power": "Fragile.",
+  "jokes": "Texting side by side (S06E18).",
+  "by_season": {
+   "S6": "Start and end (S06E16-S06E24).",
+   "S7": "Brief echo (S07E19, S07E20)."
+  },
+  "turning_points": [
+   {
+    "episode": "S06E24",
+    "text": "Breakup and Raj finds his voice."
+   }
+  ],
+  "end_status": "Ended (S07E20).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s06",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "raj--anu",
+  "a": "raj",
+  "b": "anu",
+  "type": "romantic (arranged)",
+  "first_meeting": "Arranged by Raj's father (S12E03).",
+  "a_to_b": "Raj accepts practicality, doubts trust (S12E11) and nearly follows her to London (S12E22).",
+  "b_to_a": "Anu is commanding and candid, proposes (S12E03), is patient about intimacy (S12E08) and takes a career post abroad.",
+  "shared": "Planned wedding.",
+  "tension": "Jealousy of an ex; not knowing each other.",
+  "influence": "Tests whether Raj will settle for less than romance.",
+  "trust_power": "She is the more decisive.",
+  "jokes": "Her efficiency.",
+  "by_season": {
+   "S12": "Engagement, rupture, London (S12E03, S12E11, S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E22",
+    "text": "Raj does not board."
+   }
+  ],
+  "end_status": "Apparently over (STRONGLY SUPPORTED).",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "raj--priya-koothrappali",
+  "a": "raj",
+  "b": "priya-koothrappali",
+  "type": "family",
+  "first_meeting": "Siblings; she visits (S04E06).",
+  "a_to_b": "Raj is protective and objects to her with Leonard (S04E16).",
+  "b_to_a": "Priya treats him as a younger sibling to be managed and overrules him.",
+  "shared": "Family, flat.",
+  "tension": "Leonard.",
+  "influence": "Her affair strains Raj's friendship.",
+  "trust_power": "She dominates (INFERRED).",
+  "jokes": "Teasing and tattling.",
+  "by_season": {
+   "S4": "Visit and stay (S04E06, S04E16).",
+   "S5": "Returns to India (S05E02)."
+  },
+  "turning_points": [
+   {
+    "episode": "S04E16",
+    "text": "Protest ignored."
+   }
+  ],
+  "end_status": "Family tie; her last appearance is a call around her breakup.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s04",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "raj--v-m-koothrappali",
+  "a": "raj",
+  "b": "v-m-koothrappali",
+  "type": "family",
+  "first_meeting": "Father, by webcam (S01E08).",
+  "a_to_b": "Raj flatters him for money (S08E22), then tries to live without it (S10E16).",
+  "b_to_a": "V.M. arranges matches, doubts Raj's path and blames Howard for his confidence (S11E10).",
+  "shared": "Allowance, marriage plans.",
+  "tension": "Money, control, divorce (S08E11).",
+  "influence": "Funds delay Raj's independence; arranges Anu.",
+  "trust_power": "Financial power with the father until S10.",
+  "jokes": "Video calls.",
+  "by_season": {
+   "S1": "Matchmaking (S01E08).",
+   "S8": "Divorce and allowance (S08E11, S08E22).",
+   "S10": "Raj refuses money (S10E16).",
+   "S12": "Arranges Anu (S12E03)."
+  },
+  "turning_points": [
+   {
+    "episode": "S10E16",
+    "text": "Financial independence attempt."
+   }
+  ],
+  "end_status": "Affectionate, less dependent.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s01",
+   "wp-s08",
+   "wp-s10",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "stuart--denise",
+  "a": "stuart",
+  "b": "denise",
+  "type": "romantic, professional",
+  "first_meeting": "He hires her as assistant manager (S11E21).",
+  "a_to_b": "Stuart is amazed to be liked and frightened of spoiling it (S12E11).",
+  "b_to_a": "Denise is confident about comics, teases him, asks him to move in (S12E11).",
+  "shared": "Store.",
+  "tension": "His fear of commitment.",
+  "influence": "Gives Stuart a home of his own.",
+  "trust_power": "He is boss on paper; she is surer.",
+  "jokes": "His orange tan (S12E02).",
+  "by_season": {
+   "S11": "Hire and wedding date (S11E21, S11E24).",
+   "S12": "Move in (S12E11, S12E22)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E22",
+    "text": "They move in together."
+   }
+  ],
+  "end_status": "Together.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s11",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "stuart--debbie-wolowitz",
+  "a": "stuart",
+  "b": "debbie-wolowitz",
+  "type": "platonic, professional (caregiver)",
+  "first_meeting": "He becomes her live-in helper after her injury and his store fire (S07E24).",
+  "a_to_b": "Stuart finds shelter, food and mothering.",
+  "b_to_a": "Debbie (voice only) dotes on him and sets him up with Jeanie (S08E08).",
+  "shared": "Household.",
+  "tension": "Howard's jealousy.",
+  "influence": "Gives Stuart security; displaces Howard.",
+  "trust_power": "Mutual need.",
+  "jokes": "Sounds like a couple to Howard.",
+  "by_season": {
+   "S8": "Care and death (S08E08, S08E15)."
+  },
+  "turning_points": [
+   {
+    "episode": "S08E15",
+    "text": "Her death ends it."
+   }
+  ],
+  "end_status": "Ended by her death.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s07",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "mary-cooper--beverly-hofstadter",
+  "a": "mary-cooper",
+  "b": "beverly-hofstadter",
+  "type": "antagonistic",
+  "first_meeting": "Both in town for their sons' award (S08E23).",
+  "a_to_b": "Mary resents her faith being called superstition.",
+  "b_to_a": "Beverly treats Mary's belief and methods as inferior yet briefly reconsiders.",
+  "shared": "Rival styles of mothering.",
+  "tension": "Religion; Alfred (S10E01).",
+  "influence": "Each exposes the other's blind spot.",
+  "trust_power": "No trust.",
+  "jokes": "Mothers competing.",
+  "by_season": {
+   "S8": "Quarrel and truce (S08E23).",
+   "S9": "Coolness; Alfred (S09E24)."
+  },
+  "turning_points": [
+   {
+    "episode": "S09E24",
+    "text": "Alfred shifts to Mary."
+   }
+  ],
+  "end_status": "Strained.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s08",
+   "wp-s09",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "mary-cooper--alfred-hofstadter",
+  "a": "mary-cooper",
+  "b": "alfred-hofstadter",
+  "type": "platonic, possibly romantic",
+  "first_meeting": "Second-wedding visit (S09E24).",
+  "a_to_b": "Mary enjoys his courtesy toward her faith.",
+  "b_to_a": "Alfred enjoys an ally against Beverly.",
+  "shared": "Dislike of Beverly.",
+  "tension": "Sons' alarm.",
+  "influence": "Small.",
+  "trust_power": "Easy warmth.",
+  "jokes": "Stepbrother panic.",
+  "by_season": {
+   "S9": "Leave dinner together (S09E24).",
+   "S10": "Deny anything happened; plan visits (S10E01)."
+  },
+  "turning_points": [
+   {
+    "episode": "S10E01",
+    "text": "Plan to keep in touch."
+   }
+  ],
+  "end_status": "Friendly; extent UNKNOWN.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s09",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "amy--mrs-fowler",
+  "a": "amy",
+  "b": "mrs-fowler",
+  "type": "family",
+  "first_meeting": "Mother; seen by webcam (S04E05).",
+  "a_to_b": "Amy fears her and keeps distance, using Sheldon as excuse (S12E08).",
+  "b_to_a": "Mrs. Fowler is controlling and punitive, yet wants to see her daughter.",
+  "shared": "Upbringing.",
+  "tension": "The sin closet (S09E03); control.",
+  "influence": "Explains Amy's hunger for friends (INFERRED).",
+  "trust_power": "Parental control, slowly weakened.",
+  "jokes": "Penny forced onto the phone (S09E03).",
+  "by_season": {
+   "S9": "Penny confronts her by phone (S09E03).",
+   "S11": "Wedding (S11E24).",
+   "S12": "Invitation after Sheldon's advice (S12E08)."
+  },
+  "turning_points": [
+   {
+    "episode": "S12E08",
+    "text": "Amy reaches out."
+   }
+  ],
+  "end_status": "Tentative thaw.",
+  "confidence": "STRONGLY SUPPORTED",
+  "sources": [
+   "fandom-characters",
+   "fandom-episodes",
+   "wp-s04",
+   "wp-s09",
+   "wp-s11",
+   "wp-s12"
+  ]
+ }
+]
