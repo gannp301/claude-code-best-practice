@@ -97,6 +97,12 @@
 |---|---|---|---|---|
 | drink | Drinks tall glasses of whiskey | [S09E14](../episodes/season-09/README.md#s09e14) | CONFIRMED | fandom-episodes, wp-s09 |
 
+## Mike Rostenkowski
+
+| Topic | Preference | Episode | Class | Sources |
+|---|---|---|---|---|
+| sport | Enjoys football and beer | [S07E09](../episodes/season-07/README.md#s07e09) | CONFIRMED | wp-s07, fandom-episodes |
+
 ## Penny
 
 | Topic | Preference | Episode | Class | Sources |
