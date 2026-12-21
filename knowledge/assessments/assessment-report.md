@@ -1,0 +1,47 @@
+# Assessment Report
+
+[Back to index](../MASTER_INDEX.md)
+
+## Round 1: 2026-12-21
+
+A fresh agent answered 91 questions using only `kb.py` and the files it pointed to. It was told not to use memory, the web or the answer file, and to answer NOT FOUND when the base had no support. The answers were then graded by hand against the key.
+
+| Set | Asked | Correct | Not found | Wrong |
+|---|---|---|---|---|
+| Independent, written by an outside trivia site | 36 | 32 (89%) | 4 | 0 |
+| Own questions, 5 from each of 11 categories | 55 | 54 (98%) | 0 | 1 |
+
+### What was missed
+
+| Question | Cause | Action |
+|---|---|---|
+| Laundry-room sign wording | Not in the sources used | Logged as a gap |
+| Real food on set | Production detail not covered | Logged as a gap |
+| Franchise Jim Parsons had not watched | Not covered, and the quiz claim is unverified | Logged as a gap |
+| Season it became CBS's top show | Not covered; Wikipedia only partly supports the quiz answer | Added what Wikipedia says, logged as a gap |
+| Nut that harms Howard | Ambiguous question: peanuts in S01E16, pistachios in S09E21 | Question reworded |
+
+## How far to trust these scores
+
+- The 98% shows that records can be found again. It does **not** show they are right, because the questions came from the same records.
+- The independent score is the better signal, but it rests on 36 mostly easy questions from one site of modest reliability.
+- The rule against using memory was an instruction, not something enforced. Some easy independent answers could reflect the model's own knowledge.
+- No difficult independent set has been used yet.
+- Interpretive questions (psychology, predictions) were graded for agreement with the base, not against an outside expert.
+
+This is evidence of good coverage and retrieval. It is not evidence of mastery.
+
+## Other checks
+
+- **Structure:** `kb.py validate` checks ids, sources, episode references, claim classes, season lengths and links.
+- **Originality:** of about 21,000 episode strings, 43 shared nine or more consecutive words with a source, mostly names and lists.
+- **Accuracy sample:** four episodes chosen at random (S01E08, S04E17, S08E15, S11E09) were compared with their source text by hand. No errors were found in the main storylines or the facts checked.
+
+## Repeat the test
+
+```
+python3 knowledge/tools/quiz.py draw 40 /tmp/set.json independent
+python3 knowledge/tools/quiz.py key /tmp/set.json
+```
+
+Give the drawn file to a fresh agent with the rules above, grade it, then append to `data/assessment-results.json` and run `kb.py build`.
