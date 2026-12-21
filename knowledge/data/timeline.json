@@ -1701,6 +1701,166 @@
  },
  {
   "id": "T0133",
+  "date": "1952",
+  "sort": "1952",
+  "event": "George Cooper Sr. born",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0134",
+  "date": "13 January 1956",
+  "sort": "1956-01",
+  "event": "Mary born to Constance and Charlie Tucker",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0135",
+  "date": "c. 1974",
+  "sort": "1974",
+  "event": "Mary and George meet; Mary becomes pregnant and they marry",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0136",
+  "date": "1975",
+  "sort": "1975",
+  "event": "Georgie born",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "expanded",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "T0137",
+  "date": "26 February 1980",
+  "sort": "1980-02",
+  "event": "Twins Sheldon and Missy born",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-sheldon",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0138",
+  "date": "c. 1985",
+  "sort": "1985",
+  "event": "Pop-Pop (Meemaw's husband) dies; Sheldon asks Santa to bring him back",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "episode": "S06E11"
+ },
+ {
+  "id": "T0139",
+  "date": "autumn 1989",
+  "sort": "1989-09",
+  "event": "Young Sheldon opens: Sheldon, nine, starts high school in Medford",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "T0140",
+  "date": "c. 1993",
+  "sort": "1993",
+  "event": "Sheldon's Thanksgiving memory of his father and a Dallas football game",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "episode": "S07E09"
+ },
+ {
+  "id": "T0141",
+  "date": "1994",
+  "sort": "1994",
+  "event": "George Sr. dies of a heart attack after a Rice University job offer (YS version)",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "expanded",
+  "sources": [
+   "wp-ys",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0142",
+  "date": "c. 1994",
+  "sort": "1994-06",
+  "event": "Sheldon, 14, leaves for graduate study at Caltech (YS finale)",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "T0143",
+  "date": "mid-1990s",
+  "sort": "1995",
+  "event": "Georgie and Mandy raise CeeCee while living with her parents",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-gm"
+  ]
+ },
+ {
+  "id": "T0144",
+  "date": "2018",
+  "sort": "2018-05",
+  "event": "Sheldon reconciles with adult Georgie, owner of Dr. Tire stores",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s11"
+  ],
+  "episode": "S11E23"
+ },
+ {
+  "id": "T0145",
+  "date": "2019",
+  "sort": "2019-05",
+  "event": "Sheldon gets texts from Meemaw, Mary, Missy, George and George's two ex-wives after the Nobel news",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ],
+  "episode": "S12E23"
+ },
+ {
+  "id": "T0146",
+  "date": "unnamed later year",
+  "sort": "2030",
+  "event": "Adult Sheldon writes a memoir; he and Amy have son Leonard and a daughter",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "T0147",
   "date": "2003",
   "sort": "2003",
   "event": "Leonard moves into 4A, signs the Roommate Agreement; elevator destroyed",
