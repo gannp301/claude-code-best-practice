@@ -397,7 +397,7 @@ def main(argv):
             print(f"\n{label} ({len(rows)}):")
             print("\n".join(rows[:limit]))
             if limit and len(rows) > limit:
-                print(f"... {len(rows) - limit} more: kb.py character {c} WORD ('' lists all)")
+                print(f"... {len(rows) - limit} more: kb.py character {c} WORD")
         print("\nRelationships:", ", ".join(r["id"] for r in kb.relationships if c in (r["a"], r["b"])))
     elif cmd == "relationship":
         pair = {kb.resolve(args[0]), kb.resolve(args[1])}
