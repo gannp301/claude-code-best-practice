@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Back from three months at the North Pole, Sheldon believes he has found magnetic monopoles, until Howard and Raj admit the positive readings were static faked with an electric can opener, a plan Leonard devised because Sheldon was unbearable. Having already announced the result, Sheldon must retract it, resigns and flees to his mother in Texas, and the guys follow to bring him home.",
@@ -130,6 +131,10 @@
     "character": "sheldon",
     "why": "Monopole 'discovery' exposed as faked"
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "John Ross Bowie as Barry Kripke"
   ]
  },
  {
@@ -147,7 +152,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny's first night is merely 'fine', and after Sheldon repeats this in front of Penny they argue and get very drunk to loosen up, ending the night sick. Following Sheldon's advice that they can go back to being friends, they agree to, then immediately start kissing and sleep together again.",
@@ -245,6 +251,9 @@
     "character": "penny",
     "why": "Relationship with Leonard survives its first crisis"
    }
+  ],
+  "guest_cast": [
+   "Lewis Black as Professor Crawley"
   ]
  },
  {
@@ -262,7 +271,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With her bed broken, Penny stays at the guys' apartment, and Sheldon secretly uses chocolates as positive reinforcement to train away habits he dislikes. Leonard catches on and objects, until Penny leads him back to her place and Sheldon notes that sex is a stronger reward than chocolate.",
@@ -355,6 +365,11 @@
     "fact": "Designs components for the International Space Station",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Molly Morgan as Bethany",
+   "Sarah Buehler as Sarah",
+   "Andy Mackenzie as Skeeter"
   ]
  },
  {
@@ -372,7 +387,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj's trans-Neptunian object research has stalled and his grant is gone, so without a new job he must return to India. After he ruins an interview for Professor Laughlin's team by drinking sherry and making a crude remark to Dr. Millstone, he grudgingly goes to work for Sheldon on dark matter; they clash, Raj quits, and Sheldon concedes Raj was right so he will return.",
@@ -471,6 +487,11 @@
     "character": "raj",
     "why": "Loses his grant and starts working for Sheldon, avoiding deportation"
    }
+  ],
+  "guest_cast": [
+   "Elizabeth Bogush as Dr. Catherine Millstone",
+   "Oliver Muirhead as Professor Laughlin",
+   "Elena Campbell-Martinez as Cleaning Lady"
   ]
  },
  {
@@ -488,7 +509,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard invokes a 2004 pact requiring whoever first had a hot girlfriend to set the other up, so a reluctant Penny brings her coworker Bernadette on a double date. The two have nothing in common until they bond over overbearing mothers and agree to meet each other's families.",
@@ -640,6 +662,11 @@
     "character": "sheldon",
     "why": "Feud with Wil Wheaton begins on screen"
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Kevin Sussman as Stuart Bloom",
+   "Melissa Rauch as Bernadette Rostenkowski-Wolowitz"
   ]
  },
  {
@@ -657,7 +684,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny leaves Leonard out of her Nebraska football watch party, so he asks to come and has Sheldon, who learned football from his father, tutor him. Leonard is so awkward at the party that Penny sends him off to fly kites with Sheldon, and he gladly goes.",
@@ -741,6 +769,10 @@
     "fact": "Has a brother in India who sent him a patang kite",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Zachary Abel as Todd",
+   "Jason Mesches as Denny"
   ]
  },
  {
@@ -758,7 +790,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard objects when Penny lets Justin, a guitarist friend she dated once or twice, sleep on her couch without asking. Their fights, plus quarrels involving Howard and Raj, send Sheldon fleeing because they recall his parents' battles, and Leonard and Penny end up coaxing him home like parents, bribing him with a robot and a comic.",
@@ -862,6 +895,10 @@
     "character": "leonard",
     "why": "First major fight with Penny as a couple"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -879,7 +916,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there obeying every rule, fills in her forms, and brings her home drugged, ending with a two-part round of Soft Kitty.",
@@ -1025,7 +1063,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette asks Howard where things are going; after a week of silence and a Katee Sackhoff bath fantasy, he abruptly proposes after three dates and no sex, and she refuses. He wins her back by singing a reworked 'Bernadette' at the Cheesecake Factory.",
@@ -1138,6 +1177,13 @@
     "character": "bernadette",
     "why": "Name spoken and relationship continues"
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Melissa Rauch as Bernadette Rostenkowski-Wolowitz",
+   "Katee Sackhoff as Herself",
+   "Ira Flatow as Himself"
   ]
  },
  {
@@ -1155,7 +1201,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette's interest in Leonard's physics experiment makes Howard jealous, and Penny, unable to talk about Leonard's work, secretly asks Sheldon to teach her physics. Howard learns to own his jealousy and apologize, and Penny parrots a sharp critique of the experiment that stuns the table.",
@@ -1251,6 +1298,10 @@
     "character": "penny",
     "why": "Makes a real effort to understand Leonard's work"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Melissa Rauch as Bernadette Rostenkowski-Wolowitz"
   ]
  },
  {
@@ -1268,7 +1319,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Beverly Hofstadter visits at Christmas, and Leonard finds he hasn't told Penny she was coming or told Beverly about Penny, while Sheldon knows more family news than he does: the divorce, her surgery and the dog's death. Penny and Beverly get drunk together, the relationship comes out, and Beverly kisses Sheldon.",
@@ -1360,6 +1412,9 @@
     "character": "penny",
     "why": "Relationship revealed to Beverly"
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter"
   ]
  },
  {
@@ -1377,7 +1432,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard mocks Penny for trusting a psychic who says a haircut will land her a national commercial, and the fight spills over a double date until he agrees to see the psychic. Meanwhile Raj bribes Sheldon to be his wingman at a university mixer, winning Abby for Raj and Martha for Sheldon.",
@@ -1479,6 +1535,12 @@
     "character": "leonard",
     "why": "Belief clash with Penny"
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette Rostenkowski-Wolowitz",
+   "Danica McKellar as Abby",
+   "Jen Drohan as Martha",
+   "David Trice as Waiter"
   ]
  },
  {
@@ -1496,7 +1558,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The apartment is burgled of TVs, computers, drives and consoles, and Sheldon, terrified, barricades himself, has a security system installed that ends up electrocuting him, and decides to move to Bozeman, Montana. He is robbed of his bags the moment he arrives and comes straight home.",
@@ -1594,6 +1657,10 @@
     "character": "sheldon",
     "why": "Burglary drives him to move to Montana"
    }
+  ],
+  "guest_cast": [
+   "Julio Oscar Mechoso as Officer Hackett",
+   "Artie O'Daly as Young Man"
   ]
  },
  {
@@ -1611,7 +1678,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Obsessed for days with why electrons behave as massless in graphene, Sheldon decides, like Einstein at the patent office, that menial work will free his mind, and ends up waiting tables unpaid at the Cheesecake Factory. A dropped stack of plates shows him the electrons act as waves and he rushes off to finish.",
@@ -1713,6 +1781,11 @@
     "character": "sheldon",
     "why": "Famous graphene obsession and ball pit episode"
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette Rostenkowski-Wolowitz",
+   "Yeardley Smith as Sandy",
+   "Kevin Brief as Glen"
   ]
  },
  {
@@ -1730,7 +1803,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard gets a trip to see the Large Hadron Collider with one guest and picks Penny for a Valentine's Day trip, though Sheldon invokes the roommate agreement and campaigns to go instead. Penny catches the flu, Leonard relents, but Sheldon has caught it too from hugging her, so Raj goes.",
@@ -1842,7 +1916,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon finds a summons: Penny told authorities he was driving when a camera caught her car running a red light in S03E08, and the court date clashes with Stan Lee's signing. He insults the judge and is jailed until he apologizes, then Penny gets Stan Lee's address and the visit ends in a restraining order, which delights him.",
@@ -1951,6 +2026,12 @@
     "character": "sheldon",
     "why": "Jailed and meets Stan Lee"
    }
+  ],
+  "guest_cast": [
+   "Stan Lee as Himself",
+   "Kevin Sussman as Stuart Bloom",
+   "Steve Paymer as Judge Taylor",
+   "Marcus Folmar as Guard"
   ]
  },
  {
@@ -1968,7 +2049,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "A garage-sale box turns up a One Ring said to be a real Lord of the Rings film prop, and the four fight over whether to return it, sell it or keep it, ending in a hours-long holding contest. Leonard claims he mailed it to Peter Jackson to save the friendships, but has actually hidden it.",
@@ -2076,6 +2158,9 @@
     "character": "howard",
     "why": "Father's departure first revealed"
    }
+  ],
+  "guest_cast": [
+   "Frank Maharajh as Venkatesh"
   ]
  },
  {
@@ -2093,7 +2178,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon wins the Chancellor's Award for Science but must give a speech to a large crowd, which terrifies him, so his friends coach him. At the banquet Penny's wine gets him drunk and he jokes, sings 'The Elements', drops his trousers and moons the audience, and the video spreads on YouTube.",
@@ -2221,14 +2307,15 @@
   "title": "The Wheaton Recurrence",
   "air_date": "2010-04-12",
   "director": "Mark Cendrowski",
-  "writer": "Story: Chuck Lorre & Steven Molaro & Nicole Lorre & Jessica Ambrosetti; Teleplay: Bill Prady & Dave Goetsch & Jim Reynolds & Maria Ferrari",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Nicole (Nikki) Lorre & Jessica Ambrosetti; Teleplay: Bill Prady & Dave Goetsch & Jim Reynolds & Maria Ferrari",
   "us_viewers_millions": "13.39",
   "production_code": "3X5569",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard tells Penny he loves her and she can only say 'thank you'. The awkwardness wrecks two bowling matches against Stuart's team with Wil Wheaton, who nudges Penny with a story of his own to split them and win; Penny walks out and the couple break up.",
@@ -2332,6 +2419,10 @@
     "character": "penny",
     "why": "Cannot say it back; breakup"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "Wil Wheaton as Himself"
   ]
  },
  {
@@ -2349,7 +2440,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After the breakup Sheldon keeps seeing Penny, sneaking over for hot-dog spaghetti despite Howard's warning that he cannot be friends with both. Leonard and Penny then agree to be friends and end up looking after Sheldon like divorced parents.",
@@ -2457,7 +2549,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's long-time correspondent, Princeton cosmologist Elizabeth Plimpton, stays at the apartment and seduces Leonard the first night, upsetting both Penny and Sheldon. She then moves on to Raj and proposes a foursome with him, Leonard and Howard, which falls through when Raj locks the others out.",
@@ -2554,6 +2647,9 @@
     "character": "raj",
     "why": "Rare successful hookup"
    }
+  ],
+  "guest_cast": [
+   "Judy Greer as Dr. Elizabeth Plimpton"
   ]
  },
  {
@@ -2571,7 +2667,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "A thermostat fight sends Leonard to Penny's couch, where he recounts moving in with Sheldon in 2003: the interview, the Roommate Agreement and the first meeting with Sheldon for Howard and Raj. He explains that a botched rocket-fuel experiment wrecked the elevator and that Sheldon saved his life and kept it secret.",
@@ -2708,6 +2805,13 @@
     "character": "leonard",
     "why": "How he met Sheldon and why he stayed"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Ally Maki as Joyce Kim",
+   "Steven Yeun as Sebastian",
+   "Ajgie Kirkland as Louie",
+   "Ed Lieberman as Announcer (v.o)"
   ]
  },
  {
@@ -2725,7 +2829,8 @@
   "sources": [
    "tvmaze",
    "wp-s03",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "While the guys bounce a laser off a retroreflector on the Moon from the roof, Penny's dim date Zack embarrasses her, and she drunkenly blames Leonard for ruining her tolerance for idiots and sleeps with him. Meanwhile Howard and Raj secretly put Sheldon on a dating site and it matches him with Amy Farrah Fowler, who turns out to share his quirks.",
@@ -2880,6 +2985,12 @@
     "character": "leonard",
     "why": "Post-breakup night with Penny"
    }
+  ],
+  "guest_cast": [
+   "Sara Gilbert as Leslie Winkle",
+   "Mayim Bialik as Amy Farrah Fowler",
+   "Brian Thomas Smith as Zack",
+   "Lauri Johnson as Mrs. Gunderson"
   ]
  }
 ]
