@@ -1,0 +1,5842 @@
+[
+ {
+  "id": "beverly-hofstadter",
+  "name": "Beverly Hofstadter",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Ph.D.",
+   "M.D."
+  ],
+  "actor": "Christine Baranski",
+  "first_episode": "S02E15",
+  "summary": "Analytical Neuroscientist  Psychiatrist  Author",
+  "origin": "New Jersey",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "bernadette",
+  "name": "Bernadette Rostenkowski-Wolowitz",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Bernadette",
+   "Bernie"
+  ],
+  "actor": "Melissa Rauch (TBBT)AJ Coggeshall (YS S2E22)",
+  "summary": "Beauty Pageant Contestant (formerly)",
+  "origin": "Yorba Linda, California",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/bernadette-rostenkowski-wolowitz.md"
+ },
+ {
+  "id": "barry-kripke",
+  "name": "Barry Kripke",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Bawwy"
+  ],
+  "actor": "John Ross Bowie",
+  "summary": "Physicist",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "angela-page",
+  "name": "Angela Page",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Eliza Dushku",
+  "first_episode": "S04E07",
+  "summary": "FBI Special Agent",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alicia",
+  "name": "Alicia",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Valerie Azlynn",
+  "first_episode": "S02E19",
+  "summary": "Actress",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alfred-hofstadter",
+  "name": "Alfred Hofstadter",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Wrinkled Old Bastard"
+  ],
+  "actor": "Judd Hirsch",
+  "summary": "Anthropologist",
+  "origin": "Possibly New Jersey",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "brian-greene",
+  "name": "Brian Greene",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Brian Greene",
+  "first_episode": "S04E20",
+  "summary": "Theoretical Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "althea-davis",
+  "name": "Althea Davis",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Vernee Watson",
+  "summary": "Nurse",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "abby",
+  "name": "Abby",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Danica McKellar",
+  "first_episode": "S03E12",
+  "summary": "Caltech grad student or faculty",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alice",
+  "name": "Alice",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Courtney Ford",
+  "first_episode": "S05E07",
+  "summary": "Comic book artist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alex-jensen",
+  "name": "Alex Jensen",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Egg Salad Sandwich",
+   "Tondelaya Della Ventimiglia"
+  ],
+  "actor": "Margo Harshman",
+  "first_episode": "S06E03",
+  "summary": "Research Assistant",
+  "origin": "Des Moines, Iowa",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "albino-bob",
+  "name": "Albino Bob",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bethany",
+  "name": "Bethany",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "arthur-jeffries",
+  "name": "Arthur Jeffries",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Professor Proton",
+   "Professor Proton"
+  ],
+  "actor": "Bob Newhart",
+  "first_episode": "S06E22",
+  "summary": "TV Science Educator/Children's Party Entertainer",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "bill-nye",
+  "name": "Bill Nye",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [
+   "*Bill Nye"
+  ],
+  "actor": "Bill Nye",
+  "first_episode": "S07E07",
+  "summary": "Science Educator, former Engineer",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "bert-kibbler",
+  "name": "Bert Kibbler",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Bert"
+  ],
+  "actor": "Brian Posehn",
+  "summary": "Geologist",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "blaine",
+  "name": "Blaine",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Tyler J. Olson",
+  "first_episode": "S02E03",
+  "summary": "Scientist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "angela-season-4",
+  "name": "Angela (Season 4)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Tiffany Dupont",
+  "first_episode": "S04E22",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "aunt-marion",
+  "name": "Aunt Marion",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bloom",
+  "name": "Bloom",
+  "tier": "minor",
+  "canon": "uncertain",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bernadettes-unnamed-siblings",
+  "name": "Bernadette's unnamed siblings",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bernadettes-grandmother",
+  "name": "Bernadette's Grandmother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "albert-einstein",
+  "name": "Albert Einstein",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Theoretical Physicist; mentioned only",
+  "origin": "Ulm, Baden-Wurttemberg, Germany",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "betty-wolowitz",
+  "name": "Betty Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "amys-uncle",
+  "name": "Amy's Uncle",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "amys-unnamed-male-cousin",
+  "name": "Amy's Unnamed Male Cousin",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "barbara-chen",
+  "name": "Barbara Chen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "first_episode": "S10E02",
+  "summary": "Zangen Employee (Retrovirus Department); mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "amys-grandmother",
+  "name": "Amy's Grandmother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "billy-sparks",
+  "name": "Billy Sparks",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Billy"
+  ],
+  "actor": "Wyatt McClure",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "amy",
+  "name": "Amy Farrah Fowler",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Amy",
+   "Gollum",
+   "Flakey",
+   "Fester",
+   "Hotsy-Totsy from Glendale",
+   "Smart-face",
+   "Spaghetti Squash"
+  ],
+  "actor": "Mayim Bialik (TBBT, SFTSTU)",
+  "summary": "NeurobiologistPsychiatrist (alternate universe)",
+  "origin": "Glendale, California",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/amy-farrah-fowler.md"
+ },
+ {
+  "id": "bill-gates",
+  "name": "Bill Gates",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "summary": "Businessman  Founder of Microsoft Corporation  Investor  Author  Philanthropist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "anu",
+  "name": "Anu",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Rati Gupta",
+  "first_episode": "S12E03",
+  "summary": "Hotel Concierge",
+  "origin": "India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "adoot-koothrappali",
+  "name": "Adoot Koothrappali",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alf",
+  "name": "ALF",
+  "tier": "guest-stars",
+  "canon": "expanded",
+  "aliases": [
+   "ALF",
+   "Alf"
+  ],
+  "actor": "Paul Fusco",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "aunt-barbara",
+  "name": "Aunt Barbara",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "brenda-sparks",
+  "name": "Brenda Sparks",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Melissa Peterman (Young Sheldon)",
+  "summary": "Bowling Alley Employee",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bobbi-sparks",
+  "name": "Bobbi Sparks",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Ella Allan and Mia Allan (Young Sheldon)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "barry-swanson",
+  "name": "Barry Swanson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Josh Cooke",
+  "summary": "Dentist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "amanda-mcallister",
+  "name": "Amanda McAllister",
+  "tier": "family",
+  "canon": "expanded",
+  "aliases": [
+   "Mandy",
+   "Mandy"
+  ],
+  "actor": "Emily Osment",
+  "summary": "Weatherwoman",
+  "origin": "Oklahoma, USA",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "bob",
+  "name": "Bob",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jeff Pride",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "andy-season-6",
+  "name": "Andy (Season 6)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jeremy Guskin",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "amber",
+  "name": "Amber",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Lucy Loken",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bruce",
+  "name": "Bruce",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "barbara-season-6",
+  "name": "Barbara (season 6)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jill Basey",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "audrey-mcallister",
+  "name": "Audrey McAllister",
+  "tier": "family",
+  "canon": "expanded",
+  "aliases": [
+   "Lil' Hicks"
+  ],
+  "actor": "Rachel Bay Jones",
+  "summary": "Tire Shop Owner",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "bryan-larkin",
+  "name": "Bryan Larkin",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jordan Leer",
+  "summary": "Student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "beth",
+  "name": "Beth",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Casey Wilson",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bev",
+  "name": "Bev",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bucky",
+  "name": "Bucky",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Paco",
+  "summary": "The Sparks' Family dog (presumably temporarily)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "debbie-wolowitz",
+  "name": "Debbie Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Ma"
+  ],
+  "actor": "Carol Ann Susi (TBBT)Pamela Adlon (Young Sheldon)",
+  "summary": "Homemaker",
+  "origin": "New Jersey",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "dennis-kim",
+  "name": "Dennis Kim",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Austin Lee",
+  "first_episode": "S01E12",
+  "summary": "Physics Doctoral Candidate",
+  "origin": "North Korea",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "david-underhill",
+  "name": "David Underhill",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Michael Trucco",
+  "first_episode": "S02E11",
+  "summary": "Experimental Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "christy-vanderbel",
+  "name": "Christy Vanderbel",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "The Whore of Omaha"
+  ],
+  "actor": "Brooke D'Orsay",
+  "first_episode": "S01E07",
+  "summary": "Unknown",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "cheryl",
+  "name": "Cheryl",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Erin Allin O'Reilly",
+  "first_episode": "S01E06",
+  "summary": "Waitress",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "catherine-millstone",
+  "name": "Catherine Millstone",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Elizabeth Bogush",
+  "first_episode": "S03E04",
+  "summary": "Astronomer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dale",
+  "name": "Dale",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Josh Brener",
+  "first_episode": "S05E10",
+  "summary": "Cashier at The Comic Center of Pasadena",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "captain-sweatpants",
+  "name": "Captain Sweatpants",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Ian Scott Rudolph",
+  "first_episode": "S02E20",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dmitri",
+  "name": "Dmitri",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Adam Gregor",
+  "first_episode": "S01E13",
+  "summary": "Janitor/Physicist",
+  "origin": "Russia",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "building-manager",
+  "name": "Building Manager",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Building Manager; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "doctor-patel-the-big-bang-theory",
+  "name": "Doctor Patel (The Big Bang Theory)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dimitri-rezinov",
+  "name": "Dimitri Rezinov",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Pasha D. Lychnikoff",
+  "first_episode": "S05E24",
+  "summary": "Cosmonaut",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "buzz-aldrin",
+  "name": "Buzz Aldrin",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Himself",
+  "first_episode": "S06E05",
+  "summary": "Astronaut",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cole",
+  "name": "Cole",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Ryan Cartwright",
+  "first_episode": "S06E08",
+  "summary": "Student",
+  "origin": "England",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cinnamon",
+  "name": "Cinnamon",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Attack Tribble"
+  ],
+  "first_episode": "S05E20",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "chen",
+  "name": "Chen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "James Hong",
+  "first_episode": "S01E07",
+  "summary": "Restaurant manager",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cosmetics-counter-customer",
+  "name": "Cosmetics Counter Customer",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Mitzi McCall",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dan",
+  "name": "Dan",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Stephen Root",
+  "first_episode": "S08E01",
+  "summary": "Zangen employee or director/president",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "doctor-morelli",
+  "name": "Doctor Morelli",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Primatologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "doctor-gustafson",
+  "name": "Doctor Gustafson",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Primatologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "david-gibbs",
+  "name": "David Gibbs",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Dave"
+  ],
+  "actor": "Stephen Merchant",
+  "first_episode": "S09E07",
+  "summary": "Math teacher",
+  "origin": "England",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "claire",
+  "name": "Claire",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Alessandra Torresani",
+  "first_episode": "S09E14",
+  "summary": "Screenwriter and Bartender",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "chinese-sheldon",
+  "name": "Chinese Sheldon",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Howard Chan",
+  "first_episode": "S01E09",
+  "summary": "Scientist (likely)",
+  "origin": "China",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "chinese-leonard",
+  "name": "Chinese Leonard",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Talbott Lin",
+  "first_episode": "S01E09",
+  "summary": "Scientist (likely)",
+  "origin": "China",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "david-gibbss-ex-wife",
+  "name": "David Gibbs's Ex-wife",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Mrs. Gibbs"
+  ],
+  "summary": "Unknown; mentioned only",
+  "origin": "England",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "dilip",
+  "name": "Dilip",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cooper-dog",
+  "name": "Cooper Dog",
+  "tier": "family",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Possibly Texas}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dans-grandson",
+  "name": "Dan's grandson",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Student; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "captain-sweatpants-son",
+  "name": "Captain Sweatpants' Son",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "claires-boyfriend",
+  "name": "Claire's Boyfriend",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "deaf-emilys-boyfriend",
+  "name": "Deaf Emily's Boyfriend",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cynthia",
+  "name": "Cynthia",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Megan McGown",
+  "first_episode": "S11E19",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "denise",
+  "name": "Denise",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "None"
+  ],
+  "actor": "Lauren Lapkus",
+  "summary": "Comic Book Store Assistant Manager",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "cynthia-season-12",
+  "name": "Cynthia (Season 12)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Hira Ambrosino",
+  "first_episode": "S12E11",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "danny-jacobs",
+  "name": "Danny Jacobs",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Jason Kravits",
+  "first_episode": "S12E17",
+  "summary": "Sales - Works with for a competitor.",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cousin-david",
+  "name": "Cousin David",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "clint-watson",
+  "name": "Clint Watson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Tim Griffin",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dale-ballard",
+  "name": "Dale Ballard",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Craig T. Nelson",
+  "summary": "Owner of Ballard's Sporting Goods",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "derek",
+  "name": "Derek",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Nick Alvarez",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "darlene-wilkins",
+  "name": "Darlene Wilkins",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Julia Pace Mitchell",
+  "summary": "Middle School Teacher",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dean-season-6",
+  "name": "Dean (Season 6)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Travis Burnett",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "doctor-eberland",
+  "name": "Doctor Eberland",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "connor-mcallister",
+  "name": "Connor McAllister",
+  "tier": "family",
+  "canon": "expanded",
+  "aliases": [
+   "Con-nerd"
+  ],
+  "actor": "Dougie Baldwin (Georgie and Mandy's First Marriage)",
+  "summary": "Artist",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "charlie",
+  "name": "Charlie",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Matthew Thorson Benavides",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "carol-lee",
+  "name": "Carol Lee",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Ming-Na Wen",
+  "summary": "Experimental Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dean",
+  "name": "Dean",
+  "tier": "minor",
+  "canon": "expanded",
+  "summary": "professor at East Texas Tech",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "chloe-costa",
+  "name": "Chloe Costa",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Kara Arena",
+  "summary": "*Musician",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "carl-tucker",
+  "name": "Carl Tucker",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "eric-gablehauser",
+  "name": "Eric Gablehauser",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Mark Harelik",
+  "first_episode": "S01E04",
+  "summary": "Physics Department Chair, Caltech",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "elizabeth-plimpton",
+  "name": "Elizabeth Plimpton",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Dr. Slutbunny"
+  ],
+  "actor": "Judy Greer",
+  "first_episode": "S03E21",
+  "summary": "Cosmological Physicist",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "emily-season-5",
+  "name": "Emily (Season 5)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Red-Headed Emily }}"
+  ],
+  "actor": "Katie Leclerc",
+  "first_episode": "S05E04",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "dr-randall",
+  "name": "Dr. Randall",
+  "tier": "family",
+  "canon": "tbbt",
+  "first_episode": "S03E18",
+  "summary": "Geologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "eric-season-7",
+  "name": "Eric (Season 7)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Eric Petersen",
+  "first_episode": "S07E15",
+  "summary": "UPS worker (formerly)  Unemployed, Claims Disability",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "eric-season-2",
+  "name": "Eric (Season 2)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Travis Schuldt",
+  "first_episode": "S02E02",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "emily-sweeney",
+  "name": "Emily Sweeney",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Red-Headed Emily Junior"
+  ],
+  "actor": "Laura Spencer",
+  "first_episode": "S07E17",
+  "summary": "Dermatologist",
+  "origin": "Chicago, Illinois",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "doug",
+  "name": "Doug",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Allen Nabors",
+  "first_episode": "S01E03",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "footprints-on-the-moon",
+  "name": "Footprints on the Moon",
+  "tier": "minor",
+  "canon": "tbbt",
+  "first_episode": "S09E04",
+  "summary": "Band",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-gallo",
+  "name": "Dr. Gallo",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Jane Kaczmarek",
+  "first_episode": "S09E12",
+  "summary": "Psychiatrist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "emma",
+  "name": "Emma",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Emma Degerstedt",
+  "first_episode": "S01E12",
+  "summary": "Student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "eddie-krispo",
+  "name": "Eddie Krispo",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "edna",
+  "name": "Edna",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "floyd-hofstadter",
+  "name": "Floyd Hofstadter",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-cooper-jr",
+  "name": "George Cooper Jr.",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Montana Jordan (Young Sheldon, once in TBBT and Georgie & Mandy's First Marriage)Parker James Logie (Child Georgie in Young Sheldon)Jerry O'Connell (TBBT)",
+  "summary": "Student (Formerly; dropped out)Door-to-Door Salesman (Formerly)Mechanic at Herschel Sparks' auto body shop (Formerly; part-time)Salesman at Ballard's Sporting G",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": [
+   "Georgie"
+  ]
+ },
+ {
+  "id": "elliot",
+  "name": "Elliot",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "flora",
+  "name": "Flora",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-jensen",
+  "name": "Dr. Jensen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "SETI Astronomer; mentioned only",
+  "origin": "Des Moines, Iowa}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "edward-tucker",
+  "name": "Edward Tucker",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Stumpy"
+  ],
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "dr-boots-hofstadter",
+  "name": "Dr. Boots Hofstadter",
+  "tier": "family",
+  "canon": "uncertain",
+  "summary": "None; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-cooper-jr-s-girlfriend",
+  "name": "George Cooper Jr.'s girlfriend",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gary",
+  "name": "Gary",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "donnie",
+  "name": "Donnie",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Scientist; mentioned only",
+  "origin": "Possibly Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "donnies-mother",
+  "name": "Donnie's Mother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Scientist; mentioned only",
+  "origin": "Possibly Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "evelyn-ingram",
+  "name": "Evelyn Ingram",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Danielle Pinnock",
+  "summary": "Math teacher at Medford High School",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-lee",
+  "name": "Dr. Lee",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Maribeth Monroe",
+  "first_episode": "S12E07",
+  "summary": "Biologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "frances-h-arnold",
+  "name": "Frances H. Arnold",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Frances H. Arnold",
+  "first_episode": "S12E18",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "erica-swanson",
+  "name": "Erica Swanson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Ella Anderson",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gene-lundy",
+  "name": "Gene Lundy",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Mr. Lundy"
+  ],
+  "actor": "Jason Alexander",
+  "summary": "High School Drama CoachPart-time actorReal Estate Agent",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "flora-douglas",
+  "name": "Flora Douglas",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Frances Conroy",
+  "summary": "Former Mathematician  Current Head of the Wilmot Academy for Gifted Children",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gary-obrien",
+  "name": "Gary O'Brien",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "doreen",
+  "name": "Doreen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Karen Y. McClain",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "eileen",
+  "name": "Eileen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Celestial",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-nicholson",
+  "name": "Dr. Nicholson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jim Meskimen",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dusty",
+  "name": "Dusty",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-barrett",
+  "name": "Dr. Barrett",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Susan Chuang",
+  "summary": "Experimental Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "elliot-douglas",
+  "name": "Elliot Douglas",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Harry Groener",
+  "summary": "Astrophysicist (retired)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-van-doornewaard",
+  "name": "Dr. van Doornewaard",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Oliver Muirhead",
+  "summary": "Theoretical Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-zane",
+  "name": "Dr. Zane",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "George Wyner",
+  "first_episode": "S11E01",
+  "summary": "Neurobiologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-harris",
+  "name": "Dr. Harris",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Susan Chuang",
+  "first_episode": "S11E01",
+  "summary": "Neurobiologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-park",
+  "name": "Dr. Park",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Eddie Shin",
+  "first_episode": "S12E05",
+  "summary": "Neurobiologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "evan",
+  "name": "Evan",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Motoki Maxted",
+  "summary": "Computer Science Student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fish-cooper",
+  "name": "Fish Cooper",
+  "tier": "family",
+  "canon": "expanded",
+  "origin": "East Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-hill",
+  "name": "Dr. Hill",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "faisal",
+  "name": "Faisal",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Prince; mentioned only",
+  "origin": "Saudi Arabia",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dr-schneider",
+  "name": "Dr. Schneider",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Ken Lerner",
+  "first_episode": "S06E04",
+  "summary": "Dentist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fred-fagenbacher",
+  "name": "Fred Fagenbacher",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "FredFreddy"
+  ],
+  "actor": "Matt Letscher",
+  "summary": "Owner of Fagenbacher's Auto",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "gary-jeffries",
+  "name": "Gary Jeffries",
+  "tier": "minor",
+  "canon": "uncertain",
+  "actor": "Tommy Walker",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "howard",
+  "name": "Howard Wolowitz",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Howard",
+   "Howie",
+   "Howie-Wowie",
+   "My Little Astronaut Hottie",
+   "Mama's Big Spaceman",
+   "Rocket Man"
+  ],
+  "actor": "Simon Helberg (TBBT, voice over cameo, YS)Ethan Stern (Young Sheldon)",
+  "summary": "Aerospace Engineer",
+  "origin": "Altadena, California",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/howard-wolowitz.md"
+ },
+ {
+  "id": "george-takei",
+  "name": "George Takei",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "George Takei",
+  "first_episode": "S04E04",
+  "summary": "Accidental Manifestation of Howard's Subconscious",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "glenn-season-4",
+  "name": "Glenn (Season 4)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Rick Fox",
+  "first_episode": "S04E13",
+  "summary": "College Professor",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-smoot",
+  "name": "George Smoot",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "George Smoot",
+  "first_episode": "S02E17",
+  "summary": "Cosmological Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "glen",
+  "name": "Glen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "first_episode": "S03E14",
+  "summary": "Mall Security Guard",
+  "origin": "USA",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ira-flatow",
+  "name": "Ira Flatow",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "summary": "Television and Radio journalist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gorn",
+  "name": "Gorn",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "janine-davis",
+  "name": "Janine Davis",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Brown Sugar"
+  ],
+  "actor": "Regina King",
+  "first_episode": "S06E12",
+  "summary": "Human Resources Administrator",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "gilda",
+  "name": "Gilda",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Iris Bahr",
+  "summary": "Scientist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jeanie",
+  "name": "Jeanie",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Punim"
+  ],
+  "actor": "Kara Luiz",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "gladys",
+  "name": "Gladys",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Gladys"
+  ],
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "grandpa",
+  "name": "Grandpa",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "halley-wolowitz",
+  "name": "Halley Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Baby A"
+  ],
+  "actor": "Sailah Nicol",
+  "origin": "Pasadena, California",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "george-cooper-sr-s-sister",
+  "name": "George Cooper Sr.'s Sister",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-cooper-sr-s-brother-in-law-sisters-husband",
+  "name": "George Cooper Sr.'s Brother-in-law (Sister's Husband)",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-cooper-sr",
+  "name": "George Cooper Sr.",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "*Grampy"
+  ],
+  "actor": "Lance Barber",
+  "summary": "Football Coach",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "high-school-janitor",
+  "name": "High School janitor",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Janitor; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "janitors-wife",
+  "name": "Janitor's wife",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "irene",
+  "name": "Irene",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gino-the-neutrinos-puppeteer",
+  "name": "Gino The Neutrino's Puppeteer",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Puppeteer; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jean-philippe",
+  "name": "Jean-Philippe",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Pastry chef; mentioned only",
+  "origin": "France",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jeanies-father",
+  "name": "Jeanie's Father",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "issabella",
+  "name": "Issabella",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Maria Canals-Barrera}}",
+  "first_episode": "S10E08",
+  "summary": "Janitor",
+  "origin": "Cuba",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "glenn-season-9",
+  "name": "Glenn (Season 9)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Creagen Dow",
+  "first_episode": "S09E15",
+  "summary": "Maitre D'",
+  "origin": "}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gretchen-the-big-bang-theory",
+  "name": "Gretchen (The Big Bang Theory)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Briana Cuoco",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gretchens-fiance",
+  "name": "Gretchen's Fiancé",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Unknown",
+  "first_episode": "S06E16",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jenny-runyon",
+  "name": "Jenny Runyon",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jeff-difford",
+  "name": "Jeff Difford",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Pastor Jeff"
+  ],
+  "actor": "Matt Hobby",
+  "summary": "Church pastorMarriage counselor",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "jeffrey",
+  "name": "Jeffrey",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "greg-pemberton",
+  "name": "Greg Pemberton",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Sean Astin",
+  "first_episode": "S12E13",
+  "summary": "Fermi-Lab Staff Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hubert-givens",
+  "name": "Hubert Givens",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Mr. Givens"
+  ],
+  "actor": "Brian Stepanek",
+  "summary": "High School Science Teacher",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "herschel-sparks",
+  "name": "Herschel Sparks",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Billy Gardell",
+  "summary": "Garage owner/Mechanic",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-gilford",
+  "name": "James Gilford",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Barry Corbin",
+  "summary": "Retired Army Lieutenant",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "grant-linkletter",
+  "name": "Grant Linkletter",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Ed Begley Jr.",
+  "summary": "Physics Professor",
+  "origin": "Topeka, Kansas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jana-boggs",
+  "name": "Jana Boggs",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Ava Allan",
+  "summary": "Student",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jason-davies",
+  "name": "Jason Davies",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "glenn-young-sheldon",
+  "name": "Glenn (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ira-rosenbloom",
+  "name": "Ira Rosenbloom",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Richard Kind",
+  "summary": "Furniture seller",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jenkins",
+  "name": "Jenkins",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jake-rutledge",
+  "name": "Jake Rutledge",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Bill Fagerbakke",
+  "summary": "Police Officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gloria",
+  "name": "Gloria",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Pilar Holland",
+  "summary": "Massage Therapist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jackie",
+  "name": "Jackie",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Terryn WestBrooks",
+  "summary": "Massage Therapist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "helen",
+  "name": "Helen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Stacie Greenwell",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jerry",
+  "name": "Jerry",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Timothy Davis-Reed",
+  "summary": "Lawyer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-thompson",
+  "name": "James Thompson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Wil Bowers",
+  "summary": "Experimental Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "herman",
+  "name": "Herman",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Gary Ballard}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "janine",
+  "name": "Janine",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Cousin Janine"
+  ],
+  "summary": "Witchcraft; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "jason-gamfm",
+  "name": "Jason (GAMFM)",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonard",
+  "name": "Leonard Hofstadter",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Leonard",
+   "{{Scroll box"
+  ],
+  "actor": "Johnny Galecki (TBBT)",
+  "first_episode": "S01E01",
+  "summary": "Experimental Physicist",
+  "origin": "New Jersey}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/leonard-hofstadter.md"
+ },
+ {
+  "id": "leslie-winkle",
+  "name": "Leslie Winkle",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Sara Gilbert",
+  "first_episode": "S01E03",
+  "summary": "Experimental Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "joyce-kim",
+  "name": "Joyce Kim",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Ally Maki",
+  "summary": "Intelligence Agent (North Korea)",
+  "origin": "North Korea",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kurt",
+  "name": "Kurt",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Brian Patrick Wade",
+  "first_episode": "S01E01",
+  "summary": "Businessman",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonard-nimoy",
+  "name": "Leonard Nimoy",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Leonard Nimoy}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "joy",
+  "name": "Joy",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Charlotte Newhouse",
+  "first_episode": "S04E05",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "katee-sackhoff",
+  "name": "Katee Sackhoff",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Katee Sackhoff",
+  "first_episode": "S03E09",
+  "summary": "Actress",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "levar-burton",
+  "name": "LeVar Burton",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "LeVar Burton",
+  "first_episode": "S04E17",
+  "summary": "Actor",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lalita-gupta",
+  "name": "Lalita Gupta",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Little Lalita"
+  ],
+  "actor": "Sarayu Rao",
+  "first_episode": "S01E08",
+  "summary": "Dental student",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "jimmy-speckerman",
+  "name": "Jimmy Speckerman",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Lance Barber",
+  "first_episode": "S05E11",
+  "summary": "Unknown",
+  "origin": "New Jersey",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lakshmi-choudry",
+  "name": "Lakshmi Choudry",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Chriselle Almeida",
+  "first_episode": "S05E20",
+  "summary": "Unknown",
+  "origin": "India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "katie",
+  "name": "Katie",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Amanda Walsh",
+  "summary": "Saleswoman",
+  "origin": "USA",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "judge-j-kirby",
+  "name": "Judge J. Kirby",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Traffic Court Judge",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jesse",
+  "name": "Jesse",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Josh Peck",
+  "first_episode": "S07E13",
+  "summary": "Owner of Capitol Comics Store",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "josh-wolowitz",
+  "name": "Josh Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Matt Bennett",
+  "first_episode": "S08E20",
+  "summary": "Student",
+  "origin": "San Diego, California",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "larry-fowler",
+  "name": "Larry Fowler",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Teller",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kenneth-fitzgerald",
+  "name": "Kenneth Fitzgerald",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Kenny"
+  ],
+  "actor": "Michael Rapaport",
+  "first_episode": "S09E06",
+  "summary": "Black market dealer",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "leonards-sister",
+  "name": "Leonard's Sister",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Medical Researcher; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonards-grandmother",
+  "name": "Leonard's Grandmother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonards-grandfather",
+  "name": "Leonard's Grandfather",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonards-cousins",
+  "name": "Leonard's Cousins",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonards-brother-in-law-sisters-husband",
+  "name": "Leonard's Brother-in-law (Sister's Husband)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "joey-rostenkowski",
+  "name": "Joey Rostenkowski",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leslies-brother-in-law-sisters-husband",
+  "name": "Leslie's Brother-in-law (Sister's Husband)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kathy-obrien",
+  "name": "Kathy O'Brien",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Emily Happe",
+  "first_episode": "S02E06",
+  "summary": "Graduate student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jess-season-11",
+  "name": "Jess (Season 11)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Caleb Pierce",
+  "first_episode": "S11E17",
+  "summary": "Unknown - Works with Bernadette",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kathleen",
+  "name": "Kathleen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Rachna Khatau",
+  "first_episode": "S11E17",
+  "summary": "Event Planner",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "john-sturgis",
+  "name": "John Sturgis",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Ole Burpy  Ostrobogulus",
+   "hobbit"
+  ],
+  "actor": "Wallace Shawn",
+  "summary": "Physics Professor",
+  "origin": "Maine",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "le-nguyen",
+  "name": "Le Nguyen",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Mr. Nguyen"
+  ],
+  "actor": "Paul Yen",
+  "summary": "Owner of Medford Mart",
+  "origin": "Vietnam",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "karen",
+  "name": "Karen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "{{W",
+  "first_episode": "S12E13",
+  "summary": "Sales",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kevin-campbell",
+  "name": "Kevin Campbell",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Dr. Campell}}"
+  ],
+  "actor": "Kal Penn",
+  "first_episode": "S12E13",
+  "summary": "Fermi-Lab Staff Physicist",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "kareem-abdul-jabbar",
+  "name": "Kareem Abdul-Jabbar",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Kareem Abdul-Jabbar",
+  "first_episode": "S12E16",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kevin-smith",
+  "name": "Kevin Smith",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Kevin Smith",
+  "summary": "Actor/Director",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kip-thorne",
+  "name": "Kip Thorne",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Kip Thorne",
+  "first_episode": "S12E18",
+  "summary": "Astrophysicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kim-ly-nguyen",
+  "name": "Kim-Ly Nguyen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Angelina Nguyen",
+  "summary": "Student",
+  "origin": "Vietnam",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leonard-cooper",
+  "name": "Leonard Cooper",
+  "tier": "family",
+  "canon": "uncertain",
+  "summary": "Student (Sheldon mentioned that they threw a graduation party for him); mentioned only",
+  "origin": "USA",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "june",
+  "name": "June",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Reba McEntire",
+  "summary": "Salon worker",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kenneth",
+  "name": "Kenneth",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "larson",
+  "name": "Larson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Karen Malina White",
+  "summary": "Police officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jill",
+  "name": "Jill",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Zabeth Russell",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ken",
+  "name": "Ken",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Gabriel Burrafato",
+  "summary": "Lawyer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leslie-gance",
+  "name": "Leslie Gance",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jeff Doucette",
+  "summary": "Fall and Injury Lawyer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kimberly",
+  "name": "Kimberly",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Katherine Von Till",
+  "origin": "Medford",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leslie-young-sheldon",
+  "name": "Leslie (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jim-mcallister",
+  "name": "Jim McAllister",
+  "tier": "family",
+  "canon": "expanded",
+  "actor": "Will Sasso",
+  "summary": "Tire shop owner (formerly)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "k-robinson",
+  "name": "K. Robinson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Vernee Watson",
+  "summary": "Nurse",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "joaquin",
+  "name": "Joaquin",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "C.J. Hoff",
+  "summary": "Student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "missy-cooper",
+  "name": "Missy Cooper",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Missy"
+  ],
+  "actor": "Courtney Henggeler (The Big Bang Theory)Raegan Revord (Young Sheldon/Georgie & Mandy’s First Marriage)",
+  "summary": "Student (formerly)",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "mary-cooper",
+  "name": "Mary Cooper",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Nana Helga"
+  ],
+  "actor": "Laurie Metcalf Zoe Perry (Young Sheldon and Georgie & Mandy's First Marriage)",
+  "summary": "Babysitter (formerly)",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "meemaw",
+  "name": "Meemaw",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Meemaw",
+   "Constance Tucker",
+   "Connie Tucker",
+   "Constance Cooper"
+  ],
+  "actor": "June Squibb (The Big Bang Theory)  Annie Potts (Young Sheldon/Georgie & Mandy's First Marriage)",
+  "summary": "Housewife (formerly)",
+  "origin": "Oklahoma, United States",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "martha",
+  "name": "Martha",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Jen Drohan",
+  "first_episode": "S03E12",
+  "summary": "Caltech grad student or faculty",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lovey-dovey",
+  "name": "Lovey-Dovey",
+  "tier": "minor",
+  "canon": "tbbt",
+  "first_episode": "S05E09",
+  "summary": "Pet",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "louie",
+  "name": "Louie",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Ajgie Kirkland",
+  "summary": "Police officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mike-massimino",
+  "name": "Mike Massimino",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Himself",
+  "first_episode": "S05E15",
+  "summary": "Astronaut/Engineer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mike-rostenkowski",
+  "name": "Mike Rostenkowski",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Mike"
+  ],
+  "actor": "Casey Sander",
+  "summary": "Police officer (retired)",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "mikayla",
+  "name": "Mikayla",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Hooker/Prostitute"
+  ],
+  "actor": "Jodi Lyn O'Keefe",
+  "first_episode": "S02E21",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "lucy",
+  "name": "Lucy",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Kate Micucci",
+  "first_episode": "S06E16",
+  "summary": "Website designer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lonely-larry",
+  "name": "Lonely Larry",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Lonely Larry }}"
+  ],
+  "actor": "Owen Thayer",
+  "first_episode": "S03E05",
+  "summary": "Unknown - Comic Book Fan",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "lisa-roommate",
+  "name": "Lisa (roommate)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mandy-chow",
+  "name": "Mandy Chow",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Melissa Tang",
+  "summary": "Marine Biologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mary-coopers-grandmother",
+  "name": "Mary Cooper's grandmother",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "michael-hofstadter",
+  "name": "Michael Hofstadter",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Law professor; mentioned only",
+  "origin": "New Jersey",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lisa",
+  "name": "Lisa",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lisas-husband",
+  "name": "Lisa's Husband",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "missy-coopers-ex-husband",
+  "name": "Missy Cooper's ex-husband",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "missy-coopers-son",
+  "name": "Missy Cooper's son",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mike-season-1",
+  "name": "Mike (Season 1)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Andrew Walker",
+  "first_episode": "S01E14",
+  "summary": "Rapper",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "michael-hofstadters-wife",
+  "name": "Michael Hofstadter's Wife",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Judge; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mitchell",
+  "name": "Mitchell",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Kissy Face"
+  ],
+  "first_episode": "S08E19",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "lucky",
+  "name": "Lucky",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "East Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "leslies-sister",
+  "name": "Leslie's Sister",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "marty",
+  "name": "Marty",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Josh Zuckerman",
+  "first_episode": "S10E02",
+  "summary": "Lawyer",
+  "origin": "Boca Raton, Florida",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "marcy-grossman",
+  "name": "Marcy Grossman",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Pasadena, California",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "louis-leakey",
+  "name": "Louis Leakey",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lucys-boyfriend",
+  "name": "Lucy's Boyfriend",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "michael-hofstadters-children",
+  "name": "Michael Hofstadter's Children",
+  "tier": "family",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Massachussets (likely)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "libby",
+  "name": "Libby",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Anjelika Washington",
+  "summary": "High School Student (in 1990)",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mark-hamill",
+  "name": "Mark Hamill",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [
+   "None"
+  ],
+  "first_episode": "S11E24",
+  "summary": "Actor",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "missys-second-child",
+  "name": "Missy's Second Child",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "marissa-johnson",
+  "name": "Marissa Johnson",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Lindsey Kraft",
+  "first_episode": "S12E12",
+  "summary": "Bookstore Employee",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "linda-pemberton",
+  "name": "Linda Pemberton",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mitch",
+  "name": "Mitch",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Todd Giebenhain",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mai-nguyen",
+  "name": "Mai Nguyen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Cheyenne Nguyen",
+  "summary": "Student",
+  "origin": "Vietnam",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "linda-swanson",
+  "name": "Linda Swanson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Andrea Anders",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "linda-hagemeyer",
+  "name": "Linda Hagemeyer",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "President Hage-liar"
+  ],
+  "actor": "Wendie Malick",
+  "summary": "President of East Texas Tech",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "marcus-larson",
+  "name": "Marcus Larson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "London Cheshire",
+  "summary": "Student, Youth League Baseball Player",
+  "origin": "Texas, USA}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "marty-young-sheldon",
+  "name": "Marty (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Patrick Cox",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mei-tung-chen",
+  "name": "Mei-Tung Chen",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Ms. Chen"
+  ],
+  "actor": "Reagan To",
+  "summary": "Student",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "lyndon",
+  "name": "Lyndon",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Mark L. Taylor",
+  "summary": "Marriage Officiant",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lisa-gilroy",
+  "name": "Lisa Gilroy",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Rebecca Metz",
+  "summary": "Police Officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lizzy",
+  "name": "Lizzy",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Morgan Hewitt",
+  "first_episode": "S07E08",
+  "summary": "Cheesecake Factory waitress",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lindsey",
+  "name": "Lindsey",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Karen Malina White",
+  "summary": "TV Station Manager",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-koothrappali",
+  "name": "Mrs. Koothrappali",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Alice Amter",
+  "first_episode": "S01E08",
+  "summary": "Former health care employee",
+  "origin": "New Delhi, India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "neil-degrasse-tyson",
+  "name": "Neil deGrasse Tyson",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Himself",
+  "first_episode": "S04E07",
+  "summary": "Astrophysicist",
+  "origin": "Manhattan, New York",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-latham",
+  "name": "Mrs. Latham",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Jessica Walter",
+  "first_episode": "S04E15",
+  "summary": "University donor",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-rostenkowski",
+  "name": "Mrs. Rostenkowski",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Meagen Fay",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-fowler",
+  "name": "Mrs. Fowler",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Old Lady Green Beans"
+  ],
+  "actor": "Annie O'Donnell,Kathy Bates",
+  "summary": "Unknown",
+  "origin": "Glendale, California",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "mrs-gunderson",
+  "name": "Mrs. Gunderson",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Lauri Johnson",
+  "first_episode": "S03E23",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "officer-hernandez",
+  "name": "Officer Hernandez",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "David Barrera",
+  "first_episode": "S08E01",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "oliver-lorvis",
+  "name": "Oliver Lorvis",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Dr. Lorvis"
+  ],
+  "actor": "Billy Bob Thornton",
+  "first_episode": "S08E07",
+  "summary": "Urologist, M.D.",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "moondance",
+  "name": "Moondance",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-wolowitz-ii",
+  "name": "Mrs. Wolowitz II",
+  "tier": "family",
+  "canon": "uncertain",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-cooper",
+  "name": "Mr. Cooper",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-cooper",
+  "name": "Mrs. Cooper",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "murray-wolowitz",
+  "name": "Murray Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-johnson",
+  "name": "Mr. Johnson",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Owner of a Menu Designing Company; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-sweeney",
+  "name": "Mr. Sweeney",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-bloom",
+  "name": "Mr. Bloom",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-bloom",
+  "name": "Mrs. Bloom",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-jeffries",
+  "name": "Mrs. Jeffries",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-jeffries",
+  "name": "Mr. Jeffries",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "High School Science Teacher; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mitzy",
+  "name": "Mitzy",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "None; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-cousin",
+  "name": "Penny's Cousin",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska}}This man is a cousin of Penny, Lisa and Randall and nephew of Wyatt and Susan.",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-gupta",
+  "name": "Mr. Gupta",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-gupta",
+  "name": "Mrs. Gupta",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-petrescu",
+  "name": "Mrs. Petrescu",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Michelle Arthur",
+  "first_episode": "S10E06",
+  "summary": "Unknown",
+  "origin": "Romania",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nancy-the-big-bang-theory",
+  "name": "Nancy (The Big Bang Theory)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-family-cat",
+  "name": "Penny's Family Cat",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Possibly Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-siebert",
+  "name": "Mrs. Siebert",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}Mrs. Siebert is the wife of President Siebert, the president of the California Institute of Technology.",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "neil-michael-wolowitz",
+  "name": "Neil Michael Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Michael"
+  ],
+  "actor": "Nate Ash",
+  "origin": "Pasadena, California",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "nell",
+  "name": "Nell",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Beth Behrs",
+  "first_episode": "S11E14",
+  "summary": "School Teacher",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "oliver-season-11",
+  "name": "Oliver (Season 11)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Walton Goggins",
+  "first_episode": "S11E14",
+  "summary": "Fireman",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "neil-gaiman",
+  "name": "Neil Gaiman",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Himself",
+  "first_episode": "S11E21",
+  "summary": "Author",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "paige-swanson",
+  "name": "Paige Swanson",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Ginger"
+  ],
+  "actor": "Mckenna Grace",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "neil-hofstadter",
+  "name": "Neil Hofstadter",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nathan",
+  "name": "Nathan",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Andy Daly",
+  "first_episode": "S12E14",
+  "summary": "City Clerk",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nursis-manookian",
+  "name": "Nursis Manookian",
+  "tier": "minor",
+  "canon": "uncertain",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-maternal-grandfather",
+  "name": "Penny's Maternal Grandfather",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "near Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "penny",
+  "name": "Penny",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Penny",
+   "Patsy Burger-Toucher",
+   "Blonde Monkey Blondie",
+   "Middle-Earth Barbie",
+   "Tinkerbell P-Dawg",
+   "Bestie Missy",
+   "Lover",
+   "Love Bug"
+  ],
+  "actor": "Kaley CuocoEleonora Reti (Italian dub)Quinn Aune (YS S2E22)",
+  "summary": "Waitress at The Cheesecake Factory (Formerly)Actress (Formerly)Pharmaceutical Sales Rep at ZanGen (Currently)",
+  "origin": "Perkins St. Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/penny.md"
+ },
+ {
+  "id": "pastor-rob",
+  "name": "Pastor Rob",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Dan Byrd",
+  "summary": "Youth Pastor of the Church",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "peg",
+  "name": "Peg",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Nancy Linehan Charles",
+  "summary": "Jeff Difford's Personal Secretary",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nell-cavanaugh",
+  "name": "Nell Cavanaugh",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Isabella Coben",
+  "summary": "Student at Medford High School",
+  "origin": "Scarsdale, New York",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-lockhart",
+  "name": "Mr. Lockhart",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-anderson",
+  "name": "Mr. Anderson",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mr-bustifer",
+  "name": "Mr. Bustifer",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Duane R. Shepard",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nelson",
+  "name": "Nelson",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Winston Story",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mrs-howard",
+  "name": "Mrs Howard",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Eileen Galindo",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nathan-young-sheldon",
+  "name": "Nathan (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Steve Burns",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "om-prakash",
+  "name": "Om Prakash",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Dhruv Uday Singh",
+  "summary": "Astrophysicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ms-fenley",
+  "name": "Ms. Fenley",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Melissa Tang",
+  "summary": "Music teacher",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nick-season-1",
+  "name": "Nick (Season 1)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Casey Mills",
+  "summary": "Unemployed",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "raj",
+  "name": "Rajesh Koothrappali",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Raj",
+   "Raj"
+  ],
+  "actor": "Kunal Nayyar (TBBT)Rishabh Prabhat (YS S2E22)",
+  "first_episode": "S01E01",
+  "summary": "Astrophysicist",
+  "origin": "New Delhi, India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/rajesh-koothrappali.md"
+ },
+ {
+  "id": "professor-crawley",
+  "name": "Professor Crawley",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Creepy Crawley }}"
+  ],
+  "actor": "Lewis Black",
+  "first_episode": "S03E02",
+  "summary": "Entomologist (Laid off)",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "ramona-nowitzki",
+  "name": "Ramona Nowitzki",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Riki Lindhome",
+  "summary": "Caltech Grad Student (formerly)Caltech Postdoc (currently)Airport clerk (alternate universe)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "priya-koothrappali",
+  "name": "Priya Koothrappali",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Curry",
+   "The Fiery Jewel of Mumbai"
+  ],
+  "actor": "Aarti Mann",
+  "first_episode": "S04E06",
+  "summary": "Corporate Lawyer",
+  "origin": "New Delhi, India",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "president-siebert",
+  "name": "President Siebert",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "actor": "Joshua Malina",
+  "summary": "President of CaltechPhysicistArmy captain (alternate universe)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-finkleday",
+  "name": "Professor Finkleday",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Professor; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-laughlin",
+  "name": "Professor Laughlin",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Oliver Muirhead",
+  "first_episode": "S03E04",
+  "summary": "Astronomer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robb-rothman",
+  "name": "Robb Rothman",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Lynn Phillip Seibel",
+  "summary": "Theoretical Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-goldfarb",
+  "name": "Professor Goldfarb",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Joel Brooks",
+  "first_episode": "S01E12",
+  "summary": "Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-sharp",
+  "name": "Professor Sharp",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Paul Wilson",
+  "first_episode": "S08E10",
+  "summary": "PhysicistCaltech Professor}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rottweiler",
+  "name": "Rottweiler",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-tupperman",
+  "name": "Professor Tupperman",
+  "tier": "minor",
+  "canon": "tbbt",
+  "first_episode": "S06E20",
+  "summary": "Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "randall",
+  "name": "Randall",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Jack McBrayer}}Randall is Penny's brother. Apart from Penny, he has another sister named Lisa, and he is the only son of Wyatt and Susan. After spending the entire show as an unseen character, he finally appeared in person in Season 10.",
+  "summary": "Meth dealer",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-nephew",
+  "name": "Penny's Nephew",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rajs-unnamed-siblings",
+  "name": "Raj's unnamed siblings",
+  "tier": "minor",
+  "canon": "uncertain",
+  "actor": "}}These two boys and one girl are the other sons and daughter of V. M. Koothrappali and Mrs. Koothrappali, as well as the brothers and sister of Raj Koothrappali, Priya Koothrappali and Adoot Koothrappali.",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pop-pop",
+  "name": "Pop-Pop",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Pop-Pop"
+  ],
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "princeton-university-waitress",
+  "name": "Princeton University waitress",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Cafeteria waitress; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ricky-the-big-bang-theory",
+  "name": "Ricky (The Big Bang Theory)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "richard-williams",
+  "name": "Richard Williams",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Colonel Richard Williams"
+  ],
+  "actor": "Dean Norris",
+  "summary": "Air Force Officer/Engineer",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "ron",
+  "name": "Ron",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Possibly Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "roger-abbott",
+  "name": "Roger Abbott",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Roger Rabbit }}"
+  ],
+  "summary": "Physicist; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "pennys-uncle",
+  "name": "Penny's Uncle",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pepper",
+  "name": "Pepper",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Possibly Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rebecca-season-10",
+  "name": "Rebecca (Season 10)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "April Bowlby",
+  "first_episode": "S10E21",
+  "summary": "Personal trainer (currently)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "priyas-husband",
+  "name": "Priya's Husband",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "New Delhi, India (likely)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-wolcott",
+  "name": "Robert Wolcott",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Peter MacNicol",
+  "first_episode": "S11E20",
+  "summary": "Mathematician",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "richard",
+  "name": "Richard",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-maternal-grandmother",
+  "name": "Penny's Maternal Grandmother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-paternal-grandmother",
+  "name": "Penny's Paternal Grandmother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robin-difford",
+  "name": "Robin Difford",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Mary Grill",
+  "summary": "Police Officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennys-paternal-grandfather",
+  "name": "Penny's Paternal Grandfather",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ricky-young-sheldon",
+  "name": "Ricky (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-willard",
+  "name": "Professor Willard",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Doug Morency",
+  "summary": "Geologist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-boucher",
+  "name": "Professor Boucher",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Lance Reddick",
+  "summary": "Professor of Civil Engineering",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rhonda",
+  "name": "Rhonda",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Sonya Leslie",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-young-sheldon",
+  "name": "Robert (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Raphael Vargas Chestang",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "reed",
+  "name": "Reed",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rodriguez",
+  "name": "Rodriguez",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Rey H Errera",
+  "summary": "Police officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ronald-hodges",
+  "name": "Ronald Hodges",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jason Kravits",
+  "summary": "Aerospace Engineer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "professor-salzman",
+  "name": "Professor Salzman",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Robert Picardo",
+  "summary": "Physics Professor",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rhonda-thomason",
+  "name": "Rhonda Thomason",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Octavia Spencer",
+  "summary": "Probation officer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "phil",
+  "name": "Phil",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Greg Bryan",
+  "summary": "Plumber",
+  "origin": "USA",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "richie",
+  "name": "Richie",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rebecca",
+  "name": "Rebecca",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stephanie-barnett",
+  "name": "Stephanie Barnett",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Ms. Dead-to-me"
+  ],
+  "actor": "Sara Rue",
+  "first_episode": "S02E08",
+  "summary": "Medical Doctor",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "stuart",
+  "name": "Stuart Bloom",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Stuart",
+   "Stewie   Little Possum"
+  ],
+  "actor": "Kevin Sussman",
+  "first_episode": "S02E20",
+  "summary": "Comic book store owner Artist (Part-time)",
+  "origin": "Possibly Rhode Island",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/stuart-bloom.md"
+ },
+ {
+  "id": "stan-lee",
+  "name": "Stan Lee",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Stan Lee",
+  "first_episode": "S03E16",
+  "summary": "Legendary Comic Book Writer/Editor",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "spock",
+  "name": "Spock",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Tiny Spock"
+  ],
+  "actor": "Leonard Nimoy",
+  "summary": "The science officer and first officer of the starship USS Enterprise (NCC-1701)",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "steve-wozniak",
+  "name": "Steve Wozniak",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Steve Wozniak",
+  "first_episode": "S04E02",
+  "summary": "Computer Engineer and Programmer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "siri",
+  "name": "Siri",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Becky O'Donohue",
+  "first_episode": "S05E14",
+  "summary": "IPhone Voice}}",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sarah-season-3",
+  "name": "Sarah (Season 3)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sebastian",
+  "name": "Sebastian",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Steven Yeun",
+  "summary": "Unknown (probably scientist)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "santa",
+  "name": "Santa",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "St. Nick"
+  ],
+  "actor": "Dakin Matthews",
+  "first_episode": "S06E11",
+  "summary": "Present deliverer on Christmas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "sweater-aunt",
+  "name": "Sweater Aunt",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "susan",
+  "name": "Susan",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Katey Sagal",
+  "summary": "Housewife (possibly)",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sam-wolowitz",
+  "name": "Sam Wolowitz",
+  "tier": "family",
+  "canon": "uncertain",
+  "summary": "Custom; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "scott-kapinski",
+  "name": "Scott Kapinski",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stuarts-uncle",
+  "name": "Stuart's Uncle",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Dermatologist; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ruth-cooper",
+  "name": "Ruth Cooper",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Aunt Ruth"
+  ],
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "stuarts-cousin",
+  "name": "Stuart's Cousin",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "snowball",
+  "name": "Snowball",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Possibly Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sanjay-rajs-cousin",
+  "name": "Sanjay (Raj's cousin)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stuarts-brother",
+  "name": "Stuart's Brother",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Rhode Island (presumably)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stuarts-sister",
+  "name": "Stuart's Sister",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Rhode Island (presumably)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sarah",
+  "name": "Sarah",
+  "tier": "minor",
+  "canon": "uncertain",
+  "actor": "}}",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sieberts-daughter",
+  "name": "Siebert's Daughter",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ruchi",
+  "name": "Ruchi",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Swati Kapila",
+  "first_episode": "S11E03",
+  "summary": "ZanGen employee",
+  "origin": "Trivandrum, India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tam-nguyen",
+  "name": "Tam Nguyen",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Ryan Phuong (Young Sheldon)  Robert Wu (The Big Bang Theory)",
+  "summary": "Student (Young Sheldon)",
+  "origin": "Vietnam",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sheryl-hutchins",
+  "name": "Sheryl Hutchins",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Ms. Hutchins"
+  ],
+  "actor": "Sarah Baker",
+  "summary": "High School Librarian",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "scott-tbbt",
+  "name": "Scott (TBBT)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sheldon",
+  "name": "Sheldon Cooper",
+  "tier": "main",
+  "canon": "tbbt",
+  "aliases": [
+   "Sheldon",
+   "{{Scroll box"
+  ],
+  "actor": "Jim Parsons (TBBT; later voice, Young Sheldon)Iain Armitage (Young Sheldon, crossover)Italian Dub: Leonardo Graziano (TBBT)Italian Dub: Alessandro Carloni (Young Sheldon)",
+  "summary": "Paper Boy (formerly in Young Sheldon)Train Museum Docent (formerly in Young Sheldon)Theoretical Physicist",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "dossier": "characters/main/sheldon-cooper.md"
+ },
+ {
+  "id": "sheldons-cats",
+  "name": "Sheldon's Cats",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "selena",
+  "name": "Selena",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Zuleyka Silver",
+  "summary": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stephanie-hanson",
+  "name": "Stephanie Hanson",
+  "tier": "minor",
+  "canon": "expanded",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stephanie-hansons-daughter",
+  "name": "Stephanie Hanson's daughter",
+  "tier": "minor",
+  "canon": "expanded",
+  "summary": "mentioned only",
+  "origin": "American",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stevens",
+  "name": "Stevens",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Elijah Collins",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "roy-young-sheldon",
+  "name": "Roy (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Drew Powell",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sam-young-sheldon",
+  "name": "Sam (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Taylor Spreitler",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "susan-evans",
+  "name": "Susan Evans",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Penny L. Moore",
+  "summary": "Physicist",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "taylor",
+  "name": "Taylor",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Enzo De Angelis",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ruben-alvarez",
+  "name": "Ruben Alvarez",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jessie Prez",
+  "summary": "Worker at McAllister Auto and Tire (formerly; now co-owner)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "roy-gamfm",
+  "name": "Roy (GAMFM)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Dale E. Turner",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "scott-gamfm",
+  "name": "Scott (GAMFM)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Christopher Gorham",
+  "summary": "TV Station Manager; mentioned only",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sylvia",
+  "name": "Sylvia",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Aunt Sylvia"
+  ],
+  "summary": "mentioned only",
+  "origin": "Most likely Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "the-adversary",
+  "name": "The Adversary",
+  "tier": "minor",
+  "canon": "uncertain",
+  "aliases": [
+   "consciousness"
+  ],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "rubens-abuela",
+  "name": "Ruben's Abuela",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Abuela"
+  ],
+  "actor": "Lidia Porto",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "v-m-koothrappali",
+  "name": "V.M. Koothrappali",
+  "tier": "family",
+  "canon": "tbbt",
+  "aliases": [
+   "Dr. Koothrappali"
+  ],
+  "actor": "Brian George",
+  "first_episode": "S01E08",
+  "summary": "Gynecologist",
+  "origin": "New Delhi, India",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "wyatt",
+  "name": "Wyatt",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Keith Carradine",
+  "first_episode": "S04E09",
+  "summary": "Farmer",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "zack-johnson",
+  "name": "Zack Johnson",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [
+   "Zacky"
+  ],
+  "actor": "Brian Thomas Smith",
+  "summary": "Vice President of his father's Menu Designing Company (formerly) Retired (currently)",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "toby-loobenfeld",
+  "name": "Toby Loobenfeld",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "DJ Qualls",
+  "first_episode": "S01E10",
+  "summary": "Research Assistant (Physics)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "todd-zarnecki",
+  "name": "Todd Zarnecki",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Christopher Douglas Reed",
+  "first_episode": "S04E19",
+  "summary": "Unknown (presumed unemployed)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "venkatesh-koothrappali",
+  "name": "Venkatesh Koothrappali",
+  "tier": "family",
+  "canon": "tbbt",
+  "actor": "Frank Maharajh",
+  "first_episode": "S03E17",
+  "summary": "Lawyer",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "yvette",
+  "name": "Yvette",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Tania Raymonde",
+  "first_episode": "S07E15",
+  "summary": "Veterinarian",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tom",
+  "name": "Tom",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Mark Hames",
+  "first_episode": "S02E03",
+  "summary": "Paramedic in the fire department",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "trent-monaco",
+  "name": "Trent Monaco",
+  "tier": "minor",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "valentino-wolowitz",
+  "name": "Valentino Wolowitz",
+  "tier": "family",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "uncle-louie",
+  "name": "Uncle Louie",
+  "tier": "minor",
+  "canon": "uncertain",
+  "actor": "}}",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "zacks-sister",
+  "name": "Zack's Sister",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Vice President for her father's Menu Designing Company; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-amys-cousin",
+  "name": "William (Amy's Cousin)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "}}",
+  "summary": "Pepper factory worker (possibly); mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "valerie-mossbacher",
+  "name": "Valerie Mossbacher",
+  "tier": "minor",
+  "canon": "uncertain",
+  "aliases": [
+   "Stupid Slut"
+  ],
+  "summary": "mentioned only",
+  "origin": "Omaha, Nebraska",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "vietnamese-girl",
+  "name": "Vietnamese Girl",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "mentioned only",
+  "origin": "Vietnam",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "uncle-roger",
+  "name": "Uncle Roger",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tom-davis",
+  "name": "Tom Davis",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "Unknown; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "trevor-tbbt",
+  "name": "Trevor (TBBT)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Line Cutter"
+  ],
+  "actor": "Blake Anderson",
+  "first_episode": "S09E23",
+  "summary": "DMV Employee",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "wheelchair-kathy",
+  "name": "Wheelchair Kathy",
+  "tier": "minor",
+  "canon": "tbbt",
+  "aliases": [
+   "Kathy  Wheelchair Kathy"
+  ],
+  "summary": "Zangen employee; mentioned only",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "theodore",
+  "name": "Theodore",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Christopher Lloyd",
+  "first_episode": "S10E10",
+  "summary": "Unknown (Possibly retired)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "toby-season-11",
+  "name": "Toby (Season 11)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "actor": "Jeffrey C. Brown",
+  "first_episode": "S11E13",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "trang-nguyen",
+  "name": "Trang Nguyen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "VyVy Nguyen",
+  "summary": "Owner of Medford Mart",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "victoria-macelroy",
+  "name": "Victoria MacElroy",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Valerie Mahaffey",
+  "summary": "English teacher at Medford High School",
+  "origin": "Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-leonards-nephew",
+  "name": "William (Leonard's Nephew)",
+  "tier": "minor",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "Unknown",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-shatner",
+  "name": "William Shatner",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "actor": "Himself",
+  "first_episode": "S04E17",
+  "summary": "Actor",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "veronica-duncan",
+  "name": "Veronica Duncan",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Isabel May",
+  "summary": "StudentWaitress at Chi-Chi's Family Restaurant",
+  "origin": "Galveston, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "v-m-koothrappalis-girlfriend",
+  "name": "V.M. Koothrappali's Girlfriend",
+  "tier": "family",
+  "canon": "tbbt",
+  "summary": "mentioned only",
+  "origin": "India",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tom-petersen",
+  "name": "Tom Petersen",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Rex Linn",
+  "summary": "Principal at Medford High School",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wayne-wilkins",
+  "name": "Wayne Wilkins",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Doc Farrow",
+  "summary": "P.E. Teacher and Assistant Football Coach",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tommy-clarkson",
+  "name": "Tommy Clarkson",
+  "tier": "minor",
+  "canon": "expanded",
+  "summary": "Student",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "vern",
+  "name": "Vern",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "vincent",
+  "name": "Vincent",
+  "tier": "minor",
+  "canon": "expanded",
+  "aliases": [
+   "Vincent"
+  ],
+  "actor": "Ray Liotta",
+  "summary": "Loan Shark",
+  "origin": "Possibly Texas",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "tonya",
+  "name": "Tonya",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Sofia Rosinsky",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "toby-young-sheldon",
+  "name": "Toby (Young Sheldon)",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Hermie Castillo",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "victor",
+  "name": "Victor",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Alfred Adderly",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wade",
+  "name": "Wade",
+  "tier": "minor",
+  "canon": "expanded",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "todd",
+  "name": "Todd",
+  "tier": "minor",
+  "canon": "expanded",
+  "actor": "Jackson Kelly",
+  "summary": "Student at Medford High School",
+  "origin": "Medford, Texas",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "user-spidey2025",
+  "name": "User:Spidey2025!!!!",
+  "tier": "minor",
+  "canon": "uncertain",
+  "aliases": [
+   "Spidey"
+  ],
+  "summary": "Student}}",
+  "origin": "Kentucky, USA",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "waffles",
+  "name": "Waffles",
+  "tier": "minor",
+  "canon": "uncertain",
+  "summary": "Pastor Jeff's Dog; mentioned only",
+  "origin": "Medford, Texas (possible)",
+  "sources": [
+   "fandom-characters"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "user-blog-jadenthethird-johnny",
+  "name": "User blog:JadenTheThird/Johnny",
+  "tier": "minor",
+  "canon": "uncertain",
+  "aliases": [
+   "Johnny"
+  ],
+  "actor": "Unknown",
+  "summary": "Role Model (Formerly)",
+  "origin": "Brooklyn, New York City",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "user-natasharomanoff-2",
+  "name": "User:NatashaRomanoff 2",
+  "tier": "minor",
+  "canon": "uncertain",
+  "aliases": [
+   "Benny"
+  ],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "wil-wheaton",
+  "name": "Wil Wheaton",
+  "tier": "recurring",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "summer-glau",
+  "name": "Summer Glau",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "charlie-sheen",
+  "name": "Charlie Sheen",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "stephen-hawking",
+  "name": "Stephen Hawking",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "james-earl-jones",
+  "name": "James Earl Jones",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "carrie-fisher",
+  "name": "Carrie Fisher",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "elon-musk",
+  "name": "Elon Musk",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "adam-west",
+  "name": "Adam West",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "ellen-degeneres",
+  "name": "Ellen DeGeneres",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "joe-manganiello",
+  "name": "Joe Manganiello",
+  "tier": "guest-stars",
+  "canon": "tbbt",
+  "aliases": [],
+  "sources": [
+   "fandom-characters"
+  ]
+ }
+]
