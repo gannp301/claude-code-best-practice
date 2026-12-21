@@ -23,12 +23,12 @@
 | [S05E16](#s05e16) | The Vacation Solution | 2012-02-09 | summary |
 | [S05E17](#s05e17) | The Rothman Disintegration | 2012-02-16 | summary |
 | [S05E18](#s05e18) | The Werewolf Transformation | 2012-02-23 | summary |
-| [S05E19](#s05e19) | The Weekend Vortex | 2012-03-08 | metadata |
-| [S05E20](#s05e20) | The Transporter Malfunction | 2012-03-29 | metadata |
-| [S05E21](#s05e21) | The Hawking Excitation | 2012-04-05 | metadata |
-| [S05E22](#s05e22) | The Stag Convergence | 2012-04-26 | metadata |
-| [S05E23](#s05e23) | The Launch Acceleration | 2012-05-03 | metadata |
-| [S05E24](#s05e24) | The Countdown Reflection | 2012-05-10 | metadata |
+| [S05E19](#s05e19) | The Weekend Vortex | 2012-03-08 | summary |
+| [S05E20](#s05e20) | The Transporter Malfunction | 2012-03-29 | summary |
+| [S05E21](#s05e21) | The Hawking Excitation | 2012-04-05 | summary |
+| [S05E22](#s05e22) | The Stag Convergence | 2012-04-26 | summary |
+| [S05E23](#s05e23) | The Launch Acceleration | 2012-05-03 | summary |
+| [S05E24](#s05e24) | The Countdown Reflection | 2012-05-10 | summary |
 
 
 <a id="s05e01"></a>
@@ -1741,39 +1741,620 @@ Series no. 105 · aired 2012-02-23 · status `summary` · confidence high · sou
 
 ## S05E19 — The Weekend Vortex
 
-Series no. 106 · aired 2012-03-08 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 106 · aired 2012-03-08 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** Raj organizes an all-weekend marathon of the new Star Wars online game, but Sheldon has already promised to attend Amy's aunt Flora's 93rd birthday. Sheldon gets out of going when Amy sarcastically tells him to stay if gaming matters more, and after a painful party Amy, coached by Penny, makes a scene.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Secondary storylines:**
+
+- Howard is maneuvered into bringing Bernadette, whose gleeful playing irritates the guys
+- Raj explodes about how the group changed once the others got girlfriends
+- The marathon ends when Howard's mother arrives demanding he come home
+
+**Character interactions:**
+
+- Sheldon offers Penny Gummy bears or Cooper Coupons to manipulate Amy; she refuses
+- Stuart suggests an Excalibur sword cane or a Batman utility belt as a gift for Flora
+- Howard and later Sheldon play a whip-crack app to mock whipped boyfriends, including Howard
+- Penny and Amy play quarters and Amy is so good that Penny gets drunk
+- Amy redeems a coupon at once for a trip to the California Science Center
+
+**Relationship developments:**
+
+- Amy's relatives doubted Sheldon exists, after her invented boyfriend Armin
+- Penny outwardly tells Leonard he is free to play, acting it up
+- Bernadette pushes Howard into matching robes and divides his attention
+- Raj feels left behind as the only one without a girlfriend
+
+**Emotional developments:**
+
+- Amy is hurt at being mocked for lacking a boyfriend
+- Raj is bitter and lonely
+- Amy admits she wanted to show Sheldon off
+
+**Important decisions:**
+
+- Sheldon stays home on a technicality
+- Howard invites Bernadette and buys her a laptop and the game
+- Sheldon concedes Amy's point and compensates her with coupons
+
+**Scientific concepts:**
+
+- Sheldon checks required inoculations with the CDC for Orange County
+
+**Pop culture references:**
+
+- Star Wars: The Old Republic
+- Excalibur
+- Batman utility belt
+- Darth Maul print
+- whip-crack phone app
+
+**Running jokes:**
+
+- Relationship Agreement (72 hours notice)
+- Cooper Coupons
+- whip-crack sound
+- Howard's mother shouting
+- Raj's loneliness
+
+**Character facts established:**
+
+- **amy:** Excellent at the drinking game quarters (CONFIRMED)
+- **amy:** Has an aunt Flora turning 93 who lives in a nursing home in Orange County (CONFIRMED)
+- **amy:** Previously invented a miniature-horse-breeder boyfriend (CONFIRMED)
+- **raj:** Resents being the only one without a girlfriend (CONFIRMED)
+- **bernadette:** Plays the healer and enjoys the Star Wars game loudly (CONFIRMED)
+- **howard:** His mother climbs the stairs to fetch him when his phone is off (CONFIRMED)
+
+**Objects and locations:**
+
+- apartment 4A
+- comic book store
+- Penny's apartment
+- Excalibur sword
+- laptops
+- Aunt Flora's nursing home in Orange County
+
+**Continuity and callbacks:**
+
+- Returns to the invented boyfriend story Amy used before (spelled Arman in the wiki)
+- Sheldon had earlier said he was an Empire man (S04E03)
+- Excalibur replica at the store follows S05E05 (wiki)
+- Amy is from Glendale
+
+**Long-term consequences:**
+
+- Sheldon owes Amy a Science Center trip
+
+**Contradictions:**
+
+- Wiki spells Amy's invented boyfriend Arman; the name is not in Wikipedia
+- Wikipedia says Amy goes home and tells Penny her feelings, then makes a scene; wiki agrees but adds her relatives' doubts
+
+**Key episode for:**
+
+- Rajesh Koothrappali: Outburst about being left behind
+- Amy Farrah Fowler: Shows her wish to be seen with a boyfriend
 
 
 <a id="s05e20"></a>
 
 ## S05E20 — The Transporter Malfunction
 
-Series no. 107 · aired 2012-03-29 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 107 · aired 2012-03-29 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** Penny spends a residual check on vintage 1975 Mego Star Trek transporter toys for Sheldon and Leonard, who refuse to open them. Sheldon, urged by his Spock action figure in a dream, plays with his, breaks it and swaps it for Leonard's, then is haunted until the truth comes out.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, V.M. Koothrappali, Mrs. Koothrappali
+
+**Secondary storylines:**
+
+- Raj asks his parents to arrange a match; Lakshmi turns out to be a lesbian who assumed he was gay, and he considers a sham marriage
+- Howard and Bernadette give Raj a Yorkie puppy, which he names Cinnamon
+
+**Character interactions:**
+
+- Penny jokes about opening toys and her mother's view of virginity
+- Spock's voice tells Sheldon that leaving a toy unused is illogical
+- Spock says he is ashamed; Sheldon throws him away and is attacked by a Gorn
+- Leonard opens his box to honor Penny's gift and finds it broken
+- Howard tells Raj not to settle for a woman who has slept with more women than he has
+
+**Relationship developments:**
+
+- Penny repays the guys for constantly eating their food
+- Lakshmi and Raj get along well before the disclosure
+- Howard and Bernadette look after Raj
+- Bernadette privately suspects Raj is not just metrosexual
+
+**Emotional developments:**
+
+- Sheldon's guilt over the swap
+- Raj's loneliness in the face of going to the wedding alone
+- Penny's disappointment that they won't open the toys
+
+**Important decisions:**
+
+- Raj asks for an arranged match
+- Sheldon swaps the boxes and later cannot bring himself to swap them back
+- Leonard decides never to sell the gift, so opens it
+- Raj weighs a marriage of convenience
+
+**Scientific concepts:**
+
+- Vulcan's two suns in Sheldon's dream
+- whiteboard physics likened to seeing the universe naked
+
+**Pop culture references:**
+
+- Star Trek (Spock, Vulcan, Gorn, transporter)
+- Mego toys
+- Label maker
+- Skype
+
+**Running jokes:**
+
+- Penny eating their food
+- mint-in-box collecting
+- Sheldon rarely hugs
+- Gorn-infested dreams from guilt
+- rumors that Raj is gay
+
+**Character facts established:**
+
+- **penny:** Gets residual checks from a hemorrhoid commercial (CONFIRMED)
+- **sheldon:** Saves hugs for special occasions (CONFIRMED)
+- **sheldon:** Keeps a Spock figurine and values unopened collectibles (CONFIRMED)
+- **raj:** Asked his parents to arrange a match (CONFIRMED)
+- **raj:** Owns a Yorkshire terrier named Cinnamon, a gift from Howard and Bernadette (CONFIRMED)
+
+**Objects and locations:**
+
+- Mego transporter toys
+- Spock action figure
+- comic book store
+- label maker
+- Cheesecake-funded residual check
+- Cinnamon the Yorkie
+
+**Continuity and callbacks:**
+
+- Penny's hemorrhoid commercial money
+- Sheldon's Gorn dreams recall S04E07
+- Lakshmi was mentioned as a prospective date in S03E07
+- Leonard Nimoy voices Spock (Sheldon had a restraining order from him, S03E16)
+- First appearance of Cinnamon
+
+**Long-term consequences:**
+
+- Raj gets Cinnamon, his dog
+- Leonard's gift turns out broken and Sheldon's act is exposed
+
+**Contradictions:**
+
+- Bernadette hands over the puppy without fear although S03E05 says she was once bitten and dislikes puppies (wiki)
+- Wiki says Penny also gave Leonard a label maker and a transporter; reads as confused
+
+**Key episode for:**
+
+- Rajesh Koothrappali: Arranged-match date and gift of Cinnamon
+- Sheldon Cooper: Spock guilt dream
 
 
 <a id="s05e21"></a>
 
 ## S05E21 — The Hawking Excitation
 
-Series no. 108 · aired 2012-04-05 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 108 · aired 2012-04-05 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** Howard is hired to maintain Stephen Hawking's wheelchair during a Caltech visit, and Sheldon, having insulted Howard's job, must do humiliating tasks before Howard will pass Hawking his Higgs boson paper. Howard had already delivered it, and Hawking meets Sheldon only to point out an arithmetic error that sinks the paper, and Sheldon faints.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Bernadette Rostenkowski-Wolowitz, Stephen Hawking
+
+**Secondary storylines:**
+
+- Sheldon polishes belt buckles, wears a French maid outfit through the cafeteria, does laundry and helps Mrs. Wolowitz try on a dress
+
+**Character interactions:**
+
+- Sheldon likens meeting Hawking to meeting a person in a world of dogs
+- Penny, seeing Sheldon wash leopard-print underwear, first assumes it is Amy's
+- Bernadette thinks Howard is cruel until she recalls taking his mother dress shopping
+- Howard asks for a compliment; Sheldon says his work is just not worth doing
+- Hawking calls the error a big one and notes another fainter
+
+**Relationship developments:**
+
+- Howard exploits Sheldon's hero worship to even the score for insults
+- Howard ultimately does Sheldon a favor before the tasks end
+
+**Emotional developments:**
+
+- Sheldon's desperate idolization and joy at the invitation
+- Howard's hurt over constant contempt for his job
+
+**Important decisions:**
+
+- Howard hands over the paper days before finishing the tasks
+- Sheldon accepts every task
+
+**Scientific concepts:**
+
+- Higgs boson paper proposing it is a black hole accelerating backwards through time
+- arithmetic error on page two
+- binary ASCII code
+- Hawking's singularity theorems on whiteboards
+
+**Pop culture references:**
+
+- Stephen Hawking
+- Twelve Labors of Hercules
+- French maid costume
+- Princess Leia and Jabba diorama
+- Boba Fett print
+
+**Running jokes:**
+
+- Sheldon mocking Howard's lack of a doctorate
+- Mrs. Wolowitz shouting
+- Sheldon's restraining orders
+- Howard's belt buckles
+
+**Character facts established:**
+
+- **sheldon:** Regards Hawking as perhaps his only intellectual equal (STRONGLY SUPPORTED)
+- **sheldon:** Faints on learning of his mistake (CONFIRMED)
+- **howard:** Was hired to maintain Hawking's wheelchair (CONFIRMED)
+- **howard:** Bought a French maid outfit for Bernadette (CONFIRMED)
+- **howard:** Collects belt buckles (CONFIRMED)
+- **raj:** Calls himself the group historian (CONFIRMED)
+
+**Objects and locations:**
+
+- Hawking's wheelchair
+- Caltech cafeteria
+- laundry room
+- dress shop
+- Howard's bedroom
+- belt buckle collection
+
+**Continuity and callbacks:**
+
+- Howard earlier imitated Hawking's voice to prank Sheldon (S04E21)
+- Restraining orders from Nimoy, Sagan and Stan Lee are recalled
+- Sheldon similarly pitched a paper to George Smoot (S02E17)
+
+**Long-term consequences:**
+
+- Sheldon's first meeting with Hawking, who later keeps in touch by video or phone
+
+**Contradictions:**
+
+- Howard says he owns one belt although he wears many across the series (wiki)
+- Sheldon denies ever saying Howard is bad at his job despite calling him a minor-league engineer in S04E07 (wiki)
+
+**Key episode for:**
+
+- Sheldon Cooper: Meets his idol Stephen Hawking
+- Howard Wolowitz: Works for Hawking
 
 
 <a id="s05e22"></a>
 
 ## S05E22 — The Stag Convergence
 
-Series no. 109 · aired 2012-04-26 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 109 · aired 2012-04-26 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** At Howard's bachelor party, a drunk Raj's toast reveals Howard's sexual past, and Wil Wheaton records it and posts it on YouTube. Bernadette is devastated and questions the marriage until Howard's heartfelt apology, relayed through Penny, wins her back.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Bernadette Rostenkowski-Wolowitz, Amy Farrah Fowler, Stuart Bloom, Barry Kripke, Wil Wheaton, Captain Sweatpants
+
+**Secondary storylines:**
+
+- Bernadette turns on Penny for setting them up while knowing Howard's history
+- Leonard tries to prove he can be wild by proposing laundry-room sex, and Penny declines
+
+**Character interactions:**
+
+- Over lunch the guys pick species to merge with: Raj swan, Leonard horse, Howard kangaroo, Sheldon lichen
+- Sheldon warns Wil Wheaton about being Howard's friend
+- Sheldon's toast falls flat apart from a double bazinga
+- Stuart says he is unhappy living in the back of the store; Kripke complains there are no strippers
+- Penny answers Bernadette insensitively; Amy films bridal-party questions
+
+**Relationship developments:**
+
+- Raj calls Howard his best friend who ended his loneliness
+- Bernadette and Howard's engagement nearly breaks, then holds
+- Sheldon calls Howard a good friend
+
+**Emotional developments:**
+
+- Bernadette feels she does not know the man she is marrying
+- Howard is ashamed of his past
+- Penny is moved to tears by the apology
+- Stuart's loneliness
+
+**Important decisions:**
+
+- Howard promises no strippers
+- Howard credits Bernadette for who he is now
+- Bernadette keeps the wedding on while still angry
+
+**Scientific concepts:**
+
+- symbiosis of algae and fungi in lichens
+
+**Pop culture references:**
+
+- Sailor Moon
+- Comic-Con
+- YouTube
+- Napa Valley wine train
+- Peter Pan's Lost Boys
+
+**Running jokes:**
+
+- Howard's womanizing past
+- Sheldon's bazinga
+- Raj's Grasshopper cocktail
+- Amy's enthusiasm for female friendship
+
+**Character facts established:**
+
+- **howard:** Lost his virginity to his second cousin (CONFIRMED)
+- **howard:** Had group sex with a woman dressed as Sailor Moon at Comic-Con (CONFIRMED)
+- **howard:** Leonard and Raj once paid a Jewish role-playing prostitute in Las Vegas for him after Leslie dumped him (STRONGLY SUPPORTED)
+- **bernadette:** Lives in apartment 306 (INFERRED)
+- **stuart:** Lives in the back of his comic book store and says he is 37 (CONFIRMED)
+- **raj:** Favorite drink on show: Grasshopper (STRONGLY SUPPORTED)
+- **sheldon:** Drinks alcohol at the party as part of the stag convention (STRONGLY SUPPORTED)
+
+**Objects and locations:**
+
+- Caltech cafeteria
+- bachelor party venue
+- Bernadette's apartment 306
+- laundry room
+- Penny's apartment
+
+**Continuity and callbacks:**
+
+- Stories recall the second cousin (S03E08) and the Las Vegas role-playing prostitute (S02E21)
+- First of the three wedding-arc episodes
+- Howard and Bernadette's families were neighbors in Poland per the episode notes
+
+**Long-term consequences:**
+
+- The toasts are public on YouTube
+- Howard and Bernadette reconcile
+
+**Contradictions:**
+
+- Wiki says the group video-watching image was only a promo, not an actual scene
+
+**Key episode for:**
+
+- Howard Wolowitz: Confronts his past and keeps the engagement
+- Bernadette Rostenkowski-Wolowitz: Learns about Howard's history
+- Rajesh Koothrappali: His toast exposes Howard
 
 
 <a id="s05e23"></a>
 
 ## S05E23 — The Launch Acceleration
 
-Series no. 110 · aired 2012-05-03 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.
+
+**Characters:** Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Sheldon Cooper, Amy Farrah Fowler, Rajesh Koothrappali, Mike Rostenkowski
+
+**Secondary storylines:**
+
+- After sex with Penny, Leonard blurts a proposal; she later says no but stays with him
+- Amy tries to transfer Sheldon's attachments onto herself and succeeds enough to unsettle him, ending in a Star Trek doctor role-play
+
+**Character interactions:**
+
+- Leonard and Penny breathe sulfur hexafluoride to deepen their voices
+- Amy serves Super Mario Bros. music, strawberry Quik and spaghetti with hot dog pieces
+- Sheldon asks Leonard for advice about women over three-dimensional chess, which Leonard wins
+- Mike shows murder-scene photos and cracks walnuts, then says Bernadette can find someone else if Howard dies
+- Leonard asks on the stairs whether they are still dating; Penny says yes
+
+**Relationship developments:**
+
+- Mike Rostenkowski accepts Howard because of the space flight
+- Leonard and Penny, in a trial-run reunion, have sex for the first time since S03E23
+- Amy and Sheldon move toward physical play after two years
+- Bernadette supports Howard's dream even if it delays the wedding
+
+**Emotional developments:**
+
+- Howard's relief turns to dread of dying in space
+- Penny is upset Leonard is moving too fast
+- Sheldon is disturbed by intrusive affection for Amy
+
+**Important decisions:**
+
+- Howard goes to Mike to get out of it and fails
+- Penny declines the proposal
+- Sheldon lets Amy continue
+
+**Scientific concepts:**
+
+- sulfur hexafluoride lowers voice pitch
+- neurobiology of emotional attachment and transference
+- Soyuz pressurization test
+- International Space Station telescope
+
+**Pop culture references:**
+
+- Super Mario Bros.
+- LEGO Indiana Jones
+- Dirty Dancing final dance
+- The Flash
+- Star Trek original series medical uniform
+- Amtrak junior conductor
+- Rocky and Bullwinkle
+
+**Running jokes:**
+
+- Sheldon's germ fear (long underwear, Purell)
+- Sheldon's Date Night rules
+- Howard's mother
+
+**Character facts established:**
+
+- **howard:** Is terrified of dying in space (CONFIRMED)
+- **howard:** Wants to learn the Dirty Dancing finale for the first dance, taking the woman's part (CONFIRMED)
+- **sheldon:** Likes spaghetti with cut-up hot dogs, strawberry Quik and the Super Mario Bros. theme (CONFIRMED)
+- **sheldon:** Wears long underwear under a tuxedo for hygiene (CONFIRMED)
+- **mike-rostenkowski:** Former police officer who keeps shotguns and case photos (STRONGLY SUPPORTED)
+- **penny:** Has a Cookie Monster tattoo (CONFIRMED)
+- **amy:** Arranged for Sheldon to be an Amtrak junior conductor for a day (CONFIRMED)
+
+**Objects and locations:**
+
+- tuxedo shop
+- apartment stairwell
+- Amy's apartment
+- Mike's house with a cupboard of shotguns
+- LEGO store
+
+**Continuity and callbacks:**
+
+- First appearance of Mike Rostenkowski
+- Hot dog spaghetti, Sheldon's mother's dish, recalls an earlier spaghetti episode (The Spaghetti Catalyst)
+- Sheldon's Mario hours recall S02E02
+- Penny has a Cookie Monster tattoo
+
+**Long-term consequences:**
+
+- Howard's launch is moved up, forcing the wedding plans to change (S05E24)
+- Amy gets a physical foothold with Sheldon
+
+**Contradictions:**
+
+- Physics goof: an SF6-filled balloon should sink, but it floats up (wiki)
+- Wiki date-night note says they are meeting monthly
+
+**Key episode for:**
+
+- Leonard Hofstadter: Accidental proposal
+- Penny: Turns down Leonard
+- Howard Wolowitz: Mission revived; Mike approves
+- Sheldon Cooper: Amy awakens feelings
 
 
 <a id="s05e24"></a>
 
 ## S05E24 — The Countdown Reflection
 
-Series no. 111 · aired 2012-05-10 · status `metadata` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes
+
+**Main storyline:** Waiting in the Soyuz capsule with Mike Massimino and Dimitri Rezinov, Howard recalls the rush to marry Bernadette before leaving. After City Hall runs out of slots, the friends get ordained online and marry the couple on the apartment roof, timed to a Google satellite pass, and then everyone watches the launch.
+
+**Characters:** Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Sheldon Cooper, Leonard Hofstadter, Penny, Rajesh Koothrappali, Amy Farrah Fowler, Mike Massimino, Dimitri Rezinov, Mike Rostenkowski, Mrs. Rostenkowski, Debbie Wolowitz
+
+**Secondary storylines:**
+
+- Amy mourns her lost maid of honor experience
+- Leonard and Penny trade barbs over the rejected proposal during the ceremony
+
+**Character interactions:**
+
+- Howard gives Bernadette a star pendant to take into space
+- Sheldon reveals Leonard's mid-sex proposal at City Hall
+- Sheldon offers to officiate in Klingon and is made to use English
+- Howard gives groomsmen a Fantastic Four comic and Sheldon pays him the difference in value
+- Howard snaps at his mother to stop yelling during the ceremony
+- Amy tells Bernadette she would be maid of honor again if the marriage fails
+
+**Relationship developments:**
+
+- Howard and Bernadette marry
+- Sheldon takes Amy's hand during the launch
+- Penny takes Leonard's hand; Bernadette takes Raj's
+
+**Emotional developments:**
+
+- Howard is terrified and later sobs that he will miss friends and wife
+- Raj is too touched to finish his part
+- Bernadette stress-eats before the launch
+- Raj has gained weight from stress
+
+**Important decisions:**
+
+- Bernadette insists on marrying before the launch
+- Rooftop wedding with all five friends as ministers
+
+**Scientific concepts:**
+
+- eidetic memory recites Pringles ingredients
+- Google satellite imaging pass
+- Soyuz launch and absorbency garment
+
+**Pop culture references:**
+
+- Fantastic Four (Reed Richards and Sue Storm)
+- Klingon
+- Star Trek 'boldly go'
+- NASA TV
+- Vivaldi's Spring
+
+**Running jokes:**
+
+- Sheldon's dislike of gift-giving
+- Howard's nickname Froot Loops
+- Mrs. Wolowitz shouting
+- Penny Blossom
+
+**Character facts established:**
+
+- **howard:** Married Bernadette on the apartment roof before his launch (CONFIRMED)
+- **howard:** Call sign Froot Loops (CONFIRMED)
+- **bernadette:** Married Howard on the roof; father walks her down the aisle (CONFIRMED)
+- **amy:** Wants to wear a maid of honor dress and walk to The Way You Look Tonight (CONFIRMED)
+- **sheldon:** Has an eidetic memory, shown with Pringles ingredients (CONFIRMED)
+- **raj:** Stress-eats and wears fat pants (CONFIRMED)
+
+**Objects and locations:**
+
+- Soyuz capsule in Kazakhstan
+- Pasadena City Hall
+- apartment building roof
+- star necklace
+- heart-and-arrow decoration
+- Cheesecake Factory bar
+
+**Continuity and callbacks:**
+
+- Roof first shown in S03E23
+- Penny Blossom from S02E18 worn at the wedding
+- Amy wears the tiara from S05E12
+- Mike Massimino first seen on video in S05E15
+- Mrs. Wolowitz seen for the first time, face hidden (wiki)
+
+**Long-term consequences:**
+
+- Howard and Bernadette are married
+- Howard is launched to the space station, leading into season 6
+- Sheldon holds Amy's hand for the first time
+
+**Contradictions:**
+
+- Penny says none of the people she knows married in Vegas are still married to the same person, ironic given S07E09 reveals she married Zack there
+- Raj speaks to Penny and Bernadette during the ceremony with no alcohol shown (wiki goof)
+- Howard says he wants to go to the Moon and Mars (S05E05) yet is terrified here
+
+**Key episode for:**
+
+- Howard Wolowitz: Wedding and launch into space
+- Bernadette Rostenkowski-Wolowitz: Wedding
+- Sheldon Cooper: Takes Amy's hand
+- Amy Farrah Fowler: Sheldon takes her hand
