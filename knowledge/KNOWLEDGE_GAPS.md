@@ -11,78 +11,82 @@
 | G004 | Episode citations for Sheldon's Thai night, comic-book day and no-drugs promise | medium | open |
 | G005 | Whether Jim Parsons appears in Stuart Fails to Save the Universe | medium | open |
 | G006 | Episode directly stating Amy's Glendale origin | medium | open |
-| G007 | S01E07: Halo Night's weekday is inconsistent in the sources | low | open |
-| G008 | S01E11: Cheryl is credited but neither source describes a scene | low | open |
-| G009 | S01E14: fate of the time machine not stated | low | open |
-| G010 | S01E13: whether Sheldon's third teammate is the lunch lady's son or butcher is left open | low | open |
-| G011 | S01E16: supporting characters Jan and Stan have no character ids | low | open |
-| G012 | The end of Leonard and Stephanie's relationship is not shown. | low | open |
-| G013 | How Penny obtained the Nimoy napkin is not detailed. | low | open |
-| G014 | Whether Penny's father is called Bob is uncertain. | low | open |
-| G015 | The expedition itself is not shown before season 3. | low | open |
-| G016 | Why Howard and Bernadette broke up is not shown in season 3 (explained S04E04). | low | open |
-| G017 | Amy's profession is not stated in S03E23. | low | open |
-| G018 | The outcome of Penny's brother's trial is not given. | low | open |
-| G019 | How and when Howard and Bernadette resumed dating after the S03E09 reconciliation and before the S03E21 split is thin. | low | open |
-| G020 | S04E05: Joy and Leonard's second date is not followed up | low | open |
-| G021 | S04E22: the outcome of Raj's anxiety drug beyond the episode is not stated | low | open |
-| G022 | S04E11: the car theft aftermath is not stated | low | open |
-| G023 | S04E16: results of Amy's jealousy brainwave study are not stated | low | open |
-| G024 | S04E24: what happened between Penny and Raj is only clarified in S05E01 | low | open |
-| G025 | No follow-up is given for the infested chair brought back in S05E02. | low | open |
-| G026 | Events inside Leonard's daydream in S05E13 are not canon. | low | open |
-| G027 | Whether Sheldon really cut the power in S05E15 is implied only. | low | open |
-| G028 | The prenup question raised in S05E16 is left unresolved in the season. | low | open |
-| G029 | Mrs. Rostenkowski appears only in a faceless cameo in S05E24. | low | open |
-| G030 | S06E19: which version of the father's letter is true is never revealed | low | open |
-| G031 | S06E20: who receives tenure is never stated | low | open |
-| G032 | S06E03: what Alex found in the childhood science project is not resolved in that episode | low | open |
-| G033 | S06E22: results of Arthur's hospital tests are not stated | low | open |
-| G034 | S06E24: exact route and ship of the North Sea expedition are not stated | low | open |
-| G035 | S07E02: exact length of Leonard's secret stay before being found is not stated firmly | low | open |
-| G036 | S07E08: what became of Lucy's new relationship is not stated | low | open |
-| G037 | S07E18: future of Mary and Ron is not stated | low | open |
-| G038 | S07E19: which console Sheldon would buy is never decided | low | open |
-| G039 | S07E24: where Sheldon is heading is not stated | low | open |
-| G040 | S08E17: the animal Sheldon and Amy buy is a tortoise in one source and a turtle in the other | low | open |
-| G041 | S08E21: unclear whether the closing alien scene is in-universe or a comic tag | low | open |
-| G042 | S08E12: the exact terms of the move-out schedule differ between sources | low | open |
-| G043 | S08E10: the sources confuse whose office is emptied at the end | low | open |
-| G044 | S08E24: the woman Leonard kissed on the expedition is not named in the record | low | open |
-| G045 | S09E24: the outcome of the vow renewal is not covered in Season 9 | low | open |
-| G046 | S09E24: what the Air Force intends with the guidance system is not resolved in Season 9 | low | open |
-| G047 | S09E15: how Penny's four claimed breakups with Leonard are counted is not explained | low | open |
-| G048 | S09E17: Sheldon's birth date (February 26, 1980) rests on the wiki alone | low | open |
-| G049 | S09E07: the year Sheldon gives for the Aquaman camera conflicts with when the statue was bought | low | open |
-| G050 | S10E01: the surname of Penny's family is not given | low | open |
-| G051 | S10E04: the baby's sex is known to Raj but not stated to viewers in the record | low | open |
-| G052 | S10E13: sources differ on whether Bernadette's father's floor advice appears | low | open |
-| G053 | S10E14: details about Amy's father are not given | low | open |
-| G054 | S10E22: what Zack's fiancee is like; she never appears | low | open |
-| G055 | S10E23: where the gyroscope project was taken is classified | low | open |
-| G056 | S11E02: whether Leonard's drunk email affects his job is not resolved | low | open |
-| G057 | S11E12: Halley is floated as flower girl but no flower girl appears at the wedding | low | open |
-| G058 | S11E14: whether Nell's marriage survives is only reported secondhand | low | open |
-| G059 | S11E20: sources differ on how much Amy drank | low | open |
-| G060 | S11E22: how Sheldon's experiment would ever be funded is left open | low | open |
-| G061 | S11E24: why Meemaw is absent is not explained on screen (a filmed explanation was cut) | low | open |
-| G062 | S12E12: Penny having a sister named Lisa (wiki trivia on S12E15) is unverified against other material | low | open |
-| G063 | S12E13: unclear whom the 'Miss Cornhusker of 2001' title refers to | low | open |
-| G064 | S12E17: unclear whether Penny works for Zangen or Zangen is only the company in the sales meeting | low | open |
-| G065 | S12E24: Penny and Leonard's baby's sex and name are not given in the Season 12 records | low | open |
-| G066 | S12E22: Stuart and Denise's life after moving in together is not described | low | open |
-| G067 | No Young Sheldon or Georgie & Mandy episode records; spin-off detail rests on Wikipedia and fan wiki | medium | open |
-| G068 | Stuart Fails to Save the Universe: plot, episode list and canon effect unknown | medium | open |
-| G069 | How Bialik and Rauch were cast | medium | open |
-| G070 | Whether child Sheldon meets Arthur Jeffries in Young Sheldon and how that fits S06E22 | medium | open |
-| G071 | Span of David Saltzberg's consulting (Wikipedia says six seasons) | medium | open |
-| G072 | Emmy total: 7 vs 10 | medium | open |
-| G073 | TBBT production designer, costumes, editors and casting directors not researched | medium | open |
-| G074 | Real-science background lines in knowledge/science are not backed by a cited source | medium | open |
-| G075 | No verified floor plans for residences | medium | open |
-| G076 | Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D | medium | open |
-| G077 | First-use episodes of several running jokes rest on fan-wiki notes | medium | open |
-| G078 | Wording of the sign in the building's laundry room (missed in the independent test; not in the sources used). | medium | open |
-| G079 | Whether the food eaten on set was real (independent quiz claim; no reliable source found yet). | medium | open |
-| G080 | Which franchise Jim Parsons said he had never watched (independent quiz says Star Wars; unverified). | medium | open |
-| G081 | When the show first became CBS's top-rated comedy: the quiz says season 3, Wikipedia supports only the season 3 premiere evening and says season 4 made it television's highest-rated comedy. | medium | open |
+| G007 | Mrs. Fowler and Mrs. Koothrappali have no established first names | medium | open |
+| G008 | President Siebert's first name and first on-screen episode not settled | medium | open |
+| G009 | Outcome of Anu's London job offer | medium | open |
+| G010 | Guest-star list may be incomplete | medium | open |
+| G011 | S01E07: Halo Night's weekday is inconsistent in the sources | low | open |
+| G012 | S01E11: Cheryl is credited but neither source describes a scene | low | open |
+| G013 | S01E14: fate of the time machine not stated | low | open |
+| G014 | S01E13: whether Sheldon's third teammate is the lunch lady's son or butcher is left open | low | open |
+| G015 | S01E16: supporting characters Jan and Stan have no character ids | low | open |
+| G016 | The end of Leonard and Stephanie's relationship is not shown. | low | open |
+| G017 | How Penny obtained the Nimoy napkin is not detailed. | low | open |
+| G018 | Whether Penny's father is called Bob is uncertain. | low | open |
+| G019 | The expedition itself is not shown before season 3. | low | open |
+| G020 | Why Howard and Bernadette broke up is not shown in season 3 (explained S04E04). | low | open |
+| G021 | Amy's profession is not stated in S03E23. | low | open |
+| G022 | The outcome of Penny's brother's trial is not given. | low | open |
+| G023 | How and when Howard and Bernadette resumed dating after the S03E09 reconciliation and before the S03E21 split is thin. | low | open |
+| G024 | S04E05: Joy and Leonard's second date is not followed up | low | open |
+| G025 | S04E22: the outcome of Raj's anxiety drug beyond the episode is not stated | low | open |
+| G026 | S04E11: the car theft aftermath is not stated | low | open |
+| G027 | S04E16: results of Amy's jealousy brainwave study are not stated | low | open |
+| G028 | S04E24: what happened between Penny and Raj is only clarified in S05E01 | low | open |
+| G029 | No follow-up is given for the infested chair brought back in S05E02. | low | open |
+| G030 | Events inside Leonard's daydream in S05E13 are not canon. | low | open |
+| G031 | Whether Sheldon really cut the power in S05E15 is implied only. | low | open |
+| G032 | The prenup question raised in S05E16 is left unresolved in the season. | low | open |
+| G033 | Mrs. Rostenkowski appears only in a faceless cameo in S05E24. | low | open |
+| G034 | S06E19: which version of the father's letter is true is never revealed | low | open |
+| G035 | S06E20: who receives tenure is never stated | low | open |
+| G036 | S06E03: what Alex found in the childhood science project is not resolved in that episode | low | open |
+| G037 | S06E22: results of Arthur's hospital tests are not stated | low | open |
+| G038 | S06E24: exact route and ship of the North Sea expedition are not stated | low | open |
+| G039 | S07E02: exact length of Leonard's secret stay before being found is not stated firmly | low | open |
+| G040 | S07E08: what became of Lucy's new relationship is not stated | low | open |
+| G041 | S07E18: future of Mary and Ron is not stated | low | open |
+| G042 | S07E19: which console Sheldon would buy is never decided | low | open |
+| G043 | S07E24: where Sheldon is heading is not stated | low | open |
+| G044 | S08E17: the animal Sheldon and Amy buy is a tortoise in one source and a turtle in the other | low | open |
+| G045 | S08E21: unclear whether the closing alien scene is in-universe or a comic tag | low | open |
+| G046 | S08E12: the exact terms of the move-out schedule differ between sources | low | open |
+| G047 | S08E10: the sources confuse whose office is emptied at the end | low | open |
+| G048 | S08E24: the woman Leonard kissed on the expedition is not named in the record | low | open |
+| G049 | S09E24: the outcome of the vow renewal is not covered in Season 9 | low | open |
+| G050 | S09E24: what the Air Force intends with the guidance system is not resolved in Season 9 | low | open |
+| G051 | S09E15: how Penny's four claimed breakups with Leonard are counted is not explained | low | open |
+| G052 | S09E17: Sheldon's birth date (February 26, 1980) rests on the wiki alone | low | open |
+| G053 | S09E07: the year Sheldon gives for the Aquaman camera conflicts with when the statue was bought | low | open |
+| G054 | S10E01: the surname of Penny's family is not given | low | open |
+| G055 | S10E04: the baby's sex is known to Raj but not stated to viewers in the record | low | open |
+| G056 | S10E13: sources differ on whether Bernadette's father's floor advice appears | low | open |
+| G057 | S10E14: details about Amy's father are not given | low | open |
+| G058 | S10E22: what Zack's fiancee is like; she never appears | low | open |
+| G059 | S10E23: where the gyroscope project was taken is classified | low | open |
+| G060 | S11E02: whether Leonard's drunk email affects his job is not resolved | low | open |
+| G061 | S11E12: Halley is floated as flower girl but no flower girl appears at the wedding | low | open |
+| G062 | S11E14: whether Nell's marriage survives is only reported secondhand | low | open |
+| G063 | S11E20: sources differ on how much Amy drank | low | open |
+| G064 | S11E22: how Sheldon's experiment would ever be funded is left open | low | open |
+| G065 | S11E24: why Meemaw is absent is not explained on screen (a filmed explanation was cut) | low | open |
+| G066 | S12E12: Penny having a sister named Lisa (wiki trivia on S12E15) is unverified against other material | low | open |
+| G067 | S12E13: unclear whom the 'Miss Cornhusker of 2001' title refers to | low | open |
+| G068 | S12E17: unclear whether Penny works for Zangen or Zangen is only the company in the sales meeting | low | open |
+| G069 | S12E24: Penny and Leonard's baby's sex and name are not given in the Season 12 records | low | open |
+| G070 | S12E22: Stuart and Denise's life after moving in together is not described | low | open |
+| G071 | No Young Sheldon or Georgie & Mandy episode records; spin-off detail rests on Wikipedia and fan wiki | medium | open |
+| G072 | Stuart Fails to Save the Universe: plot, episode list and canon effect unknown | medium | open |
+| G073 | How Bialik and Rauch were cast | medium | open |
+| G074 | Whether child Sheldon meets Arthur Jeffries in Young Sheldon and how that fits S06E22 | medium | open |
+| G075 | Span of David Saltzberg's consulting (Wikipedia says six seasons) | medium | open |
+| G076 | Emmy total: 7 vs 10 | medium | open |
+| G077 | TBBT production designer, costumes, editors and casting directors not researched | medium | open |
+| G078 | Real-science background lines in knowledge/science are not backed by a cited source | medium | open |
+| G079 | No verified floor plans for residences | medium | open |
+| G080 | Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D | medium | open |
+| G081 | First-use episodes of several running jokes rest on fan-wiki notes | medium | open |
+| G082 | Wording of the sign in the building's laundry room (missed in the independent test; not in the sources used). | medium | open |
+| G083 | Whether the food eaten on set was real (independent quiz claim; no reliable source found yet). | medium | open |
+| G084 | Which franchise Jim Parsons said he had never watched (independent quiz says Star Wars; unverified). | medium | open |
+| G085 | When the show first became CBS's top-rated comedy: the quiz says season 3, Wikipedia supports only the season 3 premiere evening and says season 4 made it television's highest-rated comedy. | medium | open |
