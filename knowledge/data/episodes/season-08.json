@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Forty-five days into his solo train journey, Sheldon is stranded in Kingman, Arizona after all his belongings, including his pants, are stolen. He phones Leonard, who drives out with Amy; on the way back Sheldon admits he avoided calling Amy because he was ashamed he could not manage alone.",
@@ -127,6 +128,10 @@
     "character": "sheldon",
     "why": "Return from the summer train trip and admission that he could not cope alone."
    }
+  ],
+  "guest_cast": [
+   "Stephen Root as Dan",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -144,7 +149,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Caltech resolves Sheldon's field change by making him a junior professor, free to research what he likes if he teaches a graduate class. Only Howard enrolls, hoping to start a doctorate; Sheldon tries to humiliate him, Howard retaliates as a disruptive student, and they end the feud trading science questions.",
@@ -252,6 +258,9 @@
     "character": "sheldon",
     "why": "Becomes junior professor and formally changes research field."
    }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis"
   ]
  },
  {
@@ -269,7 +278,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "NASA has Howard throw the ceremonial first pitch at an Angels game for Space Day, but he cannot reach the plate despite coaching from Bernadette. He has a Mars rover prototype deliver the ball, and it crawls so slowly that the crowd boos.",
@@ -394,6 +404,9 @@
     "character": "penny",
     "why": "Voices doubt about compatibility with Leonard."
    }
+  ],
+  "guest_cast": [
+   "Mike Massimino as Himself"
   ]
  },
  {
@@ -411,7 +424,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj introduces Emily to Penny and Leonard, and Emily turns out to resent Penny for once hooking up with Raj. An apology brokered by Raj restores surface politeness, but each woman privately says she hates the other.",
@@ -507,6 +521,9 @@
   ],
   "contradictions": [
    "source may be wrong: wiki trivia says Penny and Raj did not actually have sex in S04E24; in this episode Penny concedes a hook-up but says they only fooled around."
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney"
   ]
  },
  {
@@ -524,7 +541,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon argues the guys have invented nothing lately because girlfriends distract them, so they hold a weekend brainstorm that collapses into old robot-girlfriend lists, Back to the Future Part II, internet detours and finally Ghostbusters. The women go to Las Vegas.",
@@ -631,7 +649,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Raj consider a dark matter expedition in a working salt mine and test themselves in Caltech's hot steam tunnels, with Amy on standby. Sheldon confesses fear of starting over in a new field, then flees from rats and abandons Raj after eleven minutes.",
@@ -762,7 +781,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "medium",
   "main_story": "Dr. Oliver Lorvis, a celebrity urologist and Penny's biggest client, misreads her sales flirting and turns up at her building with roses. His memorabilia-filled basement captivates the guys until he locks them in to get Penny alone.",
@@ -854,6 +874,10 @@
   ],
   "contradictions": [
    "The sources call the magazine list both 'sexiest' and 'most beautiful' scientists."
+  ],
+  "guest_cast": [
+   "Billy Bob Thornton as Dr. Oliver Lorvis",
+   "Annie O'Donnell as Mrs. Lorvis (O.S.)"
   ]
  },
  {
@@ -871,7 +895,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Finding Penny's old prom dress, the women stage a do-over prom on the roof. Sheldon panics about expected post-prom sex, then tells Amy he loves her for the first time, leaving her panicking.",
@@ -1002,6 +1027,11 @@
     "character": "amy",
     "why": "Hears Sheldon say he loves her."
    }
+  ],
+  "guest_cast": [
+   "Kara Luiz as Jeanie",
+   "Laura Spencer as Emily Sweeney",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -1019,7 +1049,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard needs surgery for a deviated septum, and Sheldon catalogues the dangers until Leonard fakes reconsidering and secretly takes an earlier slot. Amy lets it slip; at the hospital a small quake and blackout send Sheldon rushing to Leonard, and he runs into a glass door.",
@@ -1156,7 +1187,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Clearing out the late Professor Roger Abbott's office, Leonard, Howard and Raj find champagne meant for a first great discovery; his notebooks of numbers prove to be a calorie diary. They resolve to open it in his honor when one of them discovers something.",
@@ -1256,6 +1288,12 @@
   ],
   "contradictions": [
    "The wiki extended plot calls Sharp the one whose office is emptied at the end; it should be Abbott's."
+  ],
+  "guest_cast": [
+   "Stephen Root as Dan",
+   "LeVar Burton as Himself",
+   "John Ross Bowie as Barry Kripke",
+   "Paul Wilson as Professor Thorne"
   ]
  },
  {
@@ -1273,7 +1311,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy hosts a Victorian Christmas Eve while Leonard and Howard's clean-room experiment is invaded by a pigeon. Sheldon, annoyed at a public mistletoe kiss, buys Amy a gift to make her feel guilty, but she loves it and gives him cookies made from his Meemaw's recipe.",
@@ -1381,6 +1420,10 @@
   ],
   "contradictions": [
    "Howard implies he and Leonard were best friends before Raj, which conflicts with other accounts of how the three met (S03E22, wiki trivia)."
+  ],
+  "guest_cast": [
+   "Brian George as Dr. Koothrappali",
+   "Dakin Matthews as Santa"
   ]
  },
  {
@@ -1398,7 +1441,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy and Penny demand a day of their choosing, and while the guys wait through clothes shopping, Sheldon and Leonard argue over compromise until Leonard says Sheldon keeps him from living with Penny. A tearful reconciliation yields a gradual move-out plan.",
@@ -1535,7 +1579,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Stuck on proton decay, Sheldon copies Penny's hated-workout logic and tries to raise his anxiety to an optimal level. Days of irritation, noise, Red Bull and no sleep end in hallucinations until Leonard and Penny sing him to sleep with Soft Kitty, after which his work progresses.",
@@ -1650,6 +1695,10 @@
     "fact": "Libra; sent a Christmas card of himself in matching sweaters with Cinnamon.",
     "class": "STRONGLY SUPPORTED"
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney",
+   "Ed Lieberman as Man"
   ]
  },
  {
@@ -1667,7 +1716,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "An idea from Leonard about space-time as a superfluid becomes a paper that he and Sheldon post online. A troll called GeneralRelativity mocks it, and when they confront him on video he is Stephen Hawking, who liked the paper and was bored.",
@@ -1772,6 +1822,10 @@
     "character": "leonard",
     "why": "His idea becomes a paper that Hawking finds intriguing."
    }
+  ],
+  "guest_cast": [
+   "Jim Meskimen as Doctor V.O./Man V.O.",
+   "Stephen Hawking as Himself"
   ]
  },
  {
@@ -1789,7 +1843,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Stuart reopens the comic book store, furnished partly with Debbie Wolowitz's den furniture, to Howard's anger. Howard then learns by phone that his mother died in her sleep while visiting his aunt in Florida, and the friends rally round him.",
@@ -1908,6 +1963,11 @@
     "character": "sheldon",
     "why": "Comforts Howard with his own loss."
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Nathan Fillion as Customer",
+   "Angela Relucio as Hostess"
   ]
  },
  {
@@ -1925,7 +1985,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Penny run a question-and-eye-contact experiment meant to create rapid intimacy. They do not fall in love but grow closer, and Sheldon reveals that it is his birthday before walking into a surprise party.",
@@ -2044,6 +2105,12 @@
     "character": "penny",
     "why": "Confides her wish to be as smart as the others."
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney",
+   "Stephanie Escajeda as Cindy",
+   "Molly Morgan as Hostess",
+   "Max Alder as Zombie"
   ]
  },
  {
@@ -2061,7 +2128,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Amy go to adopt a tortoise/turtle together, but Amy learns he has applied to colonize Mars without consulting her. She wants a shared future, so he invites her and they apply as a couple.",
@@ -2161,6 +2229,9 @@
     "character": "amy",
     "why": "Asks to be part of Sheldon's long-term future."
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney"
   ]
  },
  {
@@ -2178,7 +2249,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Scientific American credits 'Dr. Cooper and his team' for the superfluid theory, omitting Leonard. When a power cut thaws Debbie's freezer, Howard invites everyone to eat the last meals she cooked, and Sheldon and Leonard's quarrel threatens the dinner until Bernadette intervenes.",
@@ -2288,6 +2360,9 @@
     "character": "leonard",
     "why": "Public omission from his own theory."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart"
   ]
  },
  {
@@ -2305,7 +2380,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Driving to a UC Berkeley lecture on their paper with time to spare, Sheldon and Leonard detour to Skywalker Ranch. Sheldon bolts past security and is tasered; they are released with a warning and a ban, having missed the lecture.",
@@ -2403,6 +2479,11 @@
     "fact": "Has sat through many Doctor Who episodes for Leonard.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Tate Ellington as Mitchell",
+   "Michael Dempsey as Security Guard",
+   "Mark Barrett as Security Guard #2 (V.O.)"
   ]
  },
  {
@@ -2420,7 +2501,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Upset at not being invited to a symposium at a former Richard Feynman home, Sheldon tells Amy how his siblings left him out of blanket forts, so they build one together. It ends in their first sleepover, strictly platonic.",
@@ -2538,6 +2620,12 @@
     "character": "howard",
     "why": "Meets his half-brother and gains title to the house."
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Matt Bennett as Josh",
+   "Kevin Smith as Himself, V.O.",
+   "Rena Strober as Caller, V.O."
   ]
  },
  {
@@ -2555,7 +2643,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj, writing a NASA proposal for contacting aliens, drops Sheldon and Howard for taking over and works with Leonard, then invites them back after converging on their idea. A group squabble about being left out follows.",
@@ -2660,6 +2749,13 @@
   ],
   "contradictions": [
    "The alien closing scene may be a comic tag rather than in-universe fact."
+  ],
+  "guest_cast": [
+   "Sara Erikson as Gwen",
+   "Kelli Goss as Chelsea",
+   "Phoebe Neidhardt as Casting Assistant",
+   "Mark Maitre as Alien",
+   "Jeff Jingle as Alien 2"
   ]
  },
  {
@@ -2677,7 +2773,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bad weather cancels Leonard's flight to give the commencement speech at his New Jersey high school, so Penny arranges a Skype address. He abandons a dull speech to tell lonely, clever students that life improves after graduation.",
@@ -2767,6 +2864,13 @@
     "character": "leonard",
     "why": "Reflects publicly on his high school years."
    }
+  ],
+  "guest_cast": [
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali",
+   "Robert Clotworthy as Headmaster Edwards",
+   "Matt Mittelman as Tech Support, v.o.",
+   "Katherine Von Till as Tech Support. v.o. recording"
   ]
  },
  {
@@ -2784,7 +2888,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Mary Cooper and Beverly Hofstadter visit to see their sons receive an award, both doting on Sheldon while Leonard seethes. The mothers clash over religion versus psychoanalysis, make peace, and Beverly attempts an awkward hug with Leonard.",
@@ -2911,6 +3016,11 @@
     "character": "sheldon",
     "why": "Mothers' visit and award."
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Laurie Metcalf as Mary Cooper",
+   "Kevin Sussman as Stuart"
   ]
  },
  {
@@ -2928,7 +3038,8 @@
   "sources": [
    "tvmaze",
    "wp-s08",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "On the fifth anniversary of their first date, Sheldon interrupts making out to ask about watching The Flash, and Amy asks for time apart; alone, he takes out an engagement ring. Leonard and Penny decide to elope to Las Vegas, but on the way he confesses kissing another woman on the North Sea expedition.",
@@ -3056,6 +3167,10 @@
     "character": "penny",
     "why": "Elopement and learning of the kiss."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laura Spencer as Emily Sweeney"
   ]
  }
 ]
