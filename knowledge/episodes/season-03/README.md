@@ -5,14 +5,14 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S03E01](#s03e01) | The Electric Can Opener Fluctuation | 2009-09-21 | summary |
+| [S03E01](#s03e01) | The Electric Can Opener Fluctuation | 2009-09-21 | full |
 | [S03E02](#s03e02) | The Jiminy Conjecture | 2009-09-28 | summary |
 | [S03E03](#s03e03) | The Gothowitz Deviation | 2009-10-05 | summary |
 | [S03E04](#s03e04) | The Pirate Solution | 2009-10-12 | summary |
-| [S03E05](#s03e05) | The Creepy Candy Coating Corollary | 2009-10-19 | summary |
+| [S03E05](#s03e05) | The Creepy Candy Coating Corollary | 2009-10-19 | full |
 | [S03E06](#s03e06) | The Cornhusker Vortex | 2009-11-02 | summary |
 | [S03E07](#s03e07) | The Guitarist Amplification | 2009-11-09 | summary |
-| [S03E08](#s03e08) | The Adhesive Duck Deficiency | 2009-11-16 | summary |
+| [S03E08](#s03e08) | The Adhesive Duck Deficiency | 2009-11-16 | full |
 | [S03E09](#s03e09) | The Vengeance Formulation | 2009-11-23 | summary |
 | [S03E10](#s03e10) | The Gorilla Experiment | 2009-12-07 | summary |
 | [S03E11](#s03e11) | The Maternal Congruence | 2009-12-14 | summary |
@@ -23,18 +23,18 @@
 | [S03E16](#s03e16) | The Excelsior Acquisition | 2010-03-01 | summary |
 | [S03E17](#s03e17) | The Precious Fragmentation | 2010-03-08 | summary |
 | [S03E18](#s03e18) | The Pants Alternative | 2010-03-22 | summary |
-| [S03E19](#s03e19) | The Wheaton Recurrence | 2010-04-12 | summary |
+| [S03E19](#s03e19) | The Wheaton Recurrence | 2010-04-12 | full |
 | [S03E20](#s03e20) | The Spaghetti Catalyst | 2010-05-03 | summary |
 | [S03E21](#s03e21) | The Plimpton Stimulation | 2010-05-10 | summary |
-| [S03E22](#s03e22) | The Staircase Implementation | 2010-05-17 | summary |
-| [S03E23](#s03e23) | The Lunar Excitation | 2010-05-24 | summary |
+| [S03E22](#s03e22) | The Staircase Implementation | 2010-05-17 | full |
+| [S03E23](#s03e23) | The Lunar Excitation | 2010-05-24 | full |
 
 
 <a id="s03e01"></a>
 
 ## S03E01 — The Electric Can Opener Fluctuation
 
-Series no. 41 · aired 2009-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 41 · aired 2009-09-21 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Back from three months at the North Pole, Sheldon believes he has found magnetic monopoles, until Howard and Raj admit the positive readings were static faked with an electric can opener, a plan Leonard devised because Sheldon was unbearable. Having already announced the result, Sheldon must retract it, resigns and flees to his mother in Texas, and the guys follow to bring him home.
 
@@ -93,13 +93,13 @@ Series no. 41 · aired 2009-09-21 · status `summary` · confidence high · sour
 - Sheldon's spot
 - Soft Kitty
 - Raj's selective mutism
-- Mary's religious conviction versus Sheldon's atheist logic
+- Mary's religious conviction versus Sheldon's scepticism
 
 **Character facts established:**
 
 - **sheldon:** Grew a goatee on the expedition and thought the trip was great fun (CONFIRMED)
 - **sheldon:** Expects a Nobel Prize from his research (CONFIRMED)
-- **sheldon:** Runs home to his mother in Texas when humiliated (CONFIRMED)
+- **sheldon:** Flees to his mother in Texas after this humiliation (CONFIRMED)
 - **penny:** Lost a bid for head cheerleader in high school (CONFIRMED)
 - **howard:** Kept a moustache after shaving the expedition beard (CONFIRMED)
 
@@ -402,7 +402,7 @@ Series no. 44 · aired 2009-10-12 · status `summary` · confidence high · sour
 
 ## S03E05 — The Creepy Candy Coating Corollary
 
-Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 45 · aired 2009-10-19 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard invokes a 2004 pact requiring whoever first had a hot girlfriend to set the other up, so a reluctant Penny brings her coworker Bernadette on a double date. The two have nothing in common until they bond over overbearing mothers and agree to meet each other's families.
 
@@ -423,11 +423,12 @@ Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sour
 - Howard and Bernadette trade stories about their mothers and first sexual experiences
 - Sheldon quotes Khan at Wheaton, including in Klingon
 - Raj and Sheldon beat Captain Sweatpants and Lonely Larry, then face Wheaton and Stuart
+- Leonard admits to Penny that he Googled his bedroom technique
 
 **Relationship developments:**
 
 - Howard and Bernadette meet and connect
-- Wil Wheaton becomes Sheldon's enemy and rival
+- Sheldon's old grudge against Wil Wheaton becomes a face-to-face rivalry
 
 **Emotional developments:**
 
@@ -488,15 +489,12 @@ Series no. 45 · aired 2009-10-19 · status `summary` · confidence high · sour
 - First appearance of Wil Wheaton and of Mystic Warlords of Ka'a
 - Billy Sparks is named directly
 - Howard and Bernadette's bonding over mothers is echoed by Sheldon and Amy in S03E23
+- Fan wiki: Bernadette's name is not spoken aloud here and appears only in the credits
 
 **Long-term consequences:**
 
 - Howard and Bernadette begin seeing each other
 - Sheldon's feud with Wheaton deepens (continues S03E19)
-
-**Contradictions:**
-
-- source may be wrong: the fan wiki says Bernadette's name is not spoken aloud in this episode and only appears in credits
 
 **Key episode for:**
 
@@ -679,9 +677,9 @@ Series no. 47 · aired 2009-11-09 · status `summary` · confidence high · sour
 
 ## S03E08 — The Adhesive Duck Deficiency
 
-Series no. 48 · aired 2009-11-16 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 48 · aired 2009-11-16 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
-**Main storyline:** Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there obeying every rule, fills in her forms, and brings her home drugged, ending with a two-part round of Soft Kitty.
+**Main storyline:** Penny slips in her shower and dislocates her shoulder, so Sheldon, who has never driven on real roads, must dress her and drive her to the emergency room. He creeps there with exaggerated caution, fills in her forms, and brings her home drugged, ending with Soft Kitty sung in a round.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
 
@@ -763,12 +761,12 @@ Series no. 48 · aired 2009-11-16 · status `summary` · confidence high · sour
 **Long-term consequences:**
 
 - Howard's cousin secret is now known to his friends
-- Sheldon gets a traffic-camera violation that surfaces later
+- Sheldon's unshown red-light violation surfaces later (fan wiki)
 
 **Contradictions:**
 
 - Fan wiki notes Sheldon's usual germ anxiety is absent in the ER
-- Howard says 'cousin', then 'second cousin'
+- Fan wiki: Sheldon had not noticed the check engine light in S01E04, though Penny says it has been on since she bought the car
 
 **Key episode for:**
 
@@ -1705,7 +1703,7 @@ Series no. 58 · aired 2010-03-22 · status `summary` · confidence high · sour
 
 ## S03E19 — The Wheaton Recurrence
 
-Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 59 · aired 2010-04-12 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard tells Penny he loves her and she can only say 'thank you'. The awkwardness wrecks two bowling matches against Stuart's team with Wil Wheaton, who nudges Penny with a story of his own to split them and win; Penny walks out and the couple break up.
 
@@ -1738,10 +1736,6 @@ Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sour
 **Important decisions:**
 
 - Penny leaves Leonard at the rematch
-
-**Scientific concepts:**
-
-- square-cube law relevance to giant ants (fan-wiki note)
 
 **Pop culture references:**
 
@@ -1778,7 +1772,7 @@ Series no. 59 · aired 2010-04-12 · status `summary` · confidence high · sour
 
 - Builds on Wheaton's lie in S03E05
 - Fan wiki: Bernadette is absent from the rest of the season
-- Sheldon's Catwoman remark ties to S01E06
+- Raj dresses as the Halle Berry Catwoman, a costume Sheldon disparaged in S01E06 (fan wiki)
 
 **Long-term consequences:**
 
@@ -1958,11 +1952,11 @@ Series no. 61 · aired 2010-05-10 · status `summary` · confidence high · sour
 
 ## S03E22 — The Staircase Implementation
 
-Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 62 · aired 2010-05-17 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** A thermostat fight sends Leonard to Penny's couch, where he recounts moving in with Sheldon in 2003: the interview, the Roommate Agreement and the first meeting with Sheldon for Howard and Raj. He explains that a botched rocket-fuel experiment wrecked the elevator and that Sheldon saved his life and kept it secret.
 
-**Characters:** Leonard Hofstadter, Penny, Sheldon Cooper, Howard Wolowitz, Rajesh Koothrappali
+**Characters:** Leonard Hofstadter, Penny, Sheldon Cooper, Howard Wolowitz, Rajesh Koothrappali, Joyce Kim, Sebastian, Louie
 
 **Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Ally Maki as Joyce Kim; Steven Yeun as Sebastian; Ajgie Kirkland as Louie; Ed Lieberman as Announcer (v.o)
 
@@ -1995,7 +1989,7 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 **Important decisions:**
 
 - Leonard moves in despite two warnings and a threatening message painted on the bedroom wall
-- Sheldon grabs the smoking fuel situation and saves Leonard, then tells no landlord, police or Homeland Security
+- Sheldon pushes Leonard clear of the smoking fuel, then tells neither the landlord, the police nor Homeland Security
 - Leonard apologizes over the thermostat
 
 **Scientific concepts:**
@@ -2030,7 +2024,7 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 - **sheldon:** Had a previous roommate, Sebastian, who left (CONFIRMED)
 - **penny:** Had a pregnancy scare around 2003 (STRONGLY SUPPORTED)
 - **penny:** Says she has her father's feet (CONFIRMED)
-- **howard:** Built a model rocket he hoped would break the sound barrier (CONFIRMED)
+- **howard:** Had a model rocket he claimed could break the sound barrier on the right fuel (CONFIRMED)
 
 **Objects and locations:**
 
@@ -2043,7 +2037,7 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 **Continuity and callbacks:**
 
 - Explains why the elevator has been broken since the series began; it is repaired in S12E23
-- Shows the first meeting referred to in S01E12, where Howard says they liked Leonard
+- Bears on S01E12, where Howard says the group liked Leonard, explaining how Sheldon came to have friends
 - Sheldon later tells Amy his Microsoft player prediction in S07E19
 - Sheldon says he can drive but chooses not to, against his poor simulator driving in S02E05
 - First view of Penny's old bedroom in Nebraska, per the wiki
@@ -2057,7 +2051,7 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 
 - S01E14 has Leonard saying the elevator has been broken for two years, this episode dates it to 2003
 - S10E05 ties Sheldon's three knocks to catching his father with another woman, unlike the knocking scene here (wiki)
-- Sheldon bursting in on Leonard here sits awkwardly with S02 'Hamburger Postulate' claim of never facing such a situation (wiki, S01E05)
+- Sheldon bursting in on Leonard here sits awkwardly with S01E05, where he says he has never faced such a situation (wiki)
 - Flashback numbering of Roommate Agreement section 8 covers both television and visitors (wiki)
 
 **Key episode for:**
@@ -2070,7 +2064,7 @@ Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sour
 
 ## S03E23 — The Lunar Excitation
 
-Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
+Series no. 63 · aired 2010-05-24 · status `full` · confidence high · sources: tvmaze, wp-s03, fandom-episodes, tbbt-guide
 
 **Main storyline:** While the guys bounce a laser off a retroreflector on the Moon from the roof, Penny's dim date Zack embarrasses her, and she drunkenly blames Leonard for ruining her tolerance for idiots and sleeps with him. Meanwhile Howard and Raj secretly put Sheldon on a dating site and it matches him with Amy Farrah Fowler, who turns out to share his quirks.
 
@@ -2131,13 +2125,12 @@ Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sour
 - Sheldon dismisses dating algorithms as hokum
 - Sheldon's hosiery aversion
 - Sheldon's rules (hot chocolate only in months containing an r)
-- Howard's insult-prone view of Leonard and Sheldon
 
 **Character facts established:**
 
 - **sheldon:** Drinks hot chocolate only in months with an r in their names (CONFIRMED)
 - **sheldon:** Is averse to soiled hosiery (CONFIRMED)
-- **sheldon:** Has an agreement with his mother about dating-type obligations (STRONGLY SUPPORTED)
+- **sheldon:** Has an agreement with his mother, one of the things he and Amy connect over (STRONGLY SUPPORTED)
 - **amy:** Agreed to one date a year to satisfy her mother (CONFIRMED)
 - **amy:** Also dislikes soiled hosiery; drinks tepid water (CONFIRMED)
 - **penny:** Claims Leonard ruined her tolerance for stupid men (CONFIRMED)
@@ -2149,11 +2142,9 @@ Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sour
 **Objects and locations:**
 
 - building roof (first time shown)
-- apartment 5 floor roof access
 - telescope and laser
 - dirty sock
 - coffee shop
-- Leslie Winkle's lab
 
 **Continuity and callbacks:**
 
@@ -2168,11 +2159,6 @@ Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sour
 
 - Sheldon and Amy's acquaintance begins and leads to marriage in S11E24
 - Leslie Winkle does not return as a guest until the 200th episode
-
-**Contradictions:**
-
-- Amy's profession is not yet stated in this episode
-- Wiki dates the next Leslie appearance to 2016 (episode 200) as nearly six years later; wiki trivia also calls Leslie a main character
 
 **Key episode for:**
 
