@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Howard on the space station, Raj, lonely, is invited by Sheldon to join Amy and Sheldon's second-anniversary dinner, where Sheldon tries to outsource his Relationship Agreement duties to him. Raj is sent home and crashes Leonard and Penny's date night, while Amy finally demands that Sheldon say something heartfelt or lose her.",
@@ -137,6 +138,10 @@
     "character": "amy",
     "why": "Second anniversary; she extracts a romantic declaration."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Pasha Lychnikoff as Dimitri"
   ]
  },
  {
@@ -154,7 +159,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny admits to Amy and Bernadette that her feelings for Leonard are not like earlier loves and she is unsure about the relationship. Amy tells Sheldon, who cannot keep the secret and confronts Penny, begging her not to hurt Leonard; Penny later tries to break it off but sleeps with him after seeing his sad eyes.",
@@ -271,6 +277,10 @@
     "character": "penny",
     "why": "Voices doubts about Leonard and chooses to stay."
    }
+  ],
+  "guest_cast": [
+   "Mike Massimino as Himself",
+   "Pasha Lychnikoff as Dimitri"
   ]
  },
  {
@@ -288,7 +298,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Hoping his childhood notebooks hold a Nobel-worthy idea, as Higgs's decades-old paper did for Higgs, Sheldon hires graduate student Alex Jensen to read them. Amy worries Alex will fall for him, but Alex flirts with Leonard instead, which stirs real jealousy in Penny, who drags Leonard off to bed.",
@@ -385,6 +396,10 @@
     "character": "penny",
     "why": "Jealousy forces her to confront that she cares about Leonard."
    }
+  ],
+  "guest_cast": [
+   "Pasha Lychnikoff as Dimitri",
+   "Margo Harshman as Alex"
   ]
  },
  {
@@ -402,7 +417,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard lands back on Earth to a deflating homecoming: only Bernadette meets him, the press is there for Howie Mandel, Bernadette passes out from cold medicine, his mother is hiding a lover and Raj has Stuart living with him. Meanwhile Leonard and Sheldon, beaten by Penny and Amy at Pictionary, lose a whole series of challenges to them.",
@@ -514,6 +530,14 @@
     "character": "howard",
     "why": "Return from the ISS."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Pasha Lychnikoff as Dimitri",
+   "Mike Massimino as Himself",
+   "Jan Hoag as Lilian",
+   "Ken Lerner as Dr. Schneider",
+   "John Mendoza as Chauffer"
   ]
  },
  {
@@ -531,7 +555,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny, advised to share Leonard's interests, visits his lab, is turned on by his holograms and intellect, and starts having sex with him there and at Stuart's Halloween party. Sheldon and Amy fight over couple costumes, while Howard bores everyone with space talk until Bernadette shuts him down.",
@@ -644,6 +669,10 @@
     "character": "howard",
     "why": "Admits his fear of being ordinary."
    }
+  ],
+  "guest_cast": [
+   "Buzz Aldrin as Himself",
+   "Janelle Marra as Claire"
   ]
  },
  {
@@ -661,7 +690,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny secretly takes a history class at Pasadena City College; when Leonard reads her slavery paper he rewrites it entirely, offending her. She hands in her own version, helped by Amy and Bernadette, gets a B-minus and uses it to shame him. Sheldon plays Words with Friends with Stephen Hawking and fears losing the friendship by winning too often.",
@@ -772,6 +802,9 @@
     "character": "penny",
     "why": "Returns to college on her own terms."
    }
+  ],
+  "guest_cast": [
+   "Stephen Hawking as Himself (V.O.)"
   ]
  },
  {
@@ -789,7 +822,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon tapes a Star Trek flag episode of Fun with Flags with guest Wil Wheaton, whom director Amy keeps criticising. Sheldon sides with Wil and dines with him; after Penny's advice and three or so Long Island iced teas he confronts Wil at home to defend Amy, gets an apology and throws up in the bushes.",
@@ -906,6 +940,11 @@
     "character": "howard",
     "why": "Moves out of his mother's house."
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "LeVar Burton as Himself",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -923,7 +962,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard grows jealous of Penny's English classmate Cole and warns him off, which infuriates her; in the argument that follows she reassures him that he knows she loves him, saying it for the first time. Howard and Raj investigate where Sheldon goes daily from 2:45 to 3:05 and find a storeroom with '43' chalked on a blackboard.",
@@ -1046,6 +1086,10 @@
     "character": "leonard",
     "why": "Hears Penny say she loves him."
    }
+  ],
+  "guest_cast": [
+   "Margo Harshman as Alex",
+   "Ryan Cartwright as Cole"
   ]
  },
  {
@@ -1063,7 +1107,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard buys a new car with his space money and is assigned the parking space Sheldon considers his despite not driving. A feud of theft, sabotage and naked squatting spreads to Amy and Bernadette and leaves Penny injured, until Sheldon 'lends' Howard the space until he learns to drive or gets a Batmobile.",
@@ -1178,6 +1223,9 @@
     "fact": "Gets a broken nose from Amy's swung bag.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "William Stanford Davis as Dry Cleaner"
   ]
  },
  {
@@ -1195,7 +1243,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette pushes Howard into a weekend fishing trip with her gruff father Mike, while Amy catches the flu and Sheldon nurses her under the Relationship Agreement. Amy fakes prolonged illness to keep the care coming; caught, she gets a spanking she plainly enjoys.",
@@ -1319,6 +1368,10 @@
     "character": "amy",
     "why": "Gets caring, physical attention from Sheldon."
    }
+  ],
+  "guest_cast": [
+   "Casey Sander as Mr. Rostenkowski",
+   "Meagen Fay as Mrs. Rostenkowski"
   ]
  },
  {
@@ -1336,7 +1389,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard runs a Christmas-themed Dungeons & Dragons quest to rescue Santa from ogres, which Christmas-hating Sheldon resents. At the end Sheldon paralyses Howard and Stuart, rebukes Santa for never bringing back his dead grandfather Pop-Pop as he wished at five, and leaves him to the ogres; he then dreams Santa takes revenge with a cannon.",
@@ -1458,6 +1512,9 @@
     "character": "raj",
     "why": "Bonds with Amy over loneliness."
    }
+  ],
+  "guest_cast": [
+   "Dakin Matthews as Santa"
   ]
  },
  {
@@ -1468,14 +1525,15 @@
   "title": "The Egg Salad Equivalency",
   "air_date": "2013-01-03",
   "director": "Mark Cendrowski",
-  "writer": "Story: Jim Reynolds; Teleplay: Steven Molaro",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Jim Reynolds; Teleplay: Steven Molaro & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "19.25",
   "production_code": "3X7612",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Alex asks Leonard to dinner after a Kip Thorne lecture and Leonard enjoys the flattery while staying loyal to Penny. Sheldon, upset that she is distracted, consults the women, then lectures Alex with demeaning remarks, and she files a harassment complaint that brings him, and then the other men, before HR's Janine Davis.",
@@ -1587,6 +1645,10 @@
     "fact": "Hates Alex and fears Alex suits Leonard better.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis",
+   "Margo Harshman as Alex"
   ]
  },
  {
@@ -1604,7 +1666,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The men drive to the Bakersfield Comic-Con in Star Trek: The Next Generation costumes, stop for photos at Vasquez Rocks and have Leonard's car, clothes and phones stolen. Stranded in costume they give up and go home, while the women read comics and end up arguing about Thor's hammer just as the men would.",
@@ -1714,6 +1777,13 @@
     "fact": "Theorises that bullied children turn to superheroes for wish fulfilment.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Angela Sargeant as Lana",
+   "Matt Battaglia as Officer Reynolds",
+   "Craig Gellis as Car Thief #1",
+   "Frank Alvarez as Car Thief #2",
+   "Rick Gifford as Guy O.S."
   ]
  },
  {
@@ -1731,7 +1801,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Caltech forces Sheldon to merge his fusion reactor grant proposal with Barry Kripke's, and Sheldon is crushed to find Kripke's work far ahead of his. When Kripke assumes constant sex with Amy is distracting him, Sheldon gladly confirms the lie; he also tells Penny and Leonard that a physical relationship with Amy someday is a possibility.",
@@ -1850,6 +1921,9 @@
     "character": "sheldon",
     "why": "First admission that physical intimacy with Amy could happen."
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke"
   ]
  },
  {
@@ -1867,7 +1941,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon spoils Harry Potter for Leonard, who tears up the arguments and moves in with Penny; Amy then plans to replace him as Sheldon's flatmate. Sheldon and Penny, both unready, agree to confess, and the evening ends with Amy and Penny together and Leonard back home with Sheldon.",
@@ -1962,6 +2037,9 @@
     "fact": "Likes Chinese food served in an exact way.",
     "class": "STRONGLY SUPPORTED"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -1979,7 +2057,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "On Valentine's Day, Leonard and Penny's double date with the bickering Wolowitzes sours when Penny sees an ex propose to the woman he cheated on her with. She admits commitment fears, and Leonard vows not to propose again, leaving it to her. Sheldon and Amy instead stay in, and he names her his emergency contact.",
@@ -2104,6 +2183,12 @@
     "character": "amy",
     "why": "Becomes Sheldon's emergency contact."
    }
+  ],
+  "guest_cast": [
+   "Margo Harshman as Alex",
+   "Josh Brener as Dale",
+   "Kate Micucci as Lucy",
+   "Briana Cuoco as Gretchen"
   ]
  },
  {
@@ -2121,7 +2206,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Lucy slips out of a restroom window on her first date with Raj, who barricades himself at home in underwear. After Howard gets a note from her, she explains she is very shy and working on it, Raj admits he needs alcohol to talk to women, and they agree to try again.",
@@ -2237,6 +2323,10 @@
     "character": "penny",
     "why": "Shows real acting talent."
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy",
+   "Riccardo LeBron as Tom"
   ]
  },
  {
@@ -2254,7 +2344,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Contractually obliged to promote science to young women, Leonard, Sheldon and Howard bore a room of girls at Howard's old middle school until Sheldon phones Amy and Bernadette, who have skipped work for Disneyland with Penny and speak dressed as princesses. Raj arranges a texting date with Lucy in a library.",
@@ -2356,6 +2447,13 @@
     "fact": "Jokes about past escapades at a Best Western and on Space Mountain.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy",
+   "Brian Posehn as Bert",
+   "Piper Mackenzie Harris as Girl #1",
+   "Diamond White as Girl #2",
+   "Dawson Fletcher as Justin"
   ]
  },
  {
@@ -2373,7 +2471,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon offends Bernadette by bringing take-out to dinner, so she and Howard set him loose on their junk closet, where he finds and reads a letter Howard's father sent for Howard's 18th birthday. Howard burns it unread, then regrets the loss; the friends solve this by each telling him a different version, only one of them true, so he never knows which.",
@@ -2482,7 +2581,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Professor Tupperman dies, opening a tenured post, and Sheldon, Leonard, Raj and Kripke compete to impress tenure committee member Janine Davis. After a nasty fight at the memorial, Leonard decides friendship matters more, then they stay to stop Kripke winning; all three friends make the shortlist on merit.",
@@ -2579,6 +2679,10 @@
     "character": "leonard",
     "why": "Puts friendship ahead of a career prize."
    }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis",
+   "John Ross Bowie as Barry Kripke"
   ]
  },
  {
@@ -2596,7 +2700,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Alphas is cancelled on a cliffhanger and Sheldon cannot cope, so Amy tries to cure his need for closure with exercises that stop tasks short of completion. He claims success, then secretly finishes every one after she leaves, and later phones the show's writer for the ending and dislikes it.",
@@ -2709,6 +2814,9 @@
     "character": "sheldon",
     "why": "Fullest treatment of his closure compulsion."
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy"
   ]
  },
  {
@@ -2726,7 +2834,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Leonard hire their childhood TV hero, Arthur Jeffries (Professor Proton), now an 83-year-old scientist stuck doing children's parties. Disheartened, he is moved to learn he inspired their careers, is hospitalized with pacemaker trouble, and asks Sheldon to fill in at his next party as Professor Proton Jr.",
@@ -2832,6 +2941,11 @@
     "character": "sheldon",
     "why": "Meets childhood hero and future mentor."
    }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Ian Reed Kesler as Paramedic #1",
+   "Troy Winbush as Paramedic #2"
   ]
  },
  {
@@ -2849,7 +2963,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The women's Las Vegas trip is aborted after Amy breaks a TSA agent's nose, and they join the men's Dungeons & Dragons night run by Howard with celebrity impressions. When teasing about Sheldon and Amy's characters having sex upsets Amy, the two talk privately and he role-plays an intimate scene with the dice.",
@@ -2951,6 +3066,10 @@
     "character": "sheldon",
     "why": "First openness to intimacy with Amy."
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy",
+   "David Trice as Waiter"
   ]
  },
  {
@@ -2968,7 +3087,8 @@
   "sources": [
    "tvmaze",
    "wp-s06",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Leonard leaves; Lucy breaks up with Raj, and Raj finds he can talk to women while sober.",
@@ -3072,6 +3192,9 @@
     "character": "penny",
     "why": "Says goodbye with mutual love."
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy"
   ]
  }
 ]
