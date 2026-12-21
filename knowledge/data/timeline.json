@@ -248,6 +248,1459 @@
  },
  {
   "id": "T0021",
+  "date": "Season 2 premiere",
+  "sort": "S02E01",
+  "event": "Leonard and Penny's first attempt at dating stalls over her college lie",
+  "episode": "S02E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0022",
+  "date": "Season 2",
+  "sort": "S02E02",
+  "event": "Leslie Winkle breaks up with Leonard over string theory",
+  "episode": "S02E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0023",
+  "date": "Season 2",
+  "sort": "S02E04",
+  "event": "Raj is named to People's visionaries list",
+  "episode": "S02E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0024",
+  "date": "Season 2",
+  "sort": "S02E08",
+  "event": "Leonard begins dating Stephanie Barnett",
+  "episode": "S02E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0025",
+  "date": "Season 2",
+  "sort": "S02E10",
+  "event": "Stephanie's relationship with Leonard appears to end",
+  "episode": "S02E10",
+  "class": "INFERRED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "T0026",
+  "date": "Season 2",
+  "sort": "S02E15",
+  "event": "Penny ends a drunken encounter with Leonard during Beverly's visit",
+  "episode": "S02E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0027",
+  "date": "Season 2",
+  "sort": "S02E20",
+  "event": "Stuart asks Penny out",
+  "episode": "S02E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0028",
+  "date": "Season 2",
+  "sort": "S02E21",
+  "event": "Howard is consoled in Las Vegas after Leslie ends their arrangement",
+  "episode": "S02E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0029",
+  "date": "Season 2 finale",
+  "sort": "S02E23",
+  "event": "The guys leave for a three-month North Pole expedition",
+  "episode": "S02E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s02"
+  ]
+ },
+ {
+  "id": "T0030",
+  "date": "2003",
+  "sort": "S03E22",
+  "event": "Leonard moves into apartment 4A after Sheldon's interview and Roommate Agreement",
+  "episode": "S03E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0031",
+  "date": "2003",
+  "sort": "S03E22",
+  "event": "Rocket fuel explosion wrecks the elevator; Sheldon saves Leonard",
+  "episode": "S03E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0032",
+  "date": "Season 3 premiere",
+  "sort": "S03E01",
+  "event": "Sheldon learns his monopole data was faked and leaves for Texas",
+  "episode": "S03E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0033",
+  "date": "Early season 3",
+  "sort": "S03E02",
+  "event": "Leonard and Penny become a couple in earnest",
+  "episode": "S03E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0034",
+  "date": "Season 3",
+  "sort": "S03E04",
+  "event": "Raj goes to work for Sheldon to avoid returning to India",
+  "episode": "S03E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0035",
+  "date": "Season 3",
+  "sort": "S03E05",
+  "event": "Howard and Bernadette meet on a double date",
+  "episode": "S03E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0036",
+  "date": "Season 3",
+  "sort": "S03E09",
+  "event": "Howard's first proposal to Bernadette is refused",
+  "episode": "S03E09",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0037",
+  "date": "Season 3",
+  "sort": "S03E16",
+  "event": "Sheldon is found guilty in traffic court and jailed for contempt",
+  "episode": "S03E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0038",
+  "date": "Season 3",
+  "sort": "S03E18",
+  "event": "Sheldon receives the Chancellor's Award and his drunken speech goes online",
+  "episode": "S03E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0039",
+  "date": "Season 3",
+  "sort": "S03E19",
+  "event": "Leonard and Penny break up",
+  "episode": "S03E19",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0040",
+  "date": "Season 3",
+  "sort": "S03E21",
+  "event": "Howard is revealed to have broken up with Bernadette",
+  "episode": "S03E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "T0041",
+  "date": "Season 3 finale",
+  "sort": "S03E23",
+  "event": "Penny and Leonard sleep together once after the breakup",
+  "episode": "S03E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0042",
+  "date": "Season 3 finale",
+  "sort": "S03E23",
+  "event": "Sheldon meets Amy Farrah Fowler through an online dating match",
+  "episode": "S03E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s03"
+  ]
+ },
+ {
+  "id": "T0043",
+  "date": "Season 4 premiere",
+  "sort": "S04E01",
+  "event": "Sheldon and Amy go on a date; Amy meets Penny",
+  "episode": "S04E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0044",
+  "date": "Season 4",
+  "sort": "S04E04",
+  "event": "Howard and Bernadette reconcile after their split",
+  "episode": "S04E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0045",
+  "date": "Season 4",
+  "sort": "S04E06",
+  "event": "Leonard and Priya sleep together, repeating a liaison from about five years earlier",
+  "episode": "S04E06",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0046",
+  "date": "Season 4",
+  "sort": "S04E16",
+  "event": "Leonard and Priya start openly dating",
+  "episode": "S04E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0047",
+  "date": "Season 4",
+  "sort": "S04E20",
+  "event": "Howard and Bernadette become engaged",
+  "episode": "S04E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0048",
+  "date": "Season 4 finale",
+  "sort": "S04E24",
+  "event": "Bernadette earns her PhD; Raj moves in with Sheldon; Penny wakes in bed with Raj",
+  "episode": "S04E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s04"
+  ]
+ },
+ {
+  "id": "T0049",
+  "date": "Season 5 premiere",
+  "sort": "S05E01",
+  "event": "Penny books a commercial and stays in Pasadena",
+  "episode": "S05E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0050",
+  "date": "Season 5",
+  "sort": "S05E05",
+  "event": "Howard is selected for a space station mission",
+  "episode": "S05E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0051",
+  "date": "Season 5",
+  "sort": "S05E07",
+  "event": "Leonard and Priya break up",
+  "episode": "S05E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0052",
+  "date": "Season 5",
+  "sort": "S05E08",
+  "event": "Amy is made Bernadette's maid of honor",
+  "episode": "S05E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0053",
+  "date": "Season 5",
+  "sort": "S05E10",
+  "event": "Sheldon asks Amy to be his girlfriend and signs the Relationship Agreement",
+  "episode": "S05E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0054",
+  "date": "Season 5",
+  "sort": "S05E12",
+  "event": "Howard and Bernadette agree he would be the stay-at-home parent",
+  "episode": "S05E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "T0055",
+  "date": "Season 5",
+  "sort": "S05E13",
+  "event": "Leonard and Penny start dating again",
+  "episode": "S05E13",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0056",
+  "date": "Season 5",
+  "sort": "S05E14",
+  "event": "Sheldon launches Fun with Flags",
+  "episode": "S05E14",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0057",
+  "date": "Season 5",
+  "sort": "S05E20",
+  "event": "Raj gets his dog Cinnamon",
+  "episode": "S05E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0058",
+  "date": "Season 5",
+  "sort": "S05E21",
+  "event": "Sheldon meets Stephen Hawking",
+  "episode": "S05E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0059",
+  "date": "Season 5",
+  "sort": "S05E23",
+  "event": "Leonard proposes during sex and Penny says no but keeps dating him",
+  "episode": "S05E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0060",
+  "date": "Season 5 finale",
+  "sort": "S05E24",
+  "event": "Howard and Bernadette marry on the roof",
+  "episode": "S05E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0061",
+  "date": "Season 5 finale",
+  "sort": "S05E24",
+  "event": "Howard launches to the International Space Station",
+  "episode": "S05E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s05"
+  ]
+ },
+ {
+  "id": "T0062",
+  "date": "Season 6 premiere",
+  "sort": "S06E01",
+  "event": "Howard is aboard the International Space Station; Sheldon and Amy mark two years",
+  "episode": "S06E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0063",
+  "date": "Season 6",
+  "sort": "S06E04",
+  "event": "Howard returns to Earth",
+  "episode": "S06E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0064",
+  "date": "Season 6",
+  "sort": "S06E07",
+  "event": "Howard moves his last box out of his mother's house",
+  "episode": "S06E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0065",
+  "date": "Season 6",
+  "sort": "S06E08",
+  "event": "Penny first tells Leonard she loves him",
+  "episode": "S06E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0066",
+  "date": "Valentine's Day, Season 6",
+  "sort": "S06E16",
+  "event": "Leonard hands the next proposal to Penny; Sheldon makes Amy his emergency contact; Raj meets Lucy",
+  "episode": "S06E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0067",
+  "date": "Season 6",
+  "sort": "S06E22",
+  "event": "Sheldon and Leonard meet Arthur Jeffries (Professor Proton)",
+  "episode": "S06E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0068",
+  "date": "Season 6",
+  "sort": "S06E23",
+  "event": "Amy is placed on the no-fly list",
+  "episode": "S06E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0069",
+  "date": "Season 6 finale",
+  "sort": "S06E24",
+  "event": "Leonard leaves for the North Sea; Lucy breaks up with Raj, who overcomes selective mutism",
+  "episode": "S06E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s06"
+  ]
+ },
+ {
+  "id": "T0070",
+  "date": "Season 7",
+  "sort": "S07E02",
+  "event": "Leonard returns early from the North Sea expedition",
+  "episode": "S07E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0071",
+  "date": "Thanksgiving, Season 7",
+  "sort": "S07E09",
+  "event": "Penny learns her Las Vegas wedding to Zack was legal; annulment papers are signed",
+  "episode": "S07E09",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0072",
+  "date": "Season 7",
+  "sort": "S07E10",
+  "event": "Sheldon's super-heavy element is disproven and he retracts it",
+  "episode": "S07E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0073",
+  "date": "Season 7",
+  "sort": "S07E11",
+  "event": "Missy gives birth to a son",
+  "episode": "S07E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0074",
+  "date": "Season 7",
+  "sort": "S07E13",
+  "event": "Penny quits the Cheesecake Factory to act full time",
+  "episode": "S07E13",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0075",
+  "date": "Valentine's Day, Season 7",
+  "sort": "S07E15",
+  "event": "Sheldon kisses Amy on the wine train",
+  "episode": "S07E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0076",
+  "date": "Season 7",
+  "sort": "S07E17",
+  "event": "Penny turns down the Serial Apeist sequel (she accepts it in S07E19)",
+  "episode": "S07E17",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0077",
+  "date": "Season 7",
+  "sort": "S07E20",
+  "event": "Sheldon gives up string theory",
+  "episode": "S07E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0078",
+  "date": "Season 7",
+  "sort": "S07E22",
+  "event": "Arthur Jeffries dies",
+  "episode": "S07E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0079",
+  "date": "Season 7",
+  "sort": "S07E23",
+  "event": "Leonard and Penny become engaged",
+  "episode": "S07E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0080",
+  "date": "Season 7 finale",
+  "sort": "S07E24",
+  "event": "Comic book store burns; Stuart moves in with Debbie Wolowitz; Sheldon leaves Pasadena by train",
+  "episode": "S07E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s07"
+  ]
+ },
+ {
+  "id": "T0081",
+  "date": "Season 8 premiere",
+  "sort": "S08E01",
+  "event": "Penny starts a career in pharmaceutical sales",
+  "episode": "S08E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0082",
+  "date": "Season 8",
+  "sort": "S08E02",
+  "event": "Sheldon becomes a junior professor and moves to dark matter research",
+  "episode": "S08E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0083",
+  "date": "Season 8",
+  "sort": "S08E09",
+  "event": "Raj learns his parents are divorcing",
+  "episode": "S08E09",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0084",
+  "date": "Season 8",
+  "sort": "S08E12",
+  "event": "Leonard begins moving out of 4A in stages",
+  "episode": "S08E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0085",
+  "date": "Season 8",
+  "sort": "S08E15",
+  "event": "Debbie Wolowitz dies; Stuart reopens the comic book store",
+  "episode": "S08E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0086",
+  "date": "Season 8",
+  "sort": "S08E18",
+  "event": "The superfluid vacuum paper draws magazine credit disputes",
+  "episode": "S08E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0087",
+  "date": "Season 8",
+  "sort": "S08E20",
+  "event": "Howard is given the house by his father; Sheldon and Amy have their first sleepover",
+  "episode": "S08E20",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0088",
+  "date": "Season 8",
+  "sort": "S08E23",
+  "event": "Sheldon and Leonard receive an award, with both mothers visiting",
+  "episode": "S08E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0089",
+  "date": "Season 8 finale",
+  "sort": "S08E24",
+  "event": "Amy asks Sheldon for time apart while he holds an engagement ring",
+  "episode": "S08E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0090",
+  "date": "Season 8 finale",
+  "sort": "S08E24",
+  "event": "Leonard and Penny set off to elope; Leonard confesses a kiss on the North Sea expedition",
+  "episode": "S08E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s08"
+  ]
+ },
+ {
+  "id": "T0091",
+  "date": "Season 9 premiere",
+  "sort": "S09E01",
+  "event": "Leonard and Penny marry in Las Vegas; Amy breaks up with Sheldon",
+  "episode": "S09E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0092",
+  "date": "Season 9",
+  "sort": "S09E02",
+  "event": "Leonard and Penny reconcile after a fight over the Mandy Chow kiss",
+  "episode": "S09E02",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0093",
+  "date": "Season 9",
+  "sort": "S09E04",
+  "event": "Leonard and Penny begin splitting nights between the two apartments",
+  "episode": "S09E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0094",
+  "date": "Season 9",
+  "sort": "S09E10",
+  "event": "Sheldon declares his love and reunites with Amy",
+  "episode": "S09E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0095",
+  "date": "Season 9",
+  "sort": "S09E11",
+  "event": "Sheldon and Amy sleep together for the first time on Amy's birthday",
+  "episode": "S09E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0096",
+  "date": "Season 9",
+  "sort": "S09E12",
+  "event": "Stuart moves out of the Wolowitz house",
+  "episode": "S09E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0097",
+  "date": "Season 9",
+  "sort": "S09E15",
+  "event": "Raj breaks up with Emily; Bernadette learns she is pregnant",
+  "episode": "S09E15",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0098",
+  "date": "Season 9",
+  "sort": "S09E16",
+  "event": "Bernadette tells Howard about the pregnancy",
+  "episode": "S09E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0099",
+  "date": "Season 9",
+  "sort": "S09E17",
+  "event": "Sheldon celebrates his 36th birthday with a party",
+  "episode": "S09E17",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0100",
+  "date": "Season 9",
+  "sort": "S09E18",
+  "event": "Sheldon, Leonard and Howard agree to split patent proceeds on a guidance system",
+  "episode": "S09E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0101",
+  "date": "Season 9 finale",
+  "sort": "S09E24",
+  "event": "Alfred Hofstadter arrives for Leonard and Penny's planned vow renewal; the Air Force shows interest in the gyroscope",
+  "episode": "S09E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s09"
+  ]
+ },
+ {
+  "id": "T0102",
+  "date": "2016-09-19",
+  "sort": "S10E01",
+  "event": "Leonard and Penny renew their vows before both families",
+  "episode": "S10E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0103",
+  "date": "Season 10",
+  "sort": "S10E04",
+  "event": "Sheldon and Amy begin living together in 4B as a five-week experiment",
+  "episode": "S10E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0104",
+  "date": "Season 10",
+  "sort": "S10E07",
+  "event": "Sheldon chooses to stay with Amy after her apartment is repaired",
+  "episode": "S10E07",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0105",
+  "date": "2016-12-15",
+  "sort": "S10E11",
+  "event": "Halley Wolowitz is born on Amy's birthday; Raj is named godfather",
+  "episode": "S10E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0106",
+  "date": "Season 10",
+  "sort": "S10E16",
+  "event": "Raj renounces his father's allowance",
+  "episode": "S10E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0107",
+  "date": "Season 10",
+  "sort": "S10E18",
+  "event": "Raj moves into Sheldon's old room",
+  "episode": "S10E18",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0108",
+  "date": "Season 10",
+  "sort": "S10E21",
+  "event": "Bernadette returns to work and Halley starts daycare",
+  "episode": "S10E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0109",
+  "date": "Season 10",
+  "sort": "S10E23",
+  "event": "The Department of Defense takes over the gyroscope project",
+  "episode": "S10E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0110",
+  "date": "Season 10",
+  "sort": "S10E23",
+  "event": "Amy leaves for a summer position at Princeton; Raj moves above Bert's garage",
+  "episode": "S10E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0111",
+  "date": "Season 10 finale",
+  "sort": "S10E24",
+  "event": "Sheldon proposes to Amy in New Jersey",
+  "episode": "S10E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "T0112",
+  "date": "2017-09-25",
+  "sort": "S11E01",
+  "event": "Sheldon and Amy become engaged",
+  "episode": "S11E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0113",
+  "date": "Season 11",
+  "sort": "S11E01",
+  "event": "Bernadette learns she is pregnant again",
+  "episode": "S11E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0114",
+  "date": "Season 11",
+  "sort": "S11E06",
+  "event": "Howard has a vasectomy; Bernadette goes on bed rest",
+  "episode": "S11E06",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0115",
+  "date": "Season 11",
+  "sort": "S11E08",
+  "event": "Barry Kripke takes the improved neutrino project to the military",
+  "episode": "S11E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0116",
+  "date": "Season 11",
+  "sort": "S11E10",
+  "event": "Raj gets the planetarium job",
+  "episode": "S11E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0117",
+  "date": "Season 11",
+  "sort": "S11E12",
+  "event": "Leonard and Penny are chosen as best man and maid of honor",
+  "episode": "S11E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0118",
+  "date": "Season 11",
+  "sort": "S11E13",
+  "event": "Sheldon returns to string theory",
+  "episode": "S11E13",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0119",
+  "date": "Season 11",
+  "sort": "S11E16",
+  "event": "Neil Michael Wolowitz is born",
+  "episode": "S11E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0120",
+  "date": "Season 11",
+  "sort": "S11E17",
+  "event": "May 12 is set as the wedding date",
+  "episode": "S11E17",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0121",
+  "date": "Season 11",
+  "sort": "S11E23",
+  "event": "Sheldon reconciles with George",
+  "episode": "S11E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0122",
+  "date": "Season 11 finale",
+  "sort": "S11E24",
+  "event": "Sheldon and Amy marry and conceive super-asymmetry",
+  "episode": "S11E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "T0123",
+  "date": "Season 12 premiere",
+  "sort": "S12E01",
+  "event": "Sheldon and Amy honeymoon at Legoland and in New York",
+  "episode": "S12E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0124",
+  "date": "Season 12",
+  "sort": "S12E03",
+  "event": "Raj becomes engaged to Anu after a marriage arranged through his father",
+  "episode": "S12E03",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0125",
+  "date": "Season 12",
+  "sort": "S12E10",
+  "event": "Sheldon and Amy revive super-asymmetry with an observer-relative approach",
+  "episode": "S12E10",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0126",
+  "date": "Season 12",
+  "sort": "S12E11",
+  "event": "The super-asymmetry paper is published to acclaim; Raj's engagement falters",
+  "episode": "S12E11",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0127",
+  "date": "Season 12",
+  "sort": "S12E12",
+  "event": "Raj and Anu postpone the wedding and go back to dating",
+  "episode": "S12E12",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0128",
+  "date": "Season 12",
+  "sort": "S12E13",
+  "event": "Fermilab data confirm super-asymmetry; Penny takes a sales leadership job",
+  "episode": "S12E13",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0129",
+  "date": "Season 12",
+  "sort": "S12E21",
+  "event": "Pemberton's thesis plagiarism is exposed and both rival physicists are fired",
+  "episode": "S12E21",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0130",
+  "date": "Season 12",
+  "sort": "S12E22",
+  "event": "Anu gets a job in London and Raj stays in Pasadena; Stuart and Denise decide to move in together",
+  "episode": "S12E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0131",
+  "date": "Series finale",
+  "sort": "S12E23",
+  "event": "Sheldon and Amy learn they have won the Nobel Prize in Physics",
+  "episode": "S12E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0132",
+  "date": "Series finale",
+  "sort": "S12E24",
+  "event": "Penny reveals she is pregnant; Sheldon and Amy receive the Nobel in Stockholm",
+  "episode": "S12E24",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "T0133",
   "date": "2003",
   "sort": "2003",
   "event": "Leonard moves into 4A, signs the Roommate Agreement; elevator destroyed",
