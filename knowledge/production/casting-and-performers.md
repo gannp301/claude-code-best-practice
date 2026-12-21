@@ -19,14 +19,16 @@ This file is about **performers**, not characters. Nothing here is in-story fact
 | Sara Gilbert | Leslie | recurring, briefly main in season 2 |
 
 ## Casting anecdotes
-These are second-hand trade-press accounts, partly drawn from Radloff's 2022 book; attribution to a single page within the search results is approximate.
-- Galecki was reportedly first approached for Sheldon and preferred Leonard (tvline-casting-secrets).
-- Prady has said Lorre had doubts about Parsons and that he argued for him; another account says Lorre almost passed (slashfilm-parsons-casting).
-- Sussman was reportedly considered for Sheldon or Howard; a conflicting commitment to Ugly Betty led to Helberg as Howard (tvline-casting-secrets). The search summary tied Sussman to both roles, so which role is UNKNOWN.
-- Nayyar's accent led to the character being written as Indian-born (tvline-casting-secrets).
-- How Bialik and Rauch were cast: UNKNOWN here.
+These are second-hand trade-press accounts, several drawn from Radloff's 2022 book.
+- Producers approached Macaulay Culkin about Leonard; Prady says they met and Culkin then declined (tvline-casting-secrets). Sussman and John Ross Bowie (later Kripke) also read for Leonard for the first pilot (tvline-casting-secrets).
+- Prady has recalled that Parsons's audition convinced him at once, while Lorre doubted it could be repeated; Parsons repeated it the next day (slashfilm-parsons-casting, citing a 2021 podcast via People).
+- For the second pilot the creators wrote Howard for Sussman and he was booked, but ABC would not release him from Ugly Betty, so Helberg got the role (tvline-casting-secrets).
+- The role was first Dave Koothrappali, American-born; Prady says Nayyar's accent led them to make the character Indian-born, and Nayyar chose the name Rajesh (tvline-casting-secrets).
+- Lorre says a CBS executive moved to recast Nayyar after the series order and that he refused (tvline-casting-secrets).
+- Molaro says Kate Micucci (later Lucy) read well for Amy, but Lorre favoured Bialik partly for her neuroscience PhD (tvline-casting-secrets). How Rauch was cast: UNKNOWN here.
 
 ## Shared histories
+- Johnny Galecki was first asked to play Sheldon but felt he suited Leonard better (wp-leonard).
 - Galecki, Gilbert, Laurie Metcalf (Mary) and Meagen Fay (Bernadette's mother) had worked on Roseanne, where Lorre had also written (wp-series).
 - Zoe Perry, young Mary in YS, is Metcalf's daughter (wp-ys).
 - Lance Barber played a bully in TBBT and George Sr. in YS (wp-ys).
