@@ -837,3 +837,24 @@ Contradictions are recorded, not resolved.
 - morning after the first table read, about six days before (Radloff via TVLine)
 
 **Status:** unresolved · **Sources:** looper-why-ending, tvline-ending-reactions
+
+## C117 — Director of S01E04
+
+- Wikipedia and fan wiki: Mark Cendrowski
+- Episode guide: Bob Koherr
+
+**Status:** source disagreement · **Sources:** wp-s01, fandom-episodes, tbbt-guide
+
+## C118 — Director of S03E16
+
+- Wikipedia and fan wiki: Peter Chakos
+- Episode guide: Mark Cendrowski
+
+**Status:** source disagreement · **Sources:** wp-s03, fandom-episodes, tbbt-guide
+
+## C119 — Writers of S06E12
+
+- Wikipedia: Jim Reynolds (story), Steven Molaro (teleplay)
+- Fan wiki and episode guide: longer credit, used in the record
+
+**Status:** source disagreement · **Sources:** wp-s06, fandom-episodes, tbbt-guide
