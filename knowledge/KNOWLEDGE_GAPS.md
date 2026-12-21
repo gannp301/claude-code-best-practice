@@ -71,6 +71,18 @@
 | G064 | S12E17: unclear whether Penny works for Zangen or Zangen is only the company in the sales meeting | low | open |
 | G065 | S12E24: Penny and Leonard's baby's sex and name are not given in the Season 12 records | low | open |
 | G066 | S12E22: Stuart and Denise's life after moving in together is not described | low | open |
-| G067 | No verified floor plans for residences | medium | open |
-| G068 | Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D | medium | open |
-| G069 | First-use episodes of several running jokes rest on fan-wiki notes | medium | open |
+| G067 | No Young Sheldon or Georgie & Mandy episode records; spin-off detail rests on Wikipedia and fan wiki | medium | open |
+| G068 | Stuart Fails to Save the Universe: plot, episode list and canon effect unknown | medium | open |
+| G069 | How Bialik and Rauch were cast | medium | open |
+| G070 | Whether child Sheldon meets Arthur Jeffries in Young Sheldon and how that fits S06E22 | medium | open |
+| G071 | Span of David Saltzberg's consulting (Wikipedia says six seasons) | medium | open |
+| G072 | Emmy total: 7 vs 10 | medium | open |
+| G073 | TBBT production designer, costumes, editors and casting directors not researched | medium | open |
+| G074 | Real-science background lines in knowledge/science are not backed by a cited source | medium | open |
+| G075 | No verified floor plans for residences | medium | open |
+| G076 | Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D | medium | open |
+| G077 | First-use episodes of several running jokes rest on fan-wiki notes | medium | open |
+| G078 | Wording of the sign in the building's laundry room (missed in the independent test; not in the sources used). | medium | open |
+| G079 | Whether the food eaten on set was real (independent quiz claim; no reliable source found yet). | medium | open |
+| G080 | Which franchise Jim Parsons said he had never watched (independent quiz says Star Wars; unverified). | medium | open |
+| G081 | When the show first became CBS's top-rated comedy: the quiz says season 3, Wikipedia supports only the season 3 premiere evening and says season 4 made it television's highest-rated comedy. | medium | open |
