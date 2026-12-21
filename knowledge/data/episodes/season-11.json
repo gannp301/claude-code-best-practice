@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy says yes to Sheldon's proposal at Princeton, though only after he interrupts the moment to take Leonard and Penny's phone call. Sheldon then sulks when Amy's colleagues care about her research rather than him, and after consulting Stephen Hawking and thinking it over he concedes he can share the spotlight and brings her home to be celebrated.",
@@ -137,6 +138,14 @@
     "character": "bernadette",
     "why": "Discovers her second pregnancy."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laurie Metcalf as Mary Cooper",
+   "Riki Lindhome as Ramona Nowitzki",
+   "Stephen Hawking as Himself (V.O.)",
+   "George Wyer as Dr. Zhang",
+   "Susan Chuang as Dr. Harris"
   ]
  },
  {
@@ -154,7 +163,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "On Ira Flatow's public radio show Leonard admits physics research may have stalled, and Caltech's HR officer Janine Davis demands a retraction. Trying to write it depresses Leonard, Sheldon, Howard and Raj until a drunken visit to Richard Feynman's grave reminds them that physics lives while they stay excited about it.",
@@ -257,6 +267,10 @@
     "character": "leonard",
     "why": "Public crisis of faith in physics and a job threat."
    }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis",
+   "Ira Flatow as Himself"
   ]
  },
  {
@@ -274,7 +288,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon cannot find a flawless wedding date and starts talking in his sleep as a laid-back man who likes smooth jazz, pools and the beach. Told this may be a repressed side, he tries being relaxed in flip-flops, comes home battered and hands all wedding planning to Amy.",
@@ -378,6 +393,10 @@
     "character": "sheldon",
     "why": "Confronts his rigid side and surrenders wedding planning."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Swati Kapila as Ruchi"
   ]
  },
  {
@@ -395,7 +414,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Learning the new baby is a boy, Howard doubts he can raise a son. He and Sheldon try to launch an old model rocket in the desert, it explodes, and on the drive home Howard's patient coaching of Sheldon behind the wheel shows him he is a good teacher.",
@@ -498,6 +518,11 @@
     "character": "howard",
     "why": "Works through fear of raising a son."
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Dana L. Wilson as Dr. Samuels",
+   "Michael Patrick McGill as Police Officer"
   ]
  },
  {
@@ -515,7 +540,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy and Howard team up on a neural-controlled robotics project and work long hours, leaving Sheldon and Raj jealous and Bernadette short of help. Sheldon and Raj finally fill the gap by spending time with each other.",
@@ -603,6 +629,9 @@
     "fact": "Is developing brain-controlled robotic limbs.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Efrain Gomez as Employee"
   ]
  },
  {
@@ -620,7 +649,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "A reboot of the Professor Proton show needs a host, and Sheldon makes a stiff, hazardous audition tape and seeks acting help from Wil Wheaton. Wheaton lands the part instead, so Sheldon declares him an enemy again despite dream visits to the late Arthur Jeffries.",
@@ -734,6 +764,12 @@
     "character": "howard",
     "why": "Vasectomy."
    }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Wil Wheaton as Himself",
+   "Pamela Adlon as Halley (O.S.)",
+   "Cat Hammons as Nurse"
   ]
  },
  {
@@ -751,7 +787,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bert asks Sheldon to help hunt dark matter through neutrino signatures in meteorites, and Sheldon, who finds the work absorbing but is ashamed to be doing geology, keeps it secret. Bert ends the partnership when he sees that shame, and when Sheldon returns to apologize he finds Leonard has already taken his place.",
@@ -842,6 +879,12 @@
     "fact": "Has dated women who do not like juggling; Bernadette says she still does not.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Posehn as Bert",
+   "Swati Kapila as Ruchi",
+   "Elka Rodriguez as Rose Lady"
   ]
  },
  {
@@ -859,7 +902,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Howard discover Sheldon has secretly taken their shared guidance work back to the Air Force as a neutrino communications idea, billing himself as team leader. Casting him as Edison and themselves as Teslas, they enlist Barry Kripke to beat him, and Kripke takes the improved project to the military himself, cutting out all three.",
@@ -945,6 +989,11 @@
     "fact": "Says his mother insisted he go make friends.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Dean Norris as Colonel Williams",
+   "Swati Kapila as Ruchi"
   ]
  },
  {
@@ -962,7 +1011,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Bitcoin now valuable, Leonard, Howard and Raj hunt for coins they mined in 2010 without Sheldon, which leads them to Leonard's old laptop, later given by Penny to Zack. The coins are not on it: Sheldon moved them to a Batman flash drive on Leonard's keychain to teach a lesson, not knowing Leonard lost it years ago.",
@@ -1076,6 +1126,10 @@
     "character": "penny",
     "why": "Reveals her early feelings and fears."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -1093,7 +1147,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj bombs a planetarium job interview, and his father blames Howard's constant mockery for his low confidence. Raj 'breaks up' with Howard, straightens nothing anymore, returns confident and wins the job; Howard comes to his first show but slips away, thinking Raj is better off.",
@@ -1210,6 +1265,13 @@
     "character": "sheldon",
     "why": "Chooses a full wedding."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian George as Dr. Koothrappali",
+   "Marissa Cuevas as Danielle",
+   "Brooke Baumer as Denise",
+   "Nicole Butler as Clerk"
   ]
  },
  {
@@ -1227,7 +1289,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Still feuding with Raj, Howard must throw Halley's first birthday party, and when Stuart drops out he asks Raj, who does it for his goddaughter. The party flops, but a shoving match in the knock-off bounce house lets both air grievances and reconcile.",
@@ -1343,6 +1406,10 @@
     "character": "raj",
     "why": "Reconciles with Howard."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -1360,7 +1427,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Unable to choose a maid of honor and best man without hurting feelings, Sheldon and Amy secretly run and score tests on their friends, ignoring gender. Once exposed, Sheldon takes Stuart, then switches to Leonard when told the choice is his alone, and Penny, realizing Amy is her best friend, claims the maid of honor spot.",
@@ -1469,6 +1537,9 @@
     "character": "amy",
     "why": "Penny reciprocates her friendship."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart"
   ]
  },
  {
@@ -1486,7 +1557,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With everyone else reporting achievements, Sheldon admits he has no important project and sends Amy out so he can think, but stalls and phones Mary for distraction. Penny's offhand questions make him see dark matter was a rebound from string theory, and explaining strings to her sparks a possible breakthrough involving knots.",
@@ -1592,6 +1664,11 @@
     "character": "penny",
     "why": "Inspires a physics idea."
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "Brian Posehn as Bert",
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -1609,7 +1686,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon, buried in string theory, gets Leonard and Penny to rent him his old room as an evening study under a three-day trial. He is so considerate a tenant that Leonard is unnerved and tries to end it, only to be relieved when Sheldon imposes a longer lease and turns demanding again.",
@@ -1696,6 +1774,10 @@
     "fact": "Is calmer when Sheldon annoys him than when Sheldon is considerate.",
     "class": "STRONGLY SUPPORTED"
    }
+  ],
+  "guest_cast": [
+   "Walton Goggins as Oliver",
+   "Beth Behrs as Nell"
   ]
  },
  {
@@ -1713,7 +1795,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Amy find Wil Wheaton's Professor Proton show fun, especially after Howard guests on it, so Sheldon apologizes to Wheaton, who invites Amy instead. Learning that Amy and his friends tiptoe around his moods, Sheldon urges her to appear for the sake of girls in science while fighting his envy.",
@@ -1821,6 +1904,11 @@
     "character": "amy",
     "why": "Appears on television as a woman scientist."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Wil Wheaton as Himself"
   ]
  },
  {
@@ -1838,7 +1926,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette reaches her due date without labor and the friends try ways to bring it on, ending with Sheldon's enormous war game. Howard learns from Amy that Bernadette has already chosen her father's name, and after much arguing their son is born and named Neil Michael.",
@@ -1969,7 +2058,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With May 12 chosen, Sheldon and Amy want the Caltech Athenaeum and find Leonard secretly a member who had told them it was too exclusive. Barry Kripke has the date booked for his birthday; Leonard scrubs radioactive sludge to free it, but Kripke's condition to sing makes Amy switch to the planetarium.",
@@ -2077,6 +2167,11 @@
     "character": "bernadette",
     "why": "Weighs career against home."
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Caleb Pierce as Jess",
+   "Rachna Khatau as Kathleen"
   ]
  },
  {
@@ -2087,14 +2182,15 @@
   "title": "The Gates Excitation",
   "air_date": "2018-03-29",
   "director": "Mark Cendrowski",
-  "writer": "Story: Eric Kaplan & Maria Ferrari & Andy Gordon; Teleplay: Steve Holland & Tara Hernadnez & Jeremy Howe",
+  "writer": "Story: Eric Kaplan & Maria Ferrari & Andy Gordon; Teleplay: Steve Holland & Tara Hernandez & Jeremy Howe",
   "us_viewers_millions": "13.26",
   "production_code": "T12.15618",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny is chosen to escort Bill Gates around her drug company, and Leonard, Howard and Raj use her schedule to ambush Gates at his hotel, where Leonard cries on him. Leonard later fakes illness to avoid a repeat, but Gates recognizes him on Penny's video call and exposes him.",
@@ -2191,6 +2287,10 @@
     "character": "leonard",
     "why": "Meets an idol and lies to Penny."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Bill Gates as Himself"
   ]
  },
  {
@@ -2208,7 +2308,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After Sheldon gets a sandwich truck moved, Leonard and Penny learn he is president and sole member of the building's Tenants' Association and try to unseat him. Lease technicalities fly both ways, Amy finally votes for Leonard, and Sheldon accepts defeat by becoming the new president's vocal opposition.",
@@ -2305,6 +2406,13 @@
   ],
   "contradictions": [
    "Wikipedia says Stuart helps Raj return the drone; fandom has Stuart only identify Cynthia and give her address."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Michelle Arthur as Mrs. Petrescu",
+   "Parvesh Cheena as Marcus",
+   "Bob Stephenson as Wendell",
+   "Megan McGown as Cynthia"
   ]
  },
  {
@@ -2322,7 +2430,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Reclusive mathematical physicist Dr. Robert Wolcott invites Sheldon to his off-grid cabin, and Leonard, Howard and Raj go along. Sheldon admires the work but, faced with Wolcott's isolation and long-distance marriage, decides he will not give up Amy and his friends, and the group slips away.",
@@ -2421,6 +2530,11 @@
   "contradictions": [
    "Amy's account and the friends' story of the party are invented; fandom says she had two drinks while another passage implies shots.",
    "Fandom goof: phones were locked away, so the guys may have left without them."
+  ],
+  "guest_cast": [
+   "Peter MacNicol as Doctor Wolcott",
+   "James Maslow as Bartender",
+   "Edward James Gage as Mailman"
   ]
  },
  {
@@ -2438,7 +2552,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Neil Gaiman's tweet makes Stuart's store busy, upsetting Sheldon, until new assistant manager Denise wins him over with a recommendation. Raj meanwhile claims sole credit for a comet Penny spotted through his telescope, and she forces him to share it after Leonard gives in.",
@@ -2544,6 +2659,12 @@
   ],
   "contradictions": [
    "Fandom trivia claims the roof set was unused since the S03 lunar laser; not checked."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Neil Gaiman as Himself",
+   "Lauren Lapkus as Denise",
+   "Patrick Daniel as Grant"
   ]
  },
  {
@@ -2561,7 +2682,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon needs about $500 million to build a laser experiment testing his string theory idea and tries President Siebert, Kickstarter, selling comics and finally Las Vegas, where casino security ejects him for analyzing the roulette wheel before he bets.",
@@ -2662,6 +2784,14 @@
   ],
   "contradictions": [
    "Fandom cites a Cookie Monster tattoo reference under 'The Launch Acceleration'; episode id not verified."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Joshua Malina as President Siebert",
+   "Mark Berry as Pit Boss",
+   "Evan Charest as Croupier",
+   "D'Kia Anderson as Hostess",
+   "Seth Coltan as Earl"
   ]
  },
  {
@@ -2679,7 +2809,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Mary will skip the wedding unless Sheldon invites his estranged brother George, so Sheldon and Leonard fly to Texas. George, who runs a tire store chain, explains he protected Sheldon and carried the family after their father died; Sheldon apologizes and George agrees to come.",
@@ -2775,6 +2906,11 @@
    "Who escapes pinkeye: Wikipedia says only Penny; fandom trivia says Leonard, Sheldon and Penny.",
    "Fandom: all cases are bacterial and 'not contagious', despite spreading through the group.",
    "Fandom says Howard does not know pinkeye symptoms although earlier episodes call him prone to it."
+  ],
+  "guest_cast": [
+   "Jerry O'Connell as Georgie",
+   "Lynn Andrews as Margaret",
+   "Ellie Reed as Jenna"
   ]
  },
  {
@@ -2792,7 +2928,8 @@
   "sources": [
    "tvmaze",
    "wp-s11",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Mary's remark about imperfection inspires super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.",
@@ -2916,6 +3053,19 @@
    "Fandom trivia: Mrs. Fowler was recast (Kathy Bates for Annie O'Donnell).",
    "S01 had Mary call Sheldon's siblings dim; here George is a successful businessman (tension only).",
    "Venue: fandom trivia calls it the Caltech Athenaeum with Kripke singing as arranged, but the S11E17 record has Amy moving the wedding to the planetarium rather than accept Kripke's singing."
+  ],
+  "guest_cast": [
+   "Teller as Mr. Fowler",
+   "Kathy Bates as Mrs. Fowler",
+   "Mark Hamill as Himself",
+   "Kevin Sussman as Stuart",
+   "Laurie Metcalf as Mary Cooper",
+   "John Ross Bowie as Barry Kripke",
+   "Wil Wheaton as Himself",
+   "Brian Posehn as Bert",
+   "Jerry O'Connell as Georgie",
+   "Courtney Henggeler as Missy",
+   "Lauren Lapkus as Denise"
   ]
  }
 ]
