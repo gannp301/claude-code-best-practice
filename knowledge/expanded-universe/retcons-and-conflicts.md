@@ -5,7 +5,7 @@
 Each item lists the versions; none is resolved. TBBT episode ids are used for TBBT; YS and GAMFM material is **expanded universe**. Several items rest on fan-wiki trivia (fandom-topics, fandom-characters), which is often sloppy, so treat those as STRONGLY SUPPORTED at best until checked against the episodes.
 
 ## George Sr.
-- **The affair.** TBBT: at thirteen Sheldon saw his father with another woman (S10E05). YS season 7: the woman was Mary role-playing (wp-ys, fandom-topics). Holland: George never cheated, but Sheldon still thinks he saw it (tvline-ys-holland). The same results say Lorre had mixed feelings about the choice.
+- **The affair.** TBBT: at thirteen Sheldon saw his father with another woman (S10E05). YS season 7: the woman was Mary role-playing (wp-ys, fandom-topics). Holland: George never cheated, but Sheldon still thinks he saw it (tvline-ys-holland). Holland's reasons: keep the three-knock canon while avoiding much infidelity in YS (creator commentary).
 - **Drinking and character.** TBBT recollections stress drinking: whiskey in the truck, tobacco tricks during drinking, a fight with a cactus while drunk (episodes as cited in fandom-characters). YS: a father who drinks but is not the abusive caricature (fandom-characters) and who tries to be caring (wp-ys).
 - **Beer at graduation.** TBBT: George offered Sheldon a beer and Mary stopped it (S07E09). YS "Graduation": no offer is shown (fandom-topics; absence on screen only).
 - **Age at his death.** S07E09 and S07E22: Sheldon was fourteen. S01E11: his father seems alive when Sheldon is fifteen in Germany. YS: death in 1994 (wp-ys, fandom-characters).
