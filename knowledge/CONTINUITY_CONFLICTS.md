@@ -626,49 +626,170 @@ Contradictions are recorded, not resolved.
 
 **Status:** unresolved · **Sources:** fandom-episodes, wp-s12
 
-## C087 — Elevator out-of-order duration
+## C087 — George Sr.'s affair
+
+- S10E05: Sheldon at 13 found his father with another woman
+- YS season 7: the woman was Mary role-playing
+- Showrunner Holland: George never cheated; Sheldon still believes he did
+
+**Status:** unresolved · **Sources:** wp-ys, fandom-topics, tvline-ys-holland
+
+## C088 — George Sr.'s drinking and character
+
+- TBBT recollections stress heavy drinking and coarseness
+- YS: a drinker but a caring, trying father
+
+**Status:** unresolved · **Sources:** fandom-characters, wp-ys
+
+## C089 — Graduation beer
+
+- S07E09: George tried to give 11-year-old Sheldon a beer and Mary stopped it
+- YS 'Graduation': no offer shown (fan wiki)
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C090 — Georgie's age relative to the twins
+
+- S04E02 family tree: about three years older (32 vs 29, fan wiki)
+- YS: born 1975, about five years older
+
+**Status:** unresolved · **Sources:** fandom-topics, fandom-characters
+
+## C091 — Sheldon's siblings' ability
+
+- S01E04: Mary calls his siblings dim
+- S11E23 and YS: Georgie a successful seller and chain owner
+
+**Status:** unresolved · **Sources:** fandom-topics, wp-ys
+
+## C092 — Twins sharing a room
+
+- S01E15: Sheldon at 8 built a robot to keep Missy out of his room
+- YS: twins share a room until 12
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C093 — Cooper family dog
+
+- S01E04: Mary mentions a family dog
+- Elsewhere Sheldon is terrified of dogs; fan wiki calls it inconsistent
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C094 — Age at the nuclear reactor episode
+
+- S08E23: Mary puts it at 13
+- YS: about 9 or 10
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C095 — Sheldon's school path to college
+
+- S08E08 (fan wiki): college after fifth grade at 11
+- YS: high school from 9 to 11
+
+**Status:** unresolved · **Sources:** fandom-topics, wp-ys
+
+## C096 — Sheldon's time in Germany
+
+- S01E11: visiting professor in Heidelberg at 15
+- YS: summer study trip to Germany at a younger age
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C097 — Billy Sparks as bully
+
+- TBBT (S03E02, S03E05): childhood bully
+- YS: nemesis in pilot, later friendlier
+
+**Status:** unresolved · **Sources:** fandom-topics, wp-ys
+
+## C098 — Meemaw's temperament
+
+- S09E14 and Sheldon's memories: sweet, protective
+- YS: sarcastic, gambling, fun-loving
+
+**Status:** unresolved · **Sources:** wp-ys, fandom-characters
+
+## C099 — Origin of the engagement ring
+
+- S11E24 trivia: Meemaw's ring
+- S09E01 trivia: Mary's grandmother's ring, not Meemaw's
+
+**Status:** unresolved · **Sources:** fandom-topics
+
+## C100 — Tam friendship
+
+- S12E04: Sheldon treats Tam as an enemy for staying behind; Leonard never heard of him
+- YS: Sheldon's main childhood friend
+
+**Status:** unresolved · **Sources:** wp-ys
+
+## C101 — Mandy's age gap with Georgie
+
+- 11 years (wp-gm)
+- 12 years (wp-ys)
+- 29 vs 17 at meeting (fan wiki)
+
+**Status:** unresolved · **Sources:** wp-gm, wp-ys, fandom-characters
+
+## C102 — Builders of the device Stuart damages
+
+- Sheldon, Leonard and Howard (series article)
+- Sheldon and Leonard (parent series article)
+
+**Status:** unresolved · **Sources:** wp-sf, wp-series
+
+## C103 — Total Emmy wins for TBBT
+
+- 7 wins from 46 nominations
+- 10 wins
+
+**Status:** unresolved · **Sources:** wp-series, cbs-tbbt-finale
+
+## C104 — Elevator out-of-order duration
 
 - S01E14: two years
 - S03E22: since 2003
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C088 — Roommate Agreement girlfriend clauses
+## C105 — Roommate Agreement girlfriend clauses
 
 - S02E10 cites Cohabitation Rider for girlfriends
 - S03E15 says nothing about girlfriends
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C089 — Origin of Sheldon's knock
+## C106 — Origin of Sheldon's knock
 
 - S10E05: father with another woman
 - Young Sheldon: Mary role-playing
 
 **Status:** unresolved · **Sources:** wp-s10, fandom-episodes
 
-## C090 — Sheldon's driving status
+## C107 — Sheldon's driving status
 
 - S10E16: licensed for two years
 - S08E12/S11E04: being taught or coached
 
 **Status:** unresolved · **Sources:** wp-s08, wp-s10
 
-## C091 — Spot angle to television
+## C108 — Spot angle to television
 
 - S01E01: not a direct angle
 - S03E22 lawn chair: direct angle
 
 **Status:** unresolved · **Sources:** fandom-episodes
 
-## C092 — Soft Kitty after season 8
+## C109 — Soft Kitty after season 8
 
 - fan wiki: not performed after season 8
 - S10E20 and S12E19 performances
 
 **Status:** unresolved · **Sources:** fandom-topics, wp-s10, wp-s12
 
-## C093 — Cheesecake Factory stage/bar and Cuoco leg injury season
+## C110 — Cheesecake Factory stage/bar and Cuoco leg injury season
 
 - fan wiki: season 2
 - fan wiki elsewhere dates injury to 2010
