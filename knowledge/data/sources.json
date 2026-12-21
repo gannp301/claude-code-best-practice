@@ -223,7 +223,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Origins. Seen through search-result summaries only."
+  "notes": "Read in full. Two merged ideas, programmers to physicists, Prady's self-basis; 10 Emmys. Does not mention Los Angeles."
  },
  {
   "id": "slashfilm-prady-origins",
@@ -232,16 +232,16 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Inspiration. Seen through search-result summaries only."
+  "notes": "Read in full. Radloff and Variety quotes: LA woman concept, real colleague, whiteboard route to scientists."
  },
  {
   "id": "yahoo-lorre-prady",
   "title": "Yahoo: Prady and Lorre discuss the series and pilot",
   "url": "https://news.yahoo.com/big-bang-theory-creators-bill-140000535.html",
   "type": "interview",
-  "reliability": "medium",
+  "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Character inspiration. Seen through search-result summaries only."
+  "notes": "Read in full. EW interview: failed first pilot, Katie to Penny, Walsh, trait split between Sheldon and Raj."
  },
  {
   "id": "aol-original-title",
@@ -250,25 +250,25 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Working title. Seen through search-result summaries only."
+  "notes": "Read in full. Looper syndication: placeholder title, name origins, title choice, quoting Radloff."
  },
  {
   "id": "tvline-casting-secrets",
   "title": "TVLine: casting secrets revealed",
   "url": "https://tvline.com/lists/big-bang-theory-cast-secrets-revealed-selena-gomez-sandra-bullock/",
   "type": "press",
-  "reliability": "low",
+  "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Per-claim attribution within result set approximate. Seen through search-result summaries only."
+  "notes": "Read in full. Casting anecdotes from Radloff book; nothing about Galecki and Sheldon."
  },
  {
   "id": "slashfilm-parsons-casting",
   "title": "SlashFilm: Parsons casting",
   "url": "https://slashfilm.com/1696265/jim-parsons-proved-chuck-lorre-wrong-big-bang-theory-casting",
   "type": "press",
-  "reliability": "low",
+  "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Lorre's doubts. Seen through search-result summaries only."
+  "notes": "Read in full. Prady on Lorre's doubt about Parsons repeating the audition; second-hand via People."
  },
  {
   "id": "hr-parsons-leaving",
@@ -277,16 +277,16 @@
   "type": "press",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Ending decision. Seen through search-result summaries only."
+  "notes": "Read in full. Parsons and Lorre on ending, season 13 talks, Holland as showrunner, 52 nominations/10 wins."
  },
  {
   "id": "yahoo-lorre-ending",
   "title": "Yahoo: Lorre on ending the show",
   "url": "https://www.yahoo.com/news/chuck-lorre-ending-apos-big-114104911.html",
   "type": "interview",
-  "reliability": "medium",
+  "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Lorre and Molaro comments. Seen through search-result summaries only."
+  "notes": "Read in full. USA Today Q&A with Lorre on the ending; no Molaro comments."
  },
  {
   "id": "looper-why-ending",
@@ -295,7 +295,7 @@
   "type": "press",
   "reliability": "low",
   "accessed": "2026-12-21",
-  "notes": "Table read. Seen through search-result summaries only."
+  "notes": "Read in full. 22 August 2018 announcement via Deadline; Parsons and others' public comments."
  },
  {
   "id": "yahoo-blindsided",
@@ -304,7 +304,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Cast reaction. Seen through search-result summaries only."
+  "notes": "Read in full. Radloff excerpts on cast reaction."
  },
  {
   "id": "slashfilm-parsons-exit",
@@ -313,7 +313,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Reasons. Seen through search-result summaries only."
+  "notes": "Read in full. Parsons's reasons from Tennant podcast; nothing about unease at holding the show's future."
  },
  {
   "id": "tvline-ending-reactions",
@@ -322,7 +322,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Radloff oral history. Seen through search-result summaries only."
+  "notes": "Read in full. Radloff excerpts: timeline of telling the cast and reactions."
  },
  {
   "id": "ucla-saltzberg",
@@ -331,7 +331,7 @@
   "type": "official",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Consultant role. Seen through search-result summaries only."
+  "notes": "Read in full. 2014 profile: seven seasons, script brackets, guests, Bialik; nothing about evening-before whiteboards."
  },
  {
   "id": "npr-saltzberg",
@@ -340,7 +340,7 @@
   "type": "interview",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Script and whiteboard process. Seen through search-result summaries only."
+  "notes": "Read in full. 2013 report: joined 2007, placeholders, whiteboards, sets, the one joke."
  },
  {
   "id": "thewrap-finale",
@@ -349,7 +349,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Ratings. Seen through search-result summaries only."
+  "notes": "Read in full. 18M overnight, 23.44M live+3 (subtitle says 24.4M), 10 Emmys."
  },
  {
   "id": "cbs-tbbt-finale",
@@ -358,7 +358,7 @@
   "type": "press",
   "reliability": "medium",
   "accessed": "2026-12-21",
-  "notes": "Ratings, Emmy totals (per-claim attribution approximate). Seen through search-result summaries only."
+  "notes": "Read in full. AP report: 18.5M live, 279-episode record; no Emmy totals."
  },
  {
   "id": "ucla-tbbt-scholarship",
@@ -367,7 +367,7 @@
   "type": "official",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "2015 fund and 2019 expansion. Seen through search-result summaries only."
+  "notes": "Read in full. 2015 endowment only; nothing on the 2019 expansion."
  },
  {
   "id": "ucla-lorre-gift",
@@ -376,7 +376,7 @@
   "type": "official",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "2024 pledge. Seen through search-result summaries only."
+  "notes": "Read in full. 2024 $24.5M pledge; 2019 fellowship expansion; 80 scholars a year."
  },
  {
   "id": "tvline-ys-holland",
@@ -385,6 +385,33 @@
   "type": "interview",
   "reliability": "high",
   "accessed": "2026-12-21",
-  "notes": "Holland on the affair. Seen through search-result summaries only."
+  "notes": "Read in full. Holland: George never cheated, Sheldon still believes it; nothing on Lorre's feelings."
+ },
+ {
+  "id": "jetpunk-1417298",
+  "title": "JetPunk: The Ultimate Big Bang Theory Quiz, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1417298/the-ultimate-big-bang-theory-quiz/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "jetpunk-1547175",
+  "title": "JetPunk: Big Bang Theory General Knowledge Quiz, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1547175/big-bang-theory-general-knowledge-quiz/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "jetpunk-1683113",
+  "title": "JetPunk: The Big Bang Theory, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1683113/the-big-bang-theory/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
  }
 ]
