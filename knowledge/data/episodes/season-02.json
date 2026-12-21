@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Back from their first date, Penny asks Leonard to take things slowly and then confides to Sheldon that she lied about finishing community college and fears Leonard will find her too unintelligent. Unable to keep the secret, Sheldon moves out, is passed from Raj to Howard, and finally blurts it out to Leonard while drugged with Valium. Leonard's attempt to fix things by suggesting Pasadena City College and saying he doesn't mind dating someone not smart gets Penny's door slammed on him.",
@@ -143,6 +144,9 @@
   ],
   "consequences": [
    "Leonard and Penny do not continue dating; both soon see other people."
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -160,7 +164,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Seeing Penny with a new boyfriend, Eric, Leonard starts dating Leslie Winkle, who now wants a slower, real relationship. Penny and Leonard stage a competitive kissing display with their dates, after which Penny sends Eric home. Sheldon, who loathes Leslie, provokes a string theory versus loop quantum gravity argument; when Leonard sides with Sheldon, Leslie ends it.",
@@ -254,6 +259,9 @@
   ],
   "consequences": [
    "Leonard and Leslie break up."
+  ],
+  "guest_cast": [
+   "Travis Schuldt as Eric"
   ]
  },
  {
@@ -264,14 +272,15 @@
   "title": "The Barbarian Sublimation",
   "air_date": "2008-10-06",
   "director": "Mark Cendrowski",
-  "writer": "Story: Nicole Lorre; Teleplay: Steven Molaro & Eric Kaplan",
+  "writer": "Story: Nicole (Nikki) Lorre; Teleplay: Steven Molaro & Eric Kaplan",
   "us_viewers_millions": "9.39",
   "production_code": "3T7353",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Locked out and at a low point (no acting parts, no raise, six months without sex), Penny waits in the guys' apartment and Sheldon introduces her to the online game Age of Conan. She becomes addicted and pesters him day and night. After Sheldon fails to find her a real partner, she accepts a virtual date from a character who turns out to be Howard's, and quits in horror.",
@@ -359,6 +368,10 @@
   ],
   "contradictions": [
    "Wiki: Penny calls herself 22 here, which the wiki says strains a season 9 remark about her age when she met Leonard."
+  ],
+  "guest_cast": [
+   "Mark Hames as Tom",
+   "Tyler J. Olson as Blaine"
   ]
  },
  {
@@ -376,7 +389,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj is named to People magazine's list of visionaries under 30 for discovering a trans-Neptunian object and quickly becomes insufferable. With the guys refusing to go, Penny accompanies him to the magazine's reception; a drunk Raj introduces her to his parents over webcam as his girlfriend. The next morning, sober and tongue-tied, he apologizes and she forgives him.",
@@ -471,6 +485,9 @@
   ],
   "contradictions": [
    "Wiki goof: Penny uses chopsticks, contrary to Sheldon's claim in The Dumpling Paradox that she eats Chinese with a fork."
+  ],
+  "guest_cast": [
+   "Mark Harelik as Dr. Eric Gablehauser"
   ]
  },
  {
@@ -488,7 +505,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard's night work on a free-electron laser means he cannot drive Sheldon, who exhausts Penny, Howard and Raj as substitute chauffeurs. The group stages an intervention; Sheldon gets a learner's permit but is hopeless on a home driving simulator and gives up, moving into his office. Leonard reveals his experiment actually finished a week earlier and he hid it to enjoy not driving Sheldon.",
@@ -581,6 +599,11 @@
   ],
   "continuity": [
    "Check-engine light jokes recur in S03E08, S03E11, S03E21, S04E01; the car dies in S07E17 (wiki trivia)."
+  ],
+  "guest_cast": [
+   "Octavia Spencer as Octavia",
+   "Elena Campbell-Martinez as Maria",
+   "Livia Trevino as Lourdes"
   ]
  },
  {
@@ -598,7 +621,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Graduate student Ramona Nowitzki, awed by Sheldon's work, becomes his platonic girlfriend, assistant and taskmaster, banning his leisure so he can pursue a Nobel. After a breakthrough he credits to her, she proposes calling it the Cooper-Nowitzki Theorem, and he throws her out. Another student soon approaches him the same way.",
@@ -682,6 +706,10 @@
   ],
   "consequences": [
    "Kathy O'Brien, another admirer, approaches Sheldon with pizza."
+  ],
+  "guest_cast": [
+   "Riki Lindhome as Ramona Nowitzki",
+   "Emily Happe as Kathy"
   ]
  },
  {
@@ -699,7 +727,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny, cut off from cable, watches America's Next Top Model at the guys' place and earns three strikes from Sheldon, who banishes her. The feud escalates through refused restaurant service, blocked Wi-Fi and laundry sabotage until Sheldon strings her underwear over a phone wire. Leonard gives Penny the number of Mary Cooper, who orders Sheldon to apologize and return the laundry.",
@@ -795,6 +824,9 @@
   "continuity": [
    "Mary Cooper (first seen in S01E04) is heard by phone.",
    "The model played by Analeigh/Lio Tipton returns as a different character in S09E08 (wiki trivia)."
+  ],
+  "guest_cast": [
+   "Analeigh Tipton as Analeigh"
   ]
  },
  {
@@ -812,7 +844,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard sneaks Dr. Stephanie Barnett into JPL to drive the Mars rover and gets it stuck in a crevasse; Leonard drives her home, where she kisses him, and they begin dating. Howard cuts Leonard off until Stephanie offers to set him up with her roommate Lisa. Because Howard had the records erased, he can't claim credit when the stuck rover finds evidence relating to water or life on Mars.",
@@ -911,6 +944,10 @@
   ],
   "consequences": [
    "Stephanie becomes Leonard's girlfriend."
+  ],
+  "guest_cast": [
+   "Sara Rue as Stephanie",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -928,7 +965,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon finds Stephanie the only tolerable girlfriend Leonard has had and wants to keep her as the group's 'Dr. McCoy', so he meddles in the romance. He joins their dinner and movie, and stages a jar-opening display of strength that ends with Leonard cutting his hand and needing stitches. Sheldon also changes Leonard's Facebook status, and Stephanie answers by updating hers to match.",
@@ -1012,6 +1050,9 @@
   ],
   "continuity": [
    "Refers to Joyce Kim, Leslie Winkle and Penny."
+  ],
+  "guest_cast": [
+   "Sara Rue as Stephanie"
   ]
  },
  {
@@ -1029,7 +1070,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Stephanie has effectively moved in, which Leonard denies until Penny walks him through the evidence, including his discarded Bat Signal. Bothered by the clothes she buys him and the speed of things, he keeps trying to slow down but she diverts him with sex or tears. Meanwhile Sheldon, convinced he is ill, pesters Stephanie for tests until she invents a diagnosis that bans him from speaking.",
@@ -1107,6 +1149,9 @@
   ],
   "contradictions": [
    "The wiki title note says Mrs. Vartabedian is mentioned as a third-floor neighbor; the plot summaries do not otherwise use her."
+  ],
+  "guest_cast": [
+   "Sara Rue as Stephanie"
   ]
  },
  {
@@ -1124,7 +1169,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon treats Penny's Christmas present as an obligation to be matched and buys a whole range of bath baskets to cover every value. Leonard is courted as a collaborator by handsome physicist David Underhill, who drops him once he meets Penny; she ends it on finding nude photos of David's wife. Penny gives Sheldon a napkin signed and used by Leonard Nimoy, so overwhelming him that he hands over all the baskets and a rare hug.",
@@ -1229,6 +1275,10 @@
   ],
   "consequences": [
    "Leonard and Penny reach a warmer truce."
+  ],
+  "guest_cast": [
+   "Michael Trucco as David",
+   "Michael Hyatt as Charlotte"
   ]
  },
  {
@@ -1246,7 +1296,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The guys build the fighting robot M.O.N.T.E. for a robot league. After Howard's advances finally make Penny savage him, he retreats to bed, and Leonard calls in an old favor so she will apologize; she consoles him until he tries to kiss her and gets his nose broken. Without Howard, Sheldon refuses to forfeit a grudge match and Barry Kripke's robot destroys M.O.N.T.E.",
@@ -1342,6 +1393,10 @@
   "continuity": [
    "Favor dates to the pilot (S01E01) pants incident.",
    "Kripke's first appearance (wiki)."
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "John Ross Bowie as Barry Kripke"
   ]
  },
  {
@@ -1359,7 +1414,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Needing time on a grid computer he believes Barry Kripke controls, Sheldon sets out to befriend him, turning a children's book into a flowchart friendship algorithm. It leads to a rock-climbing outing where Sheldon faints, and to Sheldon dropping Raj to make room for Kripke. Kripke turns out not to control the schedule, so Raj is restored.",
@@ -1450,6 +1506,12 @@
   "continuity": [
    "Howard's 'looking pretty good' remark recalls S02E12.",
    "Sheldon's monkey fondness later connects with Amy (wiki)."
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Will Deutsch as Jeremy",
+   "Jane Galloway Heitz as Mildred",
+   "Jade Zdanow as Rebecca"
   ]
  },
  {
@@ -1467,7 +1529,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Short on rent and hiding from the building manager, Penny borrows from Sheldon's cash-filled snake can, then grows touchy about owing anyone. Leonard learns her ex Kurt owes her $1,800 and takes the guys to collect, returning with an IOU written in indelible ink on his forehead. Kurt later pays and uses it to win a dinner date, without mentioning Leonard's visit.",
@@ -1565,6 +1628,9 @@
   ],
   "contradictions": [
    "Wiki notes Howard, who is Jewish, makes a sign of the cross here without explanation."
+  ],
+  "guest_cast": [
+   "Brian Patrick Wade as Kurt"
   ]
  },
  {
@@ -1582,7 +1648,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard's mother, psychiatrist and neuroscientist Beverly Hofstadter, visits and analyzes Penny to tears, declares Howard and Raj an ersatz marriage, and bonds with the equally clinical Sheldon. Drinking over their childhoods, Penny and Leonard end up in bed until Leonard explains it in terms of their parents and Penny throws him out.",
@@ -1691,6 +1758,9 @@
   ],
   "contradictions": [
    "Wiki: Penny appears to call her father Bob here, but he is Wyatt later ('The Boyfriend Complexity')."
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter"
   ]
  },
  {
@@ -1708,7 +1778,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny accidentally fires a paintball into the cushion on Sheldon's spot; she and Leonard fail to hide it, and even after dry cleaning Sheldon can't be comfortable, so he team-kills her at the next match. Meanwhile Howard and Leslie Winkle have sex during a game and start an arrangement in which her control of research funds lets her dictate to him.",
@@ -1792,6 +1863,10 @@
   ],
   "contradictions": [
    "Wiki: Sheldon says he doesn't work in his spot, though he did in S02E06."
+  ],
+  "guest_cast": [
+   "Sara Gilbert as Leslie Winkle",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -1809,7 +1884,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Traveling by train to a San Francisco symposium to meet Nobel laureate George Smoot, the guys find actress Summer Glau in their car; Raj charms her on what turns out to be non-alcoholic beer, Howard repels her, and Leonard works up the nerve too late. Sheldon has forgotten his flash drive and needs Penny to find and email his paper, only for Smoot to reject his proposal to collaborate.",
@@ -1910,6 +1986,10 @@
   ],
   "consequences": [
    "Penny now knows the nickname."
+  ],
+  "guest_cast": [
+   "Summer Glau as Herself",
+   "Dr. George Smoot as Himself"
   ]
  },
  {
@@ -1927,7 +2007,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny starts making 'Penny Blossom' hair barrettes, and Sheldon turns it into an optimized assembly line that the others join. Leonard's website brings an order for a thousand from a New Jersey LGBT alliance with a one-day rush option he accidentally included, forcing an all-nighter. When the order is doubled the next morning, the guys quit.",
@@ -2020,7 +2101,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The upstairs neighbors leave and aspiring actress Alicia moves in, soon getting a part as a dead hooker on CSI. The guys, except Sheldon, eagerly run her errands, leaving Penny jealous and trying to bribe them back. Penny confronts Alicia in the laundry room and loses the fight but regains her friends; Alicia turns out to be sleeping with a CSI producer.",
@@ -2116,6 +2198,10 @@
   ],
   "contradictions": [
    "Wiki goof: Sheldon is horrified by steamed dumplings, though the standard order in S01E07 included them."
+  ],
+  "guest_cast": [
+   "Valerie Azlynn as Alicia",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -2133,7 +2219,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny joins the guys at the comic book store to buy a birthday present for her nephew, and owner Stuart Bloom asks her out, winning her with a sketch of her. A jealous Leonard has Howard take him to a bar, where both strike out while Raj ends up with a large woman and wakes in her bed. Stuart's date fizzles when Sheldon ambushes him with a Batman-succession argument and Penny falls asleep.",
@@ -2229,6 +2316,9 @@
   ],
   "contradictions": [
    "Wikipedia has Raj trying to get up from the woman's grip; the wiki describes him as looking pleased."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -2239,14 +2329,15 @@
   "title": "The Vegas Renormalization",
   "air_date": "2009-04-27",
   "director": "Mark Cendrowski",
-  "writer": "Story: Jessica Ambrosetti & Nicole Lorre & Andrew Roth; Teleplay: Steven Molaro",
+  "writer": "Story: Jessica Ambrosetti & Nicole (Nikki) Lorre & Andrew Roth; Teleplay: Steven Molaro",
   "us_viewers_millions": "9.24",
   "production_code": "3T7371",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leslie ends her arrangement with Howard, and Leonard and Raj take him to Las Vegas, where they secretly hire a sex worker, Mikayla, to pose as a woman after Howard's taste; he eventually asks and thanks them. Sheldon, staying home for a solo evening, locks himself out and ends up sleeping in Penny's bed while she takes the couch, with a 'Soft Kitty' lullaby.",
@@ -2348,6 +2439,9 @@
   "continuity": [
    "Raj refers to the Vegas encounter in 'The Stag Convergence' (S05E22).",
    "The Sheldon-Penny 'Soft Kitty' pattern recurs in S03E08 (wiki)."
+  ],
+  "guest_cast": [
+   "Jodi Lyn O'Keefe as Mikayla"
   ]
  },
  {
@@ -2365,7 +2459,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard treats the guys to comics to celebrate his space-station toilet, then finds a flaw that will make it fail after ten flushes, and they pull an all-nighter fixing a replica. Meanwhile Stuart asks Leonard for dating advice and gets deliberately unhelpful tips, but learns the date collapsed when Penny called him by Leonard's name. Howard's fix fails in orbit.",
@@ -2458,6 +2553,9 @@
   ],
   "consequences": [
    "The ISS crew take an unauthorized spacewalk."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -2475,7 +2573,8 @@
   "sources": [
    "tvmaze",
    "wp-s02",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's National Science Foundation grant to seek magnetic monopoles at the magnetic North Pole for three months is approved, and he persuades Leonard, Howard and Raj to come as support. Cold-training in the Cheesecake Factory freezer proves pointless. Penny gives Leonard a sleeved blanket and a long hug, denies it means anything, and privately admits she wishes he weren't going.",
@@ -2578,6 +2677,11 @@
   ],
   "contradictions": [
    "Wiki notes the phrase 'top of the world' is inaccurate for the magnetic pole."
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  }
 ]
