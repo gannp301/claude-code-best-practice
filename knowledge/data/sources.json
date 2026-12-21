@@ -1,0 +1,219 @@
+[
+ {
+  "id": "tvmaze",
+  "title": "TVmaze episode list",
+  "url": "https://www.tvmaze.com/shows/66/the-big-bang-theory/episodes",
+  "type": "structured episode database",
+  "reliability": "high for titles and dates",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s01",
+  "title": "Wikipedia: The Big Bang Theory season 1",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_1",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s02",
+  "title": "Wikipedia: The Big Bang Theory season 2",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_2",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s03",
+  "title": "Wikipedia: The Big Bang Theory season 3",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_3",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s04",
+  "title": "Wikipedia: The Big Bang Theory season 4",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_4",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s05",
+  "title": "Wikipedia: The Big Bang Theory season 5",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_5",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s06",
+  "title": "Wikipedia: The Big Bang Theory season 6",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_6",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s07",
+  "title": "Wikipedia: The Big Bang Theory season 7",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_7",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s08",
+  "title": "Wikipedia: The Big Bang Theory season 8",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_8",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s09",
+  "title": "Wikipedia: The Big Bang Theory season 9",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_9",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s10",
+  "title": "Wikipedia: The Big Bang Theory season 10",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_10",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s11",
+  "title": "Wikipedia: The Big Bang Theory season 11",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_11",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s12",
+  "title": "Wikipedia: The Big Bang Theory season 12",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_12",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "fandom-episodes",
+  "title": "The Big Bang Theory Wiki: individual episode pages",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Episodes",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read through the public MediaWiki API. The page for an episode has the same title as the episode."
+ },
+ {
+  "id": "fandom-characters",
+  "title": "The Big Bang Theory Wiki: character pages",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Characters",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "fandom-topics",
+  "title": "The Big Bang Theory Wiki: locations, objects, agreements, running gags and relationships",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Locations",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-series",
+  "title": "Wikipedia: The Big Bang Theory",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-ys",
+  "title": "Wikipedia: Young Sheldon",
+  "url": "https://en.wikipedia.org/wiki/Young_Sheldon",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-gm",
+  "title": "Wikipedia: Georgie & Mandy's First Marriage",
+  "url": "https://en.wikipedia.org/wiki/Georgie_&_Mandy's_First_Marriage",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-sf",
+  "title": "Wikipedia: Stuart Fails to Save the Universe",
+  "url": "https://en.wikipedia.org/wiki/Stuart_Fails_to_Save_the_Universe",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-sheldon",
+  "title": "Wikipedia: Sheldon Cooper",
+  "url": "https://en.wikipedia.org/wiki/Sheldon_Cooper",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-leonard",
+  "title": "Wikipedia: Leonard Hofstadter",
+  "url": "https://en.wikipedia.org/wiki/Leonard_Hofstadter",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-penny",
+  "title": "Wikipedia: Penny (The Big Bang Theory)",
+  "url": "https://en.wikipedia.org/wiki/Penny_(The_Big_Bang_Theory)",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-howard",
+  "title": "Wikipedia: Howard Wolowitz",
+  "url": "https://en.wikipedia.org/wiki/Howard_Wolowitz",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-raj",
+  "title": "Wikipedia: Raj Koothrappali",
+  "url": "https://en.wikipedia.org/wiki/Raj_Koothrappali",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-amy",
+  "title": "Wikipedia: Amy Farrah Fowler",
+  "url": "https://en.wikipedia.org/wiki/Amy_Farrah_Fowler",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "groupgames101",
+  "title": "Group Games 101: Big Bang Theory trivia",
+  "url": "https://groupgames101.com/big-bang-theory-trivia-questions/",
+  "type": "independent trivia page",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21"
+ }
+]
