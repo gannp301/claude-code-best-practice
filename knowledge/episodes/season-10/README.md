@@ -5,7 +5,7 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S10E01](#s10e01) | The Conjugal Conjecture | 2016-09-19 | summary |
+| [S10E01](#s10e01) | The Conjugal Conjecture | 2016-09-19 | full |
 | [S10E02](#s10e02) | The Military Miniaturization | 2016-09-26 | summary |
 | [S10E03](#s10e03) | The Dependence Transcendence | 2016-10-03 | summary |
 | [S10E04](#s10e04) | The Cohabitation Experimentation | 2016-10-10 | summary |
@@ -15,7 +15,7 @@
 | [S10E08](#s10e08) | The Brain Bowl Incubation | 2016-11-10 | summary |
 | [S10E09](#s10e09) | The Geology Elevation | 2016-11-17 | summary |
 | [S10E10](#s10e10) | The Property Division Collision | 2016-12-01 | summary |
-| [S10E11](#s10e11) | The Birthday Synchronicity | 2016-12-15 | summary |
+| [S10E11](#s10e11) | The Birthday Synchronicity | 2016-12-15 | full |
 | [S10E12](#s10e12) | The Holiday Summation | 2017-01-05 | summary |
 | [S10E13](#s10e13) | The Romance Recalibration | 2017-01-19 | summary |
 | [S10E14](#s10e14) | The Emotion Detection Automation | 2017-02-02 | summary |
@@ -28,14 +28,14 @@
 | [S10E21](#s10e21) | The Separation Agitation | 2017-04-13 | summary |
 | [S10E22](#s10e22) | The Cognition Regeneration | 2017-04-27 | summary |
 | [S10E23](#s10e23) | The Gyroscopic Collapse | 2017-05-04 | summary |
-| [S10E24](#s10e24) | The Long Distance Dissonance | 2017-05-11 | summary |
+| [S10E24](#s10e24) | The Long Distance Dissonance | 2017-05-11 | full |
 
 
 <a id="s10e01"></a>
 
 ## S10E01 — The Conjugal Conjecture
 
-Series no. 208 · aired 2016-09-19 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
+Series no. 208 · aired 2016-09-19 · status `full` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny renew their vows before both families, after a night that left Sheldon and Leonard suspecting Mary slept with Alfred; both deny it, but say they plan to visit each other, which enrages Beverly. Penny's parents and brother arrive, with Susan anxious that Randall's prison record will make the family look like white trash. Bernadette officiates, and the ceremony succeeds despite the tensions.
 
@@ -86,7 +86,7 @@ Series no. 208 · aired 2016-09-19 · status `summary` · confidence high · sou
 
 - Sheldon's diagrams to solve who-goes-where logistics.
 - Sheldon calling through the bedroom wall at Leonard and Penny.
-- Penny's family wine/beer drinking and Randall's drug-making history.
+- Penny's family trading barbs about drinking, drugs and Randall's jail time.
 
 **Character facts established:**
 
@@ -924,7 +924,7 @@ Series no. 217 · aired 2016-12-01 · status `summary` · confidence high · sou
 
 ## S10E11 — The Birthday Synchronicity
 
-Series no. 218 · aired 2016-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
+Series no. 218 · aired 2016-12-15 · status `full` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette's labor coincides with Amy's birthday and Sheldon and Amy's annual sex date, which is repeatedly interrupted, first by a false alarm. At the hospital the friends reflect on ten years of change. Halley Wolowitz is born, and her parents make a discouraged Raj her godfather; the couple later celebrate after a Harry Potter theme park trip.
 
@@ -954,6 +954,7 @@ Series no. 218 · aired 2016-12-15 · status `summary` · confidence high · sou
 - Howard misses his mother.
 - Raj is hurt that friends seem to think he has done nothing.
 - Halley's cry sounds like Debbie Wolowitz, unsettling everyone.
+- Raj complains that after nine months of helping Bernadette he should be with the couple rather than shut out.
 
 **Important decisions:**
 
@@ -2066,7 +2067,7 @@ Series no. 230 · aired 2017-05-04 · status `summary` · confidence high · sou
 
 ## S10E24 — The Long Distance Dissonance
 
-Series no. 231 · aired 2017-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
+Series no. 231 · aired 2017-05-11 · status `full` · confidence high · sources: tvmaze, wp-s10, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Amy at Princeton, Dr. Ramona Nowitzki, Sheldon's admirer from years earlier, returns to Caltech as a postdoc and attaches herself to him. Sheldon insists she is only a colleague until she kisses him; he goes straight to the airport, flies to New Jersey and proposes to Amy at her door.
 
@@ -2115,7 +2116,7 @@ Series no. 231 · aired 2017-05-11 · status `summary` · confidence high · sou
 
 **Running jokes:**
 
-- Sheldon's ladder shopping and the others driving him on errands.
+- Leonard grumbling about running Sheldon's errands while Amy is away.
 - Sheldon's signature knock at Amy's door.
 - Sheldon missing that someone is flirting with him.
 
