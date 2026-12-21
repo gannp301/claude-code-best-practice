@@ -16,11 +16,11 @@ Counted from the data files, not estimated.
 | relationships | 65 |
 | facts | 733 |
 | timeline events | 147 |
-| conflicts | 115 |
-| sources | 46 |
-| questions | 576 |
-| independent questions | 36 |
-| open gaps | 85 |
+| conflicts | 118 |
+| sources | 49 |
+| questions | 616 |
+| independent questions | 76 |
+| open gaps | 86 |
 
 ## Episodes by season
 
@@ -47,3 +47,4 @@ Status meanings: `metadata` is title and date only; `summary` is plot researched
 |---|---|---|---|---|
 | 2026-12-21 | independent (Group Games 101) | 36 | 32 | Fresh agent limited to kb.py and the Markdown files; graded by hand. All 4 misses were NOT FOUND, none was a wrong answer. |
 | 2026-12-21 | own questions, 5 per category | 55 | 54 | Same agent and rules. The miss came from an ambiguous question, since reworded. |
+| 2026-12-21 | independent round 2 (three JetPunk quizzes) | 40 | 39 | Fresh agent, same rules. Q0595 is partial: the total was counted from named people, not stated in a record. Human players averaged about 54% on these questions. |
