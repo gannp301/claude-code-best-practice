@@ -5,7 +5,7 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S11E01](#s11e01) | The Proposal Proposal | 2017-09-25 | summary |
+| [S11E01](#s11e01) | The Proposal Proposal | 2017-09-25 | full |
 | [S11E02](#s11e02) | The Retraction Reaction | 2017-10-02 | summary |
 | [S11E03](#s11e03) | The Relaxation Integration | 2017-10-09 | summary |
 | [S11E04](#s11e04) | The Explosion Implosion | 2017-10-16 | summary |
@@ -27,21 +27,21 @@
 | [S11E20](#s11e20) | The Reclusive Potential | 2018-04-12 | summary |
 | [S11E21](#s11e21) | The Comet Polarization | 2018-04-19 | summary |
 | [S11E22](#s11e22) | The Monetary Insufficiency | 2018-04-26 | summary |
-| [S11E23](#s11e23) | The Sibling Realignment | 2018-05-03 | summary |
-| [S11E24](#s11e24) | The Bow Tie Asymmetry | 2018-05-10 | summary |
+| [S11E23](#s11e23) | The Sibling Realignment | 2018-05-03 | full |
+| [S11E24](#s11e24) | The Bow Tie Asymmetry | 2018-05-10 | full |
 
 
 <a id="s11e01"></a>
 
 ## S11E01 — The Proposal Proposal
 
-Series no. 232 · aired 2017-09-25 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
+Series no. 232 · aired 2017-09-25 · status `full` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy says yes to Sheldon's proposal at Princeton, though only after he interrupts the moment to take Leonard and Penny's phone call. Sheldon then sulks when Amy's colleagues care about her research rather than him, and after consulting Stephen Hawking and thinking it over he concedes he can share the spotlight and brings her home to be celebrated.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Ramona Nowitzki, Mary Cooper, Stephen Hawking, Dr. Zane, Dr. Harris
 
-**Guest cast:** Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; Riki Lindhome as Ramona Nowitzki; Stephen Hawking as Himself (V.O.); George Wyer as Dr. Zhang; Susan Chuang as Dr. Harris
+**Guest cast:** Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; Riki Lindhome as Ramona Nowitzki; Stephen Hawking as Himself (V.O.); George Wyner as Dr. Zane; Susan Chuang as Dr. Harris
 
 **Secondary storylines:**
 
@@ -843,7 +843,7 @@ Series no. 240 · aired 2017-11-30 · status `summary` · confidence high · sou
 
 Series no. 241 · aired 2017-12-07 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
-**Main storyline:** Raj bombs a planetarium job interview, and his father blames Howard's constant mockery for his low confidence. Raj 'breaks up' with Howard, straightens nothing anymore, returns confident and wins the job; Howard comes to his first show but slips away, thinking Raj is better off.
+**Main storyline:** Raj bombs a planetarium job interview, and his father blames Howard's constant mockery for his low confidence. Raj 'breaks up' with Howard, stops straightening his hair, returns confident and wins the job; Howard comes to his first show but slips away, thinking Raj is better off.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, V.M. Koothrappali
 
@@ -2016,11 +2016,11 @@ Series no. 253 · aired 2018-04-26 · status `summary` · confidence high · sou
 
 ## S11E23 — The Sibling Realignment
 
-Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
+Series no. 254 · aired 2018-05-03 · status `full` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
 **Main storyline:** Mary will skip the wedding unless Sheldon invites his estranged brother George, so Sheldon and Leonard fly to Texas. George, who runs a tire store chain, explains he protected Sheldon and carried the family after their father died; Sheldon apologizes and George agrees to come.
 
-**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, George Cooper Jr., Halley Wolowitz
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, George Cooper Jr.
 
 **Guest cast:** Jerry O'Connell as Georgie; Lynn Andrews as Margaret; Ellie Reed as Jenna
 
@@ -2106,9 +2106,9 @@ Series no. 254 · aired 2018-05-03 · status `summary` · confidence high · sou
 
 ## S11E24 — The Bow Tie Asymmetry
 
-Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
+Series no. 255 · aired 2018-05-10 · status `full` · confidence high · sources: tvmaze, wp-s11, fandom-episodes, tbbt-guide
 
-**Main storyline:** Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Mary's remark about imperfection inspires super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.
+**Main storyline:** Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Amy's and then Mary's remarks about imperfection inspire super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper, Missy Cooper, George Cooper Jr., Barry Kripke, Bert Kibbler, Wil Wheaton, Mark Hamill, Mrs. Fowler, Larry Fowler, Denise
 
@@ -2126,6 +2126,7 @@ Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sou
 - Leonard hugs Sheldon, who says he will always be Leonard's problem.
 - Howard has to tell Wil Wheaton he has been replaced.
 - Penny orders both mothers to sit.
+- Wil Wheaton introduces himself to Hamill, who does not know him but thanks him for his notes on the ceremony.
 
 **Relationship developments:**
 
@@ -2182,6 +2183,7 @@ Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sou
 - Wedding party set in an earlier S11 episode; dress chosen in S11E22.
 - Missy last appeared on screen in S01; heard in S07.
 - Super-asymmetry drives Season 12 to the Nobel Prize.
+- Kathy Bates replaces Annie O'Donnell, who played Mrs. Fowler on a video chat in season 4 (fan wiki).
 
 **Long-term consequences:**
 
@@ -2190,7 +2192,6 @@ Series no. 255 · aired 2018-05-10 · status `summary` · confidence high · sou
 
 **Contradictions:**
 
-- Fandom trivia: Mrs. Fowler was recast (Kathy Bates for Annie O'Donnell).
 - S01 had Mary call Sheldon's siblings dim; here George is a successful businessman (tension only).
 - Venue: fandom trivia calls it the Caltech Athenaeum with Kripke singing as arranged, but the S11E17 record has Amy moving the wedding to the planetarium rather than accept Kripke's singing.
 
