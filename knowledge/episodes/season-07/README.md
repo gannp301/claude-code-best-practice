@@ -11,7 +11,7 @@
 | [S07E04](#s07e04) | The Raiders Minimization | 2013-10-10 | summary |
 | [S07E05](#s07e05) | The Workplace Proximity | 2013-10-17 | summary |
 | [S07E06](#s07e06) | The Romance Resonance | 2013-10-24 | summary |
-| [S07E07](#s07e07) | The Proton Displacement | 2013-11-07 | summary |
+| [S07E07](#s07e07) | The Proton Displacement | 2013-11-07 | full |
 | [S07E08](#s07e08) | The Itchy Brain Simulation | 2013-11-14 | summary |
 | [S07E09](#s07e09) | The Thanksgiving Decoupling | 2013-11-21 | summary |
 | [S07E10](#s07e10) | The Discovery Dissipation | 2013-12-05 | summary |
@@ -19,7 +19,7 @@
 | [S07E12](#s07e12) | The Hesitation Ramification | 2014-01-02 | summary |
 | [S07E13](#s07e13) | The Occupation Recalibration | 2014-01-09 | summary |
 | [S07E14](#s07e14) | The Convention Conundrum | 2014-01-30 | summary |
-| [S07E15](#s07e15) | The Locomotive Manipulation | 2014-02-06 | summary |
+| [S07E15](#s07e15) | The Locomotive Manipulation | 2014-02-06 | full |
 | [S07E16](#s07e16) | The Table Polarization | 2014-02-27 | summary |
 | [S07E17](#s07e17) | The Friendship Turbulence | 2014-03-06 | summary |
 | [S07E18](#s07e18) | The Mommy Observation | 2014-03-13 | summary |
@@ -27,7 +27,7 @@
 | [S07E20](#s07e20) | The Relationship Diremption | 2014-04-10 | summary |
 | [S07E21](#s07e21) | The Anything Can Happen Recurrence | 2014-04-24 | summary |
 | [S07E22](#s07e22) | The Proton Transmogrification | 2014-05-01 | summary |
-| [S07E23](#s07e23) | The Gorilla Dissolution | 2014-05-08 | summary |
+| [S07E23](#s07e23) | The Gorilla Dissolution | 2014-05-08 | full |
 | [S07E24](#s07e24) | The Status Quo Combustion | 2014-05-15 | summary |
 
 
@@ -649,7 +649,7 @@ Series no. 141 · aired 2013-10-24 · status `summary` · confidence high · sou
 
 ## S07E07 — The Proton Displacement
 
-Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
+Series no. 142 · aired 2013-11-07 · status `full` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Arthur Jeffries (Professor Proton) asks Leonard rather than Sheldon to review his paper on vacuum tubes. A jealous Sheldon annoys him, then recruits Bill Nye as a replacement idol, who soon abandons him. After Leonard explains why he values Sheldon, Arthur lets Sheldon review the paper.
 
@@ -669,6 +669,7 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 - Leonard tells Arthur that Sheldon is loyal, brilliant, a bit broken and that they need each other
 - Arthur snaps at Bill Nye over copying his show
 - Arthur stays for tea when he sees Penny.
+- Arthur asks Penny whether she has a single grandmother.
 
 **Relationship developments:**
 
@@ -680,7 +681,7 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 
 - Sheldon is hurt at being passed over and at being called annoying
 - Raj feels mocked for feminine hobbies
-- Arthur feels forgotten and aged.
+- Arthur is bitter that Bill Nye copied his show and weary of still being called Professor Proton at 83.
 
 **Important decisions:**
 
@@ -705,7 +706,6 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 - Sheldon's restraining orders
 - Howard and Raj's intimacy
 - Penny's clumsiness with glue
-- Restock Your Medicine Cabinet Day.
 
 **Character facts established:**
 
@@ -713,7 +713,7 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 - **sheldon:** Lists a coy smile, friendly chuckle and sympathetic 'ahh' as his social skills. (CONFIRMED)
 - **sheldon:** Hacked Arthur's email to read the paper. (CONFIRMED)
 - **leonard:** Says Sheldon once bit him. (CONFIRMED)
-- **arthur-jeffries:** Is 83 and stopped expecting to be called Professor Proton. (CONFIRMED)
+- **arthur-jeffries:** Is 83 and jokes that he would not have quit smoking had he known he would still be called Professor Proton. (CONFIRMED)
 - **raj:** Goes to girls' night to talk about feelings; making jewellery was his idea. (CONFIRMED)
 - **raj:** His mother and father's marriage is going through a hard time. (CONFIRMED)
 
@@ -729,7 +729,6 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 
 - Arthur first appeared in S06E22
 - Sheldon admitted to biting in S05E15
-- Sheldon had read Arthur's email by hacking it.
 
 **Long-term consequences:**
 
@@ -1042,7 +1041,7 @@ Series no. 145 · aired 2013-12-05 · status `summary` · confidence high · sou
 
 Series no. 146 · aired 2013-12-12 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
-**Main storyline:** Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group imagines how their lives would look had he not been part of them, in a series of fantasy scenarios. He returns with a nephew, and Leonard shows Amy that her photo is on Sheldon's screensaver.
+**Main storyline:** Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group, decorating the apartment's Christmas tree, imagines how their lives would look had they never met him, and Leonard shows Amy that her photo is on Sheldon's screensaver. Sheldon, now with a newborn nephew, comes home and tells Amy he wishes she had been with him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Zack Johnson, Mary Cooper
 
@@ -1423,11 +1422,11 @@ Series no. 149 · aired 2014-01-30 · status `summary` · confidence high · sou
 
 ## S07E15 — The Locomotive Manipulation
 
-Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
+Series no. 150 · aired 2014-02-06 · status `full` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** For Valentine's Day Amy arranges a Napa Valley wine train trip with Howard and Bernadette, choosing a vintage train to lure Sheldon. He bonds with train enthusiast Eric and ignores her until she confronts him. Sheldon angrily offers mock romance and kisses her, then keeps going because he likes it.
 
-**Characters:** Sheldon Cooper, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Rajesh Koothrappali
+**Characters:** Sheldon Cooper, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Rajesh Koothrappali, Yvette, Eric (Season 7), Cinnamon
 
 **Guest cast:** Tania Raymonde as Yvette; Eric Petersen as Eric; Alex Ball as Waiter
 
@@ -1443,11 +1442,12 @@ Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sou
 - Sheldon downs wine and stares at Amy before kissing her
 - Raj berates Leonard and Penny
 - Yvette shows Raj to the kennel.
+- Back home, Sheldon tells Leonard about his new friend, the kiss and the conductor's banjo, and Leonard calls him 'you dog'.
 
 **Relationship developments:**
 
 - Sheldon and Amy have their first kiss that he initiates
-- Howard and Bernadette, who had bet on Sheldon not coming
+- Bernadette reveals she bet Howard that Sheldon would not come, and takes it as proof of his feelings for Amy
 - Raj and Yvette connect over dogs.
 
 **Emotional developments:**
@@ -1483,10 +1483,10 @@ Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sou
 **Character facts established:**
 
 - **sheldon:** Proposed pet names for Amy including Gollum, Flaky, Princess Corncob and Fester. (CONFIRMED)
-- **sheldon:** Initiates a kiss with Amy for the first time and calls it something he needs more data on. (CONFIRMED)
+- **sheldon:** Initiates a kiss with Amy for the first time. (CONFIRMED)
 - **sheldon:** Dislikes eating dinner with strangers. (CONFIRMED)
 - **leonard:** Has a long list of doctors. (CONFIRMED)
-- **penny:** Gets Leonard chocolates and flowers that she got for free. (CONFIRMED)
+- **penny:** Gives Leonard flowers and chocolates for Valentine's Day, and says the chocolates were free. (CONFIRMED)
 - **raj:** Shares his bed with Cinnamon; comforts her with Katy Perry songs. (CONFIRMED)
 
 **Objects and locations:**
@@ -1504,7 +1504,7 @@ Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sou
 
 **Long-term consequences:**
 
-- The kiss becomes a lasting step referenced in S07E16.
+- Amy tells Penny about the kiss, which unsettles Sheldon in S07E16.
 
 **Contradictions:**
 
@@ -2205,7 +2205,7 @@ Series no. 157 · aired 2014-05-01 · status `summary` · confidence high · sou
 
 ## S07E23 — The Gorilla Dissolution
 
-Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
+Series no. 158 · aired 2014-05-08 · status `full` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny is fired from Serial Ape-ist 2 after Leonard defends her against the director, and Wil Wheaton loses his job too. Deciding she needs Leonard rather than fame, she says they should marry; he produces a ring he has carried for years and they become engaged.
 
@@ -2223,6 +2223,8 @@ Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sou
 - The British director Kenneth mocks the film and throws Leonard and Penny off set
 - Sheldon makes English breakfast tea instead of chai
 - Sheldon tells Raj to hold out against sex
+- Penny resolves to stop complaining about the film; on set Leonard recites her lines and speaks up for her.
+- Sheldon advises Raj to overcome his fear of being alone.
 
 **Relationship developments:**
 
@@ -2271,17 +2273,13 @@ Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sou
 
 - Earlier proposals: S05E23, S06E16, S07E12, S07E22
 - Bernadette called Howard a putz in S04E23
-- Howard's old bedroom
 
 **Long-term consequences:**
 
 - Penny's film role and income end
 - Debbie is laid up for six to eight weeks
 - Wheaton goes to audition for Sharknado 2
-
-**Contradictions:**
-
-- Howard and Bernadette end with a nurse here, and S07E24 says more than one has since quit
+- Per S07E24, Mrs. Wolowitz goes on to drive away the hired nurses.
 
 **Key episode for:**
 
