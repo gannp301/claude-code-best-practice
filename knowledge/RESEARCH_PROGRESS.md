@@ -14,13 +14,13 @@ Counted from the data files, not estimated.
 | characters cataloged | 473 |
 | characters with dossier | 8 |
 | relationships | 65 |
-| facts | 676 |
-| timeline events | 133 |
-| conflicts | 95 |
-| sources | 27 |
+| facts | 680 |
+| timeline events | 147 |
+| conflicts | 112 |
+| sources | 46 |
 | questions | 576 |
 | independent questions | 36 |
-| open gaps | 69 |
+| open gaps | 81 |
 
 ## Episodes by season
 
@@ -43,4 +43,7 @@ Status meanings: `metadata` is title and date only; `summary` is plot researched
 
 ## Assessments
 
-None run yet.
+| Date | Set | Asked | Correct | Method |
+|---|---|---|---|---|
+| 2026-12-21 | independent (Group Games 101) | 36 | 32 | Fresh agent limited to kb.py and the Markdown files; graded by hand. All 4 misses were NOT FOUND, none was a wrong answer. |
+| 2026-12-21 | own questions, 5 per category | 55 | 54 | Same agent and rules. The miss came from an ambiguous question, since reworded. |
