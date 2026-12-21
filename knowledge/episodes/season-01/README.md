@@ -28,11 +28,13 @@
 
 ## S01E01 — Pilot
 
-Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Physicists Leonard and Sheldon abandon a visit to a high-IQ sperm bank and come home to find Penny, an aspiring actress, moving in across the hall. Smitten, Leonard has her over for takeout, lets her use their shower, and then agrees to collect her TV from her ex, Kurt. Kurt sends Leonard and Sheldon home without the TV or their pants, and Penny treats the guys to dinner.
 
 **Characters:** Leonard Hofstadter, Sheldon Cooper, Penny, Howard Wolowitz, Rajesh Koothrappali, Kurt, Althea Davis
+
+**Guest cast:** Brian Patrick Wade as Kurt; Vernee Watson as Althea
 
 **Secondary storylines:**
 
@@ -137,7 +139,7 @@ Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sourc
 
 ## S01E02 — The Big Bran Hypothesis
 
-Series no. 2 · aired 2007-10-01 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 2 · aired 2007-10-01 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** After hauling Penny's flat-pack furniture upstairs, Sheldon is so disturbed by her messy apartment that he sneaks in at night to clean it, and Leonard ends up helping. Penny is furious when she wakes. She calms down after venting to the silent Raj, forgives Leonard when he apologizes, and lets the guys help with her media center, which she finishes herself while they overengineer it.
 
@@ -237,11 +239,13 @@ Series no. 2 · aired 2007-10-01 · status `summary` · confidence high · sourc
 
 ## S01E03 — The Fuzzy Boots Corollary
 
-Series no. 3 · aired 2007-10-08 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 3 · aired 2007-10-08 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Seeing Penny kiss a man at her door sends Leonard into a slump. The guys push him to date a colleague, and Leslie Winkle proposes skipping to a kiss, then turns him down for lack of arousal. Sheldon points out that Penny never rejected him, so Leonard asks her to dinner; she assumes it is a group outing, and the evening ends with Leonard concussed and unwilling to call it a date.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle, Doug
+
+**Guest cast:** Sara Gilbert as Leslie Winkle; Allen Nabors as Doug; Sherry Weston as Instructor; Treisa Gary as Waitress
 
 **Secondary storylines:**
 
@@ -332,11 +336,13 @@ Series no. 3 · aired 2007-10-08 · status `summary` · confidence high · sourc
 
 ## S01E04 — The Luminous Fish Effect
 
-Series no. 4 · aired 2007-10-15 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 4 · aired 2007-10-15 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon insults Dr. Eric Gablehauser, the new physics department head, and is fired. Refusing to apologize, he drifts through odd projects: egg experiments, glow-in-the-dark fish nightlights and weaving on a loom. Leonard calls Sheldon's mother, Mary, who makes him apologize; he is reinstated after she charms Gablehauser.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Mary Cooper, Eric Gablehauser
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; Mark Harelik as Dr. Eric Gablehauser; Sierra Edwards as Summer
 
 **Secondary storylines:**
 
@@ -429,11 +435,13 @@ Series no. 4 · aired 2007-10-15 · status `summary` · confidence high · sourc
 
 ## S01E05 — The Hamburger Postulate
 
-Series no. 5 · aired 2007-10-22 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 5 · aired 2007-10-22 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leslie recruits Leonard to play cello in the physics department string quartet and, after a rehearsal at the apartment, seduces him. Leonard decides to pursue a real relationship with her over an imagined one with Penny, but Leslie says she only needed a one-night release and is set until the new year. Penny reassures him that someone right for him exists.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle
+
+**Guest cast:** Sara Gilbert as Leslie Winkle
 
 **Secondary storylines:**
 
@@ -524,11 +532,13 @@ Series no. 5 · aired 2007-10-22 · status `summary` · confidence high · sourc
 
 ## S01E06 — The Middle-earth Paradigm
 
-Series no. 6 · aired 2007-10-29 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 6 · aired 2007-10-29 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** The guys accept Penny's Halloween party invitation because of the costumes, then flounder socially. Kurt arrives and manhandles Leonard, who leaves. A drunk, upset Penny follows him, and they kiss; Leonard stops it going further because she has been drinking, then crows at a watching Kurt after a second kiss.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Kurt, Cheryl
+
+**Guest cast:** Erin Allin O'Reilly as Cheryl; Brian Patrick Wade as Kurt; Rachel Cannon as Patty; Kimberly Kevon Williams as Vicki; Cynthia Holloway as Roberta
 
 **Secondary storylines:**
 
@@ -615,11 +625,13 @@ Series no. 6 · aired 2007-10-29 · status `summary` · confidence high · sourc
 
 ## S01E07 — The Dumpling Paradox
 
-Series no. 7 · aired 2007-11-05 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 7 · aired 2007-11-05 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Christy, Penny's promiscuous not-quite-relative from Nebraska, arrives to stay and Howard promptly beds her, then moves her into his mother's house. Without him the group cannot function, so the others go to retrieve him and find Christy fighting with Mrs. Wolowitz. She leaves, and Howard returns to game night.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Christy Vanderbel, Chen
+
+**Guest cast:** Brooke D'Orsay as Christy; James Hong as Chen; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -707,11 +719,13 @@ Series no. 7 · aired 2007-11-05 · status `summary` · confidence high · sourc
 
 ## S01E08 — The Grasshopper Experiment
 
-Series no. 8 · aired 2007-11-12 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 8 · aired 2007-11-12 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj's parents arrange a date for him with Lalita Gupta, a childhood acquaintance now studying dentistry, though he cannot speak to women. While Penny practises bartending, a Grasshopper reveals that alcohol lets him talk. On the date he turns into an obnoxious drunk, and Lalita, charmed by Sheldon, leaves to eat with Sheldon instead.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, V.M. Koothrappali, Mrs. Koothrappali, Lalita Gupta
+
+**Guest cast:** Sarayu Rao as Lalita; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
@@ -798,11 +812,13 @@ Series no. 8 · aired 2007-11-12 · status `summary` · confidence high · sourc
 
 ## S01E09 — The Cooper-Hofstadter Polarization
 
-Series no. 9 · aired 2008-03-17 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 9 · aired 2008-03-17 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard finds, in the trash, an invitation to present his and Sheldon's joint supersolids research. Sheldon refuses to present and forbids Leonard to, so Leonard goes alone. Sheldon shows up to mock him, tries to explode Leonard's head with his mind, and the two scuffle; Howard posts the video online.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Chinese Sheldon, Chinese Leonard
+
+**Guest cast:** Talbott Chin as Chinese Leonard; Howard Chan as Chinese Sheldon
 
 **Secondary storylines:**
 
@@ -894,11 +910,13 @@ Series no. 9 · aired 2008-03-17 · status `summary` · confidence high · sourc
 
 ## S01E10 — The Loobenfeld Decay
 
-Series no. 10 · aired 2008-03-24 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 10 · aired 2008-03-24 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny lands the part of Mimi in Rent but sings badly, so Leonard invents a symposium to skip the show. Sheldon finds the lie too flimsy and replaces it with an intervention for a fictional drug-addicted cousin, Leo, then hires research assistant Toby Loobenfeld to play him. Leonard still has to watch a recording, and Penny warms to 'Leo'.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Toby Loobenfeld
+
+**Guest cast:** D.J. Qualls as Toby
 
 **Secondary storylines:**
 
@@ -978,11 +996,13 @@ Series no. 10 · aired 2008-03-24 · status `summary` · confidence high · sour
 
 ## S01E11 — The Pancake Batter Anomaly
 
-Series no. 11 · aired 2008-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 11 · aired 2008-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny mentions her Nebraska relatives were sick, and Sheldon soon falls ill and becomes unbearably needy. Leonard, Howard and Raj flee to a Planet of the Apes marathon, leaving Penny stuck nursing him. When Leonard's glasses break he sneaks home for spares, guided by remote camera, gets caught and abandoned with the patient, and knocks himself into a pillar.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Cheryl
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Erin Allin O'Reilly as Cheryl
 
 **Secondary storylines:**
 
@@ -1076,11 +1096,13 @@ Series no. 11 · aired 2008-03-31 · status `summary` · confidence high · sour
 
 ## S01E12 — The Jerusalem Duality
 
-Series no. 12 · aired 2008-04-14 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 12 · aired 2008-04-14 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Fifteen-year-old prodigy Dennis Kim arrives and outshines Sheldon, who gives up string theory and meddles unbearably in his friends' work, then pursues a Nobel Peace Prize with a plan to copy Jerusalem in the Mexican desert. The guys engineer a distraction with girls; Dennis leaves with one, and Sheldon happily resumes his research.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Eric Gablehauser, Dennis Kim, Professor Goldfarb, Emma
+
+**Guest cast:** Mark Harelik as Dr. Eric Gablehauser; Austin Lee as Dennis Kim; Joel Brooks as Professor Goldfarb; Emma Degerstedt as Emma
 
 **Secondary storylines:**
 
@@ -1174,11 +1196,13 @@ Series no. 12 · aired 2008-04-14 · status `summary` · confidence high · sour
 
 ## S01E13 — The Bat Jar Conjecture
 
-Series no. 13 · aired 2008-04-21 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 13 · aired 2008-04-21 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** The guys enter the university Physics Bowl, but Sheldon's domineering gets him kicked off, softened by a Batman cookie jar. Sheldon fields a rival team of near-random staff while the others recruit Leslie. On the last question only Sheldon's janitor, a former Soviet physicist, knows the answer; Sheldon rejects it and loses.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle, Eric Gablehauser, Dmitri
+
+**Guest cast:** Sara Gilbert as Leslie Winkle; Mark Harelik as Dr. Eric Gablehauser; Adam Gregor as Dimitri; Sandra Marquez as Woman; Sergio Enrique as Son
 
 **Secondary storylines:**
 
@@ -1268,11 +1292,13 @@ Series no. 13 · aired 2008-04-21 · status `summary` · confidence high · sour
 
 ## S01E14 — The Nerdvana Annihilation
 
-Series no. 14 · aired 2008-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 14 · aired 2008-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard wins an $800 auction for what he thinks is a miniature of the 1960 Time Machine prop; it is full size. Hauling it up blocks the stairs, Penny loses a shift and berates their childish toys, and Leonard moves to sell his collection. Sheldon points out her own cute collectibles, she apologizes, and Leonard reconsiders.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Mike (Season 1)
+
+**Guest cast:** Andrew Walker as Mike
 
 **Secondary storylines:**
 
@@ -1357,11 +1383,13 @@ Series no. 14 · aired 2008-04-28 · status `summary` · confidence high · sour
 
 ## S01E15 — The Pork Chop Indeterminacy
 
-Series no. 15 · aired 2008-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 15 · aired 2008-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's attractive twin, Missy, visits to get his signature on papers from their late father's estate. Leonard, Howard and Raj compete for her, and Leonard tricks Sheldon into policing her genetic future until Missy forces him to back off. She turns down Leonard and Howard; Raj, on a trial drug, nearly succeeds until it wears off.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Missy Cooper
+
+**Guest cast:** Courtney Henggeler as Missy
 
 **Secondary storylines:**
 
@@ -1453,11 +1481,13 @@ Series no. 15 · aired 2008-05-05 · status `summary` · confidence high · sour
 
 ## S01E16 — The Peanut Reaction
 
-Series no. 16 · aired 2008-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 16 · aired 2008-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny learns Leonard has never had a birthday party and organizes a surprise one, blackmailing Sheldon to cooperate. Howard must keep Leonard away, fakes a peanut reaction, and then really eats the bar when Sheldon's shopping overruns. Leonard misses the party, but Penny gives him a birthday kiss.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Althea Davis, Dan
+
+**Guest cast:** Vernee Watson as Althea; Judith Moreland as Jan; Ronald Hunter as Dan; Chuck Carter as Stan
 
 **Secondary storylines:**
 
@@ -1546,11 +1576,13 @@ Series no. 16 · aired 2008-05-12 · status `summary` · confidence high · sour
 
 ## S01E17 — The Tangerine Factor
 
-Series no. 17 · aired 2008-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes
+Series no. 17 · aired 2008-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny dumps Mike for blogging about their sex life; Leonard's sympathetic counsel sends her back, only to find Mike with another woman. Leonard then asks her out and she accepts. Both fear ruining the friendship, Sheldon offers Schrödinger's cat, and a kiss convinces Penny the cat is alive.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Chen
+
+**Guest cast:** James Hong as Chen
 
 **Secondary storylines:**
 
