@@ -288,7 +288,7 @@
   "writer": "Story: Chuck Lorre & Tara Hernandez & Adam Faberman; Teleplay: Steve Holland & Maria Ferrari & Anthony Del Broccolo",
   "us_viewers_millions": "12.29",
   "production_code": "T12.16003",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s12",
@@ -345,23 +345,23 @@
    "Sandra Bullock"
   ],
   "running_jokes": [
-   "Sheldon once bit Leonard (per Leonard's pet joke)",
    "Leonard unable to make a dramatic exit",
-   "Howard and Bernadette's kids interrupting intimacy"
+   "Howard and Bernadette's kids interrupting intimacy",
+   "'Smooth Operator' starting up from Stuart's room."
   ],
   "objects_locations": [
    "Raj's marriage questionnaire",
    "Rented Batmobile (one day, uninsured)",
-   "Cheesecake-free takeout dinner in 4A",
+   "Takeout dinner in 4A",
    "House for sale near the Wolowitzes"
   ],
   "continuity": [
    "Penny's pregnancy in the finale S12E24 reverses the no-children stance.",
    "Anu returns in S12E04, S12E06.",
-   "Wyatt's previous appearance was 'The Conjugal Conjecture' (S11)."
+   "Wyatt's previous appearance was 'The Conjugal Conjecture' (S10E01)."
   ],
   "consequences": [
-   "Penny's stance hangs over the season (S12E07, S12E24).",
+   "Penny's stance hangs over the season (through S12E24).",
    "Raj is engaged."
   ],
   "character_info": [
@@ -373,7 +373,7 @@
    {
     "character": "leonard",
     "fact": "Has five nephews through his older sister, per Sheldon.",
-    "class": "DISPUTED"
+    "class": "STRONGLY SUPPORTED"
    },
    {
     "character": "penny",
@@ -416,7 +416,7 @@
    }
   ],
   "contradictions": [
-   "source may be wrong: fan wiki says Leonard's five nephews come via his older sister and carry on the family name; the wiki trivia elsewhere refers to Leonard's siblings plural having kids."
+   "source may be garbled: the fan wiki recap says Leonard's five nephews come through his older sister yet continue the family name, which would be unusual."
   ],
   "guest_cast": [
    "Kevin Sussman as Stuart",
@@ -424,7 +424,8 @@
    "Lauren Lapkus as Denise",
    "Rati Gupta as Anu",
    "Matt Knudsen as Waiter"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S12E04",
@@ -1197,7 +1198,7 @@
   "writer": "Story: Steve Holland & Steven Molaro & Bill Prady; Teleplay: Maria Ferrari & Andy Gordon & Jeremy Howe",
   "us_viewers_millions": "12.52",
   "production_code": "T12.16010",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s12",
@@ -1308,13 +1309,12 @@
    },
    {
     "character": "howard",
-    "fact": "Kept a VHS test tape of Jeopardy! recorded for his mother.",
+    "fact": "A tape he expected to be an old Jeopardy! recording for his mother turned out to show his childhood magic act.",
     "class": "CONFIRMED"
    }
   ],
   "contradictions": [
-   "Wiki trivia: Sheldon's dislike of asparagus conflicts with his claimed craving in 'The White Asparagus Triangulation' (a ruse).",
-   "Wiki trivia: the childhood Howdini speech says he has no siblings; he met half-brother Josh later, so it may date to childhood (not a real conflict)."
+   "Wiki trivia: Sheldon's dislike of asparagus conflicts with his claimed craving in 'The White Asparagus Triangulation' (a ruse)."
   ],
   "key_for": [
    {
@@ -1332,7 +1332,8 @@
    "Lance Barber as George Sr.",
    "Montana Jordan as Georgie",
    "Kurt Scholler as Judge"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S12E11",
@@ -2149,7 +2150,7 @@
   "confidence": "high",
   "main_story": "At a San Diego pharmaceutical conference, rival recruiter Danny Jacobs offers Penny a job, and Bernadette's dismissive remarks push her to consider it until Bernadette praises her as the best salesperson she has seen; Penny stays. Back home, Sheldon runs experiments from a child-study book on Halley and Michael, and Leonard realizes his mother experimented on him throughout childhood.",
   "secondary": [
-   "Beverly confirms by phone or visit that the experiments continue, yet calls watching Leonard grow a fond memory.",
+   "Beverly admits the experiments are still going on, yet calls watching Leonard grow a fond memory.",
    "Raj suspects Amy planted the book to warm Sheldon to babies; Sheldon later says he pictured their own future children."
   ],
   "characters": [
@@ -2793,7 +2794,7 @@
   "writer": "Story: Steve Holland & Eric Kaplan & Jeremy Howe; Teleplay: Maria Ferrari & Andy Gordon & Anthony Del Broccolo",
   "us_viewers_millions": "12.59",
   "production_code": "T12.16022",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s12",
@@ -2803,7 +2804,7 @@
   "confidence": "high",
   "main_story": "Beverly visits and seems genuinely warm, taking interest in Leonard's photon entanglement lab, until Leonard learns she is researching a book on how her parenting affected her adult children. Furious, he plans to list her failures but instead forgives her and himself, and Beverly is moved to hug him.",
   "secondary": [
-   "Anu is offered a management job in London; Raj flies out to propose and Howard stops him at the airport, saying a better match is waiting.",
+   "Anu is offered a management job in London; Raj sets off to fly to London and propose, and Howard stops him at the airport, saying a better match is waiting.",
    "Denise practically lives at the Wolowitzes' to avoid creepy roommate Mitch; Stuart and Denise decide to move in together and say they love each other."
   ],
   "characters": [
@@ -2892,7 +2893,7 @@
    },
    {
     "character": "stuart",
-    "fact": "Had been told he could bring girls home only when the Wolowitzes were teasing him.",
+    "fact": "Says the Wolowitzes' permission to bring girls home was given while they were making fun of him.",
     "class": "CONFIRMED"
    }
   ],
@@ -2919,7 +2920,8 @@
    "Lauren Lapkus as Denise",
    "Rati Gupta as Anu",
    "Todd Giebenhain as Mitch"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S12E23",
@@ -2932,7 +2934,7 @@
   "writer": "Chuck Lorre & Steve Holland & Steven Molaro & Bill Prady & Dave Goetsch & Eric Kaplan & Maria Ferrari & Andy Gordon & Anthony Del Broccolo & Tara Hernandez & Jeremy Howe & Adam Faberman",
   "us_viewers_millions": "18.52",
   "production_code": "T12.16023",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s12",
@@ -2957,7 +2959,7 @@
    "barry-kripke"
   ],
   "interactions": [
-   "Sheldon sings about radium's half-life while waiting; Leonard slaps him awake to the news.",
+   "Sheldon sings about radium's half-life while waiting; after the winning call Leonard slaps him when he says he might be dreaming.",
    "Siebert urges friends to call the couple 'quirky'.",
    "Sheldon hides under his desk from a reporter.",
    "Penny drinks each time Sheldon says 'change'."
@@ -3018,7 +3020,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "By this time has had sex twelve times (Penny jokes it is about as many as her fingers plus two).",
+    "fact": "By this time has had sex twelve times (Penny says almost as many as her fingers; it is two more).",
     "class": "CONFIRMED"
    },
    {
@@ -3037,9 +3039,7 @@
     "class": "CONFIRMED"
    }
   ],
-  "contradictions": [
-   "The wiki states Sheldon has had sex twelve times; the dialogue summary's finger-count phrasing is ambiguous."
-  ],
+  "contradictions": [],
   "key_for": [
    {
     "character": "sheldon",
@@ -3060,7 +3060,8 @@
    "Dinora Walcott as Reporter #1",
    "Blair Hickey as Reporter #2",
    "Rodney J. Hobbs as Reporter #3"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S12E24",
@@ -3073,7 +3074,7 @@
   "writer": "Chuck Lorre & Steve Holland & Steven Molaro & Bill Prady & Dave Goetsch & Eric Kaplan & Maria Ferrari & Andy Gordon & Anthony Del Broccolo & Tara Hernandez & Jeremy Howe & Adam Faberman",
   "us_viewers_millions": "18.52",
   "production_code": "T12.16024",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s12",
@@ -3191,8 +3192,7 @@
    }
   ],
   "contradictions": [
-   "Wiki: Leonard says they rebuilt the model in 139.5 hours, a nod to episode runtime.",
-   "Wiki trivia says Halley and Neil are only seen in this episode, though earlier episodes' briefs describe them playing on screen (source may be wrong)."
+   "Wiki trivia says Halley and Neil are only seen in this episode, though accounts of earlier episodes such as S12E03 describe them on screen (source may be wrong)."
   ],
   "key_for": [
    {
@@ -3232,6 +3232,7 @@
    "Sailah Nicol as Halley Wolowitz",
    "Nate Ash as Michael Wolowitz",
    "Ulf Bjorlin as Announcer"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
