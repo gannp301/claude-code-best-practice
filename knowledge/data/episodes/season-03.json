@@ -2567,13 +2567,148 @@
   "writer": "Story: Lee Aronsohn & Steven Molaro & Steve Holland; Teleplay: Chuck Lorre & Dave Goetsch & Maria Ferrari",
   "us_viewers_millions": "15.02",
   "production_code": "3X5572",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s03",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "A thermostat fight sends Leonard to Penny's couch, where he recounts moving in with Sheldon in 2003: the interview, the Roommate Agreement and the first meeting with Sheldon for Howard and Raj. He explains that a botched rocket-fuel experiment wrecked the elevator and that Sheldon saved his life and kept it secret.",
+  "secondary": [
+   "Joyce Kim, Leonard's girlfriend, turns out to be a North Korean spy after his classified rocket fuel; Sheldon's intrusion foils the seduction",
+   "Penny's claim about what she was doing seven years earlier is undercut by a flashback of her holding a negative pregnancy test",
+   "Back in the present, Leonard apologizes and then a new fight starts over Babylon 5"
+  ],
+  "characters": [
+   "leonard",
+   "penny",
+   "sheldon",
+   "howard",
+   "raj"
+  ],
+  "interactions": [
+   "Departing roommate Sebastian warns Leonard that Sheldon is crazy",
+   "Leonard knocks on the wrong door and the neighbor gives a similar verdict on Sheldon",
+   "Sheldon quizzes Leonard on his job and science fiction preferences before letting him in",
+   "Sheldon keeps knocking while Leonard is in bed with Joyce Kim",
+   "Sheldon pushes Leonard out of the elevator before the fuel blows",
+   "Penny, unsympathetic, asks why Leonard stayed and then urges him to make up"
+  ],
+  "relationships": [
+   "Origin of Leonard and Sheldon's roommate bond: Leonard stays partly out of gratitude, since Sheldon never reported him",
+   "Leonard brings Howard and Raj into Sheldon's home for the first time on screen",
+   "Leonard and Penny are apart but friendly enough for him to ask to sleep on her couch"
+  ],
+  "emotional": [
+   "Leonard's exasperation with Sheldon mixed with loyalty",
+   "Penny's amusement as the reconciliation collapses immediately"
+  ],
+  "decisions": [
+   "Leonard moves in despite two warnings and a threatening message painted on the bedroom wall",
+   "Sheldon grabs the smoking fuel situation and saves Leonard, then tells no landlord, police or Homeland Security",
+   "Leonard apologizes over the thermostat"
+  ],
+  "science": [
+   "rocket fuel and hydrazine propulsion",
+   "Ginzburg-Landau theory on Sheldon's whiteboard",
+   "noble gases used as an interview question"
+  ],
+  "pop_culture": [
+   "Babylon 5",
+   "Firefly, which Sheldon wrongly expects to run for years",
+   "iPod versus Microsoft's coming player",
+   "Nintendo GameCube",
+   "Homeland Security"
+  ],
+  "running_jokes": [
+   "Sheldon's spot (claimed here after trying several places on the new couch)",
+   "The broken elevator",
+   "Roommate Agreement",
+   "Sheldon's thermostat rules",
+   "Howard's mother heard offscreen"
+  ],
+  "objects_locations": [
+   "apartment 4A in 2003 with two lawn chairs and a TV on cinder blocks",
+   "the bedroom wall reading DIE SHELDON DIE",
+   "the working elevator",
+   "the current couch, brought in by Leonard",
+   "Howard's model rocket"
+  ],
+  "continuity": [
+   "Explains why the elevator has been broken since the series began; it is repaired in S12E23",
+   "Shows the first meeting referred to in S01E12, where Howard says they liked Leonard",
+   "Sheldon later tells Amy his Microsoft player prediction in S07E19",
+   "Sheldon says he can drive but chooses not to, against his poor simulator driving in S02E05",
+   "First view of Penny's old bedroom in Nebraska, per the wiki"
+  ],
+  "consequences": [
+   "The elevator stays out of order for years",
+   "Joyce Kim defects back to North Korea"
+  ],
+  "contradictions": [
+   "S01E14 has Leonard saying the elevator has been broken for two years, this episode dates it to 2003",
+   "S10E05 ties Sheldon's three knocks to catching his father with another woman, unlike the knocking scene here (wiki)",
+   "Sheldon bursting in on Leonard here sits awkwardly with S02 'Hamburger Postulate' claim of never facing such a situation (wiki, S01E05)",
+   "Flashback numbering of Roommate Agreement section 8 covers both television and visitors (wiki)"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Started at the university in 2003 and moved in with Sheldon then because the rent was reasonable",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Worked on classified government rocket fuel around 2003",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Before Leonard he furnished the living room with two lawn chairs",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Interviews prospective roommates with multiple rounds of questions",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Saved Leonard from an exploding fuel container and kept it quiet",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Had a previous roommate, Sebastian, who left",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Had a pregnancy scare around 2003",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she has her father's feet",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Built a model rocket he hoped would break the sound barrier",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Origin story of the roommate arrangement, the spot and the Agreement"
+   },
+   {
+    "character": "leonard",
+    "why": "How he met Sheldon and why he stayed"
+   }
+  ]
  },
  {
   "id": "S03E23",
@@ -2586,12 +2721,165 @@
   "writer": "Story: Chuck Lorre & Bill Prady & Maria Ferrari; Teleplay: Lee Aronsohn & Steven Molaro & Steve Holland",
   "us_viewers_millions": "15.02",
   "production_code": "3X5573",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s03",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "While the guys bounce a laser off a retroreflector on the Moon from the roof, Penny's dim date Zack embarrasses her, and she drunkenly blames Leonard for ruining her tolerance for idiots and sleeps with him. Meanwhile Howard and Raj secretly put Sheldon on a dating site and it matches him with Amy Farrah Fowler, who turns out to share his quirks.",
+  "secondary": [
+   "Leonard concludes casual sex with exes is now acceptable and tries it on Leslie, then drunk on Penny, and is rejected both times",
+   "Raj hides a soiled sock in the apartment to force Sheldon onto the date"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "zack-johnson",
+   "leslie-winkle",
+   "mrs-gunderson"
+  ],
+  "interactions": [
+   "Zack fears the laser will blow up the Moon and does not follow Leonard's explanation",
+   "Sheldon decides Penny can do better than Zack",
+   "Penny tells Leonard the night was a mistake born of anger and drink",
+   "Leslie asks whether Blondie dumped him, then shuts the door on him",
+   "Penny throws the drunk Leonard out",
+   "Sheldon predicts the date will fail, then offers Amy a drink"
+  ],
+  "relationships": [
+   "Penny and Leonard, broken up, sleep together once",
+   "Penny's date with Zack Johnson ends her interest",
+   "Sheldon and Amy meet for the first time and bond over hosiery aversion and mothers",
+   "Leslie declines to take Leonard back"
+  ],
+  "emotional": [
+   "Penny is humiliated by Zack and frustrated that Leonard changed her standards",
+   "Leonard feels used and then sees a double standard",
+   "Howard is alarmed by what the match has created"
+  ],
+  "decisions": [
+   "Raj and Howard create Sheldon's profile without telling him",
+   "Sheldon agrees to the date only to get the dirty sock removed",
+   "Amy states she dates once a year to satisfy her mother and rules out physical contact"
+  ],
+  "science": [
+   "lunar laser ranging with the Apollo 11 retroreflector",
+   "light round trip to the Moon of about 2.5 seconds",
+   "Nd:YAG laser (whiteboard)",
+   "Einstein's 1917 theoretical basis for the laser",
+   "heavy nitrogen tank"
+  ],
+  "pop_culture": [
+   "The Good Wife",
+   "Frankenstein's monster",
+   "Spock and pon farr",
+   "online dating algorithms"
+  ],
+  "running_jokes": [
+   "Sheldon dismisses dating algorithms as hokum",
+   "Sheldon's hosiery aversion",
+   "Sheldon's rules (hot chocolate only in months containing an r)",
+   "Howard's insult-prone view of Leonard and Sheldon"
+  ],
+  "objects_locations": [
+   "building roof (first time shown)",
+   "apartment 5 floor roof access",
+   "telescope and laser",
+   "dirty sock",
+   "coffee shop",
+   "Leslie Winkle's lab"
+  ],
+  "continuity": [
+   "First appearances of Amy Farrah Fowler and Zack Johnson",
+   "Mrs. Gunderson, downstairs in 3A, appears after being only mentioned",
+   "The roof returns in S05E24",
+   "Sheldon earlier called dating algorithms hokum in S02E03",
+   "Zack works on Cheesecake Factory menus",
+   "Howard and Bernadette similarly bonded over mothers"
+  ],
+  "consequences": [
+   "Sheldon and Amy's acquaintance begins and leads to marriage in S11E24",
+   "Leslie Winkle does not return as a guest until the 200th episode"
+  ],
+  "contradictions": [
+   "Amy's profession is not yet stated in this episode",
+   "Wiki dates the next Leslie appearance to 2016 (episode 200) as nearly six years later; wiki trivia also calls Leslie a main character"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Drinks hot chocolate only in months with an r in their names",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is averse to soiled hosiery",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an agreement with his mother about dating-type obligations",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Agreed to one date a year to satisfy her mother",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Also dislikes soiled hosiery; drinks tepid water",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Claims Leonard ruined her tolerance for stupid men",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Shouts yee-haw during sex",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Watches The Good Wife through a telescope on a neighbor's TV",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "zack-johnson",
+    "fact": "Designs menus for the Cheesecake Factory",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Tried to reconnect with Leslie for casual sex and was refused",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "First appearance"
+   },
+   {
+    "character": "sheldon",
+    "why": "Meets Amy"
+   },
+   {
+    "character": "penny",
+    "why": "Realizes Leonard changed her standards"
+   },
+   {
+    "character": "leonard",
+    "why": "Post-breakup night with Penny"
+   }
+  ]
  }
 ]
