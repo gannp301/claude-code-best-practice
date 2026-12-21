@@ -16,8 +16,8 @@ Counted from the data files, not estimated.
 | relationships | 65 |
 | facts | 733 |
 | timeline events | 147 |
-| conflicts | 118 |
-| sources | 49 |
+| conflicts | 121 |
+| sources | 50 |
 | questions | 616 |
 | independent questions | 76 |
 | open gaps | 86 |
