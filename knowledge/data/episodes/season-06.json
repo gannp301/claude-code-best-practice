@@ -2053,7 +2053,7 @@
   "writer": "Story: Chuck Lorre & Bill Prady & Steve Holland; Teleplay: Steven Molaro & Jim Reynolds & Tara Hernandez",
   "us_viewers_millions": "17.89",
   "production_code": "3X7616",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s06",
@@ -2091,7 +2091,8 @@
    "Leonard hands the future proposal to Penny.",
    "Amy gives up her own romantic plan for Sheldon's tastes.",
    "Sheldon trusts Amy as his emergency contact.",
-   "Raj meets Lucy."
+   "Raj meets Lucy.",
+   "Leonard and Penny make up, and she asks him to be her Valentine."
   ],
   "emotional": [
    "Penny's jealousy and fear of forever",
@@ -2115,8 +2116,7 @@
   ],
   "running_jokes": [
    "Leonard the 'Ninja of Romance'",
-   "Sheldon calls dibs",
-   "Penny's unknown surname"
+   "Sheldon calls dibs"
   ],
   "objects_locations": [
    "Signed Cajal drawing",
@@ -2126,7 +2126,7 @@
    "Emergency contact form"
   ],
   "continuity": [
-   "Leonard promises Penny will propose; pays off in later seasons (he proposes again in S07E23 per wiki).",
+   "Leonard leaves the next proposal to Penny; they become engaged in S07E23.",
    "First appearance of Lucy; last of Alex."
   ],
   "consequences": [
@@ -2151,8 +2151,8 @@
    },
    {
     "character": "amy",
-    "fact": "Likes monkeys and the colour grey, according to Sheldon.",
-    "class": "CONFIRMED"
+    "fact": "Sheldon thinks Amy likes monkeys and the colour grey.",
+    "class": "INFERRED"
    },
    {
     "character": "sheldon",
@@ -2189,7 +2189,8 @@
    "Josh Brener as Dale",
    "Kate Micucci as Lucy",
    "Briana Cuoco as Gretchen"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S06E17",
@@ -3083,7 +3084,7 @@
   "writer": "Story: Steven Molaro & Steve Holland & Tara Hernandez; Teleplay: Chuck Lorre & Jim Reynolds & Maria Ferrari",
   "us_viewers_millions": "15.48",
   "production_code": "3X7624",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s06",
@@ -3091,7 +3092,7 @@
    "tbbt-guide"
   ],
   "confidence": "high",
-  "main_story": "Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Leonard leaves; Lucy breaks up with Raj, and Raj finds he can talk to women while sober.",
+  "main_story": "Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Lucy breaks up with Raj, Leonard leaves, and Raj then finds he can talk to women while sober.",
   "secondary": [
    "Raj pressures Lucy to meet the friends; Amy tries to help, and Lucy ends it by text during the farewell party",
    "Raj talks nonstop about Lucy at girls' night"
@@ -3154,7 +3155,6 @@
    "Raj's selective mutism is gone"
   ],
   "contradictions": [
-   "source may be wrong: the fan wiki trivia calls this the first mutual 'I love you' but also dates Penny's first to S06E08",
    "Amy says she met the gang after she started dating Sheldon, though she met them before they were officially a couple"
   ],
   "character_info": [
@@ -3195,6 +3195,7 @@
   ],
   "guest_cast": [
    "Kate Micucci as Lucy"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
