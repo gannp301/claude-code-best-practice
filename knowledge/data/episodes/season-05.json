@@ -1186,7 +1186,7 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Dave Goetsch; Teleplay: Bill Prady & Jim Reynolds & Steve Holland",
   "us_viewers_millions": "15.05",
   "production_code": "3X6860",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s05",
@@ -1278,8 +1278,8 @@
    },
    {
     "character": "amy",
-    "fact": "Used to play Travel Twister alone.",
-    "class": "CONFIRMED"
+    "fact": "Has spent many evenings playing Travel Twister, apparently by herself.",
+    "class": "STRONGLY SUPPORTED"
    },
    {
     "character": "amy",
@@ -1324,7 +1324,8 @@
   "guest_cast": [
    "Kevin Sussman as Stuart Bloom",
    "Josh Brener as Dale"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S05E11",
@@ -1467,7 +1468,7 @@
   "writer": "Story: Chuck Lorre & Steve Holland & Tara Hernandez; Teleplay: Bill Prady & Steven Molaro & Jim Reynolds",
   "us_viewers_millions": "16.13",
   "production_code": "3X6862",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s05",
@@ -1492,7 +1493,9 @@
   "interactions": [
    "At date night Sheldon counters Amy's news with his palindrome and Twitter followers.",
    "Penny coaches Sheldon to fake interest; Amy sees through his 'koala smile'.",
-   "Leonard advises Sheldon over a video game."
+   "Leonard advises Sheldon over a video game.",
+   "Over Jenga, Howard tells Leonard and Raj that he always wanted to be a father and wonders whether the engagement can work.",
+   "Penny gets Amy to come over with the promise of a girls' night so Sheldon can apologize."
   ],
   "relationships": [
    "Sheldon and Amy weather their first couple quarrel; she kisses and hugs him.",
@@ -1609,7 +1612,8 @@
    "Jadon Sand as Aaron",
    "Dusan Brown as Jeremy",
    "Carol Ann Susi as Mrs. Wolowitz"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S05E13",
@@ -3034,7 +3038,7 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Jim Reynolds; Teleplay: Bill Prady & Steve Holland & Maria Ferrari",
   "us_viewers_millions": "13.91",
   "production_code": "3X6873",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s05",
@@ -3044,7 +3048,7 @@
   "confidence": "high",
   "main_story": "NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.",
   "secondary": [
-   "After sex with Penny, Leonard blurts a proposal; she later says no but stays with him",
+   "Leonard blurts a proposal in the middle of sex with Penny; she later says no but stays with him",
    "Amy tries to transfer Sheldon's attachments onto herself and succeeds enough to unsettle him, ending in a Star Trek doctor role-play"
   ],
   "characters": [
@@ -3062,7 +3066,8 @@
    "Amy serves Super Mario Bros. music, strawberry Quik and spaghetti with hot dog pieces",
    "Sheldon asks Leonard for advice about women over three-dimensional chess, which Leonard wins",
    "Mike shows murder-scene photos and cracks walnuts, then says Bernadette can find someone else if Howard dies",
-   "Leonard asks on the stairs whether they are still dating; Penny says yes"
+   "Leonard asks on the stairs whether they are still dating; Penny says yes",
+   "Leonard suggests that a mid-lovemaking proposal is a sure way to kill the mood, as he has just done."
   ],
   "relationships": [
    "Mike Rostenkowski accepts Howard because of the space flight",
@@ -3118,8 +3123,7 @@
    "Amy gets a physical foothold with Sheldon"
   ],
   "contradictions": [
-   "Physics goof: an SF6-filled balloon should sink, but it floats up (wiki)",
-   "Wiki date-night note says they are meeting monthly"
+   "Physics goof: an SF6-filled balloon should sink, but it floats up (wiki)"
   ],
   "character_info": [
    {
@@ -3180,7 +3184,8 @@
    "Casey Sander as Mr. Rostenkowski",
    "Karl T. Wright as Jimmy",
    "Robert Clotworthy as Dave Roeger (v.o.)"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S05E24",
@@ -3193,7 +3198,7 @@
   "writer": "Story: Bill Prady & Eric Kaplan & Steve Holland; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
   "us_viewers_millions": "13.72",
   "production_code": "3X6874",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s05",
@@ -3241,7 +3246,7 @@
   ],
   "decisions": [
    "Bernadette insists on marrying before the launch",
-   "Rooftop wedding with all five friends as ministers"
+   "Raj proposes a rooftop wedding timed to the satellite, and Penny suggests online ordination; all five friends officiate"
   ],
   "science": [
    "eidetic memory recites Pringles ingredients",
@@ -3270,7 +3275,6 @@
    "Cheesecake Factory bar"
   ],
   "continuity": [
-   "Roof first shown in S03E23",
    "Penny Blossom from S02E18 worn at the wedding",
    "Amy wears the tiara from S05E12",
    "Mike Massimino first seen on video in S05E15",
@@ -3341,6 +3345,7 @@
    "Casey Sander as Mr. Rostenkowski",
    "Mike Massimino as Himself",
    "Pasha Lychnikoff as Dimitri"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
