@@ -35,11 +35,13 @@
 
 ## S09E01 — The Matrimonial Momentum
 
-Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny marry at a Las Vegas chapel with a webcast, while Sheldon pushes Amy for an answer and insults her during the stream, so she formally breaks up with him. The newlyweds' wedding night collapses when Penny cannot let go of Leonard's kiss with Mandy Chow and learns he still sees Mandy at work, and they sleep in separate apartments.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper
+
+**Guest cast:** Kevin Sussman as Stuart; Laurie Metcalf as Mary Cooper; Jim Meskimen as Minister; Louise Claps as Receptionist
 
 **Secondary storylines:**
 
@@ -127,11 +129,13 @@ Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sou
 
 ## S09E02 — The Separation Oscillation
 
-Series no. 185 · aired 2015-09-28 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 185 · aired 2015-09-28 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny try to repair a marriage that is one day old: Leonard speaks to Mandy Chow, who neither remembers nor cares about the kiss and suggests he is sabotaging things. Both admit their fears (he feels unworthy, she fears he will leave her for someone smarter) and reconcile, with Leonard asking on one knee to stay married.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Mandy Chow
+
+**Guest cast:** Melissa Tang as Mandy
 
 **Secondary storylines:**
 
@@ -217,11 +221,13 @@ Series no. 185 · aired 2015-09-28 · status `summary` · confidence high · sou
 
 ## S09E03 — The Bachelor Party Corrosion
 
-Series no. 186 · aired 2015-10-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 186 · aired 2015-10-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard and Raj kidnap Leonard, plus Sheldon, for a belated bachelor weekend to Richard Feynman's Mexican house in Feynman's old van. A flat tyre with a stuck lug nut defeats them; after several science-based attempts, thermite frees the nut and sets the van ablaze.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wyatt
+
+**Guest cast:** Keith Carradine as Wyatt
 
 **Secondary storylines:**
 
@@ -319,11 +325,13 @@ Series no. 186 · aired 2015-10-05 · status `summary` · confidence high · sou
 
 ## S09E04 — The 2003 Approximation
 
-Series no. 187 · aired 2015-10-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 187 · aired 2015-10-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny tell Sheldon they are living together, and he takes it as abandonment. After failing to find a new roommate he resets his life to 2003, before he knew Leonard, Penny or Amy and before emotions; the couple agree to split their nights between apartments.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney
+
+**Guest cast:** Kevin Sussman as Stuart; Laura Spencer as Emily; Craig Welzbacher as Candidate #1; Kurt Koehler as Candidate #2; Arshad Aslam as Candidate #3
 
 **Secondary storylines:**
 
@@ -413,11 +421,13 @@ Series no. 187 · aired 2015-10-12 · status `summary` · confidence high · sou
 
 ## S09E05 — The Perspiration Implementation
 
-Series no. 188 · aired 2015-10-19 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 188 · aired 2015-10-19 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** The men try to get fit by joining Barry Kripke's fencing club, where Kripke learns Amy is single and Sheldon challenges him to a duel three years hence. Urged to move on, a tipsy Sheldon asks women out at a sports bar and is rejected, while Amy turns down both Stuart and Kripke.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Barry Kripke
+
+**Guest cast:** Kevin Sussman as Stuart; John Ross Bowie as Barry Kripke; Megan Heyn as Natalie; Patrika Darbo as Grace; Rebecca Ann Johnson as Attractive Red Head
 
 **Secondary storylines:**
 
@@ -502,11 +512,13 @@ Series no. 188 · aired 2015-10-19 · status `summary` · confidence high · sou
 
 ## S09E06 — The Helium Insufficiency
 
-Series no. 189 · aired 2015-10-26 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 189 · aired 2015-10-26 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Swedish physicists are about to test Sheldon and Leonard's superfluid vortex theory, so the pair need liquid helium at once. Refused by Kripke, they buy it from Howard's black-market contact Kenny, panic that it is government property, pay him to take it back, then buy it again after Kripke demands authorship for his.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Barry Kripke, Kenneth Fitzgerald
+
+**Guest cast:** Kevin Sussman as Stuart; John Ross Bowie as Barry Kripke; Michael Rapaport as Kenny; Elena Campbell-Martinez as Maria
 
 **Secondary storylines:**
 
@@ -587,11 +599,13 @@ Series no. 189 · aired 2015-10-26 · status `summary` · confidence high · sou
 
 ## S09E07 — The Spock Resonance
 
-Series no. 190 · aired 2015-11-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 190 · aired 2015-11-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Wil Wheaton and Adam Nimoy interview Sheldon for a Spock documentary. Displaying his treasures, he reveals a family engagement ring he meant to give Amy, denies being hurt, then erupts and resolves to propose, only to see her kiss Dave goodnight and walk away crushed.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, Mike Rostenkowski, David Gibbs
+
+**Guest cast:** Wil Wheaton as Himself; Casey Sander as Mr. Rostenkowski; Adam Nimoy as Himself; Stephen Merchant as Dave
 
 **Secondary storylines:**
 
@@ -682,11 +696,13 @@ Series no. 190 · aired 2015-11-05 · status `summary` · confidence high · sou
 
 ## S09E08 — The Mystery Date Observation
 
-Series no. 191 · aired 2015-11-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 191 · aired 2015-11-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy dates Dave Gibbs, who turns out to be a fan of Sheldon and questions her about him all evening, while Bernadette and Penny spy with a reluctant Leonard. Bernadette backs into Dave's car, and Amy ends things. Sheldon has Howard and Raj post a puzzle challenge for a new girlfriend and shuts out the one winner for arriving seconds late.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, David Gibbs
+
+**Guest cast:** Stephen Merchant as Dave; Analeigh Tipton as Vanessa
 
 **Secondary storylines:**
 
@@ -769,11 +785,13 @@ Series no. 191 · aired 2015-11-12 · status `summary` · confidence high · sou
 
 ## S09E09 — The Platonic Permutation
 
-Series no. 192 · aired 2015-11-19 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 192 · aired 2015-11-19 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Thanksgiving: Sheldon offers Amy his aquarium dinner tickets and they go together as friends. She later says she is ready to be his girlfriend again, and he declines, saying getting over her was too hard; she agrees while fighting tears.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney, Elon Musk
+
+**Guest cast:** Elon Musk as Himself; Wayne Wilderson as Travis
 
 **Secondary storylines:**
 
@@ -868,11 +886,13 @@ Series no. 192 · aired 2015-11-19 · status `summary` · confidence high · sou
 
 ## S09E10 — The Earworm Reverberation
 
-Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon cannot place a tune he keeps humming and fears he is going mad despite his eidetic memory. After two days he identifies the Beach Boys' 'Darlin'', realises it is about how Amy improved him, interrupts her date with Dave and declares his love; they reunite and kiss.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, David Gibbs, Trent Monaco
+
+**Guest cast:** Stephen Merchant as Dave; Yoshi Barrigas as Trent
 
 **Secondary storylines:**
 
@@ -958,11 +978,13 @@ Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sou
 
 ## S09E11 — The Opening Night Excitation
 
-Series no. 194 · aired 2015-12-17 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 194 · aired 2015-12-17 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** The men get opening-night tickets to Star Wars: The Force Awakens, which falls on Amy's birthday. A Jedi-robed ghost of Arthur Jeffries persuades Sheldon to choose Amy, and he decides to offer her intimacy; they have sex for the first time and both enjoy it, while the guys see the film with Wil Wheaton.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries, Wil Wheaton
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries; Wil Wheaton as Himself; Jeff Witzke as Movie Goer (O.S.)
 
 **Secondary storylines:**
 
@@ -1049,11 +1071,13 @@ Series no. 194 · aired 2015-12-17 · status `summary` · confidence high · sou
 
 ## S09E12 — The Sales Call Sublimation
 
-Series no. 195 · aired 2016-01-07 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 195 · aired 2016-01-07 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny cannot get a pitch with psychiatrist Dr. Gallo, so Leonard poses as a patient and finds someone who finally validates him about his mother. Penny then talks with Gallo herself, is pushed to see she is mothering Leonard, and comes away with a prescription.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dr. Gallo
+
+**Guest cast:** Kevin Sussman as Stuart; Jane Kaczmarek as Dr. Gallo
 
 **Secondary storylines:**
 
@@ -1141,11 +1165,13 @@ Series no. 195 · aired 2016-01-07 · status `summary` · confidence high · sou
 
 ## S09E13 — The Empathy Optimization
 
-Series no. 196 · aired 2016-01-14 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 196 · aired 2016-01-14 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Recovered from a flu during which he was vile to everyone, Sheldon learns the others plan a Sheldon-free Vegas trip on a party bus. Amy coaches him in empathy, and he tours apologising, but an insult to dermatologists causes a Raj-Emily fight; he stays home, then turns up on the bus to make amends.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney
+
+**Guest cast:** Kevin Sussman as Stuart; Laura Spencer as Emily
 
 **Secondary storylines:**
 
@@ -1221,11 +1247,13 @@ Series no. 196 · aired 2016-01-14 · status `summary` · confidence high · sou
 
 ## S09E14 — The Meemaw Materialization
 
-Series no. 197 · aired 2016-02-04 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 197 · aired 2016-02-04 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Meemaw visits Pasadena to size up Amy, whom she dislikes for hurting Sheldon, and lets slip that he has an engagement ring. Sheldon defends Amy, saying they make each other better as Meemaw did Pop-Pop, and Meemaw agrees not to stand in the way; Sheldon tells an eager Amy to slow down.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Meemaw, Claire
+
+**Guest cast:** June Squibb as Meemaw; Alessandra Torresani as Claire
 
 **Secondary storylines:**
 
@@ -1312,11 +1340,13 @@ Series no. 197 · aired 2016-02-04 · status `summary` · confidence high · sou
 
 ## S09E15 — The Valentino Submergence
 
-Series no. 198 · aired 2016-02-11 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 198 · aired 2016-02-11 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** On Valentine's Day, Raj breaks up with Emily to pursue Claire, who has just gone back to her boyfriend, and Emily will not take him back. Sheldon and Amy host a live Fun with Flags that turns into a relationship advice show, and Sheldon admits their breakup made them stronger.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Claire, Emily Sweeney, Barry Kripke
+
+**Guest cast:** Laura Spencer as Emily; John Ross Bowie as Barry Kripke; Alessandra Torresani as Claire; Creagen Dow as Maitre D'; Shane Blades as Customer
 
 **Secondary storylines:**
 
@@ -1404,7 +1434,7 @@ Series no. 198 · aired 2016-02-11 · status `summary` · confidence high · sou
 
 ## S09E16 — The Positive Negative Reaction
 
-Series no. 199 · aired 2016-02-18 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 199 · aired 2016-02-18 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette tells Howard she is pregnant using a trail of notes. His joy turns to panic about money and fatherhood; over tiki drinks the men devise a patentable gyroscopic guidance system from the superfluid theory, a drunk Sheldon tells Howard he will be a great father, and the couple reassure each other at karaoke.
 
@@ -1490,11 +1520,13 @@ Series no. 199 · aired 2016-02-18 · status `summary` · confidence high · sou
 
 ## S09E17 — The Celebration Experimentation
 
-Series no. 200 · aired 2016-02-25 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 200 · aired 2016-02-25 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** For his 36th birthday Sheldon lets Amy throw a party despite childhood trauma over Missy's friends promising Batman. Overwhelmed by the crowd, he hides in the bathroom until Penny tells him everyone came because they love him; friends toast him and Stephen Hawking joins in singing by video.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Adam West, Wil Wheaton, Leslie Winkle, Barry Kripke, Beverly Hofstadter, Stephen Hawking
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; John Ross Bowie as Barry Kripke; Sara Gilbert as Leslie Winkle; Wil Wheaton as Himself; Adam West as Himself; Stephen Hawking as Himself
 
 **Secondary storylines:**
 
@@ -1577,11 +1609,13 @@ Series no. 200 · aired 2016-02-25 · status `summary` · confidence high · sou
 
 ## S09E18 — The Application Deterioration
 
-Series no. 201 · aired 2016-03-10 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 201 · aired 2016-03-10 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon, Leonard and Howard learn Caltech takes 75% of patent proceeds and Howard, as a NASA employee, gets nothing, so they agree to split the remaining 25% among three by contract. Raj, warned off by the women, still ends up back with Emily despite Claire's competing call.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Claire, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily; Alessandra Torresani as Claire; Jim Holmes as Tim
 
 **Secondary storylines:**
 
@@ -1665,11 +1699,13 @@ Series no. 201 · aired 2016-03-10 · status `summary` · confidence high · sou
 
 ## S09E19 — The Solder Excursion Diversion
 
-Series no. 202 · aired 2016-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 202 · aired 2016-03-31 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny and Bernadette help Leonard and Howard build their prototype; sent for solder, the men sneak into a Suicide Squad preview and lie about a flat tyre, but Howard's gloating text to Raj exposes them. Amy replaces Sheldon's dead laptop and learns he keeps everything he has ever owned in a storage unit.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** H. Micheal Croner as Andre
 
 **Secondary storylines:**
 
@@ -1750,7 +1786,7 @@ Series no. 202 · aired 2016-03-31 · status `summary` · confidence high · sou
 
 ## S09E20 — The Big Bear Precipitation
 
-Series no. 203 · aired 2016-04-07 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 203 · aired 2016-04-07 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny borrows a client's cabin at Big Bear Lake, and Sheldon joins Leonard, Amy and her after hearing nature boosts reasoning. A rained-out hike leads to Never Have I Ever, where Sheldon exposes Leonard's secret bank account; Penny admits she hates her job but chooses to stick with it to clear debt.
 
@@ -1837,11 +1873,13 @@ Series no. 203 · aired 2016-04-07 · status `summary` · confidence high · sou
 
 ## S09E21 — The Viewing Party Combustion
 
-Series no. 204 · aired 2016-04-21 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 204 · aired 2016-04-21 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** A Game of Thrones viewing party splits over Sheldon's quarterly Roommate Agreement meeting: Penny sides with Sheldon, Amy with Leonard, and Raj's boasting about two girlfriends angers Howard. Leonard learns Penny quietly gets her way through the Agreement and Amy admits jealousy; the feud ends when Howard reacts to pistachios in the party sandwich.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart
 
 **Secondary storylines:**
 
@@ -1909,11 +1947,13 @@ Series no. 204 · aired 2016-04-21 · status `summary` · confidence high · sou
 
 ## S09E22 — The Fermentation Bifurcation
 
-Series no. 205 · aired 2016-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 205 · aired 2016-04-28 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Most of the group go to a wine tasting Penny won, where Zack Johnson flirts with Claire, goads Raj into exposing that he sees others, and raises military uses for the gyroscope. Sheldon and pregnant Bernadette stay home, where trains, toast and a custom D&D game give her a break from pregnancy.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Claire, Zack Johnson
+
+**Guest cast:** Brian Thomas Smith as Zack; Alessandra Torresani as Claire
 
 **Secondary storylines:**
 
@@ -1988,11 +2028,13 @@ Series no. 205 · aired 2016-04-28 · status `summary` · confidence high · sou
 
 ## S09E23 — The Line Substitution Solution
 
-Series no. 206 · aired 2016-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 206 · aired 2016-05-05 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny collects and tries to bond with Beverly, who keeps analysing and belittling her until Penny explodes; Beverly admits being hurt that she was not invited or told about the wedding, and Penny proposes a second ceremony. Sheldon hires Stuart to take his place with Amy, then to hold his spot in a movie line so he can apologise.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Beverly Hofstadter, Trevor (TBBT)
+
+**Guest cast:** Kevin Sussman as Stuart; Christine Baranski as Beverly Hofstadter; Blake Anderson as Trevor; Amanda Payton as Ainsley
 
 **Secondary storylines:**
 
@@ -2077,11 +2119,13 @@ Series no. 206 · aired 2016-05-05 · status `summary` · confidence high · sou
 
 ## S09E24 — The Convergence Convergence
 
-Series no. 207 · aired 2016-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes
+Series no. 207 · aired 2016-05-12 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Ahead of Leonard and Penny's vow renewal, divorced Beverly and Alfred trade insults, while Sheldon's mother Mary and Alfred bond over disliking Beverly and leave together. An Air Force email about the gyroscope patent makes Howard paranoid; he flees what is only Leonard's car and gets a sobriety test.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter, Alfred Hofstadter, Mary Cooper
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Laurie Metcalf as Mary Cooper; Judd Hirsch as Alfred; Marcus Folmar as Police Officer
 
 **Secondary storylines:**
 
