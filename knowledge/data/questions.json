@@ -4678,5 +4678,445 @@
   "a": "Discards it and honors his friends and family",
   "episode": "S12E24",
   "origin": "kb"
+ },
+ {
+  "id": "Q0577",
+  "category": "advanced trivia",
+  "q": "Leonard's ex-girlfriend Joyce Kim spied for which country?",
+  "a": "North Korea",
+  "origin": "independent",
+  "human_percent_correct": 86,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0578",
+  "category": "advanced trivia",
+  "q": "After ending his friendship with Amy early in Season 4, Sheldon collects several of which animal?",
+  "a": "Cats",
+  "origin": "independent",
+  "human_percent_correct": 82,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0579",
+  "category": "basic trivia",
+  "q": "On which planet does the rover Howard worked on in Season 2 operate?",
+  "a": "Mars",
+  "origin": "independent",
+  "human_percent_correct": 77,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0580",
+  "category": "advanced trivia",
+  "q": "The friends devise a new version of which classic game, for three players or in three dimensions?",
+  "a": "Chess",
+  "origin": "independent",
+  "human_percent_correct": 76,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0581",
+  "category": "basic trivia",
+  "q": "In which US state did Leonard grow up?",
+  "a": "New Jersey",
+  "origin": "independent",
+  "human_percent_correct": 67,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0582",
+  "category": "chronological reasoning",
+  "q": "What form of transport does Sheldon live on just before Season 8 begins?",
+  "a": "Train",
+  "origin": "independent",
+  "human_percent_correct": 63,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0583",
+  "category": "basic trivia",
+  "q": "What food is Howard allergic to?",
+  "a": "Nuts",
+  "origin": "independent",
+  "human_percent_correct": 61,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0584",
+  "category": "advanced trivia",
+  "q": "How old was Sheldon when he began college?",
+  "a": "11",
+  "origin": "independent",
+  "human_percent_correct": 60,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0585",
+  "category": "advanced trivia",
+  "q": "What damages the comic book store late in Season 7?",
+  "a": "Fire",
+  "origin": "independent",
+  "human_percent_correct": 60,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0586",
+  "category": "advanced trivia",
+  "q": "Through which hobby does Howard try to bond with Bernadette's father?",
+  "a": "Fishing",
+  "origin": "independent",
+  "human_percent_correct": 56,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0587",
+  "category": "character preferences",
+  "q": "What chore does Sheldon do on Saturday nights?",
+  "a": "Laundry",
+  "origin": "independent",
+  "human_percent_correct": 56,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0588",
+  "category": "character preferences",
+  "q": "Which dish is Howard's mother known for cooking?",
+  "a": "Brisket",
+  "origin": "independent",
+  "human_percent_correct": 54,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0589",
+  "category": "character preferences",
+  "q": "Which science fiction series does Leonard like but Sheldon dislike?",
+  "a": "Babylon 5",
+  "origin": "independent",
+  "human_percent_correct": 39,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0590",
+  "category": "advanced trivia",
+  "q": "From which country does Howard's rocket launch?",
+  "a": "Kazakhstan",
+  "origin": "independent",
+  "human_percent_correct": 38,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0591",
+  "category": "advanced trivia",
+  "q": "Whose lost dog does Howard find?",
+  "a": "Mark Hamill's",
+  "origin": "independent",
+  "human_percent_correct": 34,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0592",
+  "category": "scientific knowledge",
+  "q": "For which theory do Sheldon and Amy win the Nobel Prize?",
+  "a": "Super-asymmetry",
+  "origin": "independent",
+  "human_percent_correct": 33,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0593",
+  "category": "extremely obscure details",
+  "q": "Amy shares a birthday with which other character?",
+  "a": "Halley",
+  "origin": "independent",
+  "human_percent_correct": 26,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0594",
+  "category": "extremely obscure details",
+  "q": "How did Emily Sweeney and Raj come into contact?",
+  "a": "A dating site",
+  "origin": "independent",
+  "human_percent_correct": 3,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0595",
+  "category": "extremely obscure details",
+  "q": "How many celebrities are said to have restraining orders against Sheldon?",
+  "a": "4",
+  "origin": "independent",
+  "human_percent_correct": 92,
+  "sources": [
+   "jetpunk-1417298"
+  ]
+ },
+ {
+  "id": "Q0596",
+  "category": "advanced trivia",
+  "q": "Which instrument does Leonard play?",
+  "a": "Cello",
+  "origin": "independent",
+  "human_percent_correct": 73,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0597",
+  "category": "episode identification",
+  "q": "Who plays the victim in Raj's murder mystery night?",
+  "a": "Stuart",
+  "origin": "independent",
+  "human_percent_correct": 73,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0598",
+  "category": "advanced trivia",
+  "q": "What is Howard's astronaut nickname?",
+  "a": "Froot Loops",
+  "origin": "independent",
+  "human_percent_correct": 71,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0599",
+  "category": "relationship dynamics",
+  "q": "Sheldon upsets Amy by applying for a mission to where?",
+  "a": "Mars",
+  "origin": "independent",
+  "human_percent_correct": 71,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0600",
+  "category": "relationship dynamics",
+  "q": "How do Raj and Lucy talk to each other on their library date?",
+  "a": "By text message",
+  "origin": "independent",
+  "human_percent_correct": 71,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0601",
+  "category": "character preferences",
+  "q": "Which singer do Howard and Amy bond over during the scavenger hunt?",
+  "a": "Neil Diamond",
+  "origin": "independent",
+  "human_percent_correct": 62,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0602",
+  "category": "basic trivia",
+  "q": "Which city is Raj from?",
+  "a": "New Delhi",
+  "origin": "independent",
+  "human_percent_correct": 62,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0603",
+  "category": "advanced trivia",
+  "q": "From which university did Leonard get his doctorate?",
+  "a": "Princeton",
+  "origin": "independent",
+  "human_percent_correct": 61,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0604",
+  "category": "basic trivia",
+  "q": "Who officiates at Sheldon and Amy's wedding?",
+  "a": "Mark Hamill",
+  "origin": "independent",
+  "human_percent_correct": 58,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0605",
+  "category": "extremely obscure details",
+  "q": "Penny has a tattoo that Sheldon mistakes or identifies as which Sesame Street character, according to one quiz?",
+  "a": "Cookie Monster",
+  "origin": "independent",
+  "human_percent_correct": 57,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0606",
+  "category": "advanced trivia",
+  "q": "What is Howard's middle name?",
+  "a": "Joel",
+  "origin": "independent",
+  "human_percent_correct": 52,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0607",
+  "category": "character preferences",
+  "q": "What is Sheldon's favourite number?",
+  "a": "73",
+  "origin": "independent",
+  "human_percent_correct": 49,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0608",
+  "category": "extremely obscure details",
+  "q": "In which action figure does Sheldon keep emergency money?",
+  "a": "Green Lantern",
+  "origin": "independent",
+  "human_percent_correct": 45,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0609",
+  "category": "extremely obscure details",
+  "q": "What is Sheldon's best hacky sack score?",
+  "a": "43",
+  "origin": "independent",
+  "human_percent_correct": 44,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0610",
+  "category": "advanced trivia",
+  "q": "In which competition is Leonard's team called PMS?",
+  "a": "Physics Bowl",
+  "origin": "independent",
+  "human_percent_correct": 40,
+  "sources": [
+   "jetpunk-1547175"
+  ]
+ },
+ {
+  "id": "Q0611",
+  "category": "advanced trivia",
+  "q": "Who has a brother who went to prison over drugs?",
+  "a": "Penny",
+  "origin": "independent",
+  "human_percent_correct": 72,
+  "sources": [
+   "jetpunk-1683113"
+  ]
+ },
+ {
+  "id": "Q0612",
+  "category": "basic trivia",
+  "q": "In which city do Leonard and Penny marry the first time?",
+  "a": "Las Vegas",
+  "origin": "independent",
+  "human_percent_correct": 47,
+  "sources": [
+   "jetpunk-1683113"
+  ]
+ },
+ {
+  "id": "Q0613",
+  "category": "advanced trivia",
+  "q": "What does Sheldon's brother sell for a living?",
+  "a": "Tyres",
+  "origin": "independent",
+  "human_percent_correct": 31,
+  "sources": [
+   "jetpunk-1683113"
+  ]
+ },
+ {
+  "id": "Q0614",
+  "category": "basic trivia",
+  "q": "Whom is Raj engaged to in Season 12?",
+  "a": "Anu",
+  "origin": "independent",
+  "human_percent_correct": 22,
+  "sources": [
+   "jetpunk-1683113"
+  ]
+ },
+ {
+  "id": "Q0615",
+  "category": "advanced trivia",
+  "q": "With which colleague who has a spare room does Raj move in?",
+  "a": "Bert",
+  "origin": "independent",
+  "human_percent_correct": 11,
+  "sources": [
+   "jetpunk-1683113"
+  ]
+ },
+ {
+  "id": "Q0616",
+  "category": "extremely obscure details",
+  "q": "Where do Sheldon and Amy spend the Thanksgiving of Season 9?",
+  "a": "The aquarium",
+  "origin": "independent",
+  "human_percent_correct": 11,
+  "sources": [
+   "jetpunk-1683113"
+  ]
  }
 ]
