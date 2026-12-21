@@ -5,12 +5,12 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S01E01](#s01e01) | Pilot | 2007-09-24 | summary |
+| [S01E01](#s01e01) | Pilot | 2007-09-24 | full |
 | [S01E02](#s01e02) | The Big Bran Hypothesis | 2007-10-01 | summary |
 | [S01E03](#s01e03) | The Fuzzy Boots Corollary | 2007-10-08 | summary |
 | [S01E04](#s01e04) | The Luminous Fish Effect | 2007-10-15 | summary |
 | [S01E05](#s01e05) | The Hamburger Postulate | 2007-10-22 | summary |
-| [S01E06](#s01e06) | The Middle-earth Paradigm | 2007-10-29 | summary |
+| [S01E06](#s01e06) | The Middle-earth Paradigm | 2007-10-29 | full |
 | [S01E07](#s01e07) | The Dumpling Paradox | 2007-11-05 | summary |
 | [S01E08](#s01e08) | The Grasshopper Experiment | 2007-11-12 | summary |
 | [S01E09](#s01e09) | The Cooper-Hofstadter Polarization | 2008-03-17 | summary |
@@ -21,14 +21,14 @@
 | [S01E14](#s01e14) | The Nerdvana Annihilation | 2008-04-28 | summary |
 | [S01E15](#s01e15) | The Pork Chop Indeterminacy | 2008-05-05 | summary |
 | [S01E16](#s01e16) | The Peanut Reaction | 2008-05-12 | summary |
-| [S01E17](#s01e17) | The Tangerine Factor | 2008-05-19 | summary |
+| [S01E17](#s01e17) | The Tangerine Factor | 2008-05-19 | full |
 
 
 <a id="s01e01"></a>
 
 ## S01E01 — Pilot
 
-Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
+Series no. 1 · aired 2007-09-24 · status `full` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Physicists Leonard and Sheldon abandon a visit to a high-IQ sperm bank and come home to find Penny, an aspiring actress, moving in across the hall. Smitten, Leonard has her over for takeout, lets her use their shower, and then agrees to collect her TV from her ex, Kurt. Kurt sends Leonard and Sheldon home without the TV or their pants, and Penny treats the guys to dinner.
 
@@ -63,7 +63,7 @@ Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sourc
 **Important decisions:**
 
 - Leonard and Sheldon back out of donating: Sheldon argues they cannot guarantee gifted offspring
-- Leonard volunteers to retrieve Penny's TV and drags Sheldon along
+- Leonard agrees to Penny's request to fetch her TV and drags Sheldon along
 
 **Scientific concepts:**
 
@@ -96,7 +96,7 @@ Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sourc
 - **sheldon:** Claims a fixed couch spot chosen for temperature, airflow and TV angle (CONFIRMED)
 - **sheldon:** Claims 212 MySpace friends (STRONGLY SUPPORTED)
 - **sheldon:** Has a twin sister, Missy, described as a Fuddruckers hostess (STRONGLY SUPPORTED)
-- **sheldon:** As a child testing stair height he tripped his father, who broke his clavicle (STRONGLY SUPPORTED)
+- **sheldon:** Says testing what an uneven stair does ended in a broken clavicle in an incident involving his father (STRONGLY SUPPORTED)
 - **leonard:** Previous girlfriend Joyce Kim turned out to be a North Korean spy (STRONGLY SUPPORTED)
 - **leonard:** Puts his and Sheldon's combined IQ at 360 (STRONGLY SUPPORTED)
 - **leonard:** His grandmother with Alzheimer's undressed at a Thanksgiving (STRONGLY SUPPORTED)
@@ -118,6 +118,7 @@ Series no. 1 · aired 2007-09-24 · status `summary` · confidence high · sourc
 - S08E05 confirms Penny's move-in date as 24 September 2007
 - Sheldon later mentions Howard found Penny's film 'Serial-Apist' online right after this day (wiki note)
 - An earlier unaired pilot preceded this one
+- The previous tenant of 4B was Louie, whom Sheldon describes unflatteringly
 
 **Long-term consequences:**
 
@@ -252,6 +253,7 @@ Series no. 3 · aired 2007-10-08 · status `summary` · confidence high · sourc
 - World of Warcraft raid in which Sheldon takes the Sword of Azeroth and sells it on eBay to Howard
 - Howard and Raj test whether Sheldon is a robot
 - Howard drags the group to salsa class
+- A depressed Leonard considers getting a cat, and Sheldon, to head that off, points out that Penny has never actually rejected him
 
 **Character interactions:**
 
@@ -532,7 +534,7 @@ Series no. 5 · aired 2007-10-22 · status `summary` · confidence high · sourc
 
 ## S01E06 — The Middle-earth Paradigm
 
-Series no. 6 · aired 2007-10-29 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
+Series no. 6 · aired 2007-10-29 · status `full` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** The guys accept Penny's Halloween party invitation because of the costumes, then flounder socially. Kurt arrives and manhandles Leonard, who leaves. A drunk, upset Penny follows him, and they kiss; Leonard stops it going further because she has been drinking, then crows at a watching Kurt after a second kiss.
 
@@ -550,7 +552,7 @@ Series no. 6 · aired 2007-10-29 · status `summary` · confidence high · sourc
 
 - Sheldon acts as Leonard's wingman
 - Leonard taunts Kurt and is lifted off the floor
-- Penny defends Leonard to Kurt as her little buddy
+- Penny tells Kurt to stop
 
 **Relationship developments:**
 
@@ -1576,7 +1578,7 @@ Series no. 16 · aired 2008-05-12 · status `summary` · confidence high · sour
 
 ## S01E17 — The Tangerine Factor
 
-Series no. 17 · aired 2008-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
+Series no. 17 · aired 2008-05-19 · status `full` · confidence high · sources: tvmaze, wp-s01, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny dumps Mike for blogging about their sex life; Leonard's sympathetic counsel sends her back, only to find Mike with another woman. Leonard then asks her out and she accepts. Both fear ruining the friendship, Sheldon offers Schrödinger's cat, and a kiss convinces Penny the cat is alive.
 
@@ -1598,7 +1600,7 @@ Series no. 17 · aired 2008-05-19 · status `summary` · confidence high · sour
 
 - Penny and Mike break up
 - First official Leonard-Penny date
-- Both consult Sheldon as go-between
+- Both separately seek Sheldon's advice before the date
 
 **Emotional developments:**
 
