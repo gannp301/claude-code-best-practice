@@ -1,0 +1,3238 @@
+[
+ {
+  "id": "S12E01",
+  "season": 12,
+  "episode": 1,
+  "number": 256,
+  "title": "The Conjugal Configuration",
+  "air_date": "2018-09-24",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Tara Hernandez; Teleplay: Steve Holland & Maria Ferrari & Jeremy Howe",
+  "us_viewers_millions": "12.92",
+  "production_code": "T12.16001",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon and Amy honeymoon at Legoland California and then in New York City. Sheldon has put their lovemaking on a written schedule, which leaves Amy feeling pressured and testy, until he explains the schedule is how he reminds himself to be intimate. They settle on letting him schedule it as long as she never sees the plan.",
+  "secondary": [
+   "Back in Pasadena, Larry Fowler hides from his wife in Sheldon and Amy's apartment; Mrs. Fowler's treatment of him makes Leonard draw a parallel to his own marriage, offending Penny.",
+   "Raj mocks Neil deGrasse Tyson while discussing a meteor shower on local TV, starts a Twitter feud, then backs off when Tyson phones him; Tyson next calls Bill Nye."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "mrs-fowler",
+   "larry-fowler",
+   "neil-degrasse-tyson",
+   "bill-nye"
+  ],
+  "interactions": [
+   "Mrs. Fowler calls Leonard naive and predicts 'Blondie' will chew him up.",
+   "Mrs. Fowler decides she wants to spend lots of time with Penny, so Penny orders Larry to go home to get rid of her.",
+   "Penny and Leonard watch Raj's segment, with Penny annoyed to be missing The Vampire Diaries."
+  ],
+  "relationships": [
+   "Sheldon and Amy make their first negotiated compromise of married life over intimacy.",
+   "Leonard compares Penny to Mrs. Fowler (and by implication himself to Larry); he apologizes and she worries they will be like that in thirty years.",
+   "The Fowlers' marriage is strained enough that Larry wants a break, finding his wife overbearing."
+  ],
+  "emotional": [
+   "Amy wants some spontaneity; Sheldon worries he would forget to be intimate without a plan.",
+   "Sheldon buys Amy two street-vendor hot dogs, food that would normally disgust him, as a peace offering."
+  ],
+  "decisions": [
+   "Sheldon will schedule intimacy privately and use an algorithm so it seems spontaneous.",
+   "Raj pursues the feud, believing it helps his career, despite Bernadette advising an apology.",
+   "Raj declines Tyson's invitation to repeat the insults in person at a Pasadena book signing."
+  ],
+  "science": [
+   "Meteor shower",
+   "Epithelial tissue (skin)",
+   "Generating truly random numbers, called an unsolved computer science problem by Amy",
+   "Pluto's demotion"
+  ],
+  "pop_culture": [
+   "Legoland",
+   "Harry Potter play (both parts) and Potter robes",
+   "Nikola Tesla walking tour",
+   "The Vampire Diaries",
+   "Betty Crocker",
+   "Bill Nye the Science Guy"
+  ],
+  "running_jokes": [
+   "Sheldon corrects tour guides",
+   "Neil deGrasse Tyson and Pluto",
+   "Raj's ill-advised public remarks",
+   "Penny's spare-key apartment traffic"
+  ],
+  "objects_locations": [
+   "Legoland California",
+   "New York City hotel",
+   "KCEW Channel 3 news studio",
+   "Sheldon and Amy's apartment (4B)",
+   "Lego Statue of Liberty photo",
+   "Leonard's spare key to 4B"
+  ],
+  "continuity": [
+   "Honeymoon follows the wedding at the end of Season 11 (S11E24).",
+   "Tyson's Pluto boast recalls S9 'The Apology Insufficiency' (wiki trivia; he had apologized then).",
+   "Premiered on the eleventh anniversary of the Pilot (S01E01).",
+   "Last appearances of Neil deGrasse Tyson and Bill Nye (wiki)."
+  ],
+  "consequences": [
+   "The Fowlers' marital trouble is aired openly to Penny and Leonard."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Schedules intimacy because otherwise he worries he will forget to initiate it.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wants to hang the sheets out the window as a consummation custom on honeymoon.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Watches The Vampire Diaries.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Is invited onto KCEW Channel 3 news to discuss astronomy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Argues some men find strong women sexy and that opposites attract.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Honeymoon and first marital compromise."
+   },
+   {
+    "character": "amy",
+    "why": "Honeymoon; sets terms for intimacy."
+   }
+  ],
+  "guest_cast": [
+   "Kathy Bates as Mrs. Fowler",
+   "Teller as Mr. Fowler",
+   "Dr. Neil deGrasse Tyson as Himself",
+   "Bill Nye as Himself",
+   "Giovanni Bejarano as Bellman",
+   "Ciara Renee as Sunny Morrow",
+   "Andy Kim as Tour Guide"
+  ]
+ },
+ {
+  "id": "S12E02",
+  "season": 12,
+  "episode": 2,
+  "number": 257,
+  "title": "The Wedding Gift Wormhole",
+  "air_date": "2018-09-27",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Steven Molaro & Maria Ferrari; Teleplay: Dave Goetsch & Eric Kaplan & Andy Gordon",
+  "us_viewers_millions": "12.04",
+  "production_code": "T12.16002",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon and Amy cannot work out what Leonard and Penny's wedding present, a glass rod, is for, decide it is a clue to a scavenger hunt and follow it to the coffee shop where they first met. There they find a crystal locket in the lost-and-found box and take it as the real gift. The rod is actually a crystal chakra wand Raj gave Howard and Bernadette, who regifted it to Leonard and Penny.",
+  "secondary": [
+   "Stuart asks out Denise, botches a spray tan into bright orange before the date, and she goes anyway.",
+   "Lonely with everyone paired off, Raj asks his father to arrange a marriage; Dr. Koothrappali finds him Anu.",
+   "Leonard and Penny receive a Sanskrit thank-you note that is also the new password to their locked Wi-Fi."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "denise",
+   "bert-kibbler",
+   "venkatesh-koothrappali"
+  ],
+  "interactions": [
+   "Stuart and Denise laugh over Superman's shorts and end an attempted hug by patting each other's heads.",
+   "Howard steers Sheldon into believing there is a scavenger hunt, to Leonard's delight.",
+   "Bert identifies the rod as quartz; the name leads Sheldon and Amy to think of coffee ('no T').",
+   "Stuart asks Raj for dating advice since Raj has dated more women than anyone he knows."
+  ],
+  "relationships": [
+   "Stuart and Denise begin dating; Raj had seen them making out at Sheldon and Amy's wedding.",
+   "Sheldon concludes he and Amy can do anything if they work together.",
+   "Raj's father is dating a young woman himself."
+  ],
+  "emotional": [
+   "Raj is depressed at being the only single one.",
+   "Amy treasures the locket and fills it with tiny photos of herself and Sheldon."
+  ],
+  "decisions": [
+   "Raj asks for an arranged marriage.",
+   "Leonard and Penny get locked out of Wi-Fi until they translate the Sanskrit.",
+   "Sheldon plans to pass the wand to Raj and his bride as a wedding gift."
+  ],
+  "science": [
+   "Quartz",
+   "Chakra crystal (presented as junk by the characters)"
+  ],
+  "pop_culture": [
+   "Superman",
+   "Willy Wonka and the Chocolate Factory (Oompa Loompas)",
+   "Finding Nemo",
+   "Neil Young",
+   "Doritos"
+  ],
+  "running_jokes": [
+   "Regifting of an unwanted present",
+   "Howard and Bernadette mocking Stuart",
+   "Bert's MacArthur genius grant"
+  ],
+  "objects_locations": [
+   "Crystal chakra wand",
+   "Crystal locket",
+   "Coffee shop where Sheldon and Amy first met",
+   "Comic book store",
+   "'I heart NY' shirts ordered online",
+   "Sheldon's sunglasses from the lost-and-found"
+  ],
+  "continuity": [
+   "The coffee shop is where Sheldon and Amy first met (S03E23 'The Lunar Excitation').",
+   "Raj asked his father to find him a wife before (wiki trivia).",
+   "The wand returns to Raj's orbit as a planned gift to him.",
+   "Anu is introduced here by name; she appears in S12E03."
+  ],
+  "consequences": [
+   "Raj's arranged-marriage arc begins.",
+   "Stuart and Denise's relationship begins."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Is writing thank-you notes and complains of hand pain after sixteen of them in a note to Amy's Aunt Helen.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Forgot his own birthday until his father called.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Had given Howard a crystal chakra wand as a wedding present.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Turned orange from a home spray tan in the Wolowitz bathroom.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Has an Aunt Helen.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "stuart",
+    "why": "First real date with Denise."
+   },
+   {
+    "character": "raj",
+    "why": "Requests an arranged marriage."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian George as Dr. Koothrappali",
+   "Brian Posehn as Bert",
+   "Lauren Lapkus as Denise",
+   "Luis Aldana as Greg",
+   "Kikey Castillo as Leslie"
+  ]
+ },
+ {
+  "id": "S12E03",
+  "season": 12,
+  "episode": 3,
+  "number": 258,
+  "title": "The Procreation Calculation",
+  "air_date": "2018-10-04",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Tara Hernandez & Adam Faberman; Teleplay: Steve Holland & Maria Ferrari & Anthony Del Broccolo",
+  "us_viewers_millions": "12.29",
+  "production_code": "T12.16003",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Raj meets Anu, the hotel concierge his father found, whose blunt, practical view of marriage startles him; he calls it off on the first planning date and she wins him back by proposing on one knee. Raj's compatibility questionnaire exposes that Penny does not want children while Leonard does. Leonard is hurt but decides having Penny matters more, and she rents him a 1966-style Batmobile for a day.",
+  "secondary": [
+   "Howard criticizes Raj for marrying a near stranger, then apologizes and offers support.",
+   "Stuart brings Denise home to the Wolowitzes' house, where their 'Smooth Operator' soundtrack unsettles Howard and Bernadette, whose own attempt at romance wakes a child."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "anu",
+   "denise",
+   "wyatt",
+   "halley-wolowitz",
+   "neil-michael-wolowitz"
+  ],
+  "interactions": [
+   "Howard says he watched Leonard wear Penny down into marriage.",
+   "Amy storms in upset that her future children will not have Penny's children as friends.",
+   "Sheldon points out Leonard's siblings' sons already carry on the Hofstadter name, which satisfies Leonard.",
+   "Wyatt phones Penny demanding grandchildren after Leonard tells him."
+  ],
+  "relationships": [
+   "Leonard and Penny's first open disagreement over having children; Leonard concedes.",
+   "Raj and Anu become engaged, with Anu doing the proposing.",
+   "Amy had imagined the two couples' children growing up together."
+  ],
+  "emotional": [
+   "Leonard is blindsided and disappointed but tells Penny she is something he never expected to have.",
+   "Penny is sure she would be a good mother but does not need children to feel fulfilled.",
+   "Raj fears an arranged match betrays his romanticism; Anu's case that he would make a great father persuades him."
+  ],
+  "decisions": [
+   "Penny states she does not want to change their life by having kids (reversed by her pregnancy in S12E24).",
+   "Leonard accepts.",
+   "Raj accepts Anu's proposal; asks Howard to be best man."
+  ],
+  "pop_culture": [
+   "1966 Batman TV series and its Batmobile and theme",
+   "Barbie's Malibu dream house",
+   "Sade's 'Smooth Operator'",
+   "In-N-Out Burger",
+   "Sandra Bullock"
+  ],
+  "running_jokes": [
+   "Leonard unable to make a dramatic exit",
+   "Howard and Bernadette's kids interrupting intimacy",
+   "'Smooth Operator' starting up from Stuart's room."
+  ],
+  "objects_locations": [
+   "Raj's marriage questionnaire",
+   "Rented Batmobile (one day, uninsured)",
+   "Takeout dinner in 4A",
+   "House for sale near the Wolowitzes"
+  ],
+  "continuity": [
+   "Penny's pregnancy in the finale S12E24 reverses the no-children stance.",
+   "Anu returns in S12E04, S12E06.",
+   "Wyatt's previous appearance was 'The Conjugal Conjecture' (S10E01)."
+  ],
+  "consequences": [
+   "Penny's stance hangs over the season (through S12E24).",
+   "Raj is engaged."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Built many models growing up, which he credits for his nail-painting skill.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Has five nephews through his older sister, per Sheldon.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Considers herself spiritual because she does yoga; lists no religious preference.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Does not want children at this point.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Wants a Nobel Prize and a working Batmobile; wants a house with a yard.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Imagines eventually moving to a downtown loft.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Is asked to be Raj's best man.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Accepts a childless future for Penny."
+   },
+   {
+    "character": "penny",
+    "why": "Declares she does not want children."
+   },
+   {
+    "character": "raj",
+    "why": "Gets engaged to Anu."
+   }
+  ],
+  "contradictions": [
+   "source may be garbled: the fan wiki recap says Leonard's five nephews come through his older sister yet continue the family name, which would be unusual."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Keith Carradine as Wyatt",
+   "Lauren Lapkus as Denise",
+   "Rati Gupta as Anu",
+   "Matt Knudsen as Waiter"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S12E04",
+  "season": 12,
+  "episode": 4,
+  "number": 259,
+  "title": "The Tam Turbulence",
+  "air_date": "2018-10-11",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Steven Molaro & Maria Ferrari; Teleplay: Dave Goetsch & Eric Kaplan & Jeremy Howe",
+  "us_viewers_millions": "12.94",
+  "production_code": "T12.16004",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Tam, Sheldon's childhood best friend from Texas, visits Caltech with his son, but Sheldon refuses to see him and has him on his enemies list. Tam believes they simply drifted apart. Sheldon eventually explains that Tam promised to move to California with him and stayed behind for a girlfriend; Tam says he was happy and proud of Sheldon, and they reconcile.",
+  "secondary": [
+   "Penny and Bernadette take Anu to dinner, are impressed by her hotel-concierge connections and share embarrassing facts about Raj, prompting him to ask them to stay away."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "tam-nguyen",
+   "george-cooper-jr",
+   "anu"
+  ],
+  "interactions": [
+   "George Jr., reached by video at his Dr. Tire office, remembers Tam and admits he spoke at length at the wedding to a guest he wrongly took for Tam.",
+   "Sheldon calls Howard his new best friend after Leonard takes Tam's side; neither is pleased.",
+   "Sheldon forgives Tam and then volunteers Leonard to drive Tam to the airport."
+  ],
+  "relationships": [
+   "Sheldon and Tam reconcile after about two decades.",
+   "Amy offers to be Sheldon's best friend; he wants a wife to complain to.",
+   "Penny and Bernadette befriend Anu partly for access."
+  ],
+  "emotional": [
+   "Sheldon had been frightened to leave home for California and felt abandoned when Tam stayed.",
+   "Tam had met Beth, fallen in love and chosen Texas."
+  ],
+  "decisions": [
+   "Sheldon drops his grudge and shows Tam and his son around Caltech."
+  ],
+  "pop_culture": [
+   "Jim Henson and Big Bird",
+   "Britney Spears",
+   "LeBron James",
+   "Hugh Jackman",
+   "SoHo House"
+  ],
+  "running_jokes": [
+   "Sheldon's enemies list",
+   "Sheldon's bathroom schedule",
+   "Penny and Bernadette exploiting contacts"
+  ],
+  "objects_locations": [
+   "Enemies list (downloaded from the internet by Howard)",
+   "Dr. Tire",
+   "Anu's hotel",
+   "Bavel restaurant",
+   "Sheldon and Amy's wedding photos, doctored to add guests such as the Wright Brothers"
+  ],
+  "continuity": [
+   "Wiki trivia: imagined versions of earlier scenes (S01E01, S03 ball pit and others) show Tam in Leonard's place.",
+   "Sheldon's enemies list returns.",
+   "George Jr. appears as an adult (he sells tires, Dr. Tire)."
+  ],
+  "consequences": [
+   "Raj's reputation with Anu takes a knock."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Keeps an enemies list that includes Tam Nguyen (entry: he 'knows what he did') and Jim Henson, for Big Bird giving him nightmares.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Added George Jr. to the list for urinating in his shampoo bottle.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Was afraid to move away from home for Caltech.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Bathes with his dog, cries at Hugh Jackman's singing and wears women's deodorant.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Believes her marriage, like Bernadette's, was for love.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Sheldon names him new best friend briefly.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Resolves a childhood abandonment grudge."
+   }
+  ],
+  "contradictions": [
+   "Fan wiki trivia says Sheldon and Tam went unspoken for 20 years because they attended different colleges; the plot says the break was Tam not moving to California with him.",
+   "Wiki summary says Sheldon moved to California for Caltech at Tam's age; compare Young Sheldon material before relying on the timeline (source may be wrong)."
+  ],
+  "guest_cast": [
+   "Jerry O'Connell as Georgie",
+   "Rati Gupta as Anu",
+   "Robert Wu as Tam"
+  ]
+ },
+ {
+  "id": "S12E05",
+  "season": 12,
+  "episode": 5,
+  "number": 260,
+  "title": "The Planetarium Collision",
+  "air_date": "2018-10-18",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Andy Gordon & Alex Ayers; Teleplay: Steve Holland & Maria Ferrari & Tara Hernandez",
+  "us_viewers_millions": "12.22",
+  "production_code": "T12.16005",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Frustrated that Amy's own research leaves her little time for their super-asymmetry work, Sheldon gets President Siebert to pull her off her project. Amy, finding a Dr. Park taking it over, is furious at losing her independent identity, and Siebert says reversing it is not easy. After dream advice from Professor Proton, Sheldon wakes her and the two talk through their fears.",
+  "secondary": [
+   "Raj resents Howard being invited to co-host a planetarium show, fearing the astronaut will upstage him; on the night they spend it gushing over each other instead."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "president-siebert",
+   "arthur-jeffries"
+  ],
+  "interactions": [
+   "Sheldon taps Amy's nose with a 'boop' after dropping the lambda calculus hint.",
+   "Penny, then Leonard, serve as Sheldon's reluctant sounding board on string theory.",
+   "Howard's public declaration of love with Raj moves Leonard to tears and worries Bernadette."
+  ],
+  "relationships": [
+   "Sheldon's interference tests the new marriage.",
+   "Howard and Raj reaffirm their bond publicly."
+  ],
+  "emotional": [
+   "Amy fears being lost in the 'we' of the couple even though she enjoys working with Sheldon.",
+   "Raj is insecure about sharing his show."
+  ],
+  "decisions": [
+   "Raj lets Howard join the show.",
+   "Sheldon and Amy agree not to go to bed angry and make up."
+  ],
+  "science": [
+   "Jupiter's moons",
+   "Super-asymmetry, a string-theory idea Sheldon describes as dropping supersymmetry's constraints",
+   "Lambda calculus",
+   "Amy's neurobiology experiment testing a volunteer's senses with their head boxed"
+  ],
+  "pop_culture": [
+   "Star Wars (Dagobah, Jedi mentor)",
+   "Thor",
+   "Karaoke"
+  ],
+  "running_jokes": [
+   "Professor Proton as Sheldon's glowing Jedi-ghost mentor",
+   "Sheldon's condescension to Siebert's Indiana University doctorate",
+   "Penny dodging physics"
+  ],
+  "objects_locations": [
+   "Griffith planetarium",
+   "Deli on Dagobah (dream)",
+   "Amy's lab",
+   "Howard's astronaut jumpsuit"
+  ],
+  "continuity": [
+   "Super-asymmetry began as the couple's work from the wedding (S11E24) and leads to the Nobel Prize (S12E18 onward).",
+   "Last appearance of Bob Newhart's Professor Proton, in the Dagobah deli he had asked for (wiki).",
+   "Bernadette's earlier interest in physics (S03 'The Gorilla Experiment') echoed by cosmonaut role play."
+  ],
+  "consequences": [
+   "Amy's project is handed to Dr. Park."
+  ],
+  "character_info": [
+   {
+    "character": "amy",
+    "fact": "Needs a separate professional identity within her marriage.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Still wears his astronaut uniform for date-night role play with Bernadette, who plays a Russian cosmonaut.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Gives planetarium shows and feels threatened by Howard's astronaut status.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Believes her building has four flights of stairs, counting the lobby.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Defends her independent career."
+   },
+   {
+    "character": "sheldon",
+    "why": "Learns not to override Amy's work."
+   }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Joshua Malina as President Siebert",
+   "Eddie Shin as Dr. Park",
+   "Alison Martin as Andrea",
+   "Hermie Castillo as Colin"
+  ]
+ },
+ {
+  "id": "S12E06",
+  "season": 12,
+  "episode": 6,
+  "number": 261,
+  "title": "The Imitation Perturbation",
+  "air_date": "2018-10-25",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Maria Ferrari & Tara Hernandez; Teleplay: Eric Kaplan &  Jeremy Howe & Adam Faberman",
+  "us_viewers_millions": "12.99",
+  "production_code": "T12.16006",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Howard dresses as Sheldon for Halloween, which wounds Sheldon once he understands people are laughing at him. Bernadette reveals the costume was her payback for Sheldon's jabs at Howard and at Halley, and at Leonard and Penny's party Sheldon and Amy retaliate by dressing as Howard and Bernadette. Sheldon and Bernadette later bond over childhoods of being small and mocked.",
+  "secondary": [
+   "Leonard is hurt that Penny does not treat their Halloween kiss as their first; she admits she remembers it but prefers the kiss on his birthday, when it meant something."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "anu",
+   "bert-kibbler",
+   "halley-wolowitz"
+  ],
+  "interactions": [
+   "Sheldon fails to recognize Howard's costume and joins him in saying 'Hello' in unison.",
+   "Howard asks Amy and Sheldon to apologize; Amy demands Bernadette first make Howard apologize.",
+   "Amy fakes forbidding Sheldon to watch Halloween so he has an excuse to leave, after his text."
+  ],
+  "relationships": [
+   "Sheldon and Bernadette find common ground.",
+   "Leonard and Penny agree the birthday kiss is their official first kiss."
+  ],
+  "emotional": [
+   "Sheldon is stung by derisive laughter and says it has made him more empathetic.",
+   "Penny dislikes that a drunken hookup, while upset at Kurt, was the first kiss."
+  ],
+  "decisions": [
+   "Leonard and Penny throw a Halloween party."
+  ],
+  "pop_culture": [
+   "Halloween (1978), 40th anniversary",
+   "Back to the Future (Doc Brown, Clara Clayton)",
+   "Inspector Gadget",
+   "Ruth Bader Ginsburg",
+   "Mary Poppins and Bert",
+   "Star Wars holochess (let the Wookiee win)"
+  ],
+  "running_jokes": [
+   "Gang costumes",
+   "Sheldon's spot and bathroom schedule",
+   "Bernadette's high voice"
+  ],
+  "objects_locations": [
+   "Leonard and Penny's apartment (party)",
+   "Sheldon's Flash shirt worn by Howard",
+   "Halley's butterfly costume worn by Stuart"
+  ],
+  "continuity": [
+   "Callback to the Season 1 Halloween party and first kiss (S01E06).",
+   "Birthday-party kiss on Leonard's 28th birthday (Wikipedia).",
+   "Last Halloween episode (wiki)."
+  ],
+  "consequences": [
+   "Sheldon and Bernadette end closer."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Was nine in high school and was mocked as 'egghead'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Was called 'Bernadette the marionette' at school and was made to inhale helium.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has called Halley 'Winston Churchill' and mocks Howard's job, magic and alma mater (per Bernadette).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Used to throw Halloween parties; Leonard recalls being invited to only one.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Dressed as Justice Ruth Bader Ginsburg ('Kooth Bader Ginsburg'); Anu as the U.S. Constitution.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Dresses as Inspector Gadget.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "bernadette",
+    "why": "Shares childhood bullying with Sheldon."
+   },
+   {
+    "character": "leonard",
+    "why": "Settles the official first kiss."
+   }
+  ],
+  "contradictions": [
+   "Fan wiki extended plot says the first kiss Penny prefers was at Leonard's 'first birthday party'; Wikipedia says his 28th birthday."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Posehn as Bert",
+   "Rati Gupta as Anu",
+   "Pamela Adlon as Halley",
+   "David Theune as Dr. Graybel"
+  ]
+ },
+ {
+  "id": "S12E07",
+  "season": 12,
+  "episode": 7,
+  "number": 262,
+  "title": "The Grant Allocation Derivation",
+  "air_date": "2018-11-01",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Anthony Del Broccolo & Alex Yonks; Teleplay: Steve Holland & Dave Goetsch & Maria Ferrari",
+  "us_viewers_millions": "12.64",
+  "production_code": "T12.16007",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "President Siebert hands Leonard the job of awarding surplus grant money, and colleagues immediately suck up to him. Leonard cannot choose among Raj's telescope software, Kripke's project and Dr. Lee's crow research, realizes he will be resented whatever he picks, and awards the money to himself for a laser.",
+  "secondary": [
+   "Overloaded Bernadette lies about working late and hides in Halley's new backyard playhouse; Penny and Amy join her there.",
+   "Howard already knows she is hiding and keeps quiet, which gives her privacy and him an advantage."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "president-siebert",
+   "barry-kripke",
+   "halley-wolowitz",
+   "neil-michael-wolowitz"
+  ],
+  "interactions": [
+   "Kripke flatters and tries to bribe Leonard.",
+   "Sheldon asks for a frozen yogurt machine and is refused.",
+   "Howard's application, a 'Show me the money' clip, is rejected.",
+   "Sheldon declines to help Leonard decide, calling it a learning experience."
+  ],
+  "relationships": [
+   "Penny finds decisive Leonard attractive until he dithers.",
+   "The playhouse becomes a women's refuge that Amy, Penny and Bernadette share."
+  ],
+  "emotional": [
+   "Bernadette feels guilty but says an hour alone makes her feel human.",
+   "Leonard is stressed by knowing people will blame him."
+  ],
+  "decisions": [
+   "Leonard awards the funds to his own europium-doped laser proposal (the brief calls it European-doped)."
+  ],
+  "science": [
+   "Crow intelligence and grudge-holding",
+   "Telescope software",
+   "Europium-doped laser",
+   "Decision scoring models",
+   "3D chess"
+  ],
+  "pop_culture": [
+   "Jerry Maguire's 'show me the money'",
+   "Easy-Bake Oven",
+   "Amish barn raising",
+   "3D chess"
+  ],
+  "running_jokes": [
+   "Kripke's sycophancy",
+   "Siebert pushing blame onto others",
+   "Howard and Bernadette's parenting overload"
+  ],
+  "objects_locations": [
+   "Halley's playhouse (with electricity and running water)",
+   "Howard and Bernadette's hot tub",
+   "Leonard's new laser",
+   "Leonard's crow-covered car"
+  ],
+  "continuity": [
+   "Leonard's laser work ties back to his experimental physics research."
+  ],
+  "consequences": [
+   "Leonard gets a laser; Dr. Lee's crows appear to target his car."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Gave himself the grant for a laser rather than choose among colleagues.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Lies about working late to sit alone in the playhouse and makes quesadillas in an Easy-Bake Oven.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Knows about Bernadette's hideout and exploits the knowledge.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Went hoarse reciting barn-raising trivia instead of helping build.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Takes the grant money for himself."
+   }
+  ],
+  "guest_cast": [
+   "Joshua Malina as President Siebert",
+   "John Ross Bowie as Barry Kripke",
+   "Maribeth Monroe as Doctor Lee"
+  ]
+ },
+ {
+  "id": "S12E08",
+  "season": 12,
+  "episode": 8,
+  "number": 263,
+  "title": "The Consummation Deviation",
+  "air_date": "2018-11-08",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steve Holland & Maria Ferrari; Teleplay: Eric Kaplan & Andy Gordon & Adam Faberman",
+  "us_viewers_millions": "12.85",
+  "production_code": "T12.16008",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Anu proposes that she and Raj have sex before the wedding, and Raj's nerves bring back his selective mutism at her hotel. He explains, she admits she dislikes all music, and the next morning they have sex in the shower. Sheldon tries to bond with Larry Fowler, loses him to Howard's magic, and ends up bonding with Mrs. Fowler after learning Amy has used him as an excuse to avoid her mother.",
+  "secondary": [
+   "Raj plans a wedding in India about three months out, around Valentine's Day, and invites the gang."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "anu",
+   "larry-fowler",
+   "mrs-fowler"
+  ],
+  "interactions": [
+   "Sheldon calls Larry vegetable names such as Spaghetti Squash and Turnip as a pet-name match for 'pumpkin'.",
+   "Howard picks Larry's pocket to stop him paying for a trick secret.",
+   "Sheldon discusses foot fungus with Mrs. Fowler and snaps a selfie with her."
+  ],
+  "relationships": [
+   "Sheldon and Mrs. Fowler bond over shared annoyance with their spouses, a dislike of Howard and Larry's bad magic.",
+   "Amy agrees to have her parents to dinner after realizing how she has kept her mother away.",
+   "Raj and Anu consummate their engagement."
+  ],
+  "emotional": [
+   "Raj is anxious that bad sex might doom the match.",
+   "Sheldon defends Amy because he loves her, even while complaining about her."
+  ],
+  "decisions": [
+   "Sheldon advises forgiving Amy as he would his wife (Wikipedia).",
+   "Raj and Anu go ahead despite the mutism."
+  ],
+  "pop_culture": [
+   "Linking rings and other stage magic",
+   "Twenty questions about Nobel physicists",
+   "Valentine's Day"
+  ],
+  "running_jokes": [
+   "Raj's selective mutism",
+   "Howard's magic",
+   "Sheldon's train hobby"
+  ],
+  "objects_locations": [
+   "Anu's hotel room",
+   "Train store and train whistle",
+   "Comic book store",
+   "Larry's steak knife trick"
+  ],
+  "continuity": [
+   "Raj's selective mutism, cured long before, briefly returns.",
+   "Mirrors 'The Thanksgiving Decoupling', with in-law bonding roles swapped (wiki trivia).",
+   "The Fowlers return after S12E01."
+  ],
+  "consequences": [
+   "Raj's wedding is planned for India."
+  ],
+  "character_info": [
+   {
+    "character": "raj",
+    "fact": "Selective mutism can still recur under intense nerves.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Puts ketchup on eggs, like her father.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has had a foot fungus and discusses it freely.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Never otherwise talks to Amy's parents.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Told her mother Sheldon prevented visits.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says her first time with Leonard was unremarkable but it improved.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Was mainly worried about his mother walking in the first time with Bernadette.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Remembers his first time with Penny as awesome.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Always sits on the floor at takeout dinner and overreacts to Anu having to.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Fan wiki goof: this episode has Leonard remember the first night with Penny as great, while 'The Jiminy Conjecture' (S03) had both find it underwhelming."
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Overcomes mutism relapse with Anu."
+   },
+   {
+    "character": "amy",
+    "why": "Faces her avoidance of her mother."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Kathy Bates as Mrs. Fowler",
+   "Teller as Mr. Fowler",
+   "Rati Gupta as Anu"
+  ]
+ },
+ {
+  "id": "S12E09",
+  "season": 12,
+  "episode": 9,
+  "number": 264,
+  "title": "The Citation Negation",
+  "air_date": "2018-11-15",
+  "director": "Kristy Cecil",
+  "writer": "Story: Eric Kaplan & Tara Hernandez & Jeremy Howe; Teleplay: Steve Holland & Dave Goetsch & Maria Ferrari",
+  "us_viewers_millions": "12.56",
+  "production_code": "T12.16009",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon and Amy hand Leonard the job of checking their super-asymmetry citations, and in the library he and Raj find an untranslated Russian paper showing that the model was proposed earlier and is flawed. Leonard reluctantly breaks the news; Sheldon wrecks his whiteboard and the couple sink into days of depression in their pajamas.",
+  "secondary": [
+   "Bernadette trains in Fortnite with Denise to beat Howard, still loses to him, then crows over beating an uninterested Penny."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "denise"
+  ],
+  "interactions": [
+   "Sheldon tests Leonard's ability to keep a secret by claiming an affair.",
+   "Howard translates the Russian paper with rusty Russian, after Raj's Google Translate attempt fails.",
+   "Denise is as harsh a teacher to Bernadette as Bernadette is to others."
+  ],
+  "relationships": [
+   "Sheldon insists Amy should not fake cheerfulness for him, then complains her devastation does not help.",
+   "Stuart and Denise are now a couple."
+  ],
+  "emotional": [
+   "Sheldon and Amy are devastated; they began the work on their wedding day and thought it might change physics.",
+   "Leonard dreads crushing their Nobel hopes."
+  ],
+  "decisions": [
+   "Leonard delivers the bad news himself.",
+   "Sheldon and Amy abandon the theory for now."
+  ],
+  "science": [
+   "Super-asymmetry",
+   "Russian 1978 paper by Vasily Gregora-poli-popivich (wiki) rejecting the model",
+   "Citation checking"
+  ],
+  "pop_culture": [
+   "Fortnite: Battle Royale",
+   "Freaky Friday",
+   "'Soft Kitty'"
+  ],
+  "running_jokes": [
+   "Leonard's inhaler in dusty places",
+   "Bernadette's competitiveness",
+   "'Soft Kitty'"
+  ],
+  "objects_locations": [
+   "Campus library",
+   "Sheldon's whiteboard",
+   "Russian paper",
+   "Comic book store"
+  ],
+  "continuity": [
+   "Theory started on their wedding day (S11E24).",
+   "Paper is revived in S12E10 and S12E11."
+  ],
+  "consequences": [
+   "Super-asymmetry work halts."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Needs his inhaler in the dusty library.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Is scared of the dark library.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "denise",
+    "fact": "Her parents own a funeral home.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Plays video games with Halley and reminds Howard that she earns more than him.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Reads Russian, though rusty.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Believes super-asymmetry is disproved."
+   },
+   {
+    "character": "amy",
+    "why": "Shares the devastation."
+   }
+  ],
+  "guest_cast": [
+   "Lauren Lapkus as Denise"
+  ]
+ },
+ {
+  "id": "S12E10",
+  "season": 12,
+  "episode": 10,
+  "number": 265,
+  "title": "The VCR Illumination",
+  "air_date": "2018-12-06",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Steven Molaro & Bill Prady; Teleplay: Maria Ferrari & Andy Gordon & Jeremy Howe",
+  "us_viewers_millions": "12.52",
+  "production_code": "T12.16010",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "A despondent Sheldon reexamines every opinion he holds until Leonard produces an emergency pep talk Sheldon taped as a boy. His late father had recorded a high school football game over it, but George's halftime speech about learning from defeat moves Sheldon, and Amy's remark about symmetry between father and son leads her to propose that symmetry and asymmetry are observer-relative, reviving the theory.",
+  "secondary": [
+   "Bernadette finds a tape of young Howard practicing as the 'Great Howdini' and coaches him pageant-style for a Magic Castle audition; he drops her approach and ruins the audition by smashing a judge's watch."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "beverly-hofstadter",
+   "george-cooper-sr",
+   "george-cooper-jr"
+  ],
+  "interactions": [
+   "Leonard and Penny call Beverly, who helps only once she learns the patient is Sheldon, saying he is grieving.",
+   "Young Sheldon on tape asks for the code word 'Robot monkey butler'.",
+   "Sheldon gives the paper a Viking funeral in the bathtub, setting the shower curtain alight.",
+   "Howard throws glitter in Raj's face during rehearsal."
+  ],
+  "relationships": [
+   "Sheldon recognizes common ground with his late father.",
+   "Amy's observation turns grief back into collaboration.",
+   "Bernadette turns into a pageant mom like her own mother."
+  ],
+  "emotional": [
+   "Sheldon wishes he could tell his younger self to give up, then ends up thanking his father and promising to give them hell.",
+   "Howard never auditioned as a young man because he doubted himself."
+  ],
+  "decisions": [
+   "Howard finally auditions, doing the act his own way.",
+   "Sheldon and Amy resume the theory."
+  ],
+  "science": [
+   "Symmetry vs. asymmetry as observer-relative",
+   "Russian rebuttal valid only from one perspective"
+  ],
+  "pop_culture": [
+   "The Simpsons, The Lion King, Rocky IV (forbidden topics)",
+   "Jeopardy!",
+   "America's Got Talent",
+   "Pippin ('Magic to Do')",
+   "Star Wars",
+   "Yoo-hoo"
+  ],
+  "running_jokes": [
+   "Leonard and Penny's list of banned words",
+   "'Leaf soup' (tea)",
+   "Howard's magic failures",
+   "Fun with Flags"
+  ],
+  "objects_locations": [
+   "VHS tape and player",
+   "Sheldon's self-recorded pep talk",
+   "Bathtub funeral",
+   "Magic Castle in Los Angeles",
+   "Judge's Rolex"
+  ],
+  "continuity": [
+   "Crossover footage with Young Sheldon (Iain Armitage, Lance Barber, Montana Jordan).",
+   "Follows the Russian paper of S12E09.",
+   "Howard's old magic ambitions; a prior trick disaster in 'The Shiny Trinket Maneuver' (wiki).",
+   "Lance Barber also played Jimmy Speckerman (S05)."
+  ],
+  "consequences": [
+   "Super-asymmetry is revised and later published to acclaim (S12E11).",
+   "Howard's Magic Castle attempt fails."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Recorded an emergency pep talk at about age ten and gave the tape to Leonard.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Dislikes asparagus and jazz.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Performed as 'The Great Howdini' and practiced to audition for the Magic Castle.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Has beauty pageant experience; her mother was a pageant mom.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Eats chicken fried steak for breakfast.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has seen every episode of America's Got Talent.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "A tape he expected to be an old Jeopardy! recording for his mother turned out to show his childhood magic act.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Wiki trivia: Sheldon's dislike of asparagus conflicts with his claimed craving in 'The White Asparagus Triangulation' (a ruse)."
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Reconciles with his father's memory."
+   },
+   {
+    "character": "howard",
+    "why": "Attempts the Magic Castle audition."
+   }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Iain Armitage as Young Sheldon",
+   "Lance Barber as George Sr.",
+   "Montana Jordan as Georgie",
+   "Kurt Scholler as Judge"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S12E11",
+  "season": 12,
+  "episode": 11,
+  "number": 266,
+  "title": "The Paintball Scattering",
+  "air_date": "2019-01-03",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Maria Ferrari & Tara Hernandez & Adam Faberman; Teleplay: Steve Holland & Eric Kaplan & Anthony Del Broccolo",
+  "us_viewers_millions": "12.80",
+  "production_code": "T12.16011",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "The published super-asymmetry paper is hailed as a triumph, but Siebert wants Amy alone to do the publicity, and a Wired headline crediting the neurobiologist leaves Sheldon jealous. He fights with her during a paintball match, then walks out of their first joint interview when asked about the Russian scientists' earlier work, leaving Amy to carry it.",
+  "secondary": [
+   "Denise hints Stuart should move in; he flees, then patches things up by giving her a key to the Wolowitz house.",
+   "Raj sets up Anu's doorbell camera, sees her ex collect belongings, and their argument at paintball throws the wedding into doubt."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "denise",
+   "anu",
+   "president-siebert"
+  ],
+  "interactions": [
+   "Siebert invites only Sheldon and Amy to his private dining room.",
+   "Denise picks Leonard first for her paintball team and repeatedly shoots Stuart.",
+   "Leonard and Penny shoot each other and learn it hurts.",
+   "Howard shoots Bernadette and they end up making out in the shed."
+  ],
+  "relationships": [
+   "Sheldon is proud of Amy yet openly jealous.",
+   "Raj tells Anu he barely knows her; neither can say why they are planning a wedding."
+  ],
+  "emotional": [
+   "Stuart fears ruining the relationship and runs.",
+   "Sheldon is stumped and upset by the question of derivative work."
+  ],
+  "decisions": [
+   "Stuart gives Denise a key to Howard and Bernadette's house without their knowledge."
+  ],
+  "science": [
+   "Super-asymmetry hailed by 'Dr. Saltzberg of UCLA' as the discovery of the decade"
+  ],
+  "pop_culture": [
+   "NPR's Science Friday",
+   "Wired magazine",
+   "Paintball",
+   "Splenda"
+  ],
+  "running_jokes": [
+   "Siebert's sycophancy toward stars",
+   "Stuart's insecurity",
+   "Sheldon's poor people skills"
+  ],
+  "objects_locations": [
+   "Siebert's dining room",
+   "Anu's doorbell camera",
+   "Paintball course and shed",
+   "Wired article 'The Neurobiologist Who Revolutionized Physics'",
+   "Comic book store"
+  ],
+  "continuity": [
+   "Russian scientists' priority from S12E09 haunts interviews.",
+   "Anu breaks off with Raj by S12E12."
+  ],
+  "consequences": [
+   "Raj and Anu's engagement is in jeopardy.",
+   "Amy emerges as the public face of the work."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Calls champagne with a packet of Splenda a 'Dr. Cooper', sweet and bubbly.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Likes getting kiwi with fruit cup though she does not like it (brief wording is garbled).",
+    "class": "INFERRED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Admits a 'flight or flight' reaction to commitment.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "denise",
+    "fact": "Is a strong paintball shot.",
+    "class": "INFERRED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Is not used to being picked first.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Becomes the public face of super-asymmetry."
+   },
+   {
+    "character": "raj",
+    "why": "Trust crisis with Anu."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Joshua Malina as President Siebert",
+   "Lauren Lapkus as Denise",
+   "Rati Gupta as Anu",
+   "Hira Ambrosino as Cynthia"
+  ]
+ },
+ {
+  "id": "S12E12",
+  "season": 12,
+  "episode": 12,
+  "number": 267,
+  "title": "The Propagation Proposition",
+  "air_date": "2019-01-10",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steve Holland & Jeremy Howe; Teleplay: Maria Ferrari & Dave Goetsch & Eric Kaplan",
+  "us_viewers_millions": "13.53",
+  "production_code": "T12.16012",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny's ex Zack, newly rich from selling his company and married to the similarly sweet and dim Marissa, reveals he is infertile and asks Leonard to donate sperm. Leonard is flattered, Penny is unsettled given her decision not to have children, and Sheldon suggests she may object to a child that is his but not hers. Leonard offers to refuse; Penny says it is his choice.",
+  "secondary": [
+   "Raj shows up at Anu's with Love Actually-style cards; after first agreeing to part, they restart by simply dating.",
+   "Dr. Koothrappali worries about the wedding deposit."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "zack-johnson",
+   "anu",
+   "venkatesh-koothrappali"
+  ],
+  "interactions": [
+   "Zack sends champagne to Penny's table of women.",
+   "Bernadette and Amy side with Leonard, citing the drive to pass on genes, though Amy/Bernadette still think he is a poor husband here.",
+   "Leonard phones Sheldon to make Penny repeat her praise of him."
+  ],
+  "relationships": [
+   "Leonard and Penny admit both envy Zack's success yet want him to be happy.",
+   "Zack's engagement to Sarah (S10E22) has apparently ended, as he married Marissa (wiki inference).",
+   "Raj and Anu drop the rushed engagement and date instead."
+  ],
+  "emotional": [
+   "Leonard is jealous of Zack's wealth but flattered to be picked as smart and nice.",
+   "Penny finds it creepy and feels she had not given Leonard a say on children."
+  ],
+  "decisions": [
+   "Penny hands Leonard a sample cup and leaves the choice to him.",
+   "Raj and Anu postpone the wedding."
+  ],
+  "science": [
+   "Sperm donation and male infertility",
+   "Genetic drive to reproduce"
+  ],
+  "pop_culture": [
+   "Dungeons & Dragons",
+   "Love Actually"
+  ],
+  "running_jokes": [
+   "Zack's dimness",
+   "Sheldon's condescension to Leonard",
+   "Raj's romantic gestures"
+  ],
+  "objects_locations": [
+   "Zack's boat",
+   "Bar where Amy first met Zack",
+   "Sample cup",
+   "Cue cards"
+  ],
+  "continuity": [
+   "Penny's bar group recalls where Amy first met Zack and felt arousal (S04E10 'The Alien Parasite Hypothesis', wiki).",
+   "Leonard's donation storyline resolves in S12E14.",
+   "Sperm donation echoes the opening of the unaired/syndication-cut Pilot scene (wiki)."
+  ],
+  "consequences": [
+   "Leonard is set on donating until S12E14."
+  ],
+  "character_info": [
+   {
+    "character": "zack-johnson",
+    "fact": "Sold his company, bought a boat and married Marissa; believes a fraternity crotch-kicking game made him sterile.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Claims he can list all of Penny's boyfriends alphabetically, including two named Zeke.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "When drunk talks about how smooth Sheldon's chest is.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Is asked to be Zack and Marissa's sperm donor.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Offered a way to have a biological child."
+   },
+   {
+    "character": "raj",
+    "why": "Restarts with Anu at dating level."
+   }
+  ],
+  "guest_cast": [
+   "Brian George as Dr. Koothrappali",
+   "Brian Thomas Smith as Zack",
+   "Rati Gupta as Anu",
+   "Lindsey Kraft as Marissa",
+   "Shay Ali as Greg",
+   "Chip Chinery as Bob"
+  ]
+ },
+ {
+  "id": "S12E13",
+  "season": 12,
+  "episode": 13,
+  "number": 268,
+  "title": "The Confirmation Polarization",
+  "air_date": "2019-01-17",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Andy Gordon & Anthony Del Broccolo; Teleplay: Steve Holland & Maria Ferrari & Tara Hernandez",
+  "us_viewers_millions": "13.32",
+  "production_code": "T12.16013",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Fermilab physicists Greg Pemberton and Kevin Campbell accidentally confirm super-asymmetry with kaon data, opening a path to a Nobel Prize. Because a submission allows only three names, they plan to name Sheldon and drop Amy. Amy is willing to step aside, but Sheldon has Caltech insist she be included, and Siebert agrees despite the coming fight.",
+  "secondary": [
+   "Bernadette's anti-inflammatory drug Inflamminex wins FDA approval and she wants Penny to lead its sales team; Penny resists, is maneuvered with reverse psychology into accepting, and takes charge in Bernadette's own style."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "president-siebert",
+   "greg-pemberton",
+   "kevin-campbell"
+  ],
+  "interactions": [
+   "The gang mistakes Sheldon and Amy's shouting about the proof for sex.",
+   "Sheldon claims '39th' Caltech Nobel laureate before Amy can.",
+   "Penny invents excuses about her supervisor and antidepressant side effects to dodge the job."
+  ],
+  "relationships": [
+   "Sheldon puts Amy above the Nobel Prize.",
+   "Amy is prepared to sacrifice credit for Sheldon's dream.",
+   "Bernadette becomes Penny's boss."
+  ],
+  "emotional": [
+   "Penny doubts herself because she lacks a college degree and leadership experience.",
+   "Sheldon frets over whether he is the kind of man who would sell out his wife."
+  ],
+  "decisions": [
+   "Sheldon tells Siebert to include Amy or submit nothing.",
+   "Penny accepts the job."
+  ],
+  "science": [
+   "Super-asymmetry confirmed via kaon particle decay and higher-order corrections",
+   "FDA approval of a drug",
+   "Cosmic background radiation discovery as a precedent for experimenters winning the Nobel"
+  ],
+  "pop_culture": [
+   "Fun with Flags",
+   "Star Trek: Discovery, The Walking Dead, Black Mirror",
+   "The Ellen DeGeneres Show",
+   "Christopher Columbus"
+  ],
+  "running_jokes": [
+   "Bernadette's terrifying workplace manner",
+   "Spoiler avoidance",
+   "Sheldon's Caltech laureate numbering"
+  ],
+  "objects_locations": [
+   "Fermilab near Chicago",
+   "Siebert's office",
+   "Caltech gym",
+   "Room where Sheldon and Amy married (Mark Hamill officiating)"
+  ],
+  "continuity": [
+   "Confirmation follows the revived theory (S12E10) and publication (S12E11).",
+   "Mark Hamill's presence at the wedding (S11E24) is recalled.",
+   "Pemberton and Campbell's rivalry continues through S12E18 and later."
+  ],
+  "consequences": [
+   "Nobel race begins with a dispute over names.",
+   "Penny starts heading a sales team."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Her previous big project was a high school yearbook that never got published.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Introduces herself to her team as a former Miss Cornhusker of 2001.",
+    "class": "INFERRED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Her approved anti-inflammatory drug took five years; she privately thinks it is not very effective.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Believes she reshaped Howard from a disaster into a sexy astronaut.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Makes clicking noises with his tongue when preoccupied.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Fan wiki wording on 'Miss Cornhusker of 2001' is unclear about whom the title refers to."
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Chooses Amy over an easier Nobel path."
+   },
+   {
+    "character": "penny",
+    "why": "Takes a leadership job."
+   },
+   {
+    "character": "amy",
+    "why": "Recognition on the Nobel submission."
+   }
+  ],
+  "guest_cast": [
+   "Joshua Malina as President Siebert",
+   "Sean Astin as Dr. Pemberton",
+   "Kal Penn as Dr. Campbell",
+   "Caleb Pierce as Jess"
+  ]
+ },
+ {
+  "id": "S12E14",
+  "season": 12,
+  "episode": 14,
+  "number": 269,
+  "title": "The Meteorite Manifestation",
+  "air_date": "2019-01-31",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steve Holland & Maria Ferrari; Teleplay: Eric Kaplan & Tara Hernandez & Jeremy Howe",
+  "us_viewers_millions": "13.66",
+  "production_code": "T12.16014",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Howard and Bernadette's new neighbor Andy installs a balcony with motion-activated floodlights that ruin their deck and hot tub. Sheldon gleefully helps with the city paperwork, discovers the Wolowitzes built their own deck and bathroom work without permits, and agonizes over reporting them before putting friendship first and reporting only Andy, whose balcony crosses the property line.",
+  "secondary": [
+   "Bert and Raj study a meteorite without Leonard's laser; a flu-struck, jealous Leonard dreams he cuts it open and an alien parasite makes him eat Bert, Raj and Penny, then apologizes.",
+   "Fears of a space plague lead Stuart and Denise to lock up the comic book store and 'repopulate the planet'."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "denise",
+   "bert-kibbler"
+  ],
+  "interactions": [
+   "Sheldon makes everyone use Purell and move to his apartment once Leonard sneezes.",
+   "Andy and his partner ask the Wolowitzes about a Sheldon Cooper; they deny knowing him.",
+   "Stuart gives Leonard medicine from his large personal stock.",
+   "Penny calls sick Leonard a 'snot-bag' and claims the bed."
+  ],
+  "relationships": [
+   "Sheldon ranks the unwritten rules of friendship above city code.",
+   "Stuart and Denise's bond deepens."
+  ],
+  "emotional": [
+   "Leonard is jealous at being excluded from the meteorite project.",
+   "Sheldon is shaken that his friends are rule breakers."
+  ],
+  "decisions": [
+   "Sheldon reports only the neighbor.",
+   "Leonard apologizes to Bert and Raj."
+  ],
+  "science": [
+   "Europium laser",
+   "Meteorite spectrographic analysis",
+   "Lumens",
+   "Water-cooled rock saw",
+   "Alien microbes (imagined)"
+  ],
+  "pop_culture": [
+   "Batman comics",
+   "'Johnny Law'",
+   "Yelp",
+   "Terry Bradshaw (saw nickname)"
+  ],
+  "running_jokes": [
+   "Sheldon's love of rules and snitching",
+   "Stuart's medicines",
+   "The 'zone-zone' clerk joke",
+   "Leonard's allergies"
+  ],
+  "objects_locations": [
+   "Wolowitz hot tub and deck",
+   "Andy's balcony floodlights",
+   "City zoning office and Office of Code Compliance",
+   "Meteorite",
+   "Leonard's laser",
+   "Bert's saw 'Terry Brad-saw'",
+   "Comic book store"
+  ],
+  "continuity": [
+   "Leonard's laser was bought with the grant in S12E07.",
+   "Nobel submission worry from S12E13."
+  ],
+  "consequences": [
+   "Neighbor must tear out the balcony.",
+   "Stuart and Denise begin trying to conceive (leads to later pregnancy news)."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Built the deck and made bathroom improvements without permits.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "denise",
+    "fact": "Has played the clarinet for ten years.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Keeps a large collection of medicines.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Would normally report code violators and debates this with the clerk.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Sneezes from allergies/illness; dreams of an alien parasite.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Chooses friendship over rules."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Posehn as Bert",
+   "Lauren Lapkus as Denise",
+   "Andy Daly as Nathan",
+   "Joel McCrary as Andy",
+   "Minerva Garcia as Linda"
+  ]
+ },
+ {
+  "id": "S12E15",
+  "season": 12,
+  "episode": 15,
+  "number": 270,
+  "title": "The Donation Oscillation",
+  "air_date": "2019-02-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Jeremy Howe & Adam Faberman; Teleplay: Steve Holland & Dave Goetsch & Maria Ferrari",
+  "us_viewers_millions": "13.97",
+  "production_code": "T12.16015",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard agrees to donate for Zack and Marissa and must abstain for days, but Penny tries to seduce him. Her visiting father Wyatt suggests she is really upset with herself about the no-baby decision; she admits it and he promises support either way. Leonard then decides he could not bear having a child he could not be father to and backs out.",
+  "secondary": [
+   "Howard turns Raj's cancelled bachelor party into a couples' 'Vomit Comet' flight; Bernadette, who only joined to prove Howard wrong about her, backs out, then flies and hates it until told it proves him wrong.",
+   "Sheldon offers himself as donor instead, and Amy forbids it."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "wyatt",
+   "zack-johnson",
+   "anu"
+  ],
+  "interactions": [
+   "Sheldon advertises his height, intelligence, blue eyes and lack of cavities to the Johnsons until Amy drags him off.",
+   "Wyatt calls Penny 'Slugger' and likens the donation to hiring out his prize stallion.",
+   "Leonard hides from Penny on Sheldon and Amy's couch using his spare key.",
+   "Leonard tells Wyatt the choice is between him and Penny."
+  ],
+  "relationships": [
+   "Penny and Leonard agree he will not donate.",
+   "Wyatt accepts whatever Penny chooses.",
+   "Raj and Anu are still dating though the wedding week has passed."
+  ],
+  "emotional": [
+   "Penny feels she is letting everyone down.",
+   "Leonard wants to leave something of himself behind but would be heartbroken not to be the father.",
+   "Raj laments the cancelled wedding."
+  ],
+  "decisions": [
+   "Leonard withdraws as donor.",
+   "Bernadette ultimately flies."
+  ],
+  "science": [
+   "Sperm donation and abstinence",
+   "Zero-gravity parabolic flight ('Vomit Comet')"
+  ],
+  "pop_culture": [
+   "NASA",
+   "Disneyland teacups",
+   "Batman comic",
+   "Nebraska Cornhuskers"
+  ],
+  "running_jokes": [
+   "Zack's confusion (thinks a daughter would look like Penny)",
+   "Bernadette refusing to let Howard be right",
+   "Sheldon's self-promotion"
+  ],
+  "objects_locations": [
+   "Vomit Comet airplane",
+   "Leonard's virility vitamins",
+   "Howard's $3,000 India tickets",
+   "Comic book in Penny's seduction"
+  ],
+  "continuity": [
+   "Follows the donation request of S12E12.",
+   "Penny's doubts precede her pregnancy in S12E24.",
+   "Last appearances of Wyatt, Zack and Marissa (wiki).",
+   "'Slugger' nickname was established before Wyatt first appeared (wiki)."
+  ],
+  "consequences": [
+   "Penny privately acknowledges doubts about remaining childless."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Stole a horse while drunk in high school.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has a sister named Lisa (wiki trivia).",
+    "class": "DISPUTED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Says she weighs about 90 pounds.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Felt sick just queuing for Disneyland's teacups.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "anu",
+    "fact": "Calls herself an adrenaline junkie who snowboards and rides roller coasters.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Arranged four Vomit Comet seats through NASA.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "wyatt",
+    "fact": "Keeps a prize stallion he hires out for stud.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Wiki trivia names Penny's sister 'Lisa'; other TBBT material has not been checked against this (source may be wrong).",
+   "Wiki trivia says Leonard changed his mind for himself, not Penny, though the plot shows Penny's doubts in play."
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Admits doubts about not wanting children."
+   },
+   {
+    "character": "leonard",
+    "why": "Refuses to be only a genetic father."
+   }
+  ],
+  "guest_cast": [
+   "Keith Carradine as Wyatt",
+   "Brian Thomas Smith as Zack",
+   "Rati Gupta as Anu",
+   "Lindsey Kraft as Marissa",
+   "Eric Nenniger as Neil"
+  ]
+ },
+ {
+  "id": "S12E16",
+  "season": 12,
+  "episode": 16,
+  "number": 271,
+  "title": "The D&D Vortex",
+  "air_date": "2019-02-21",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Maria Ferrari & Anthony Del Broccolo; Teleplay: Eric Kaplan & Andy Gordon & Tara Hernandez",
+  "us_viewers_millions": "13.48",
+  "production_code": "T12.16016",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "After Sheldon is so thrilled to meet William Shatner on Wil Wheaton's Professor Proton show that he vomits on him, he learns Wil runs a secret celebrity Dungeons & Dragons game. Leonard is invited to replace Stuart, tells Penny, and is expelled when the news reaches the women. The guys apologize, but Wil is already playing with Penny, Amy and Bernadette.",
+  "secondary": [
+   "Stuart, who was secretly in the celebrity game, panics under the guys' questioning and quits."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "wil-wheaton",
+   "william-shatner",
+   "kevin-smith",
+   "joe-manganiello",
+   "kareem-abdul-jabbar"
+  ],
+  "interactions": [
+   "Shatner tells Sheldon to call him Bill and agrees to call him Science Officer Cooper.",
+   "Howard phones Wil pretending to be Shatner with Christopher Walken and is caught.",
+   "Penny, Amy and Bernadette confront Wil on set because of Joe Manganiello.",
+   "Wil sends the guys a photo of the women at the game."
+  ],
+  "relationships": [
+   "Wil says celebrity makes it hard to know if friends like him for himself.",
+   "The women share a crush on Manganiello."
+  ],
+  "emotional": [
+   "The guys feel excluded that Stuart was invited.",
+   "Leonard is euphoric, then guilty."
+  ],
+  "decisions": [
+   "Leonard agrees to keep the game secret, then breaks it.",
+   "Guys invite Wil to their own game; he declines."
+  ],
+  "science": [
+   "Super-asymmetry explained on a children's science show"
+  ],
+  "pop_culture": [
+   "Star Trek (Captain Kirk, Spock, Discovery jar)",
+   "The Wrath of Khan",
+   "Dungeons & Dragons",
+   "Magic Mike",
+   "Christopher Walken",
+   "Wild West video game"
+  ],
+  "running_jokes": [
+   "Sheldon and Wil Wheaton",
+   "Guys' fandom overreactions",
+   "Kevin Smith's Star Trek jar"
+  ],
+  "objects_locations": [
+   "Wil Wheaton's house",
+   "Professor Proton set",
+   "Instagram photo of the game",
+   "Comic book store"
+  ],
+  "continuity": [
+   "Wil Wheaton hosts the Professor Proton show.",
+   "Kevin Smith earlier praised Penny on Wil's podcast ('The Communication Deterioration', wiki).",
+   "Last D&D episode and last Wil Wheaton appearance (wiki)."
+  ],
+  "consequences": [
+   "The women join a celebrity D&D game."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Vomited on William Shatner from excitement.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Had secretly been playing in Wil's celebrity game.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Knows who Kareem Abdul-Jabbar is; Leonard did not.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Saw Magic Mike 'one or seven' times.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Never finished Magic Mike because Howard made them leave when it was not about magic.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Meets Captain Kirk's actor."
+   },
+   {
+    "character": "leonard",
+    "why": "Plays with celebrities and loses the seat."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Wil Wheaton as Himself",
+   "Kevin Smith as Himself",
+   "William Shatner as Himself",
+   "Joe Manganiello as Himself",
+   "Kareem Abdul-Jabbar as Himself"
+  ]
+ },
+ {
+  "id": "S12E17",
+  "season": 12,
+  "episode": 17,
+  "number": 272,
+  "title": "The Conference Valuation",
+  "air_date": "2019-03-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Eric Kaplan; Teleplay: Steve Holland & Maria Ferrari & Jeremy Howe",
+  "us_viewers_millions": "12.99",
+  "production_code": "T12.16017",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "At a San Diego pharmaceutical conference, rival recruiter Danny Jacobs offers Penny a job, and Bernadette's dismissive remarks push her to consider it until Bernadette praises her as the best salesperson she has seen; Penny stays. Back home, Sheldon runs experiments from a child-study book on Halley and Michael, and Leonard realizes his mother experimented on him throughout childhood.",
+  "secondary": [
+   "Beverly admits the experiments are still going on, yet calls watching Leonard grow a fond memory.",
+   "Raj suspects Amy planted the book to warm Sheldon to babies; Sheldon later says he pictured their own future children."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "beverly-hofstadter",
+   "halley-wolowitz",
+   "neil-michael-wolowitz"
+  ],
+  "interactions": [
+   "Penny leads a late-night sales meeting with her slogan 'It's a brand new day'.",
+   "Halley calls Raj 'Unka Koo'.",
+   "Sheldon tells Amy she is 'good enough' for him though she cannot have as many children as a frog."
+  ],
+  "relationships": [
+   "Bernadette and Penny clash over loyalty and recognize each other's value.",
+   "Amy nudges Sheldon toward parenthood."
+  ],
+  "emotional": [
+   "Penny is stung that Bernadette says nobody else wanted the job.",
+   "Leonard is unsettled by memories of being studied."
+  ],
+  "decisions": [
+   "Penny stays at her current company.",
+   "Sheldon expresses interest in having children."
+  ],
+  "science": [
+   "Infant cognition experiments (mirror self-recognition, hand dominance)",
+   "Anti-inflammatory drug launch"
+  ],
+  "pop_culture": [
+   "San Diego Comic-Con",
+   "Mercedes job perk",
+   "Superhero costumes"
+  ],
+  "running_jokes": [
+   "'It's a brand new day'",
+   "Beverly's clinical parenting",
+   "Penny and Bernadette as feared bosses"
+  ],
+  "objects_locations": [
+   "San Diego conference hotel",
+   "Danny's napkin offer",
+   "Child-experiment book",
+   "Box of pears sent by Penny",
+   "Zangen office"
+  ],
+  "continuity": [
+   "Inflamminex launch follows S12E13.",
+   "Beverly returns after S12E10.",
+   "Sheldon's children are later referenced in Young Sheldon (wiki)."
+  ],
+  "consequences": [
+   "Sheldon opens to having children."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Wants many children, in a number divisible by three (e.g., three sets of quintuplets).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Was the subject of thousands of small childhood experiments by Beverly.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Calls herself a mediocre actress but great drug pusher.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Works with her team at Zangen (the Inflamminex launch).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Admits Penny got the job partly because no one else wanted it.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Fan wiki extended plot is unclear whether Penny works for Zangen or Zangen is simply the company named in the sales-meeting scene."
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Proves herself as a saleswoman."
+   },
+   {
+    "character": "sheldon",
+    "why": "Considers fatherhood."
+   },
+   {
+    "character": "leonard",
+    "why": "Confronts his childhood as experiment."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Pamela Adlon as Halley",
+   "Chasty Ballesteros as Karen",
+   "Jason Kravits as Danny",
+   "Andre Boyer as Kwame",
+   "Ben Rauch as Darren"
+  ]
+ },
+ {
+  "id": "S12E18",
+  "season": 12,
+  "episode": 18,
+  "number": 273,
+  "title": "The Laureate Accumulation",
+  "air_date": "2019-04-04",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Adam Faberman & David Saltzberg; Teleplay: Dave Goetsch & Eric Kaplan & Maria Ferrari",
+  "us_viewers_millions": "12.22",
+  "production_code": "T12.16018",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Pemberton and Campbell charm the public, including on Ellen, while Caltech plans a reception with Nobel laureates. Sheldon's past insults lead George Smoot, Kip Thorne and others to reject his cookies, though Leonard and Penny help get guests to attend. When the rivals crash the party, Leonard silences Sheldon but Amy explodes and calls them frauds.",
+  "secondary": [
+   "Halley fears the dark, so Howard's story of being scared in space becomes a picture book, The Frightened Little Astronaut, drawn by Bernadette and then Stuart; Howard finds it emasculating but is guilted into agreeing."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "president-siebert",
+   "greg-pemberton",
+   "kevin-campbell",
+   "george-smoot",
+   "kip-thorne",
+   "frances-h-arnold",
+   "ellen-degeneres",
+   "halley-wolowitz",
+   "neil-michael-wolowitz"
+  ],
+  "interactions": [
+   "Sheldon demands the rivals admit they stumbled on the proof; they refuse and shut the door.",
+   "Penny wins over Kip Thorne with facts looked up on her phone.",
+   "Sheldon and Leonard agree that 'shut up' will be Leonard's signal."
+  ],
+  "relationships": [
+   "Sheldon feels bad that Amy pays for his past rudeness.",
+   "Stuart sees the book as a career break."
+  ],
+  "emotional": [
+   "Sheldon wishes for a time machine to fix his blunders.",
+   "Amy rants that she and Sheldon feel impostor syndrome while the rivals are the frauds."
+  ],
+  "decisions": [
+   "Howard agrees to publication after changes to his character (buff superhero)."
+  ],
+  "science": [
+   "Super-asymmetry",
+   "Gravitational waves (Thorne)",
+   "Impostor syndrome"
+  ],
+  "pop_culture": [
+   "The Ellen DeGeneres Show",
+   "'Let's Get Physicist' video",
+   "Interstellar",
+   "Oatmeal cookies"
+  ],
+  "running_jokes": [
+   "Sheldon's history of insulting scientists",
+   "Pemberton's ex-wife",
+   "Raj calls the book a bitchy little astronaut"
+  ],
+  "objects_locations": [
+   "Baked cookies",
+   "The Frightened Little Astronaut book",
+   "Caltech reception",
+   "Laundry room",
+   "Rivals' hotel room"
+  ],
+  "continuity": [
+   "Smoot previously appeared in 'The Terminator Decoupling' (S02).",
+   "Saul Perlmutter had been mocked by Sheldon ('The Rhinitis Revelation', 'The Speckerman Recurrence').",
+   "Kip Thorne mentioned in 'The Egg Salad Equivalency'.",
+   "Sheldon recalls Amy shocked by Christmas lights.",
+   "Howard's fear in space echoes S06."
+  ],
+  "consequences": [
+   "Amy's outburst triggers an HR problem in S12E19.",
+   "Howard's book is headed to publication."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Was frightened during his space mission and tells Halley about it.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Offers to illustrate children's books as a change from his usual drawings.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has insulted many Nobel laureates.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Uses her phone to prepare facts to charm scientists.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Public outburst at rivals."
+   },
+   {
+    "character": "howard",
+    "why": "Space fear becomes a children's book."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Joshua Malina as President Siebert",
+   "Sean Astin as Dr. Pemberton",
+   "Kal Penn as Dr. Campbell",
+   "Dr. George F. Smoot as Himself",
+   "Dr. Frances H. Arnold as Herself",
+   "Kip Thorne as Himself"
+  ]
+ },
+ {
+  "id": "S12E19",
+  "season": 12,
+  "episode": 19,
+  "number": 274,
+  "title": "The Inspiration Deprivation",
+  "air_date": "2019-04-18",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Maria Ferrari & Andy Gordon; Teleplay: Steve Holland & Anthony Del Broccolo & Tara Hernandez",
+  "us_viewers_millions": "11.44",
+  "production_code": "T12.16019",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Janine Davis and Siebert rebuke Sheldon and Amy for risking the Nobel and pull their publicity, stressing Amy would be only the fourth woman to win in Physics. Sensory deprivation tanks soothe Sheldon but give Amy visions of failing all women. Unsure how to help, Sheldon simply holds her and sings 'Soft Kitty', and Amy returns to HR ready to campaign.",
+  "secondary": [
+   "Howard buys a scooter like his old one to ride with Raj; Bernadette finds out and makes him sell it to Bert, who crashes it at once but gets an ER nurse's number."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "president-siebert",
+   "janine-davis",
+   "bert-kibbler"
+  ],
+  "interactions": [
+   "Sheldon points at Amy to blame her in HR.",
+   "Leonard calms Sheldon with a restickered Rubik's Cube that Sheldon still solves.",
+   "Penny suggests massage and Reiki; Leonard suggests float tanks.",
+   "Sheldon fakes a breakdown to make Amy look after him, then admits he does not know how to help.",
+   "Davis shares a drink with Amy behind a closed door."
+  ],
+  "relationships": [
+   "Sheldon learns to comfort Amy rather than be comforted.",
+   "Bernadette vetoes Howard's risk-taking."
+  ],
+  "emotional": [
+   "Amy fears letting all women down.",
+   "Howard wants to feel youthful freedom and not emasculated."
+  ],
+  "decisions": [
+   "Amy insists she be allowed to campaign.",
+   "Howard sells the scooter."
+  ],
+  "science": [
+   "Sensory deprivation tank",
+   "Mandelbrot set visions",
+   "Role models for women in physics"
+  ],
+  "pop_culture": [
+   "Rubik's Cube",
+   "Disneyland",
+   "'Soft Kitty'",
+   "Marie Curie"
+  ],
+  "running_jokes": [
+   "Sheldon's 'Soft Kitty'",
+   "Howard's secret purchases",
+   "Bernadette's vetoes"
+  ],
+  "objects_locations": [
+   "Caltech HR office",
+   "Sensory deprivation tanks",
+   "Howard's scooter and helmet",
+   "Caltech parking lot"
+  ],
+  "continuity": [
+   "Follows the reception blow-up of S12E18.",
+   "Howard had a scooter in early seasons."
+  ],
+  "consequences": [
+   "Amy embraces her role-model position.",
+   "Bert meets a nurse."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Allows only Amy's hands on his body, once proven clean.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Loves the float tank, calling it like Disneyland in many dimensions.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Calls the scooter's power Italian thunder and hid it at work.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Cleans the refrigerator when spiraling.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "janine-davis",
+    "fact": "Keeps liquor in her HR office and offers Amy a drink.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Accepts being a role model."
+   },
+   {
+    "character": "sheldon",
+    "why": "Supports Amy emotionally."
+   }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis",
+   "Joshua Malina as President Siebert",
+   "Brian Posehn as Bert",
+   "Brooke Dillman as Bebe"
+  ]
+ },
+ {
+  "id": "S12E20",
+  "season": 12,
+  "episode": 20,
+  "number": 275,
+  "title": "The Decision Reverberation",
+  "air_date": "2019-04-25",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Steve Holland & Tara Hernandez; Teleplay: Eric Kaplan & Maria Ferrari & Jeremy Howe",
+  "us_viewers_millions": "11.84",
+  "production_code": "T12.16020",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny urges people-pleasing Leonard to decide for himself; he claims Sheldon's spot, picks food, and demands Caltech back his plasma physics proposal or he will leave. Sheldon worries he will fail, Amy reads that worry as care, and Siebert rejects the proposal but keeps Leonard by making him co-lead of a photon entanglement project.",
+  "secondary": [
+   "Raj's cautious remark about optical flashes from a distant planet possibly indicating aliens makes him an internet joke; defending open-mindedness, he is quoted as believing in the Loch Ness monster."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "anu",
+   "president-siebert"
+  ],
+  "interactions": [
+   "Amy advises Sheldon to test motives by appending 'That'll show 'em'.",
+   "Sheldon gives a 'knowing wink' with his put-downs.",
+   "Sheldon gives Leonard a lecture on a sherbet Hulk when Leonard is stuck on the stairs.",
+   "Colleagues fill Raj's office with alien dolls and cutouts."
+  ],
+  "relationships": [
+   "Leonard's assertiveness excites Penny but she wants consulting on career moves.",
+   "Sheldon shows real concern for Leonard."
+  ],
+  "emotional": [
+   "Leonard fears disappointing others.",
+   "Raj is mocked by the scientific community."
+  ],
+  "decisions": [
+   "Leonard threatens to quit.",
+   "Raj argues scientists should weigh every possibility."
+  ],
+  "science": [
+   "Plasma physics",
+   "Photon entanglement",
+   "Optical flashes on an exoplanet",
+   "Telescope in Hawaii"
+  ],
+  "pop_culture": [
+   "Avengers film",
+   "Star Trek: Discovery",
+   "Hemingway and six-toed cats",
+   "Hulk variants",
+   "Loch Ness Monster",
+   "SoulCycle"
+  ],
+  "running_jokes": [
+   "Sheldon's spot",
+   "Sheldon's Hulk what-ifs",
+   "3D makes Leonard queasy",
+   "'Satisficer'"
+  ],
+  "objects_locations": [
+   "Stairwell step",
+   "Sheldon's spot",
+   "Raj's telescope lab",
+   "Griffith planetarium",
+   "SoulCycle"
+  ],
+  "continuity": [
+   "Photon entanglement project continues in S12E22.",
+   "Elevator still broken, so people sit on stairs (fixed in S12E23)."
+  ],
+  "consequences": [
+   "Leonard co-leads a major project.",
+   "Raj's reputation takes a hit."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Gets queasy from 3D films and calls himself a people-pleaser.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Joined SoulCycle.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Finds lunch notes that are left by Amy (wiki trivia).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says Hemingway had six-toed cats in a dinner debate and dislikes eating at 10 PM.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Demands recognition and gets a co-lead."
+   },
+   {
+    "character": "raj",
+    "why": "Public ridicule over alien claim."
+   }
+  ],
+  "guest_cast": [
+   "Joshua Malina as President Siebert",
+   "Rati Gupta as Anu",
+   "David Theune as Dr. Graybel",
+   "Angela Lin as Maritza",
+   "Elijah Isaiah Cook as Terry"
+  ]
+ },
+ {
+  "id": "S12E21",
+  "season": 12,
+  "episode": 21,
+  "number": 276,
+  "title": "The Plagiarism Schism",
+  "air_date": "2019-05-02",
+  "director": "Nikki Lorre",
+  "writer": "Story: Eric Kaplan & Maria Ferrari & Adam Faberman; Teleplay: Steve Holland & Dave Goetsch & Tara Hernandez",
+  "us_viewers_millions": "12.48",
+  "production_code": "T12.16021",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Kripke says Pemberton plagiarized his thesis, which could knock him out of the Nobel race; Sheldon and Amy decide to win on merit, but Leonard quietly obtains the proof. Sheldon and Amy hand the evidence to Pemberton and Campbell rather than use it, Campbell learns of the fraud, admits sleeping with Pemberton's ex-wife, and afterwards publishes it, getting both rivals fired.",
+  "secondary": [
+   "Bernadette reveals she once told a rival Cheesecake Factory waitress that Howard had hepatitis; Howard obsesses about who it was, then drops it."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "president-siebert",
+   "barry-kripke",
+   "greg-pemberton",
+   "kevin-campbell"
+  ],
+  "interactions": [
+   "Siebert hosts a peace lunch and warns infighting could cost the prize.",
+   "Kripke hands Leonard the envelope and calls him boring.",
+   "A brawl follows Pemberton throwing a drink at Campbell.",
+   "A drunk Campbell asks to join the team; Amy pushes him out."
+  ],
+  "relationships": [
+   "Leonard willingly gets his hands dirty for Sheldon and Amy, surprising Penny.",
+   "Penny's guilt gives the scheme away to Amy.",
+   "Pemberton and Campbell's partnership collapses."
+  ],
+  "emotional": [
+   "Sheldon and Amy are tempted but decide they are good people.",
+   "Howard is flattered by past waitress attention."
+  ],
+  "decisions": [
+   "Sheldon and Amy give the evidence to the rivals instead of blackmailing them.",
+   "Leonard shares the plan with Penny only, not Sheldon or Amy."
+  ],
+  "science": [
+   "Thesis plagiarism ethics",
+   "Super-asymmetry (rivals misstate it)"
+  ],
+  "pop_culture": [
+   "The Scarlet Letter",
+   "Renaissance Fair callback",
+   "Cheesecake Factory"
+  ],
+  "running_jokes": [
+   "Kripke's hostility",
+   "Rivals' ignorance of their own theory",
+   "Howard's waitress memory"
+  ],
+  "objects_locations": [
+   "Envelope with thesis evidence",
+   "Sheldon's iced tea",
+   "Cheesecake Factory",
+   "Sheldon's office"
+  ],
+  "continuity": [
+   "Follows S12E18 outburst.",
+   "Kripke attended school with Pemberton.",
+   "Unaired scene includes a last Cheesecake Factory waitress (wiki).",
+   "200th appearance of Amy (wiki)."
+  ],
+  "consequences": [
+   "Pemberton loses his job and his Nobel eligibility; Campbell is also fired."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Once scared off a waitress interested in Howard by saying he had hepatitis.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Remembers Cheesecake Factory waitresses' names, eye colors, cars and relationship status.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she plagiarized a high school paper on The Scarlet Letter because she found it boring.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Loved The Scarlet Letter for giving him a taste for bad girls.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "barry-kripke",
+    "fact": "Attended school with Pemberton.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Steps outside his ethics for Sheldon and Amy."
+   },
+   {
+    "character": "amy",
+    "why": "Nobel rivals eliminated without blackmail."
+   }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Joshua Malina as President Siebert",
+   "Sean Astin as Dr. Pemberton",
+   "Kal Penn as Dr. Campbell",
+   "Mimi Gianopulos as Trina"
+  ]
+ },
+ {
+  "id": "S12E22",
+  "season": 12,
+  "episode": 22,
+  "number": 277,
+  "title": "The Maternal Conclusion",
+  "air_date": "2019-05-09",
+  "director": "Kristy Cecil",
+  "writer": "Story: Steve Holland & Eric Kaplan & Jeremy Howe; Teleplay: Maria Ferrari & Andy Gordon & Anthony Del Broccolo",
+  "us_viewers_millions": "12.59",
+  "production_code": "T12.16022",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Beverly visits and seems genuinely warm, taking interest in Leonard's photon entanglement lab, until Leonard learns she is researching a book on how her parenting affected her adult children. Furious, he plans to list her failures but instead forgives her and himself, and Beverly is moved to hug him.",
+  "secondary": [
+   "Anu is offered a management job in London; Raj sets off to fly to London and propose, and Howard stops him at the airport, saying a better match is waiting.",
+   "Denise practically lives at the Wolowitzes' to avoid creepy roommate Mitch; Stuart and Denise decide to move in together and say they love each other."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "stuart",
+   "denise",
+   "beverly-hofstadter",
+   "anu"
+  ],
+  "interactions": [
+   "Sheldon pressures Leonard into fetching Beverly himself.",
+   "Penny orders Beverly to call and apologize; Beverly calls it a tantrum.",
+   "Raj and Howard declare love for each other at the gate to applause.",
+   "Sheldon fears Beverly is mad at him."
+  ],
+  "relationships": [
+   "Leonard and Beverly reach a genuine reconciliation.",
+   "Raj and Anu's relationship effectively ends.",
+   "Stuart and Denise say 'I love you'."
+  ],
+  "emotional": [
+   "Leonard says around his mother he feels like a needy eight-year-old.",
+   "Raj admits he and Anu only 'like' each other."
+  ],
+  "decisions": [
+   "Leonard forgives his mother.",
+   "Raj stays in Pasadena.",
+   "Stuart agrees to move in with Denise."
+  ],
+  "science": [
+   "Photon entanglement",
+   "Biological need for maternal approval (Amy)"
+  ],
+  "pop_culture": [
+   "Notting Hill",
+   "Paddington 2",
+   "Judi Dench"
+  ],
+  "running_jokes": [
+   "Beverly's clinical analysis",
+   "Stuart's living arrangements",
+   "Raj's romantic movie moments"
+  ],
+  "objects_locations": [
+   "Leonard's photon lab",
+   "Airport gate",
+   "Denise's apartment",
+   "Wolowitz kitchen",
+   "Engagement ring Raj had given Anu before"
+  ],
+  "continuity": [
+   "Beverly's parenting-book research continues the theme of S12E17.",
+   "Stuart finally leaves the Wolowitz house (wiki).",
+   "Last appearances of Beverly, Denise, Anu and the comic book store (wiki)."
+  ],
+  "consequences": [
+   "Raj is single again.",
+   "Stuart and Denise move in together."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Calls himself needy around his mother and ultimately forgives her.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Says he has not been happy for a long time.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Paid about $1,300 for a plane ticket to get through security to stop Raj.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "beverly-hofstadter",
+    "fact": "Is writing a book on how her parenting affected her grown children.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Says the Wolowitzes' permission to bring girls home was given while they were making fun of him.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Forgives his mother."
+   },
+   {
+    "character": "raj",
+    "why": "Ends things with Anu."
+   },
+   {
+    "character": "stuart",
+    "why": "Moves in with Denise."
+   }
+  ],
+  "contradictions": [
+   "Wiki trivia notes Leonard says Beverly prefers cabs, although he has picked her up in other episodes."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Lauren Lapkus as Denise",
+   "Rati Gupta as Anu",
+   "Todd Giebenhain as Mitch"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S12E23",
+  "season": 12,
+  "episode": 23,
+  "number": 278,
+  "title": "The Change Constant",
+  "air_date": "2019-05-16",
+  "director": "Mark Cendrowski",
+  "writer": "Chuck Lorre & Steve Holland & Steven Molaro & Bill Prady & Dave Goetsch & Eric Kaplan & Maria Ferrari & Andy Gordon & Anthony Del Broccolo & Tara Hernandez & Jeremy Howe & Adam Faberman",
+  "us_viewers_millions": "18.52",
+  "production_code": "T12.16023",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "After a prank call from Kripke, Sheldon and Amy learn they have won the Nobel Prize in Physics. Press attention rattles Sheldon, and unflattering photos upset Amy, who gets a Raj-guided makeover that Sheldon begs her to undo. At the Cheesecake Factory, Penny's point that change is constant helps him accept it, and she pushes him into the newly fixed elevator.",
+  "secondary": [
+   "Howard and Bernadette pose on TV as Sheldon's and Amy's best friends.",
+   "Leonard accidentally shatters Sheldon's forbidden DNA model."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "president-siebert",
+   "barry-kripke"
+  ],
+  "interactions": [
+   "Sheldon sings about radium's half-life while waiting; after the winning call Leonard slaps him when he says he might be dreaming.",
+   "Siebert urges friends to call the couple 'quirky'.",
+   "Sheldon hides under his desk from a reporter.",
+   "Penny drinks each time Sheldon says 'change'."
+  ],
+  "relationships": [
+   "Amy refuses to keep tiptoeing around Sheldon's insecurities.",
+   "Penny steadies Sheldon."
+  ],
+  "emotional": [
+   "Sheldon feels unmoored by too much change.",
+   "Amy cries over frumpy photos."
+  ],
+  "decisions": [
+   "Amy keeps her new look.",
+   "Friends stop walking on eggshells."
+  ],
+  "science": [
+   "Nobel Prize in Physics for super-asymmetry",
+   "Radium half-life",
+   "Dopamine and endorphins"
+  ],
+  "pop_culture": [
+   "Nobel Prize",
+   "Beverly Hills makeover",
+   "Series clip montage"
+  ],
+  "running_jokes": [
+   "Sheldon's spot",
+   "Leonard's hoodies and the thermostat",
+   "Fighting over 'best friend' status"
+  ],
+  "objects_locations": [
+   "Cheesecake Factory",
+   "Repaired elevator",
+   "DNA model in 4A",
+   "Ladies' room at Caltech",
+   "Sheldon's office"
+  ],
+  "continuity": [
+   "Elevator fixed after being broken since 'The Staircase Implementation' (S03E22).",
+   "Nobel call closes the arc begun in S11E24.",
+   "Model breakage is repaired in S12E24.",
+   "Penny's pregnancy from this night is revealed in S12E24."
+  ],
+  "consequences": [
+   "The DNA model is destroyed; Amy's new style stays."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Wears hoodies because Sheldon keeps the apartment cold and bars him from the thermostat, even after moving out.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Kept a DNA model no one could touch; it falls apart into balls when moved.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "By this time has had sex twelve times (Penny says almost as many as her fingers; it is two more).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Gets congratulatory texts from Meemaw, his mother, Missy, George and both of George's ex-wives.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Updates to a shorter haircut, larger glasses and a sleeveless dress.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Calls himself Sheldon's best friend to a reporter.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Wins the Nobel and accepts change."
+   },
+   {
+    "character": "amy",
+    "why": "Wins the Nobel and remakes herself."
+   },
+   {
+    "character": "penny",
+    "why": "Conceives her child that night (revealed next episode)."
+   }
+  ],
+  "guest_cast": [
+   "Joshua Malina as President Siebert",
+   "John Ross Bowie as Barry Kripke",
+   "Dinora Walcott as Reporter #1",
+   "Blair Hickey as Reporter #2",
+   "Rodney J. Hobbs as Reporter #3"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S12E24",
+  "season": 12,
+  "episode": 24,
+  "number": 279,
+  "title": "The Stockholm Syndrome",
+  "air_date": "2019-05-16",
+  "director": "Mark Cendrowski",
+  "writer": "Chuck Lorre & Steve Holland & Steven Molaro & Bill Prady & Dave Goetsch & Eric Kaplan & Maria Ferrari & Andy Gordon & Anthony Del Broccolo & Tara Hernandez & Jeremy Howe & Adam Faberman",
+  "us_viewers_millions": "18.52",
+  "production_code": "T12.16024",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s12",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Two months later the gang flies to Stockholm for Sheldon and Amy's Nobel ceremony; Penny is secretly pregnant and Howard and Bernadette have left their kids for the first time. Sheldon's self-centred reaction to the pregnancy and the parents' worries drive friends to talk of leaving, until Amy tells him he broke their hearts. He discards his long, egotistical speech to honor his friends and family.",
+  "secondary": [
+   "Raj meets Sarah Michelle Gellar on the plane and brings her as his plus-one.",
+   "Bernadette and Howard fret over Stuart and Denise babysitting before her parents take over.",
+   "Sheldon and Leonard spent two months (139.5 hours) rebuilding the DNA model."
+  ],
+  "characters": [
+   "sheldon",
+   "amy",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "bert-kibbler",
+   "stuart",
+   "halley-wolowitz",
+   "neil-michael-wolowitz",
+   "sarah-michelle-gellar"
+  ],
+  "interactions": [
+   "Sheldon leaves mid-conversation once he learns Penny is merely pregnant; Leonard calls him a selfish jerk.",
+   "Amy tells Sheldon people, sometimes including her, tolerate him only because he does not mean harm.",
+   "Sheldon asks each friend to stand and credits them in his speech; he lets slip Penny's pregnancy and asks the audience to keep it secret.",
+   "Gellar reminds Raj they are not on a date."
+  ],
+  "relationships": [
+   "Leonard and Penny expect a child.",
+   "Sheldon apologizes to his friends for not being the friend they deserved.",
+   "Amy and Sheldon stand together as laureates."
+  ],
+  "emotional": [
+   "Amy's rebuke leaves Sheldon ashamed.",
+   "Penny is moved to tears by the speech."
+  ],
+  "decisions": [
+   "The friends stay for the ceremony.",
+   "Sheldon throws away his childhood-drafted speech.",
+   "Amy urges girls to pursue science."
+  ],
+  "science": [
+   "Nobel Prize in Physics",
+   "DNA model as a genetic code for an advanced human (Sheldon's design)"
+  ],
+  "pop_culture": [
+   "Buffy the Vampire Slayer",
+   "Jack Reacher",
+   "The Force and Jedi mind trick",
+   "Outbreak",
+   "Stockholm syndrome"
+  ],
+  "running_jokes": [
+   "Sheldon's germ fear",
+   "Penny's drinking",
+   "Elevator vs. stairs",
+   "Takeout around the coffee table"
+  ],
+  "objects_locations": [
+   "Stockholm, Sweden",
+   "DNA model",
+   "Amy's tiara",
+   "Nobel medals",
+   "Apartment 4A",
+   "The Elevator and The Stairs",
+   "Cinnamon left with Bert"
+  ],
+  "continuity": [
+   "Penny's pregnancy stems from the night in S12E23, reversing S12E03.",
+   "Stairs walked for the last time.",
+   "Final shot echoes the opening credits eating scene.",
+   "Penny wears her Pilot shirt in the tag (wiki).",
+   "Sheldon's 'first meeting' line recalls the Pilot (S01E01).",
+   "Young Sheldon narration later reveals more (wiki)."
+  ],
+  "consequences": [
+   "Series ends with Sheldon and Amy as laureates and Leonard and Penny expecting."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Is pregnant, conceived about two months before the ceremony after drinking with Sheldon.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Is away from the children for the first time in years, with Bernadette.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Leaves his dog Cinnamon with Bert.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wrote an acceptance speech as a child, over 1.5 hours long, with a list of doubters.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Wears her tiara with the Nobel gown.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Built the DNA model and calls it one of his rare failures because balls stuck to his pants.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "contradictions": [
+   "Wiki trivia says Halley and Neil are only seen in this episode, though accounts of earlier episodes such as S12E03 describe them on screen (source may be wrong)."
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Speech honoring friends; maturity."
+   },
+   {
+    "character": "amy",
+    "why": "Nobel ceremony and message to girls."
+   },
+   {
+    "character": "penny",
+    "why": "Pregnancy announced."
+   },
+   {
+    "character": "leonard",
+    "why": "Becoming a father."
+   },
+   {
+    "character": "raj",
+    "why": "Gellar as guest."
+   },
+   {
+    "character": "howard",
+    "why": "Attends despite leaving kids."
+   },
+   {
+    "character": "bernadette",
+    "why": "Attends despite leaving kids."
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Sarah Michelle Gellar as Herself",
+   "Brian Posehn as Bert",
+   "Thomas Albany as King of Sweden",
+   "Sailah Nicol as Halley Wolowitz",
+   "Nate Ash as Michael Wolowitz",
+   "Ulf Bjorlin as Announcer"
+  ],
+  "reviewed": "2026-12-21"
+ }
+]

@@ -1,0 +1,426 @@
+[
+ {
+  "id": "tvmaze",
+  "title": "TVmaze episode list",
+  "url": "https://www.tvmaze.com/shows/66/the-big-bang-theory/episodes",
+  "type": "structured episode database",
+  "reliability": "high for titles and dates",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s01",
+  "title": "Wikipedia: The Big Bang Theory season 1",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_1",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s02",
+  "title": "Wikipedia: The Big Bang Theory season 2",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_2",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s03",
+  "title": "Wikipedia: The Big Bang Theory season 3",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_3",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s04",
+  "title": "Wikipedia: The Big Bang Theory season 4",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_4",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s05",
+  "title": "Wikipedia: The Big Bang Theory season 5",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_5",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s06",
+  "title": "Wikipedia: The Big Bang Theory season 6",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_6",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s07",
+  "title": "Wikipedia: The Big Bang Theory season 7",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_7",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s08",
+  "title": "Wikipedia: The Big Bang Theory season 8",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_8",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s09",
+  "title": "Wikipedia: The Big Bang Theory season 9",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_9",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s10",
+  "title": "Wikipedia: The Big Bang Theory season 10",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_10",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s11",
+  "title": "Wikipedia: The Big Bang Theory season 11",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_11",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-s12",
+  "title": "Wikipedia: The Big Bang Theory season 12",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory_season_12",
+  "type": "encyclopedia",
+  "reliability": "high for credits and dates, medium for plot",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "fandom-episodes",
+  "title": "The Big Bang Theory Wiki: individual episode pages",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Episodes",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read through the public MediaWiki API. The page for an episode has the same title as the episode."
+ },
+ {
+  "id": "fandom-characters",
+  "title": "The Big Bang Theory Wiki: character pages",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Characters",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "fandom-topics",
+  "title": "The Big Bang Theory Wiki: locations, objects, agreements, running gags and relationships",
+  "url": "https://bigbangtheory.fandom.com/wiki/Category:Locations",
+  "type": "fan encyclopedia (CC-BY-SA)",
+  "reliability": "medium",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-series",
+  "title": "Wikipedia: The Big Bang Theory",
+  "url": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-ys",
+  "title": "Wikipedia: Young Sheldon",
+  "url": "https://en.wikipedia.org/wiki/Young_Sheldon",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-gm",
+  "title": "Wikipedia: Georgie & Mandy's First Marriage",
+  "url": "https://en.wikipedia.org/wiki/Georgie_&_Mandy's_First_Marriage",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-sf",
+  "title": "Wikipedia: Stuart Fails to Save the Universe",
+  "url": "https://en.wikipedia.org/wiki/Stuart_Fails_to_Save_the_Universe",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-sheldon",
+  "title": "Wikipedia: Sheldon Cooper",
+  "url": "https://en.wikipedia.org/wiki/Sheldon_Cooper",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-leonard",
+  "title": "Wikipedia: Leonard Hofstadter",
+  "url": "https://en.wikipedia.org/wiki/Leonard_Hofstadter",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-penny",
+  "title": "Wikipedia: Penny (The Big Bang Theory)",
+  "url": "https://en.wikipedia.org/wiki/Penny_(The_Big_Bang_Theory)",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-howard",
+  "title": "Wikipedia: Howard Wolowitz",
+  "url": "https://en.wikipedia.org/wiki/Howard_Wolowitz",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-raj",
+  "title": "Wikipedia: Raj Koothrappali",
+  "url": "https://en.wikipedia.org/wiki/Raj_Koothrappali",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "wp-amy",
+  "title": "Wikipedia: Amy Farrah Fowler",
+  "url": "https://en.wikipedia.org/wiki/Amy_Farrah_Fowler",
+  "type": "encyclopedia",
+  "reliability": "medium-high",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "groupgames101",
+  "title": "Group Games 101: Big Bang Theory trivia",
+  "url": "https://groupgames101.com/big-bang-theory-trivia-questions/",
+  "type": "independent trivia page",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21"
+ },
+ {
+  "id": "tvline-tbbt-origins",
+  "title": "TVLine: TBBT began as two sitcom pitches",
+  "url": "https://www.tvline.com/2315051/the-big-bang-theory-two-sitcom-pitches-merged-one/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Two merged ideas, programmers to physicists, Prady's self-basis; 10 Emmys. Does not mention Los Angeles."
+ },
+ {
+  "id": "slashfilm-prady-origins",
+  "title": "SlashFilm: real-life origins per Bill Prady",
+  "url": "https://www.slashfilm.com/1872621/the-big-bang-theory-real-life-origins-co-creator-bill-prady",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Radloff and Variety quotes: LA woman concept, real colleague, whiteboard route to scientists."
+ },
+ {
+  "id": "yahoo-lorre-prady",
+  "title": "Yahoo: Prady and Lorre discuss the series and pilot",
+  "url": "https://news.yahoo.com/big-bang-theory-creators-bill-140000535.html",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. EW interview: failed first pilot, Katie to Penny, Walsh, trait split between Sheldon and Raj."
+ },
+ {
+  "id": "aol-original-title",
+  "title": "AOL: TBBT's original title",
+  "url": "https://www.aol.com/articles/big-bang-theorys-original-title-221200015.html",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Looper syndication: placeholder title, name origins, title choice, quoting Radloff."
+ },
+ {
+  "id": "tvline-casting-secrets",
+  "title": "TVLine: casting secrets revealed",
+  "url": "https://tvline.com/lists/big-bang-theory-cast-secrets-revealed-selena-gomez-sandra-bullock/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Casting anecdotes from Radloff book; nothing about Galecki and Sheldon."
+ },
+ {
+  "id": "slashfilm-parsons-casting",
+  "title": "SlashFilm: Parsons casting",
+  "url": "https://slashfilm.com/1696265/jim-parsons-proved-chuck-lorre-wrong-big-bang-theory-casting",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Prady on Lorre's doubt about Parsons repeating the audition; second-hand via People."
+ },
+ {
+  "id": "hr-parsons-leaving",
+  "title": "Hollywood Reporter: why Parsons walked away",
+  "url": "https://www.hollywoodreporter.com/live-feed/big-bang-theory-why-jim-parsons-walked-away-one-tvs-biggest-hits-1209940",
+  "type": "press",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Parsons and Lorre on ending, season 13 talks, Holland as showrunner, 52 nominations/10 wins."
+ },
+ {
+  "id": "yahoo-lorre-ending",
+  "title": "Yahoo: Lorre on ending the show",
+  "url": "https://www.yahoo.com/news/chuck-lorre-ending-apos-big-114104911.html",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. USA Today Q&A with Lorre on the ending; no Molaro comments."
+ },
+ {
+  "id": "looper-why-ending",
+  "title": "Looper: why the show ended",
+  "url": "https://www.looper.com/132192/the-real-reason-why-the-big-bang-theory-is-ending",
+  "type": "press",
+  "reliability": "low",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 22 August 2018 announcement via Deadline; Parsons and others' public comments."
+ },
+ {
+  "id": "yahoo-blindsided",
+  "title": "Yahoo: cast blindsided",
+  "url": "https://www.yahoo.com/entertainment/jim-parsons-blindsided-big-bang-theory-cast-leave-sitcom-170813464.html",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Radloff excerpts on cast reaction."
+ },
+ {
+  "id": "slashfilm-parsons-exit",
+  "title": "SlashFilm: Parsons exit reasons",
+  "url": "https://slashfilm.com/1641285/jim-parsons-the-big-bang-theory-exit-reasons",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Parsons's reasons from Tennant podcast; nothing about unease at holding the show's future."
+ },
+ {
+  "id": "tvline-ending-reactions",
+  "title": "TVLine: cast reactions from new book",
+  "url": "https://tvline.com/lists/big-bang-theory-controversy-show-ending-cast-reaction-new-book/cast-reactions-2/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Radloff excerpts: timeline of telling the cast and reactions."
+ },
+ {
+  "id": "ucla-saltzberg",
+  "title": "UCLA Newsroom: David Saltzberg",
+  "url": "https://newsroom.ucla.edu/magazine/david-saltzberg-big-bang-theory",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 2014 profile: seven seasons, script brackets, guests, Bialik; nothing about evening-before whiteboards."
+ },
+ {
+  "id": "npr-saltzberg",
+  "title": "NPR: the man who gets the science right",
+  "url": "https://www.npr.org/2013/09/23/224404260/the-man-who-gets-the-science-right-on-the-big-bang-theory",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 2013 report: joined 2007, placeholders, whiteboards, sets, the one joke."
+ },
+ {
+  "id": "thewrap-finale",
+  "title": "TheWrap: finale viewership",
+  "url": "https://www.thewrap.com/big-bang-theory-series-finale-is-now-seasons-most-watched-show-not-counting-sports/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 18M overnight, 23.44M live+3 (subtitle says 24.4M), 10 Emmys."
+ },
+ {
+  "id": "cbs-tbbt-finale",
+  "title": "CBS News: finale coverage",
+  "url": "https://www.cbsnews.com/amp/philadelphia/news/big-bang-theory-draws-record-crowd-with-finale",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. AP report: 18.5M live, 279-episode record; no Emmy totals."
+ },
+ {
+  "id": "ucla-tbbt-scholarship",
+  "title": "UCLA: TBBT scholarship fund",
+  "url": "https://newsroom.ucla.edu/releases/the-big-bang-theory-creates-scholarship-fund-for-stem-students-at-ucla",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 2015 endowment only; nothing on the 2019 expansion."
+ },
+ {
+  "id": "ucla-lorre-gift",
+  "title": "UCLA: Lorre 2024 gift",
+  "url": "https://newsroom.ucla.edu/stories/chuck-lorre-25-million-gift-to-empower-low-income-ucla-stem-students",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. 2024 $24.5M pledge; 2019 fellowship expansion; 80 scholars a year."
+ },
+ {
+  "id": "tvline-ys-holland",
+  "title": "TVLine: EP confirms George never cheated",
+  "url": "https://tvline.com/interviews/young-sheldon-dad-cheating-big-bang-theory-explained-1235236135",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Read in full. Holland: George never cheated, Sheldon still believes it; nothing on Lorre's feelings."
+ },
+ {
+  "id": "jetpunk-1417298",
+  "title": "JetPunk: The Ultimate Big Bang Theory Quiz, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1417298/the-ultimate-big-bang-theory-quiz/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "jetpunk-1547175",
+  "title": "JetPunk: Big Bang Theory General Knowledge Quiz, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1547175/big-bang-theory-general-knowledge-quiz/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "jetpunk-1683113",
+  "title": "JetPunk: The Big Bang Theory, answer statistics",
+  "url": "https://www.jetpunk.com/user-quizzes/1683113/the-big-bang-theory/stats",
+  "type": "independent user quiz",
+  "reliability": "low; used only to test the base",
+  "accessed": "2026-12-21",
+  "notes": "Gives the share of players who answered each question correctly."
+ },
+ {
+  "id": "tbbt-guide",
+  "title": "The Big Bang Theory fan site: episode guide",
+  "url": "https://the-big-bang-theory.com/episodeguide/",
+  "type": "fan-run episode guide",
+  "reliability": "medium-high for dates, credits and guest cast",
+  "accessed": "2026-12-21",
+  "notes": "All 279 pages read. Used as a third source for dates, credits, viewers, guest cast and plot."
+ }
+]

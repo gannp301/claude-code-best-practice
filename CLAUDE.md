@@ -44,6 +44,9 @@ Hook events configured in `.claude/settings.json`: PreToolUse, PostToolUse, Post
 
 Special handling: git commits trigger `pretooluse-git-committing` sound.
 
+### Big Bang Theory Knowledge Base
+Before answering or creating anything about The Big Bang Theory, Young Sheldon, or Georgie & Mandy's First Marriage, consult `knowledge/`: read `knowledge/CLAUDE.md` for the rules, then query with `python3 knowledge/tools/kb.py search <words>`. To continue the research, start at `knowledge/NEXT_SESSION.md`.
+
 ## Critical Patterns
 
 ### Subagent Orchestration

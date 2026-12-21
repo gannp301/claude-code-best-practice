@@ -1,0 +1,3128 @@
+[
+ {
+  "id": "S09E01",
+  "season": 9,
+  "episode": 1,
+  "number": 184,
+  "title": "The Matrimonial Momentum",
+  "air_date": "2015-09-21",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Jim Reynolds & Maria Ferrari; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
+  "us_viewers_millions": "18.20",
+  "production_code": "4X7201",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard and Penny marry at a Las Vegas chapel with a webcast, while Sheldon pushes Amy for an answer and insults her during the stream, so she formally breaks up with him. The newlyweds' wedding night collapses when Penny cannot let go of Leonard's kiss with Mandy Chow and learns he still sees Mandy at work, and they sleep in separate apartments.",
+  "secondary": [
+   "The friends gather at Howard and Bernadette's to watch; only Howard and Stuart see the ceremony finish.",
+   "Sheldon phones Mary about returning the family ring; she tells him to keep it.",
+   "Sheldon takes Penny a hot drink, learns she knew Amy was unhappy, and takes the drink back."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "mary-cooper"
+  ],
+  "interactions": [
+   "Sheldon phones Leonard at the chapel to warn him against marrying.",
+   "Sheldon corners Amy at her door hours after their last talk and tries to walk with her.",
+   "Stuart puts a consoling hand on Amy's shoulder and is rebuffed.",
+   "Penny phones Amy to check on her and admits she is in Vegas getting married."
+  ],
+  "relationships": [
+   "Leonard and Penny become husband and wife.",
+   "Amy ends her relationship with Sheldon outright, after he says her fertility has a deadline.",
+   "Penny is reassured when Sheldon says Mandy could do much better than Leonard."
+  ],
+  "emotional": [
+   "Amy is hurt at not being invited to the wedding.",
+   "Sheldon swings from wanting Amy upset to being stunned by the breakup.",
+   "Leonard admits real guilt over the kiss.",
+   "Sheldon briefly considers dating Mandy to hurt Amy."
+  ],
+  "decisions": [
+   "Penny and Leonard go ahead with the elopement.",
+   "Amy stops taking time to think and declares the breakup.",
+   "Sheldon keeps the ring for now, on Mary's advice."
+  ],
+  "science": [
+   "Leonard's vows: their atoms have existed since the universe began over 14 billion years ago."
+  ],
+  "pop_culture": [
+   "Penny's vows quote 'You've Got a Friend in Me' from Toy Story, which Leonard loves.",
+   "Sheldon invokes Marie Curie as an exception among women."
+  ],
+  "running_jokes": [
+   "Sheldon's ritual knock is done verbally because his hands are full with a tray.",
+   "Sheldon offers a hot beverage to someone upset."
+  ],
+  "objects_locations": [
+   "Las Vegas wedding chapel beside a strip club; vibrating coaster pager",
+   "Great-grandmother's engagement ring",
+   "Penny's pink wedding dress",
+   "Howard and Bernadette's living room"
+  ],
+  "continuity": [
+   "Picks up directly from S08E24, recapped in a voice-over by Simon Helberg.",
+   "The Mandy Chow kiss dates to Leonard's North Sea trip two years earlier; Mandy appears in S09E02.",
+   "The ring was introduced in the S08E24 finale.",
+   "Sheldon earlier mentioned the Toy Story song during a friendship break."
+  ],
+  "consequences": [
+   "Shamy breakup runs until later in the season.",
+   "Penny takes the Hofstadter surname (per wiki trivia).",
+   "The Mandy problem drives S09E02."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Recites Toy Story lyrics as her wedding vow because Leonard loves the film",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Wrote cosmology-based wedding vows",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "His engagement ring belonged to his great-grandmother (Mary's grandmother)",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Plays the harp and has paid off her car (per Sheldon)",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "The wedding dress is pink",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Mary says Missy is married, so the ring should stay with him rather than go to his brother's girlfriend",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Marries Penny"
+   },
+   {
+    "character": "penny",
+    "why": "Marries Leonard and gets a surname"
+   },
+   {
+    "character": "sheldon",
+    "why": "Amy formally breaks up with him"
+   },
+   {
+    "character": "amy",
+    "why": "Ends the relationship"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laurie Metcalf as Mary Cooper",
+   "Jim Meskimen as Minister",
+   "Louise Claps as Receptionist"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S09E02",
+  "season": 9,
+  "episode": 2,
+  "number": 185,
+  "title": "The Separation Oscillation",
+  "air_date": "2015-09-28",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Steve Holland & Tara Hernandez; Teleplay: Chuck Lorre & Jim Reynolds & Maria Ferrari",
+  "us_viewers_millions": "15.23",
+  "production_code": "4X7202",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard and Penny try to repair a marriage that is one day old: Leonard speaks to Mandy Chow, who neither remembers nor cares about the kiss and suggests he is sabotaging things. Both admit their fears (he feels unworthy, she fears he will leave her for someone smarter) and reconcile, with Leonard asking on one knee to stay married.",
+  "secondary": [
+   "Sheldon returns Amy's belongings with Penny's bra planted to make her jealous.",
+   "Sheldon records a solo Fun with Flags episode attacking Amy through countries that split, and she demands its removal.",
+   "Howard and Bernadette turn out to have known about the kiss for two years, angering Raj and worrying Bernadette."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "mandy-chow"
+  ],
+  "interactions": [
+   "Leonard dreams Sheldon kisses Penny to even the score and she responds eagerly.",
+   "Raj quarrels with Howard like a spouse for keeping the secret.",
+   "Bernadette reframes Leonard's new confidence: he is with Penny by choice, not for lack of options.",
+   "Leonard overshares to Mandy about Penny, his mother and Sheldon."
+  ],
+  "relationships": [
+   "Leonard and Penny reconcile and consummate the marriage.",
+   "Sheldon and Amy drift further apart, though he reads her anger as proof she still wants him.",
+   "Penny's posse (Penny, Bernadette, Amy) meets to discuss."
+  ],
+  "emotional": [
+   "Amy says every contact from Sheldon reopens the hurt.",
+   "Leonard admits feeling he does not deserve Penny.",
+   "Penny fears losing him to someone more like himself."
+  ],
+  "decisions": [
+   "Leonard and Penny resolve to stop fearing loss and just be together.",
+   "Leonard abandons marriage counselling as too expensive."
+  ],
+  "pop_culture": [
+   "SpongeBob (Howard pun)",
+   "Sonny and Cher as exes who kept working together",
+   "Czechoslovakia's split used as a breakup metaphor"
+  ],
+  "running_jokes": [
+   "Fun with Flags",
+   "Sheldon's triple knock, deliberately cut to one so Amy won't recognise him, then completed on a hall table",
+   "Raj bickering with Howard like a couple"
+  ],
+  "objects_locations": [
+   "Box of Amy's things, including a scarf from an ice-skating outing",
+   "Penny's red bra",
+   "San Francisco trip tickets and hotel",
+   "Caltech cafeteria",
+   "comic book store"
+  ],
+  "continuity": [
+   "Follows S09E01's separate-bedrooms fight.",
+   "Sheldon's trip gift was originally bought for himself and Amy.",
+   "Penny mentioned enjoying San Francisco cable cars in S02E17 (per wiki trivia)."
+  ],
+  "consequences": [
+   "Penny and Leonard's marriage stabilises.",
+   "Sheldon invites himself on the newlyweds' San Francisco trip."
+  ],
+  "contradictions": [
+   "source may be wrong or retcon: a shared ice-skating outing conflicts with Amy earlier saying brittle ankles stop her skating (wiki trivia).",
+   "Wiki trivia notes Sheldon's flag history is wrong: no invasion occurred in the Czechoslovak split."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Believes he does not deserve Penny",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Fears Leonard will leave her for someone smarter",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Gives Leonard and Penny San Francisco tickets and plans to go too",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Dreamed of nursing a baby Sheldon in a cave",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Treats Fun with Flags as the 'baby' he shares with Amy",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Confronts his self-sabotage"
+   },
+   {
+    "character": "penny",
+    "why": "Admits fear of being left"
+   }
+  ],
+  "guest_cast": [
+   "Melissa Tang as Mandy"
+  ]
+ },
+ {
+  "id": "S09E03",
+  "season": 9,
+  "episode": 3,
+  "number": 186,
+  "title": "The Bachelor Party Corrosion",
+  "air_date": "2015-10-05",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Dave Goetsch & Jim Reynolds & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
+  "us_viewers_millions": "15.40",
+  "production_code": "4X7203",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Howard and Raj kidnap Leonard, plus Sheldon, for a belated bachelor weekend to Richard Feynman's Mexican house in Feynman's old van. A flat tyre with a stuck lug nut defeats them; after several science-based attempts, thermite frees the nut and sets the van ablaze.",
+  "secondary": [
+   "Penny hosts a small bachelorette party where she pierces Amy's ears.",
+   "Penny phones her father about the marriage and learns he accidentally killed her pet pig Moondance.",
+   "Amy stalls on telling her mother about the breakup, so Penny tells her everything, and Amy is sent to sit in a closet."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "wyatt"
+  ],
+  "interactions": [
+   "The posse toasts with Amy's anatomically shaped cookies.",
+   "Penny grabs Amy's phone and tells Mrs. Fowler about the breakup, cookies and piercing.",
+   "Sheldon praises Howard's corrosion trick; Howard admits he got it from MythBusters.",
+   "Sheldon and Leonard compare bad nights with Penny on the stairs; Leonard 'wins' for spending a night in Mexico with Sheldon."
+  ],
+  "relationships": [
+   "Leonard still has not really moved out of 4A; he only sleeps at Penny's.",
+   "Penny's family is said to love Leonard."
+  ],
+  "emotional": [
+   "Penny is upset about the pig.",
+   "Wyatt is happy for Penny despite missing the wedding.",
+   "Amy chooses piercing as her one post-breakup change."
+  ],
+  "decisions": [
+   "Penny finally tells her father she married.",
+   "Amy gets her ears pierced, which her mother had forbidden."
+  ],
+  "science": [
+   "Levers (Archimedes)",
+   "percussive shock",
+   "thermal expansion",
+   "accelerated corrosion with electrodes",
+   "thermite from rust and aluminium",
+   "Feynman diagrams painted on the van"
+  ],
+  "pop_culture": [
+   "Batmobile comparison",
+   "Star Trek phasers, Superman, Green Lantern, Hulk",
+   "We Will Rock You",
+   "MythBusters",
+   "EPCOT"
+  ],
+  "running_jokes": [
+   "Amy's strict mother",
+   "Sheldon the reluctant traveller",
+   "Sheldon blames his singing on his eidetic memory"
+  ],
+  "objects_locations": [
+   "Richard Feynman's van",
+   "Feynman's house in Mexico, bought with Nobel money (never reached on screen)",
+   "Wyatt's Nebraska living room",
+   "Penny's closet as substitute 'sin closet'"
+  ],
+  "continuity": [
+   "Wyatt's first appearance since S04E09 (per wiki).",
+   "Compared by the wiki to the failed trip in S06E13.",
+   "The unfinished move to 4B leads into S09E04."
+  ],
+  "consequences": [
+   "Feynman's van burns (story-wise).",
+   "Amy's mother learns of the breakup."
+  ],
+  "contradictions": [
+   "source may be wrong or retcon: wiki says Penny said in an earlier episode (The Proton Transmogrification) her family ate a pet pig, yet she is offended at the idea here.",
+   "Amy says she never had pierced ears though she wore earrings in The Prom Equivalency (possibly clip-ons)."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Had a pet pig named Moondance, killed about a year earlier by Wyatt's tiller attachment and vet euthanasia",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Her sister's water broke as the father-daughter wedding dance began",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Mother locked her in a 'sin closet' as punishment",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Had never had her ears pierced; mother disapproved",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Got a yellow fever shot just to visit EPCOT",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an eidetic memory he blames for his singing",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Learned to change tyres in order to meet women",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Relationship Agreement restricted cosmetic surgery unless it made one look Klingon",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Gets ears pierced and tells her mother about the breakup"
+   },
+   {
+    "character": "penny",
+    "why": "Tells her father she married; learns Moondance died"
+   }
+  ],
+  "guest_cast": [
+   "Keith Carradine as Wyatt"
+  ]
+ },
+ {
+  "id": "S09E04",
+  "season": 9,
+  "episode": 4,
+  "number": 187,
+  "title": "The 2003 Approximation",
+  "air_date": "2015-10-12",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steve Holland & Eric Kaplan; Teleplay: Steven Molaro & Maria Ferrari & Tara Hernandez",
+  "us_viewers_millions": "14.96",
+  "production_code": "4X7204",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard and Penny tell Sheldon they are living together, and he takes it as abandonment. After failing to find a new roommate he resets his life to 2003, before he knew Leonard, Penny or Amy and before emotions; the couple agree to split their nights between apartments.",
+  "secondary": [
+   "Stuart wants free live music at his store, so Raj and Howard form a filk duo, Footprints on the Moon, with a song about Thor versus Indiana Jones.",
+   "The duo breaks up over Emily's criticism and reunites almost at once."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "emily-sweeney"
+  ],
+  "interactions": [
+   "Sheldon seeks comfort from Bernadette, who learns she was seventh choice after others including Mary, Beverly and Meemaw.",
+   "Amy rejects Sheldon's Skype request to be his roommate, then defends him to Bernadette.",
+   "Stuart refuses to leave the Wolowitz house for Sheldon's.",
+   "Sheldon makes Leonard sign papers to stop being his roommate."
+  ],
+  "relationships": [
+   "Leonard and Penny move in together, part-time in each flat.",
+   "Amy still defends Sheldon as brilliant and insightful despite the breakup."
+  ],
+  "emotional": [
+   "Sheldon fears everyone will drift away and that Amy will marry someone better.",
+   "Leonard hesitates and finds unroommating harder than expected."
+  ],
+  "decisions": [
+   "Penny changes her mind and agrees to live in 4A at least half the time.",
+   "Sheldon sets out to revise the Roommate Agreement."
+  ],
+  "science": [
+   "Periodic table joke about argon in a candidate interview"
+  ],
+  "pop_culture": [
+   "The Wizard of Oz",
+   "Pinocchio",
+   "Archie meets Predator comic",
+   "Raiders of the Lost Ark",
+   "Chris Pratt as dream roommate"
+  ],
+  "running_jokes": [
+   "Roommate Agreement",
+   "roommate interviews",
+   "Raj and Howard's band and couple-like spats",
+   "dance-able music complaint"
+  ],
+  "objects_locations": [
+   "Container store bin",
+   "2003 furnishings: two lawn chairs, TV on cinder blocks, cable reel table",
+   "flip phone",
+   "Comic Center of Pasadena",
+   "wine bar"
+  ],
+  "continuity": [
+   "2003 layout recalls S03E22, where Sheldon first met Leonard; the wiki notes the same Flash shirt.",
+   "Amy later becomes Sheldon's roommate in S10E04.",
+   "Reverses S06E15, when Amy wanted to move in and Sheldon refused."
+  ],
+  "consequences": [
+   "Leonard and Penny rotate between apartments.",
+   "Laura Spencer first appears in the opening credits (production note)."
+  ],
+  "contradictions": [
+   "source may be wrong: wiki says Penny 'remains at his place' wording is muddled; the plot means splitting time between both flats."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Sees 2003 as his last 'stable version', before emotions",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has a list of women for comfort: Mary, Beverly and Meemaw rank above Bernadette, who is seventh",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Runs credit checks on roommate candidates",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Given a free choice of dinner, still picks Thai",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Wants to play filk music",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Had saved the band name Footprints on the Moon since middle school",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Lives with Howard and Bernadette and refuses to move",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Regresses to 2003 over fear of abandonment"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laura Spencer as Emily",
+   "Craig Welzbacher as Candidate #1",
+   "Kurt Koehler as Candidate #2",
+   "Arshad Aslam as Candidate #3"
+  ]
+ },
+ {
+  "id": "S09E05",
+  "season": 9,
+  "episode": 5,
+  "number": 188,
+  "title": "The Perspiration Implementation",
+  "air_date": "2015-10-19",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Maria Ferrari; Teleplay: Steven Molaro & Jim Reynolds & Saladin K. Patterson",
+  "us_viewers_millions": "14.68",
+  "production_code": "4X7205",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "The men try to get fit by joining Barry Kripke's fencing club, where Kripke learns Amy is single and Sheldon challenges him to a duel three years hence. Urged to move on, a tipsy Sheldon asks women out at a sports bar and is rejected, while Amy turns down both Stuart and Kripke.",
+  "secondary": [
+   "Howard builds a rig that fakes miles on the Fitbit Bernadette gave him.",
+   "The women help Stuart attract female customers and conclude the problem is Stuart himself.",
+   "Sheldon and Amy meet on the stairs and awkwardly swap news about moving on."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "barry-kripke"
+  ],
+  "interactions": [
+   "Sheldon slaps Leonard with a glove for saying Amy will date.",
+   "Stuart misreads Amy's sympathy as a cue to ask her out.",
+   "Kripke sends Amy a nude photo with his invitation.",
+   "Bernadette catches Howard with a 174-mile day."
+  ],
+  "relationships": [
+   "Amy is hurt to hear Sheldon is trying to date.",
+   "Sheldon is jealous of Kripke."
+  ],
+  "emotional": [
+   "Stuart admits he expected to be married or partnered by now and grows more desperate alone.",
+   "Amy relates, having hidden loneliness before meeting Penny and Bernadette."
+  ],
+  "decisions": [
+   "The group takes up fencing.",
+   "Amy refuses both suitors."
+  ],
+  "science": [
+   "A study claiming that merely thinking about exercise has physical benefits"
+  ],
+  "pop_culture": [
+   "The Princess Bride and Inigo Montoya",
+   "Puss in Boots",
+   "Star Wars",
+   "Game of Thrones",
+   "Pokémon's Ash and Pikachu",
+   "Barnum and Bailey"
+  ],
+  "running_jokes": [
+   "Stuart's creepiness",
+   "Sheldon and Human Resources",
+   "Sheldon's fear of clowns",
+   "Kripke as obstacle"
+  ],
+  "objects_locations": [
+   "Howard's lab and Fitbit-spinning device",
+   "university gym",
+   "breast-feeding area and camera at the comic store",
+   "sports bar"
+  ],
+  "continuity": [
+   "Kripke asked here; Sheldon's jealousy recalls S08E15.",
+   "Stuart once dated Amy in S05E10.",
+   "Amy's hurt sets up her dating in S09E06."
+  ],
+  "consequences": [
+   "Amy starts to believe Sheldon is moving on, prompting her to try a dating app."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Is drunk after three sips of beer",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Coulrophobia: Emily's red hair and pale skin remind him of a clown",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Built a device to fake Fitbit miles",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Once twisted an ankle playing Scrabble",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Always wanted to be a swashbuckler",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "barry-kripke",
+    "fact": "Runs the university fencing club",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "stuart",
+    "why": "Confesses deep loneliness"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "John Ross Bowie as Barry Kripke",
+   "Megan Heyn as Natalie",
+   "Patrika Darbo as Grace",
+   "Rebecca Ann Johnson as Attractive Red Head"
+  ]
+ },
+ {
+  "id": "S09E06",
+  "season": 9,
+  "episode": 6,
+  "number": 189,
+  "title": "The Helium Insufficiency",
+  "air_date": "2015-10-26",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Maria Ferrari & Anthony Del Broccolo; Teleplay: Steven Molaro & Eric Kaplan & Jim Reynolds",
+  "us_viewers_millions": "16.32",
+  "production_code": "4X7207",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Swedish physicists are about to test Sheldon and Leonard's superfluid vortex theory, so the pair need liquid helium at once. Refused by Kripke, they buy it from Howard's black-market contact Kenny, panic that it is government property, pay him to take it back, then buy it again after Kripke demands authorship for his.",
+  "secondary": [
+   "Stuart has had dates through a location app; the friends install it on Amy's phone and judge men on the TV.",
+   "Amy turns out to have already had coffee dates with three men, including Dave Gibbs, who texts her."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "barry-kripke",
+   "kenneth-fitzgerald"
+  ],
+  "interactions": [
+   "Sheldon softens bad news with compliments and demands Leonard do the same.",
+   "Sheldon's hypothetical about reporting Kenny nearly kills the deal; Leonard recovers it by explaining their theory.",
+   "The group swipes through men for Amy against her wishes.",
+   "Kenny watches Ernest Goes to Jail with Sheldon and Leonard."
+  ],
+  "relationships": [
+   "Amy is quietly dating.",
+   "Sheldon and Leonard cooperate as research partners."
+  ],
+  "emotional": [
+   "Amy finds dating new and strange and takes it slowly.",
+   "Sheldon fears prison."
+  ],
+  "decisions": [
+   "The pair spend grant money on illicit helium.",
+   "They reject Kripke's co-authorship demand and repurchase from Kenny."
+  ],
+  "science": [
+   "Superfluid vortex theory of space-time",
+   "liquid helium shortage",
+   "electron microscope funding"
+  ],
+  "pop_culture": [
+   "Ernest Goes to Jail",
+   "Harvey (tank disguised as 'Uncle Harvey')",
+   "Katy Perry",
+   "Picasso"
+  ],
+  "running_jokes": [
+   "Softening the blow",
+   "semantic quibbles (stalemate, impasse, Mexican standoff)",
+   "Howard 'knows a guy'",
+   "drinking game over app photos"
+  ],
+  "objects_locations": [
+   "Leonard's lab",
+   "parking garage with Kenny's white van",
+   "helium tank in coat and hat",
+   "Howard and Bernadette's TV"
+  ],
+  "continuity": [
+   "The theory dates to S08E14.",
+   "Kripke controlled a shared resource before in S02E13.",
+   "Dave's story continues in S09E07 and S09E08."
+  ],
+  "consequences": [
+   "The pair end up paying Kenny three times.",
+   "Amy's dating becomes public."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Uses the alias Skippy Cavanaugh and claims to be a lovelorn wedding planner",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Avoids night shopping after a 2009 oat bran trip",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Ernest Goes to Jail is the only prison film he has seen and it frightened him",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Loves Swedish meatballs",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Appears to invent an Einstein quote to persuade Sheldon",
+    "class": "INFERRED"
+   },
+   {
+    "character": "amy",
+    "fact": "Has had three coffee dates since the breakup",
+    "class": "CONFIRMED"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "John Ross Bowie as Barry Kripke",
+   "Michael Rapaport as Kenny",
+   "Elena Campbell-Martinez as Maria"
+  ]
+ },
+ {
+  "id": "S09E07",
+  "season": 9,
+  "episode": 7,
+  "number": 190,
+  "title": "The Spock Resonance",
+  "air_date": "2015-11-05",
+  "director": "Nikki Lorre",
+  "writer": "Story: Chuck Lorre & Jim Reynolds & Tara Hernandez; Teleplay: Steven Molaro & Steve Holland & Jeremy Howe",
+  "us_viewers_millions": "14.81",
+  "production_code": "4X7206",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Wil Wheaton and Adam Nimoy interview Sheldon for a Spock documentary. Displaying his treasures, he reveals a family engagement ring he meant to give Amy, denies being hurt, then erupts and resolves to propose, only to see her kiss Dave goodnight and walk away crushed.",
+  "secondary": [
+   "Bernadette wants to redecorate Howard's childhood home; he resists because of his mother.",
+   "Mike Rostenkowski asks Howard why he doesn't want children, exposing that Bernadette is the reluctant one; Howard vows to be a present father and she agrees to think about it."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "wil-wheaton",
+   "mike-rostenkowski",
+   "david-gibbs"
+  ],
+  "interactions": [
+   "Penny argues Spock was half human and had feelings, like Sheldon.",
+   "Raj switches sides on the wall as soon as Mike challenges him.",
+   "Raj suggests Howard is like the child Bernadette fears raising.",
+   "Leonard learns of hidden safes and an Aquaman camera."
+  ],
+  "relationships": [
+   "Sheldon still wants to marry Amy.",
+   "Amy is now kissing Dave.",
+   "Howard and Bernadette reopen the question of children."
+  ],
+  "emotional": [
+   "Sheldon insists he feels nothing while shouting.",
+   "Howard's wish to be a father is rooted in being abandoned by his own.",
+   "Sheldon leaves Amy's street devastated and calls Spock's ideal a lie."
+  ],
+  "decisions": [
+   "Sheldon decides to propose, then abandons it on seeing the kiss.",
+   "Bernadette agrees to seriously consider a baby.",
+   "Howard promises to help more and be a good father."
+  ],
+  "pop_culture": [
+   "Star Trek: 'The Galileo Seven' and 'Where No Man Has Gone Before'",
+   "For the Love of Spock documentary",
+   "Indiana Jones",
+   "Vulcan nerve pinch and the phrase 'Ponfo mirann'"
+  ],
+  "running_jokes": [
+   "Sheldon mocks Leonard for his own unfunny 'Spockumentary' joke",
+   "Howard crawling under the house",
+   "Raj meddling"
+  ],
+  "objects_locations": [
+   "Family engagement ring",
+   "Leonard Nimoy napkin with his DNA",
+   "wall safe and floor safe",
+   "Aquaman statue hiding a camera",
+   "lock box with passport, will, miniature Wheaton figure",
+   "crawl space",
+   "Amy's apartment building"
+  ],
+  "continuity": [
+   "The signed napkin was Penny's Christmas gift in S02E11.",
+   "Ring revealed to the friends; introduced in S08E24.",
+   "Bernadette's reluctance about children goes back to S05E12.",
+   "Aquaman statue bought in S07E02 (wiki disputes Sheldon's 2012 date)."
+  ],
+  "consequences": [
+   "Sheldon's outburst is filmed for the documentary.",
+   "Sheldon gives up on proposing for now; Howard and Bernadette start renovating."
+  ],
+  "contradictions": [
+   "source may be wrong or goof: Sheldon dates the Aquaman camera to 2012, but the wiki says the statue was bought in S07E02 (2013)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "First saw Spock in 'The Galileo Seven' after which his brother sat on his head",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "At eight gave Billy Sparks a nerve pinch and the boy broke his collarbone",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Replaced 'What would Jesus do' with 'What would Spock do'",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Keeps a floor safe and wall safe, installed partly because Penny ate his Pop-Tart",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Makes bologna sandwiches as his mother did after his father left",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Wants to be a responsible father because his own left",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Is the partner hesitant about children; dislikes the house's decor",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Admits the breakup hurts and nearly proposes"
+   },
+   {
+    "character": "howard",
+    "why": "Declares he wants children"
+   }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Casey Sander as Mr. Rostenkowski",
+   "Adam Nimoy as Himself",
+   "Stephen Merchant as Dave"
+  ]
+ },
+ {
+  "id": "S09E08",
+  "season": 9,
+  "episode": 8,
+  "number": 191,
+  "title": "The Mystery Date Observation",
+  "air_date": "2015-11-12",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Eric Kaplan & Jim Reynolds; Teleplay: Chuck Lorre & Steve Holland & Tara Hernandez",
+  "us_viewers_millions": "14.92",
+  "production_code": "4X7208",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Amy dates Dave Gibbs, who turns out to be a fan of Sheldon and questions her about him all evening, while Bernadette and Penny spy with a reluctant Leonard. Bernadette backs into Dave's car, and Amy ends things. Sheldon has Howard and Raj post a puzzle challenge for a new girlfriend and shuts out the one winner for arriving seconds late.",
+  "secondary": [
+   "Leonard spoils Sheldon with French toast sticks plus oatmeal while he mopes.",
+   "Vanessa Bennet, who shares his interests, arrives just after the deadline."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "david-gibbs"
+  ],
+  "interactions": [
+   "Sheldon recruits Howard and Raj because they found him Amy.",
+   "Dave is starstruck by Leonard too.",
+   "Bernadette shows off military-grade surveillance habits.",
+   "Sheldon and Vanessa speak Klingon and Sanskrit."
+  ],
+  "relationships": [
+   "Amy drops Dave for his fixation on Sheldon.",
+   "Sheldon tries, half-heartedly, to replace Amy."
+  ],
+  "emotional": [
+   "Sheldon likens his time with Amy to gum that lost its flavour.",
+   "Amy is exasperated that she cannot escape Sheldon."
+  ],
+  "decisions": [
+   "Sheldon rejects Vanessa for lateness and for finding a physics symposium boring.",
+   "Amy ends things with Dave in her car."
+  ],
+  "science": [
+   "Atomic spectroscopy symposium",
+   "Sheldon's research paper took him 90 minutes"
+  ],
+  "pop_culture": [
+   "Daredevil",
+   "Doctor Who",
+   "Craigslist",
+   "Jennifer Lawrence and The Hunger Games",
+   "Juicy Stripe gum",
+   "Mystery Date board game (title)"
+  ],
+  "running_jokes": [
+   "Sheldon's Klingon and flags",
+   "Oatmeal day",
+   "Penny calling Leonard a weird little guy"
+  ],
+  "objects_locations": [
+   "Italian restaurant",
+   "Bernadette's car with spy gear",
+   "bottle for Leonard's bathroom break",
+   "Craigslist puzzle ad"
+  ],
+  "continuity": [
+   "Dave was introduced via S09E06 and S09E07.",
+   "Lio Tipton earlier played a model in S02E07 (casting).",
+   "Raj and Howard matched Sheldon online before (The Lunar Excitation)."
+  ],
+  "consequences": [
+   "Amy's first Dave relationship stalls (she contacts him again in S09E10)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Lists a crow following him home among his troubles",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Disliked The Hunger Games",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Kept tabs on boyfriends with surveillance equipment",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "david-gibbs",
+    "fact": "British, divorced after his wife left for a French pastry chef; admires Sheldon's work",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she got rid of her high heels after marrying Leonard",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Ends it with Dave"
+   }
+  ],
+  "guest_cast": [
+   "Stephen Merchant as Dave",
+   "Analeigh Tipton as Vanessa"
+  ]
+ },
+ {
+  "id": "S09E09",
+  "season": 9,
+  "episode": 9,
+  "number": 192,
+  "title": "The Platonic Permutation",
+  "air_date": "2015-11-19",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Jim Reynolds & Jeremy Howe & Tara Hernandez; Teleplay: Steve Holland & Maria Ferrari & Adam Faberman",
+  "us_viewers_millions": "15.19",
+  "production_code": "4X7209",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Thanksgiving: Sheldon offers Amy his aquarium dinner tickets and they go together as friends. She later says she is ready to be his girlfriend again, and he declines, saying getting over her was too hard; she agrees while fighting tears.",
+  "secondary": [
+   "Howard is roped into volunteering at a soup kitchen with Bernadette, Raj and Emily, gets stuck washing dishes and meets Elon Musk.",
+   "Leonard shows off facts about Penny, reveals he read her journal and atones by dancing in her orange lingerie just as the others walk in."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "emily-sweeney",
+   "elon-musk"
+  ],
+  "interactions": [
+   "Siri on Raj's phone answers only Raj, so Howard imitates his voice.",
+   "Sheldon asks Amy whether she has slept with any of her dates; she says none.",
+   "Sheldon teaches Amy the game Food, Friend, Fight.",
+   "Howard and Musk bond over SpaceX and Mars and share pie."
+  ],
+  "relationships": [
+   "Sheldon and Amy recover an easy friendship.",
+   "Amy wants to reunite; Sheldon says friends only.",
+   "Penny and Leonard host their first Thanksgiving as a married couple."
+  ],
+  "emotional": [
+   "Each wants the other to be happy.",
+   "Amy hides her hurt.",
+   "Penny is upset about the journal."
+  ],
+  "decisions": [
+   "Sheldon turns Amy down.",
+   "Leonard offers a self-humiliating penance."
+  ],
+  "science": [
+   "Sheldon is working on black hole thermodynamics and accretion flows (per wiki)"
+  ],
+  "pop_culture": [
+   "Oliver!",
+   "Elon Musk, Tesla and SpaceX",
+   "Spice Girls, NSYNC, Backstreet Boys",
+   "Star Wars anticipation",
+   "SpongeBob"
+  ],
+  "running_jokes": [
+   "Sheldon's prepared conversation topics",
+   "Howard's Raj-imitation",
+   "Leonard's voice rising when he lies",
+   "fish facts"
+  ],
+  "objects_locations": [
+   "Aquarium Thanksgiving buffet (out of pilgrim hats)",
+   "soup kitchen",
+   "Penny's journal",
+   "Penny's orange lingerie from Valentine's Day",
+   "Leonard's iPad with his birthday as password",
+   "Amy's car"
+  ],
+  "continuity": [
+   "Penny threw Leonard a birthday party in S01E16 yet here does not know the date.",
+   "Reunion attempt leads to S09E10, where Sheldon reverses himself."
+  ],
+  "consequences": [
+   "Amy moves on to contacting Dave again."
+  ],
+  "contradictions": [
+   "Penny fails to know Leonard's birthday although she organised his party in S01E16 (wiki trivia)."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Birthday is December 2",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Grew up on Perkins Street",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Childhood dog was named Pepper",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Favourite Spice Girl was Baby; favourite NSYNC member Justin",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Dislikes the word 'moist' (written in her journal)",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Keeps a journal",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Keeps an online journal",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Meets Elon Musk and hopes to go to Mars",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Had six dates with three men and slept with none",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Has an aunt in Bakersfield",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Refuses to get back with Amy"
+   },
+   {
+    "character": "amy",
+    "why": "Asks to reunite and is rejected"
+   }
+  ],
+  "guest_cast": [
+   "Elon Musk as Himself",
+   "Wayne Wilderson as Travis"
+  ]
+ },
+ {
+  "id": "S09E10",
+  "season": 9,
+  "episode": 10,
+  "number": 193,
+  "title": "The Earworm Reverberation",
+  "air_date": "2015-12-10",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Jim Reynolds & Saladin K. Patterson; Teleplay: Steven Molaro & Steve Holland & Jeremy Howe",
+  "us_viewers_millions": "15.27",
+  "production_code": "4X7210",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon cannot place a tune he keeps humming and fears he is going mad despite his eidetic memory. After two days he identifies the Beach Boys' 'Darlin'', realises it is about how Amy improved him, interrupts her date with Dave and declares his love; they reunite and kiss.",
+  "secondary": [
+   "Sheldon records instructions for his future insane self.",
+   "Howard and Raj find a fan of their band, Trent Monaco, trail him to a coffee shop and flee when they see him eat a booger."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "david-gibbs",
+   "trent-monaco"
+  ],
+  "interactions": [
+   "Penny confiscates Sheldon's piano keyboard at night; he switches to a tuba.",
+   "Amy asks Dave for another try and they apologise to each other.",
+   "Dave translates Sheldon's speech and urges him to kiss her.",
+   "Bernadette warns Amy about sleeping with a very tall man.",
+   "Dave kisses Amy, who pulls back; they are about to try again when Sheldon knocks."
+  ],
+  "relationships": [
+   "Sheldon and Amy reunite, both saying 'I love you'.",
+   "Dave leaves graciously, still hoping to talk physics with Sheldon."
+  ],
+  "emotional": [
+   "Sheldon recognises that Amy softened and completed him.",
+   "Amy, stunned, wants to hear more."
+  ],
+  "decisions": [
+   "Sheldon goes to Amy and asks to be her boyfriend again.",
+   "Amy takes him back mid-date."
+  ],
+  "science": [
+   "Surface tension of domain walls of a quantum gyroscope and ultraviolet divergence",
+   "earworms"
+  ],
+  "pop_culture": [
+   "The Beach Boys' 'Darlin''",
+   "Rock and Roll Hall of Fame",
+   "Van Gogh, Pollock, Bobby Fischer, Brian Wilson",
+   "Leonard Nimoy"
+  ],
+  "running_jokes": [
+   "Sheldon fears madness and public nudity (going barefoot)",
+   "Sheldon's spot",
+   "Footprints on the Moon",
+   "dryer sheets and lint trap endearments"
+  ],
+  "objects_locations": [
+   "Sheldon's keyboard and tuba",
+   "video diary",
+   "coffee shop",
+   "Amy's model train",
+   "Amy's apartment"
+  ],
+  "continuity": [
+   "Echoes S05E10, when Sheldon interrupted Amy's date with Stuart and asked her to be his girlfriend (per wiki).",
+   "Reverses his refusal in S09E09.",
+   "Band from S09E04."
+  ],
+  "consequences": [
+   "The breakup arc ends.",
+   "Last appearance of Dave (per wiki)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Says the ideal thermostat setting is 72 degrees",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an eidetic memory, so an unknown tune alarms him",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Claims not to like the Beach Boys because of the word 'beach'",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Plays piano and owns a tuba",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Calls Leonard his best friend, trusted with his life",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First mutual face-to-face love declaration and reunion"
+   },
+   {
+    "character": "amy",
+    "why": "Reunites with Sheldon"
+   }
+  ],
+  "guest_cast": [
+   "Stephen Merchant as Dave",
+   "Yoshi Barrigas as Trent"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S09E11",
+  "season": 9,
+  "episode": 11,
+  "number": 194,
+  "title": "The Opening Night Excitation",
+  "air_date": "2015-12-17",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Eric Kaplan & Tara Hernandez; Teleplay: Steve Holland & Jim Reynolds & Maria Ferrari",
+  "us_viewers_millions": "17.23",
+  "production_code": "4X7211",
+  "status": "full",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "The men get opening-night tickets to Star Wars: The Force Awakens, which falls on Amy's birthday. A Jedi-robed ghost of Arthur Jeffries persuades Sheldon to choose Amy, and he decides to offer her intimacy; they have sex for the first time and both enjoy it, while the guys see the film with Wil Wheaton.",
+  "secondary": [
+   "Penny and Bernadette help Sheldon pick a present and warn Amy, who rushes off for a wax.",
+   "Wheaton attends in a Spock costume and enjoys being booed.",
+   "With Sheldon out, the guys consider giving his ticket to Stuart, reject the idea and invite Wil Wheaton instead."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "arthur-jeffries",
+   "wil-wheaton"
+  ],
+  "interactions": [
+   "Sheldon prays for tickets while affirming he denies God.",
+   "Arthur advises Sheldon twice.",
+   "Sheldon offers his ticket, snatches it back from Leonard and gives it to Raj.",
+   "Penny coaches Sheldon on what women like."
+  ],
+  "relationships": [
+   "Sheldon and Amy consummate their relationship.",
+   "Penny, Bernadette and Amy share the news."
+  ],
+  "emotional": [
+   "Both Sheldon and Amy are nervous.",
+   "The men's daze after the film mirrors the couple's afterglow."
+  ],
+  "decisions": [
+   "Sheldon gives up opening night.",
+   "He plans to make intimacy Amy's gift and seeks her verbal consent."
+  ],
+  "pop_culture": [
+   "Star Wars: The Force Awakens",
+   "opening crawl parody",
+   "Jar Jar Binks",
+   "Steel Magnolias joke",
+   "The Bob Newhart Show nod",
+   "Super Mario Bros. music",
+   "Mean Girls"
+  ],
+  "running_jokes": [
+   "Arthur Jeffries as Sheldon's ghost mentor",
+   "Sheldon's triple knock ('Birthday girl', Bernadette)",
+   "'Bazinga'",
+   "Wheaton as antagonist-turned-friend"
+  ],
+  "objects_locations": [
+   "Star Wars ticket",
+   "movie theatre",
+   "Amy's candlelit apartment",
+   "comic book store",
+   "Penny's broken wine glass"
+  ],
+  "continuity": [
+   "Arthur last appeared in S07E22 after dying.",
+   "Sheldon's fear of birds (and now sheep) despite S05E09."
+  ],
+  "consequences": [
+   "Sheldon agrees to repeat it on Amy's next birthday (followed up in later seasons)."
+  ],
+  "contradictions": [
+   "Sheldon's bird-fear remark seems to ignore that he got over it in S05E09 (wiki calls it an error)."
+  ],
+  "character_info": [
+   {
+    "character": "amy",
+    "fact": "Birthday is December 17, the film's opening day",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Knits her own sweaters; a wool festival was a gift option",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Plays harp; playing with the LA Philharmonic was a gift idea",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he fears sheep even more than birds",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Loses his virginity to Amy",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Loses her virginity to Sheldon",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "wil-wheaton",
+    "fact": "Attends the Star Wars premiere in Star Trek dress",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First sexual intimacy"
+   },
+   {
+    "character": "amy",
+    "why": "First sexual intimacy, on her birthday"
+   }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Wil Wheaton as Himself",
+   "Jeff Witzke as Movie Goer (O.S.)"
+  ],
+  "reviewed": "2026-12-21"
+ },
+ {
+  "id": "S09E12",
+  "season": 9,
+  "episode": 12,
+  "number": 195,
+  "title": "The Sales Call Sublimation",
+  "air_date": "2016-01-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steve Holland & Jim Reynolds & Saladin K. Patterson; Teleplay: Steven Molaro & Maria Ferrari & Anthony Del Broccolo",
+  "us_viewers_millions": "15.85",
+  "production_code": "4X7212",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny cannot get a pitch with psychiatrist Dr. Gallo, so Leonard poses as a patient and finds someone who finally validates him about his mother. Penny then talks with Gallo herself, is pushed to see she is mothering Leonard, and comes away with a prescription.",
+  "secondary": [
+   "With Amy at a conference, Sheldon joins Raj's planet search, finds an asteroid and gets it named for Amy by promising to name all their children Rajesh.",
+   "Stuart moves out of the Wolowitz house; Howard and Bernadette miss him while he secretly watches them sleep."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "dr-gallo"
+  ],
+  "interactions": [
+   "Sheldon and Amy video chat over the weekend.",
+   "Raj and Sheldon argue over names (Chicken fingers, Kooper, initials).",
+   "Leonard suggests naming the asteroid for their girlfriends."
+  ],
+  "relationships": [
+   "Penny questions whether Leonard married a second mother.",
+   "Sheldon and Amy miss each other.",
+   "Howard and Bernadette grow unexpectedly attached to Stuart."
+  ],
+  "emotional": [
+   "Leonard is elated to be believed about his childhood.",
+   "Penny admits anxiety and that talking helped."
+  ],
+  "decisions": [
+   "Raj accepts Sheldon's children-naming trade.",
+   "Stuart finds his own apartment."
+  ],
+  "science": [
+   "Searching for trans-Neptunian objects and dwarf planets",
+   "asteroid discovery",
+   "neurobiology conference"
+  ],
+  "pop_culture": [
+   "Who-Con",
+   "stuffed Wookiee",
+   "Uranus naming joke"
+  ],
+  "running_jokes": [
+   "'Sheld-on / Sheld-off' weekend",
+   "Sheldon asks for a fudgsicle reward",
+   "Beverly's parenting",
+   "Stuart's creepiness"
+  ],
+  "objects_locations": [
+   "Raj's telescope lab",
+   "Dr. Gallo's office",
+   "Wolowitz house",
+   "Stuart's packed car and stuffed bear"
+  ],
+  "continuity": [
+   "Stuart had lived there about two years since moving in with Howard's mother.",
+   "Renovation follows S09E07."
+  ],
+  "consequences": [
+   "Stuart temporarily leaves the house.",
+   "An asteroid is to be named for Amy."
+  ],
+  "contradictions": [
+   "source may be wrong: wiki says Herschel did not give Uranus its name, contrary to Sheldon.",
+   "Penny calls herself formerly a pretty good actress, unlike earlier self-criticism (wiki trivia)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "As a child found who was taking register money within ten minutes: his father, who was fired",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Sends Beverly a card and gift on his own birthday because she claims it as her achievement",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Fines Penny for using too much toilet paper",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Works in pharmaceutical sales, pitching anxiety medicine",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Likes chicken fingers, as does Sheldon",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Keeps a stuffed Wookiee in the bedroom",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Feels heard about his upbringing"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Jane Kaczmarek as Dr. Gallo"
+  ]
+ },
+ {
+  "id": "S09E13",
+  "season": 9,
+  "episode": 13,
+  "number": 196,
+  "title": "The Empathy Optimization",
+  "air_date": "2016-01-14",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Dave Goetsch; Teleplay: Steven Molaro & Steve Holland & Saladin K. Patterson",
+  "us_viewers_millions": "15.75",
+  "production_code": "4X7213",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Recovered from a flu during which he was vile to everyone, Sheldon learns the others plan a Sheldon-free Vegas trip on a party bus. Amy coaches him in empathy, and he tours apologising, but an insult to dermatologists causes a Raj-Emily fight; he stays home, then turns up on the bus to make amends.",
+  "secondary": [
+   "Flashbacks show Sheldon's sickbed rudeness to Penny, Bernadette, Raj, Emily and Leonard.",
+   "Amy admits she extended her Detroit conference to avoid sick Sheldon."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "emily-sweeney"
+  ],
+  "interactions": [
+   "Sheldon hands out apology T-shirts and offers pan-flute music.",
+   "He apologises to Penny while she showers.",
+   "Sheldon praises Emily and says she can do better than Raj, which wins her over.",
+   "The group relents and invites Sheldon and Stuart."
+  ],
+  "relationships": [
+   "Raj and Emily quarrel because he did not defend her, then patch up.",
+   "Amy and Sheldon manage the relationship by phone."
+  ],
+  "emotional": [
+   "Sheldon genuinely feels bad for how he treated Leonard."
+  ],
+  "decisions": [
+   "Sheldon gives up the trip to show remorse, then returns to apologise."
+  ],
+  "science": [
+   "Dermatology (Sheldon disputes it is real medicine)"
+  ],
+  "pop_culture": [
+   "Superman, Batman, Iron Man, Ben Affleck, Leonardo DiCaprio",
+   "Brenda Lee's 'I'm Sorry'",
+   "Disco Inferno"
+  ],
+  "running_jokes": [
+   "Sheldon as a terrible patient",
+   "Stuart's antidepressants",
+   "stripper pole",
+   "'Sheldon Cooper Apology Tour'"
+  ],
+  "objects_locations": [
+   "Party bus to Las Vegas",
+   "apology T-shirts",
+   "nose plugs",
+   "comic book store"
+  ],
+  "continuity": [
+   "Sheldon was also sick in S01E11 (where Penny rubbed VapoRub), S03E15 and S05E06."
+  ],
+  "consequences": [
+   "Sheldon ends up on the Vegas trip with Stuart."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Believes illness excuses rudeness",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is upset by chicken-and-stars soup instead of chicken noodle",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Calls Vegas Atlantic City without the taffy",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Takes many antidepressants",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "emily-sweeney",
+    "fact": "Dermatologist sensitive about not being seen as a real doctor",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Learns to apologise with empathy"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laura Spencer as Emily"
+  ]
+ },
+ {
+  "id": "S09E14",
+  "season": 9,
+  "episode": 14,
+  "number": 197,
+  "title": "The Meemaw Materialization",
+  "air_date": "2016-02-04",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Jim Reynolds & Maria Ferrari; Teleplay: Steven Molaro & Steve Holland & Tara Hernandez",
+  "us_viewers_millions": "15.29",
+  "production_code": "4X7214",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Meemaw visits Pasadena to size up Amy, whom she dislikes for hurting Sheldon, and lets slip that he has an engagement ring. Sheldon defends Amy, saying they make each other better as Meemaw did Pop-Pop, and Meemaw agrees not to stand in the way; Sheldon tells an eager Amy to slow down.",
+  "secondary": [
+   "At the comic book store, bartender and screenwriter Claire joins Howard and Raj's Frozen argument and asks Raj for science help on her script; he eventually admits to having a girlfriend but keeps meeting her and daydreams about a family with her."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "meemaw",
+   "claire"
+  ],
+  "interactions": [
+   "Sheldon makes Leonard call her Constance and apologise.",
+   "Meemaw and Amy trade open insults, then talk privately.",
+   "Howard and Bernadette warn Raj that meeting Claire could upset Emily."
+  ],
+  "relationships": [
+   "Amy learns Sheldon planned to propose.",
+   "Meemaw grudgingly accepts Amy.",
+   "Raj drifts emotionally from Emily."
+  ],
+  "emotional": [
+   "Meemaw's hostility is protective: the breakup hurt Sheldon deeply.",
+   "Amy is thrilled by the ring news."
+  ],
+  "decisions": [
+   "Meemaw will not block the relationship.",
+   "Sheldon will not propose yet.",
+   "Raj agrees to coffee with Claire without telling Emily."
+  ],
+  "science": [
+   "Raj offered as astrophysics adviser for an animated sci-fi film"
+  ],
+  "pop_culture": [
+   "Frozen",
+   "Spider-Man joke about tissues up sleeves",
+   "Calvin Klein"
+  ],
+  "running_jokes": [
+   "'Moonpie' nickname",
+   "Sheldon's spot",
+   "Meemaw's whiskey",
+   "broken elevator stairs"
+  ],
+  "objects_locations": [
+   "Letter scented with roses, Ben-Gay and foot powder",
+   "train set gift",
+   "family engagement ring",
+   "remodelled Wolowitz kitchen (first seen, per wiki)",
+   "airport"
+  ],
+  "continuity": [
+   "Penny and Leonard learned 'Moonpie' in S02E17.",
+   "June Squibb plays Meemaw here; Annie Potts in all later (past-set) appearances.",
+   "Ring from S08E24 and S09E07."
+  ],
+  "consequences": [
+   "Amy now knows about the ring."
+  ],
+  "contradictions": [
+   "Meemaw calls it her ring here; S09E01 sources describe it as Sheldon's great-grandmother's ring."
+  ],
+  "character_info": [
+   {
+    "character": "meemaw",
+    "fact": "Drinks tall glasses of whiskey, not wine",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "meemaw",
+    "fact": "Found Pop-Pop stubborn and egotistical yet improved him",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Knows mail jurisdiction trivia",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he improved by watching his grandparents' marriage",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Meemaw brought him a train set",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "claire",
+    "fact": "Screenwriter and bartender, a month from living in her car",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Learns of the ring and wins Meemaw over"
+   },
+   {
+    "character": "sheldon",
+    "why": "Defends Amy to Meemaw"
+   }
+  ],
+  "guest_cast": [
+   "June Squibb as Meemaw",
+   "Alessandra Torresani as Claire"
+  ]
+ },
+ {
+  "id": "S09E15",
+  "season": 9,
+  "episode": 15,
+  "number": 198,
+  "title": "The Valentino Submergence",
+  "air_date": "2016-02-11",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Jim Reynolds & Tara Hernandez; Teleplay: Steve Holland & Eric Kaplan & Jeremy Howe",
+  "us_viewers_millions": "16.25",
+  "production_code": "4X7215",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "On Valentine's Day, Raj breaks up with Emily to pursue Claire, who has just gone back to her boyfriend, and Emily will not take him back. Sheldon and Amy host a live Fun with Flags that turns into a relationship advice show, and Sheldon admits their breakup made them stronger.",
+  "secondary": [
+   "Penny is called 'ma'am' while waiting for a table and, with Leonard, tries to feel young.",
+   "Howard and Bernadette rescue a rabbit from their new hot tub and name it Valentino; it bites Howard, and Bernadette secretly reveals to the rabbit that she is pregnant."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "claire",
+   "emily-sweeney",
+   "barry-kripke"
+  ],
+  "interactions": [
+   "Penny coaches Raj on breaking up.",
+   "Raj and Barry Kripke phone the flag show about loneliness.",
+   "Leonard drops a twenty trying to bribe the maitre d'.",
+   "Leonard and Penny burst into the broadcast dressed as cupids."
+  ],
+  "relationships": [
+   "Raj and Emily break up.",
+   "Sheldon and Amy affirm a stronger bond.",
+   "Bernadette is pregnant (Howard not yet told)."
+  ],
+  "emotional": [
+   "Raj sobs on Penny.",
+   "Sheldon admits he suffered in the breakup.",
+   "Penny feels her youth slipping."
+  ],
+  "decisions": [
+   "Bernadette delays telling Howard.",
+   "Howard goes to the ER for rabies.",
+   "Sheldon renames the show to include Amy."
+  ],
+  "science": [
+   "Rabies risk and testing in rabbits",
+   "Sheldon on pain as evolutionary information"
+  ],
+  "pop_culture": [
+   "Moulin Rouge sing-along",
+   "The Bachelor",
+   "Peter and Roger Rabbit",
+   "Cupid"
+  ],
+  "running_jokes": [
+   "Fun with Flags",
+   "Howard's grooming innuendo",
+   "Kripke's crude calls"
+  ],
+  "objects_locations": [
+   "Howard and Bernadette's new hot tub",
+   "whiteboard show title",
+   "flags of Belize and Isle of Man",
+   "restaurant",
+   "Emily's apartment"
+  ],
+  "continuity": [
+   "Howard previously rescued a bird in S08E11.",
+   "Claire from S09E14.",
+   "Pregnancy is revealed to Howard in S09E16."
+  ],
+  "consequences": [
+   "Raj is single until S09E18.",
+   "Fun with Flags gets a live format."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Says she has broken up with Leonard at least four times",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Was 22 when she met Leonard",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Is almost out of his thirties per Penny",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Was first called 'sir' in sixth grade, wearing a sport coat and briefcase",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Gives Amy the co-billing as her only Valentine's gift",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Knows the singular of confetti is confetto",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Breaks up with Emily"
+   },
+   {
+    "character": "bernadette",
+    "why": "Learns (and hides) that she is pregnant"
+   }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily",
+   "John Ross Bowie as Barry Kripke",
+   "Alessandra Torresani as Claire",
+   "Creagen Dow as Maitre D'",
+   "Shane Blades as Customer"
+  ]
+ },
+ {
+  "id": "S09E16",
+  "season": 9,
+  "episode": 16,
+  "number": 199,
+  "title": "The Positive Negative Reaction",
+  "air_date": "2016-02-18",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Jim Reynolds & Saladin K. Patterson; Teleplay: Steven Molaro & Steve Holland & Maria Ferrari",
+  "us_viewers_millions": "15.24",
+  "production_code": "4X7216",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Bernadette tells Howard she is pregnant using a trail of notes. His joy turns to panic about money and fatherhood; over tiki drinks the men devise a patentable gyroscopic guidance system from the superfluid theory, a drunk Sheldon tells Howard he will be a great father, and the couple reassure each other at karaoke.",
+  "secondary": [
+   "Penny's Posse comforts Bernadette, who reveals the baby was conceived in Sheldon's bedroom.",
+   "Penny and Leonard discuss having children someday."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette"
+  ],
+  "interactions": [
+   "Penny spoils the announcement by reading Leonard's text.",
+   "Sheldon frets a baby will change the group.",
+   "Friends take turns singing baby songs to Bernadette.",
+   "Sheldon interrupts Howard's song over his bed."
+  ],
+  "relationships": [
+   "Howard and Bernadette recommit as expectant parents.",
+   "Penny and Leonard agree they would be good parents, no rush."
+  ],
+  "emotional": [
+   "Bernadette worries about Howard's reaction and her body.",
+   "Sheldon connects with Howard over growing up without a father."
+  ],
+  "decisions": [
+   "The men plan to patent their guidance idea.",
+   "Howard stops being afraid."
+  ],
+  "science": [
+   "Infinite persistence gyroscope guidance system based on superfluid theory",
+   "possible new planet in the solar system (Raj's department)"
+  ],
+  "pop_culture": [
+   "'We are Groot'",
+   "Karaoke: Bust a Move, Justin Bieber's Baby, Push It, My Country 'Tis of Thee, (You're) Having My Baby",
+   "Disneyland",
+   "Harry Potter"
+  ],
+  "running_jokes": [
+   "Sheldon drunk",
+   "Sheldon as the group's baby",
+   "Howard's mother-like allowance"
+  ],
+  "objects_locations": [
+   "Note trail on coffee machine, milk and spoon drawer",
+   "tiki bar",
+   "hot tub",
+   "marker drawing on Sheldon's face"
+  ],
+  "continuity": [
+   "Pregnancy from S09E15.",
+   "Patent leads to S09E18, S09E22 and S09E24."
+  ],
+  "consequences": [
+   "Baby on the way.",
+   "The guidance system project begins."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Cannot open the toilet lock at his sister's",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Makes homemade jam as Christmas presents",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Says a period instead of a question mark shows Sheldon is drunk",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Does not eat his own vegetables and worries the child will get his nose",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Grew up without a father, he says to Howard",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Learns he will be a father"
+   },
+   {
+    "character": "bernadette",
+    "why": "First pregnancy announced"
+   }
+  ]
+ },
+ {
+  "id": "S09E17",
+  "season": 9,
+  "episode": 17,
+  "number": 200,
+  "title": "The Celebration Experimentation",
+  "air_date": "2016-02-25",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Tara Hernandez",
+  "us_viewers_millions": "15.94",
+  "production_code": "4X7217",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "For his 36th birthday Sheldon lets Amy throw a party despite childhood trauma over Missy's friends promising Batman. Overwhelmed by the crowd, he hides in the bathroom until Penny tells him everyone came because they love him; friends toast him and Stephen Hawking joins in singing by video.",
+  "secondary": [
+   "Leonard, Howard and Raj fetch Adam West and argue over the best Batman."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "adam-west",
+   "wil-wheaton",
+   "leslie-winkle",
+   "barry-kripke",
+   "beverly-hofstadter",
+   "stephen-hawking"
+  ],
+  "interactions": [
+   "Penny sits with Sheldon in the bathroom and he hugs her at length.",
+   "Leonard calls Sheldon his brother in the toast.",
+   "Leslie Winkle restores her 'dumbass' greeting.",
+   "Beverly says she came because Leonard came to her sixtieth, a party he was never told about.",
+   "Stuart is hurt at not knowing of the pregnancy."
+  ],
+  "relationships": [
+   "Amy says the day he was born was her greatest gift.",
+   "Penny calls Sheldon one of her favourite people."
+  ],
+  "emotional": [
+   "Sheldon panics at the attention, then enjoys the praise.",
+   "Stuart is glad to be included."
+  ],
+  "decisions": [
+   "Sheldon accepts a party, then returns to it."
+  ],
+  "pop_culture": [
+   "Adam West and Batman actors (Keaton, Bale, Kilmer, Clooney, Lego Batman)",
+   "Stephen Hawking",
+   "Gandhi quotation",
+   "Star Trek"
+  ],
+  "running_jokes": [
+   "Sheldon's birthday aversion",
+   "Kripke pursuing Beverly",
+   "Stuart as outsider",
+   "hugs"
+  ],
+  "objects_locations": [
+   "Chocolate cake with strawberry frosting",
+   "foil balloons",
+   "bathroom refuge",
+   "comic book store",
+   "Penny's apartment"
+  ],
+  "continuity": [
+   "The show's 200th episode.",
+   "Leslie's first appearance since S03E23 (per wiki).",
+   "Sheldon throat singing shown in S03E15."
+  ],
+  "consequences": [
+   "Sheldon admits hugs no longer bother him as they did."
+  ],
+  "contradictions": [
+   "Beverly jokes she never thanked them for the elopement, but in S09E23 says she was insulted (wiki goof; possibly masking)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "At six, Missy and friends told him Batman was coming and he waited for hours",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wants three-layer chocolate cake with strawberry frosting, no capital-letter messages",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wants foil, not latex, balloons",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Likes marching bands and Tibetan throat singing",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Turns 36; wiki gives birth date February 26, 1980",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "beverly-hofstadter",
+    "fact": "Recently had her 60th birthday party without telling Leonard",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First embraced birthday party"
+   },
+   {
+    "character": "amy",
+    "why": "Organises Sheldon's party"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "John Ross Bowie as Barry Kripke",
+   "Sara Gilbert as Leslie Winkle",
+   "Wil Wheaton as Himself",
+   "Adam West as Himself",
+   "Stephen Hawking as Himself"
+  ]
+ },
+ {
+  "id": "S09E18",
+  "season": 9,
+  "episode": 18,
+  "number": 201,
+  "title": "The Application Deterioration",
+  "air_date": "2016-03-10",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Eric Kaplan & Adam Faberman; Teleplay: Steve Holland & Jim Reynolds & Maria Ferrari",
+  "us_viewers_millions": "14.68",
+  "production_code": "4X7218",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon, Leonard and Howard learn Caltech takes 75% of patent proceeds and Howard, as a NASA employee, gets nothing, so they agree to split the remaining 25% among three by contract. Raj, warned off by the women, still ends up back with Emily despite Claire's competing call.",
+  "secondary": [
+   "Bernadette objects to Howard partnering with Sheldon until Sheldon agrees to treat him with respect.",
+   "Sheldon pledges a quarter of his share to a college fund for the baby."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "claire",
+   "emily-sweeney"
+  ],
+  "interactions": [
+   "The women coach Raj through Emily's phone call.",
+   "Penny proposes a no-mocking clause, which Sheldon accepts.",
+   "Claire and Emily each say the other manipulates him while he drives back and forth."
+  ],
+  "relationships": [
+   "Raj and Emily sleep together again.",
+   "Claire is newly single and gives up on Raj.",
+   "Howard and Sheldon become contractual partners."
+  ],
+  "emotional": [
+   "Sheldon admits he had belittled Howard's contribution."
+  ],
+  "decisions": [
+   "The three sign a split of the 25%.",
+   "Raj chooses Emily."
+  ],
+  "science": [
+   "Patent law and university ownership",
+   "gyroscopic guidance system",
+   "antique sextant navigation"
+  ],
+  "pop_culture": [
+   "Ghost Rider"
+  ],
+  "running_jokes": [
+   "Sheldon's love of contracts",
+   "mocking engineers",
+   "'Good talk'"
+  ],
+  "objects_locations": [
+   "Patent attorney's office",
+   "Sheldon's bow tie",
+   "antique sextant (Amy estimates $500+)",
+   "contracts under Sheldon's bed",
+   "Girl Scout cookies"
+  ],
+  "continuity": [
+   "Patent idea from S09E16.",
+   "Raj's Emily breakup from S09E15."
+  ],
+  "consequences": [
+   "Howard shares in profits.",
+   "Claire exits Raj's line for now (returns S09E22)."
+  ],
+  "contradictions": [
+   "source may be wrong: wiki trivia disputes the sextant value (says about $14)."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "As a NASA employee on loan, is not entitled to patent profits",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Pledges a quarter of his patent share to the Wolowitz baby's scholarship fund",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Admits he is easy to manipulate",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Has morning sickness and a heightened sense of smell",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Once found a stash of contracts under Sheldon's bed",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Returns to Emily"
+   },
+   {
+    "character": "howard",
+    "why": "Gains respect clause and a share"
+   }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily",
+   "Alessandra Torresani as Claire",
+   "Jim Holmes as Tim"
+  ]
+ },
+ {
+  "id": "S09E19",
+  "season": 9,
+  "episode": 19,
+  "number": 202,
+  "title": "The Solder Excursion Diversion",
+  "air_date": "2016-03-31",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Eric Kaplan & Maria Ferrari; Teleplay: Steven Molaro & Steve Holland & Saladin K. Patterson",
+  "us_viewers_millions": "14.24",
+  "production_code": "4X7219",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny and Bernadette help Leonard and Howard build their prototype; sent for solder, the men sneak into a Suicide Squad preview and lie about a flat tyre, but Howard's gloating text to Raj exposes them. Amy replaces Sheldon's dead laptop and learns he keeps everything he has ever owned in a storage unit.",
+  "secondary": [
+   "Raj plans to bust the men by leaping from a closet."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette"
+  ],
+  "interactions": [
+   "Sheldon plays 'Taps' for his laptop.",
+   "Amy signs a nondisclosure agreement before seeing the unit.",
+   "The men return with flowers and apologies."
+  ],
+  "relationships": [
+   "Sheldon trusts Amy with his deepest secret and they feel closer.",
+   "The wives enjoy working with their husbands' project."
+  ],
+  "emotional": [
+   "Sheldon is ashamed that discarding things gives him head and stomach pain."
+  ],
+  "decisions": [
+   "Sheldon starts letting go with a golf ball, though it rolls back before the door shuts.",
+   "The men choose the movie over the work."
+  ],
+  "science": [
+   "Teflon tape, solder",
+   "4K laptop display",
+   "advanced guidance system"
+  ],
+  "pop_culture": [
+   "Suicide Squad and Will Smith",
+   "Lego Millennium Falcon",
+   "Shark Tale",
+   "Fortress of Solitude parody"
+  ],
+  "running_jokes": [
+   "Men lying to their wives",
+   "Sheldon's nondisclosure forms",
+   "Raj left out"
+  ],
+  "objects_locations": [
+   "Storage unit 'Fortress of Shame': books, T-shirts, broken electronics, VHS, bags, toothbrushes, pine cones, golf ball",
+   "Howard's lab",
+   "movie theatre"
+  ],
+  "continuity": [
+   "Wiki notes Penny not knowing solder conflicts with her making jewellery in The Proton Displacement."
+  ],
+  "consequences": [
+   "Amy offers to help Sheldon with his hoarding."
+  ],
+  "contradictions": [
+   "Penny asks what solder is despite earlier jewellery work with Howard (wiki trivia)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Keeps everything he has ever owned in a storage unit",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Owns a golf ball his brother threw at his head",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Collects pine cones",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Kept her first brain dissection",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Once grew attached to a lab monkey that signed that it loved her",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Moved to California to act",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Reveals hoarding secret"
+   }
+  ],
+  "guest_cast": [
+   "H. Micheal Croner as Andre"
+  ]
+ },
+ {
+  "id": "S09E20",
+  "season": 9,
+  "episode": 20,
+  "number": 203,
+  "title": "The Big Bear Precipitation",
+  "air_date": "2016-04-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Dave Goetsch & Tara Hernandez; Teleplay: Steven Molaro & Steve Holland & Jim Reynolds",
+  "us_viewers_millions": "13.50",
+  "production_code": "4X7220",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny borrows a client's cabin at Big Bear Lake, and Sheldon joins Leonard, Amy and her after hearing nature boosts reasoning. A rained-out hike leads to Never Have I Ever, where Sheldon exposes Leonard's secret bank account; Penny admits she hates her job but chooses to stick with it to clear debt.",
+  "secondary": [
+   "Raj's over-involvement in the pregnancy, including a giant teddy bear, gets him asked to back off, until Bernadette tearfully wants him and the bear back."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette"
+  ],
+  "interactions": [
+   "Sheldon uses a VR forest with a pine air freshener.",
+   "Howard and Bernadette set boundaries with Raj.",
+   "The three listen to the baby's heartbeat together."
+  ],
+  "relationships": [
+   "Leonard and Penny have a money row and reconcile.",
+   "Raj acts like a third parent."
+  ],
+  "emotional": [
+   "Penny dislikes flirting with doctors to sell.",
+   "Bernadette cries over pushing Raj away."
+  ],
+  "decisions": [
+   "Penny keeps her sales job.",
+   "The Wolowitzes take Raj back."
+  ],
+  "science": [
+   "A study linking time outdoors to reasoning",
+   "fetal Doppler"
+  ],
+  "pop_culture": [
+   "Harry Potter Hufflepuff cap",
+   "Indigo Girls",
+   "Colonial Williamsburg"
+  ],
+  "running_jokes": [
+   "Sheldon versus nature",
+   "drinking games",
+   "Raj's baby obsession"
+  ],
+  "objects_locations": [
+   "Big Bear Lake cabin",
+   "Sheldon's netted hat",
+   "seven-foot teddy bear",
+   "fetal monitor",
+   "remodelled Wolowitz living room (first seen)"
+  ],
+  "continuity": [
+   "Heartbeat and pregnancy follow S09E16."
+  ],
+  "consequences": [
+   "Leonard's secret savings are exposed."
+  ],
+  "contradictions": [
+   "Wiki trivia: Leonard having savings and Penny debt reverses S08E20, where Penny had investments and Leonard student loans."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Kept a secret emergency account holding $6,427",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has large credit card debt",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Was once arrested for jaywalking after needling a police officer",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Once pushed all the buttons in an elevator",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Nicknamed his genitals Alvin and the Chipmunks",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has never put his foot in the ocean or touched a Frisbee",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Dislikes her pharmaceutical sales job",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Admits job unhappiness"
+   }
+  ]
+ },
+ {
+  "id": "S09E21",
+  "season": 9,
+  "episode": 21,
+  "number": 204,
+  "title": "The Viewing Party Combustion",
+  "air_date": "2016-04-21",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Eric Kaplan & Maria Ferrari & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Tara Hernandez",
+  "us_viewers_millions": "14.16",
+  "production_code": "4X7221",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "A Game of Thrones viewing party splits over Sheldon's quarterly Roommate Agreement meeting: Penny sides with Sheldon, Amy with Leonard, and Raj's boasting about two girlfriends angers Howard. Leonard learns Penny quietly gets her way through the Agreement and Amy admits jealousy; the feud ends when Howard reacts to pistachios in the party sandwich.",
+  "secondary": [
+   "Stuart arrives in costume because Howard told him it was a costume party, then flips his bike on his cloak."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart"
+  ],
+  "interactions": [
+   "The group divides between apartments 4A and 4B.",
+   "Penny carries Howard down the stairs.",
+   "The others mock Stuart's bike from the window."
+  ],
+  "relationships": [
+   "Amy resents Penny's sibling-like closeness with Sheldon.",
+   "Penny likens Leonard's tie to Sheldon to a haunting.",
+   "Raj is seeing both Emily and Claire."
+  ],
+  "emotional": [
+   "Amy reveals jealousy.",
+   "Howard is embarrassed."
+  ],
+  "decisions": [
+   "Penny intends to attend the meeting."
+  ],
+  "pop_culture": [
+   "Game of Thrones",
+   "Man-Bat and Batman",
+   "E.T.",
+   "Poltergeist"
+  ],
+  "running_jokes": [
+   "Roommate Agreement meetings",
+   "Raj's 'two women' boasting",
+   "Stuart mocked"
+  ],
+  "objects_locations": [
+   "Party sub with pistachio mortadella",
+   "spinach dip",
+   "Stuart's costume cloak and bicycle",
+   "emergency room"
+  ],
+  "continuity": [
+   "Sheldon's closeness to Penny and Amy's jealousy of it surfaces openly."
+  ],
+  "consequences": [
+   "Howard recovers."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Has a severe reaction to pistachios",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has had Sheldon add rules to the Roommate Agreement to avoid fighting with Leonard",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Holds quarterly Roommate Agreement meetings with a Pledge of Allegiance",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Disliked Relationship Agreement meetings",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Makes spinach dip she calls famous",
+    "class": "CONFIRMED"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart"
+  ]
+ },
+ {
+  "id": "S09E22",
+  "season": 9,
+  "episode": 22,
+  "number": 205,
+  "title": "The Fermentation Bifurcation",
+  "air_date": "2016-04-28",
+  "director": "Nikki Lorre",
+  "writer": "Story: Steven Molaro & Jim Reynolds & Anthony Del Broccolo; Teleplay: Chuck Lorre & Steve Holland & Tara Hernandez",
+  "us_viewers_millions": "14.13",
+  "production_code": "4X7222",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Most of the group go to a wine tasting Penny won, where Zack Johnson flirts with Claire, goads Raj into exposing that he sees others, and raises military uses for the gyroscope. Sheldon and pregnant Bernadette stay home, where trains, toast and a custom D&D game give her a break from pregnancy.",
+  "secondary": [
+   "Howard insists on going ahead with the invention because he needs money for the baby."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "claire",
+   "zack-johnson"
+  ],
+  "interactions": [
+   "Howard and Amy recall their last time alone together, a scavenger hunt three years earlier.",
+   "Claire tricks Raj into admitting he dates others.",
+   "Raj asks Zack not to hit on Claire."
+  ],
+  "relationships": [
+   "Raj keeps both Claire and Emily casual.",
+   "Zack says he always rooted for Penny and Leonard.",
+   "Sheldon and Bernadette bond."
+  ],
+  "emotional": [
+   "Sheldon says trains gave him order and calm when life was confusing.",
+   "Bernadette relishes not being 'pregnant Bernadette'."
+  ],
+  "decisions": [
+   "Leonard wants to reconsider the project; Howard refuses to stop."
+  ],
+  "science": [
+   "Infinite persistence gyroscopic navigation system test",
+   "military dual use; E=mc2 and the atomic bomb",
+   "model train gauges"
+  ],
+  "pop_culture": [
+   "Dungeons & Dragons",
+   "Star Wars toast",
+   "James Earl Jones"
+  ],
+  "running_jokes": [
+   "Sheldon's trains",
+   "Zack's simplicity with accidental insight",
+   "Sheldon's spot"
+  ],
+  "objects_locations": [
+   "Winery",
+   "Mechanical engineering lab",
+   "sparkling apple cider",
+   "toast spread",
+   "Bernadetrix the warrior queen"
+  ],
+  "continuity": [
+   "Sheldon wishes to dub the video with James Earl Jones (met in S07E14, per wiki).",
+   "Military worry pays off in S09E24 and S10E23."
+  ],
+  "consequences": [
+   "Claire learns Raj is not exclusive."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Once swallowed the smallest-gauge model locomotive",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Mentions friends named Alicia and Fred; friends are like spare toilet paper",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Likes being tall in fantasy play",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Knows E=mc2 and what its letters mean",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Cannot smell the wine because of his sinuses",
+    "class": "CONFIRMED"
+   }
+  ],
+  "guest_cast": [
+   "Brian Thomas Smith as Zack",
+   "Alessandra Torresani as Claire"
+  ]
+ },
+ {
+  "id": "S09E23",
+  "season": 9,
+  "episode": 23,
+  "number": 206,
+  "title": "The Line Substitution Solution",
+  "air_date": "2016-05-05",
+  "director": "Anthony Rich",
+  "writer": "Story: Steve Holland & Saladin K. Patterson & Tara Hernandez; Teleplay: Steven Molaro & Eric Kaplan & Maria Ferrari",
+  "us_viewers_millions": "13.22",
+  "production_code": "4X7223",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Penny collects and tries to bond with Beverly, who keeps analysing and belittling her until Penny explodes; Beverly admits being hurt that she was not invited or told about the wedding, and Penny proposes a second ceremony. Sheldon hires Stuart to take his place with Amy, then to hold his spot in a movie line so he can apologise.",
+  "secondary": [
+   "Amy pays Stuart to yell at Sheldon and rejects his delegated flowers.",
+   "Beverly wants to interview the couples for a book on high achievers, and Howard rehearses in the bathroom."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "beverly-hofstadter",
+   "trevor-tbbt"
+  ],
+  "interactions": [
+   "Penny and Sheldon quiz each other with flashcards.",
+   "Beverly praises Amy as extraordinary.",
+   "Sheldon gives Amy a three-part apology and rushes back.",
+   "Sheldon attacks a line-cutter and invokes Rosa Parks."
+  ],
+  "relationships": [
+   "Penny and Beverly finally bond.",
+   "Amy is annoyed at Sheldon's priorities."
+  ],
+  "emotional": [
+   "Penny is hurt to hear Beverly first thought the marriage a mistake.",
+   "Beverly says she has never seen Leonard so happy."
+  ],
+  "decisions": [
+   "Penny proposes remarrying in front of family while Beverly is in town."
+  ],
+  "science": [
+   "Bernadette and Amy discuss new anti-anxiety drugs"
+  ],
+  "pop_culture": [
+   "Captain America: Civil War screening with Joss Whedon Q&A",
+   "Avengers",
+   "Rosa Parks",
+   "Pottery Barn catalogue"
+  ],
+  "running_jokes": [
+   "Line etiquette",
+   "Stuart for hire",
+   "'perfectly acceptable'",
+   "Beverly's analysis"
+  ],
+  "objects_locations": [
+   "Movie theatre queue",
+   "airport",
+   "Raj's cane seat",
+   "Penny's company car with seat warmers"
+  ],
+  "continuity": [
+   "Sets up S09E24 and the Season 10 premiere.",
+   "Eloping in S09E01."
+  ],
+  "consequences": [
+   "A second wedding is planned."
+  ],
+  "contradictions": [
+   "Wikipedia calls the event an Avengers screening; the wiki names Captain America: Civil War.",
+   "Beverly's insult here differs from her joke in S09E17."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Is the number three salesperson at her company (per Bernadette)",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Last 'book' was a Pottery Barn catalogue",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Traces line-monitor duty to a Mrs. Wunch in fourth grade",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "beverly-hofstadter",
+    "fact": "Is writing a book on high-achieving couples",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Takes paid errands at $20 an hour",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Confronts and bonds with Beverly"
+   },
+   {
+    "character": "beverly-hofstadter",
+    "why": "Admits hurt over the wedding"
+   }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Blake Anderson as Trevor",
+   "Amanda Payton as Ainsley"
+  ]
+ },
+ {
+  "id": "S09E24",
+  "season": 9,
+  "episode": 24,
+  "number": 207,
+  "title": "The Convergence Convergence",
+  "air_date": "2016-05-12",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Steven Molaro & Tara Hernandez & Adam Faberman; Teleplay: Chuck Lorre & Steve Holland & Jeremy Howe",
+  "us_viewers_millions": "14.73",
+  "production_code": "4X7224",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s09",
+   "fandom-episodes",
+   "tbbt-guide"
+  ],
+  "confidence": "high",
+  "main_story": "Ahead of Leonard and Penny's vow renewal, divorced Beverly and Alfred trade insults, while Sheldon's mother Mary and Alfred bond over disliking Beverly and leave together. An Air Force email about the gyroscope patent makes Howard paranoid; he flees what is only Leonard's car and gets a sobriety test.",
+  "secondary": [
+   "Raj and Howard finish a working guidance system.",
+   "Penny asks Bernadette to officiate and Amy angles to be maid of honour."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "beverly-hofstadter",
+   "alfred-hofstadter",
+   "mary-cooper"
+  ],
+  "interactions": [
+   "Sheldon invites Mary and tries to invite Stephen Hawking, Robert Downey Jr. and Erno Rubik.",
+   "Mary wants garlic when she hears Beverly is coming.",
+   "Leonard toasts Penny for a year of marriage."
+  ],
+  "relationships": [
+   "Mary and Alfred hit it off and share a cab for a nightcap.",
+   "Beverly and Alfred remain hostile; Alfred's affair ended the marriage.",
+   "Sheldon and Leonard fear becoming step-brothers."
+  ],
+  "emotional": [
+   "Beverly worries her failed marriage might discourage the couple.",
+   "Howard fears being 'disappeared'."
+  ],
+  "decisions": [
+   "The couple plan the renewal for the following weekend.",
+   "Leonard invites his father without consulting Beverly."
+  ],
+  "science": [
+   "Guidance system maintains its own orbital stability and orientation",
+   "Neanderthal and Homo sapiens interbreeding"
+  ],
+  "pop_culture": [
+   "Avatar, E.T., Jurassic World",
+   "Numbers 'Lot's wife' style pillar of salt joke"
+  ],
+  "running_jokes": [
+   "Broken elevator",
+   "Beverly versus Mary",
+   "Sheldon making the wedding 'ours'",
+   "Howard's paranoia"
+  ],
+  "objects_locations": [
+   "Restaurant",
+   "Howard's lab and kitchen",
+   "broken elevator",
+   "laptop webcam",
+   "hotel"
+  ],
+  "continuity": [
+   "First appearance of Alfred (Judd Hirsch).",
+   "Cliffhanger continues in S10E01.",
+   "Military takeover plays out in S10E23 (per wiki)."
+  ],
+  "consequences": [
+   "Military interest in the gyroscope.",
+   "Possible Mary-Alfred romance."
+  ],
+  "contradictions": [
+   "Penny calls this her second marriage; it is her second marriage but third ceremony counting the annulled one with Zack (wiki goof)."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Has a brother recently out of prison",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "alfred-hofstadter",
+    "fact": "Anthropologist studying ancient cultures; agnostic",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "alfred-hofstadter",
+    "fact": "Says divorce ended his twitches and added height (per Leonard)",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "mary-cooper",
+    "fact": "Says Leonard has a special place in her heart for looking after Sheldon",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Is asked to officiate the vow renewal",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "alfred-hofstadter",
+    "fact": "Had an affair that ended the marriage, per Beverly",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Both parents meet for the vow renewal"
+   },
+   {
+    "character": "howard",
+    "why": "Air Force contact begins"
+   }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Laurie Metcalf as Mary Cooper",
+   "Judd Hirsch as Alfred",
+   "Marcus Folmar as Police Officer"
+  ]
+ }
+]
