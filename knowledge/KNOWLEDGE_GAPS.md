@@ -90,3 +90,4 @@
 | G083 | Whether the food eaten on set was real (independent quiz claim; no reliable source found yet). | medium | open |
 | G084 | Which franchise Jim Parsons said he had never watched (independent quiz says Star Wars; unverified). | medium | open |
 | G085 | When the show first became CBS's top-rated comedy: the quiz says season 3, Wikipedia supports only the season 3 premiere evening and says season 4 made it television's highest-rated comedy. | medium | open |
+| G086 | How Melissa Rauch was cast as Bernadette is not covered by the sources used. | low | open |
