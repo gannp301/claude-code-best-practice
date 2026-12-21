@@ -8,19 +8,19 @@ Counted from the data files, not estimated.
 | Measure | Count |
 |---|---|
 | episodes total | 279 |
-| episodes metadata only | 28 |
-| episodes summarised | 251 |
+| episodes metadata only | 0 |
+| episodes summarised | 279 |
 | episodes full | 0 |
-| characters cataloged | 471 |
+| characters cataloged | 473 |
 | characters with dossier | 8 |
 | relationships | 65 |
-| facts | 148 |
-| timeline events | 21 |
-| conflicts | 22 |
+| facts | 676 |
+| timeline events | 133 |
+| conflicts | 95 |
 | sources | 27 |
-| questions | 81 |
+| questions | 576 |
 | independent questions | 36 |
-| open gaps | 14 |
+| open gaps | 69 |
 
 ## Episodes by season
 
@@ -28,15 +28,15 @@ Counted from the data files, not estimated.
 |---|---|---|---|---|
 | 1 | 0 | 0 | 17 | 0 |
 | 2 | 0 | 0 | 23 | 0 |
-| 3 | 0 | 2 | 21 | 0 |
+| 3 | 0 | 0 | 23 | 0 |
 | 4 | 0 | 0 | 24 | 0 |
-| 5 | 0 | 6 | 18 | 0 |
-| 6 | 0 | 6 | 18 | 0 |
-| 7 | 0 | 4 | 20 | 0 |
+| 5 | 0 | 0 | 24 | 0 |
+| 6 | 0 | 0 | 24 | 0 |
+| 7 | 0 | 0 | 24 | 0 |
 | 8 | 0 | 0 | 24 | 0 |
 | 9 | 0 | 0 | 24 | 0 |
-| 10 | 0 | 4 | 20 | 0 |
-| 11 | 0 | 6 | 18 | 0 |
+| 10 | 0 | 0 | 24 | 0 |
+| 11 | 0 | 0 | 24 | 0 |
 | 12 | 0 | 0 | 24 | 0 |
 
 Status meanings: `metadata` is title and date only; `summary` is plot researched from cited sources; `full` is every template field reviewed against sources.
