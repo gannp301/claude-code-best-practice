@@ -27,9 +27,21 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 - [Season 11](episodes/season-11/README.md)
 - [Season 12](episodes/season-12/README.md)
 
+## assessments
+
+- [Assessment Report](assessments/assessment-report.md)
+
 ## characters
 
 - [Preferences](characters/PREFERENCES.md)
+
+## characters/family
+
+- [George "Georgie" Cooper Jr.](characters/family/george-cooper-jr.md)
+- [George Cooper Sr.](characters/family/george-cooper-sr.md)
+- [Mary Cooper](characters/family/mary-cooper.md)
+- [Meemaw (Constance "Connie" Tucker)](characters/family/meemaw.md)
+- [Missy Cooper](characters/family/missy-cooper.md)
 
 ## characters/main
 
@@ -41,6 +53,14 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 - [Rajesh Koothrappali](characters/main/rajesh-koothrappali.md)
 - [Sheldon Cooper](characters/main/sheldon-cooper.md)
 - [Stuart Bloom](characters/main/stuart-bloom.md)
+
+## expanded-universe
+
+- [Georgie & Mandy's First Marriage (expanded universe)](expanded-universe/georgie-and-mandy.md)
+- [How the prequel reframes the adults](expanded-universe/how-the-prequel-explains-the-adults.md)
+- [Retcons and conflicts between TBBT and the spin-offs](expanded-universe/retcons-and-conflicts.md)
+- [Stuart Fails to Save the Universe (expanded universe)](expanded-universe/stuart-fails-to-save-the-universe.md)
+- [Young Sheldon (expanded universe)](expanded-universe/young-sheldon.md)
 
 ## humor
 
@@ -68,6 +88,14 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 
 - [Pop Culture References](pop-culture/references.md)
 
+## production
+
+- [Awards, ratings and impact (production)](production/awards-ratings-impact.md)
+- [Casting and performers (production)](production/casting-and-performers.md)
+- [Creation and pilots (production)](production/creation-and-pilots.md)
+- [Crew, science consulting and sets (production)](production/crew-science-consulting-and-sets.md)
+- [The ending (production and finale)](production/ending.md)
+
 ## psychology
 
 - [Behavioral Reasoning Framework](psychology/behavioral-reasoning-framework.md)
@@ -76,6 +104,13 @@ Start with [CLAUDE.md](CLAUDE.md) for retrieval rules. Look things up with `pyth
 
 - [Relationship Database](relationships/README.md)
 - [Non-Romantic Bonds and What Goes Unsaid](relationships/analysis-non-romantic-bonds.md)
+
+## science
+
+- [Academia and the Nobel storyline](science/academia-and-nobel-storyline.md)
+- [Engineering and life sciences on the show](science/engineering-and-life-sciences.md)
+- [Expertise by character](science/expertise-by-character.md)
+- [Physics and astrophysics on the show](science/physics-and-astrophysics.md)
 
 ## timeline
 
