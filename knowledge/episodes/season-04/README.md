@@ -24,11 +24,11 @@
 | [S04E17](#s04e17) | The Toast Derivation | 2011-02-24 | summary |
 | [S04E18](#s04e18) | The Prestidigitation Approximation | 2011-03-10 | summary |
 | [S04E19](#s04e19) | The Zarnecki Incursion | 2011-03-31 | summary |
-| [S04E20](#s04e20) | The Herb Garden Germination | 2011-04-07 | summary |
+| [S04E20](#s04e20) | The Herb Garden Germination | 2011-04-07 | full |
 | [S04E21](#s04e21) | The Agreement Dissection | 2011-04-28 | summary |
 | [S04E22](#s04e22) | The Wildebeest Implementation | 2011-05-05 | summary |
 | [S04E23](#s04e23) | The Engagement Reaction | 2011-05-12 | summary |
-| [S04E24](#s04e24) | The Roommate Transmogrification | 2011-05-19 | summary |
+| [S04E24](#s04e24) | The Roommate Transmogrification | 2011-05-19 | full |
 
 
 <a id="s04e01"></a>
@@ -1718,7 +1718,7 @@ Series no. 82 · aired 2011-03-31 · status `summary` · confidence high · sour
 
 ## S04E20 — The Herb Garden Germination
 
-Series no. 83 · aired 2011-04-07 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
+Series no. 83 · aired 2011-04-07 · status `full` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny tells Amy that Bernadette may break up with Howard, and the rumour runs through the group just as Howard decides to propose. Raj, who has a crush on Bernadette, hopes for rejection, but she accepts.
 
@@ -1781,7 +1781,6 @@ Series no. 83 · aired 2011-04-07 · status `summary` · confidence high · sour
 
 - Book store
 - Caltech cafeteria
-- Herb garden rumour
 - Wedding ring from Howard's cousin
 
 **Continuity and callbacks:**
@@ -2068,7 +2067,7 @@ Series no. 86 · aired 2011-05-12 · status `summary` · confidence high · sour
 
 ## S04E24 — The Roommate Transmogrification
 
-Series no. 87 · aired 2011-05-19 · status `summary` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
+Series no. 87 · aired 2011-05-19 · status `full` · confidence high · sources: tvmaze, wp-s04, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette earns her PhD and a lucrative drug-company job. With Leonard and Priya loud at Raj's, Raj moves in with Sheldon. Leonard learns Priya is returning to India and reveals their relationship to her parents, and Penny, after admitting regret over Leonard, wakes in bed with Raj.
 
@@ -2087,11 +2086,12 @@ Series no. 87 · aired 2011-05-19 · status `summary` · confidence high · sour
 - Sheldon changes the Wi-Fi password to mock Penny.
 - Leonard sits on Raj in his own bed.
 - Amy belittles microbiology.
+- The morning after, Raj cannot answer Penny because he is sober again.
 
 **Relationship developments:**
 
 - Penny says she should not have broken up with Leonard.
-- Priya had hidden Leonard from her parents until a sibling's bigger scandal.
+- Priya keeps Leonard hidden from her parents, saying she will tell them when a sibling causes a bigger scandal.
 - Howard and Bernadette quarrel over money.
 
 **Emotional developments:**
@@ -2156,8 +2156,7 @@ Series no. 87 · aired 2011-05-19 · status `summary` · confidence high · sour
 
 **Contradictions:**
 
-- Fan-wiki plot calls Bernadette Howard's wife although they are only engaged.
-- Bernadette dismisses heart research although Howard cited family heart disease in S04E23.
+- Fan wiki: Bernadette dismisses heart research although Howard cited family heart disease in S04E23.
 
 **Key episode for:**
 
