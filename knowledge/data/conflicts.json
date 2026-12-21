@@ -1,0 +1,284 @@
+[
+ {
+  "id": "C-DATE-S01E04",
+  "topic": "Air date of S01E04",
+  "versions": [
+   "TVmaze: 2007-10-15",
+   "Wikipedia: 2007-10-15",
+   "Fandom: 2007-10-22"
+  ],
+  "status": "source disagreement",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C-DATE-S01E05",
+  "topic": "Air date of S01E05",
+  "versions": [
+   "TVmaze: 2007-10-22",
+   "Wikipedia: 2007-10-22",
+   "Fandom: 2007-10-25"
+  ],
+  "status": "source disagreement",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C001",
+  "topic": "Sheldon's zodiac sign / birthday",
+  "versions": [
+   "S01E16: Penny calls him a Taurus",
+   "S08E16: Penny is surprised he is a Pisces",
+   "26 February birth date"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C002",
+  "topic": "Sheldon's age when his father died",
+  "versions": [
+   "S07E09 and S07E22: 14",
+   "S01E11: father alive when Sheldon was 15 in Germany"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C003",
+  "topic": "Sheldon's childhood home",
+  "versions": [
+   "TBBT: Galveston",
+   "Young Sheldon: raised in Medford after a move from Galveston"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-characters",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C004",
+  "topic": "Origin of the triple knock",
+  "versions": [
+   "S10E05: saw his father with another woman",
+   "Young Sheldon S7: the woman was Mary role-playing"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s10",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C005",
+  "topic": "Origin of offering a hot beverage",
+  "versions": [
+   "S05E06: taught by his mother",
+   "Young Sheldon S3: arises from comforting Paige"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "C006",
+  "topic": "Sheldon and cats",
+  "versions": [
+   "Cats give him asthma/allergy",
+   "Childhood cat Lucky and 25 adopted cats (S04E03)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C007",
+  "topic": "Sheldon's driving history",
+  "versions": [
+   "S02E05: learner's permit only",
+   "S10E16: licence held for about two years",
+   "S11E04: still being coached"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s02",
+   "wp-s10",
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "C008",
+  "topic": "Amy and scouting",
+  "versions": [
+   "S04E22: was in the Cub Scouts",
+   "S07E22: mother barred her from Girl Scouts"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C009",
+  "topic": "Sheldon's age when his father died / Germany trip",
+  "versions": [
+   "S01E11: father alive at home while Sheldon, 15, is in Heidelberg",
+   "S07E09 and S07E22 (per wiki): father died when Sheldon was 14"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C010",
+  "topic": "Sheldon's star sign",
+  "versions": [
+   "S01E16: Penny calls him a typical Taurus",
+   "S08E16 (per wiki): he is a Pisces"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C011",
+  "topic": "Leonard and Penny's first kiss",
+  "versions": [
+   "S01E06 Halloween kiss while Penny is drunk",
+   "Later treated as S01E16 birthday kiss being the official first (per wiki)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C012",
+  "topic": "Air dates of S01E04 and S01E05",
+  "versions": [
+   "Metadata: S01E04 aired 2007-10-15",
+   "Fan wiki: S01E04 aired Oct 22 and S01E05 Oct 15"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "C013",
+  "topic": "Elevator breakdown duration",
+  "versions": [
+   "S01E14: broken for two years",
+   "Later flashback (per wiki): five years"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C014",
+  "topic": "Elevator out-of-order duration",
+  "versions": [
+   "S01E14: two years",
+   "S03E22: since 2003"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C015",
+  "topic": "Roommate Agreement girlfriend clauses",
+  "versions": [
+   "S02E10 cites Cohabitation Rider for girlfriends",
+   "S03E15 says nothing about girlfriends"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C016",
+  "topic": "Origin of Sheldon's knock",
+  "versions": [
+   "S10E05: father with another woman",
+   "Young Sheldon: Mary role-playing"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s10",
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C017",
+  "topic": "Sheldon's driving status",
+  "versions": [
+   "S10E16: licensed for two years",
+   "S08E12/S11E04: being taught or coached"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-s08",
+   "wp-s10"
+  ]
+ },
+ {
+  "id": "C018",
+  "topic": "Spot angle to television",
+  "versions": [
+   "S01E01: not a direct angle",
+   "S03E22 lawn chair: direct angle"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-episodes"
+  ]
+ },
+ {
+  "id": "C019",
+  "topic": "Soft Kitty after season 8",
+  "versions": [
+   "fan wiki: not performed after season 8",
+   "S10E20 and S12E19 performances"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics",
+   "wp-s10",
+   "wp-s12"
+  ]
+ },
+ {
+  "id": "C020",
+  "topic": "Cheesecake Factory stage/bar and Cuoco leg injury season",
+  "versions": [
+   "fan wiki: season 2",
+   "fan wiki elsewhere dates injury to 2010"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ }
+]
