@@ -14,9 +14,9 @@
 | [S05E07](#s05e07) | The Good Guy Fluctuation | 2011-10-27 | summary |
 | [S05E08](#s05e08) | The Isolation Permutation | 2011-11-03 | summary |
 | [S05E09](#s05e09) | The Ornithophobia Diffusion | 2011-11-10 | summary |
-| [S05E10](#s05e10) | The Flaming Spittoon Acquisition | 2011-11-17 | summary |
+| [S05E10](#s05e10) | The Flaming Spittoon Acquisition | 2011-11-17 | full |
 | [S05E11](#s05e11) | The Speckerman Recurrence | 2011-12-08 | summary |
-| [S05E12](#s05e12) | The Shiny Trinket Maneuver | 2012-01-12 | summary |
+| [S05E12](#s05e12) | The Shiny Trinket Maneuver | 2012-01-12 | full |
 | [S05E13](#s05e13) | The Recombination Hypothesis | 2012-01-19 | summary |
 | [S05E14](#s05e14) | The Beta Test Initiation | 2012-01-26 | summary |
 | [S05E15](#s05e15) | The Friendship Contraction | 2012-02-02 | summary |
@@ -27,8 +27,8 @@
 | [S05E20](#s05e20) | The Transporter Malfunction | 2012-03-29 | summary |
 | [S05E21](#s05e21) | The Hawking Excitation | 2012-04-05 | summary |
 | [S05E22](#s05e22) | The Stag Convergence | 2012-04-26 | summary |
-| [S05E23](#s05e23) | The Launch Acceleration | 2012-05-03 | summary |
-| [S05E24](#s05e24) | The Countdown Reflection | 2012-05-10 | summary |
+| [S05E23](#s05e23) | The Launch Acceleration | 2012-05-03 | full |
+| [S05E24](#s05e24) | The Countdown Reflection | 2012-05-10 | full |
 
 
 <a id="s05e01"></a>
@@ -878,7 +878,7 @@ Series no. 96 · aired 2011-11-10 · status `summary` · confidence high · sour
 
 ## S05E10 — The Flaming Spittoon Acquisition
 
-Series no. 97 · aired 2011-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
+Series no. 97 · aired 2011-11-17 · status `full` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stuart asks Amy out and she accepts. Sheldon insists he doesn't mind, asks Penny out to provoke Amy, then interrupts the movie date and asks Amy to be his girlfriend, afterwards presenting a 31-page Relationship Agreement.
 
@@ -939,7 +939,7 @@ Series no. 97 · aired 2011-11-17 · status `summary` · confidence high · sour
 **Character facts established:**
 
 - **amy:** At 14 cut the webbing between her own toes. (CONFIRMED)
-- **amy:** Used to play Travel Twister alone. (CONFIRMED)
+- **amy:** Has spent many evenings playing Travel Twister, apparently by herself. (STRONGLY SUPPORTED)
 - **amy:** Thinks comic books are lame. (CONFIRMED)
 - **bernadette:** Too small for some rides and Twister reaches; blames her mother's prenatal smoking. (CONFIRMED)
 - **penny:** Says her mother smoked pot while pregnant with her. (CONFIRMED)
@@ -1076,7 +1076,7 @@ Series no. 98 · aired 2011-12-08 · status `summary` · confidence high · sour
 
 ## S05E12 — The Shiny Trinket Maneuver
 
-Series no. 99 · aired 2012-01-12 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
+Series no. 99 · aired 2012-01-12 · status `full` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's indifference to Amy's news that her paper will be on the cover of Neuron causes their first fight as a couple; advised to make amends, he takes Penny to a jewelry store and returns with a tiara that wins Amy over completely. Meanwhile Bernadette reveals she does not want children, upsetting Howard until she proposes that he stay home with them while she works.
 
@@ -1094,6 +1094,8 @@ Series no. 99 · aired 2012-01-12 · status `summary` · confidence high · sour
 - At date night Sheldon counters Amy's news with his palindrome and Twitter followers.
 - Penny coaches Sheldon to fake interest; Amy sees through his 'koala smile'.
 - Leonard advises Sheldon over a video game.
+- Over Jenga, Howard tells Leonard and Raj that he always wanted to be a father and wonders whether the engagement can work.
+- Penny gets Amy to come over with the promise of a girls' night so Sheldon can apologize.
 
 **Relationship developments:**
 
@@ -2189,7 +2191,7 @@ Series no. 109 · aired 2012-04-26 · status `summary` · confidence high · sou
 
 ## S05E23 — The Launch Acceleration
 
-Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
+Series no. 110 · aired 2012-05-03 · status `full` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.
 
@@ -2199,7 +2201,7 @@ Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sou
 
 **Secondary storylines:**
 
-- After sex with Penny, Leonard blurts a proposal; she later says no but stays with him
+- Leonard blurts a proposal in the middle of sex with Penny; she later says no but stays with him
 - Amy tries to transfer Sheldon's attachments onto herself and succeeds enough to unsettle him, ending in a Star Trek doctor role-play
 
 **Character interactions:**
@@ -2209,6 +2211,7 @@ Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sou
 - Sheldon asks Leonard for advice about women over three-dimensional chess, which Leonard wins
 - Mike shows murder-scene photos and cracks walnuts, then says Bernadette can find someone else if Howard dies
 - Leonard asks on the stairs whether they are still dating; Penny says yes
+- Leonard suggests that a mid-lovemaking proposal is a sure way to kill the mood, as he has just done.
 
 **Relationship developments:**
 
@@ -2285,7 +2288,6 @@ Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sou
 **Contradictions:**
 
 - Physics goof: an SF6-filled balloon should sink, but it floats up (wiki)
-- Wiki date-night note says they are meeting monthly
 
 **Key episode for:**
 
@@ -2299,7 +2301,7 @@ Series no. 110 · aired 2012-05-03 · status `summary` · confidence high · sou
 
 ## S05E24 — The Countdown Reflection
 
-Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
+Series no. 111 · aired 2012-05-10 · status `full` · confidence high · sources: tvmaze, wp-s05, fandom-episodes, tbbt-guide
 
 **Main storyline:** Waiting in the Soyuz capsule with Mike Massimino and Dimitri Rezinov, Howard recalls the rush to marry Bernadette before leaving. After City Hall runs out of slots, the friends get ordained online and marry the couple on the apartment roof, timed to a Google satellite pass, and then everyone watches the launch.
 
@@ -2337,7 +2339,7 @@ Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sou
 **Important decisions:**
 
 - Bernadette insists on marrying before the launch
-- Rooftop wedding with all five friends as ministers
+- Raj proposes a rooftop wedding timed to the satellite, and Penny suggests online ordination; all five friends officiate
 
 **Scientific concepts:**
 
@@ -2380,7 +2382,6 @@ Series no. 111 · aired 2012-05-10 · status `summary` · confidence high · sou
 
 **Continuity and callbacks:**
 
-- Roof first shown in S03E23
 - Penny Blossom from S02E18 worn at the wedding
 - Amy wears the tiara from S05E12
 - Mike Massimino first seen on video in S05E15
