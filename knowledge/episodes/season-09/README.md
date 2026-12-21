@@ -5,7 +5,7 @@
 
 | ID | Title | Air date | Status |
 |---|---|---|---|
-| [S09E01](#s09e01) | The Matrimonial Momentum | 2015-09-21 | summary |
+| [S09E01](#s09e01) | The Matrimonial Momentum | 2015-09-21 | full |
 | [S09E02](#s09e02) | The Separation Oscillation | 2015-09-28 | summary |
 | [S09E03](#s09e03) | The Bachelor Party Corrosion | 2015-10-05 | summary |
 | [S09E04](#s09e04) | The 2003 Approximation | 2015-10-12 | summary |
@@ -14,8 +14,8 @@
 | [S09E07](#s09e07) | The Spock Resonance | 2015-11-05 | summary |
 | [S09E08](#s09e08) | The Mystery Date Observation | 2015-11-12 | summary |
 | [S09E09](#s09e09) | The Platonic Permutation | 2015-11-19 | summary |
-| [S09E10](#s09e10) | The Earworm Reverberation | 2015-12-10 | summary |
-| [S09E11](#s09e11) | The Opening Night Excitation | 2015-12-17 | summary |
+| [S09E10](#s09e10) | The Earworm Reverberation | 2015-12-10 | full |
+| [S09E11](#s09e11) | The Opening Night Excitation | 2015-12-17 | full |
 | [S09E12](#s09e12) | The Sales Call Sublimation | 2016-01-07 | summary |
 | [S09E13](#s09e13) | The Empathy Optimization | 2016-01-14 | summary |
 | [S09E14](#s09e14) | The Meemaw Materialization | 2016-02-04 | summary |
@@ -35,7 +35,7 @@
 
 ## S09E01 — The Matrimonial Momentum
 
-Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
+Series no. 184 · aired 2015-09-21 · status `full` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard and Penny marry at a Las Vegas chapel with a webcast, while Sheldon pushes Amy for an answer and insults her during the stream, so she formally breaks up with him. The newlyweds' wedding night collapses when Penny cannot let go of Leonard's kiss with Mandy Chow and learns he still sees Mandy at work, and they sleep in separate apartments.
 
@@ -54,7 +54,7 @@ Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sou
 - Sheldon phones Leonard at the chapel to warn him against marrying.
 - Sheldon corners Amy at her door hours after their last talk and tries to walk with her.
 - Stuart puts a consoling hand on Amy's shoulder and is rebuffed.
-- Penny invites herself into Amy's troubles by phone and admits she is in Vegas getting married.
+- Penny phones Amy to check on her and admits she is in Vegas getting married.
 
 **Relationship developments:**
 
@@ -67,6 +67,7 @@ Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sou
 - Amy is hurt at not being invited to the wedding.
 - Sheldon swings from wanting Amy upset to being stunned by the breakup.
 - Leonard admits real guilt over the kiss.
+- Sheldon briefly considers dating Mandy to hurt Amy.
 
 **Important decisions:**
 
@@ -106,7 +107,7 @@ Series no. 184 · aired 2015-09-21 · status `summary` · confidence high · sou
 
 **Continuity and callbacks:**
 
-- Picks up directly from S08E24, recapped in a voice-over by Simon Helberg's Howard.
+- Picks up directly from S08E24, recapped in a voice-over by Simon Helberg.
 - The Mandy Chow kiss dates to Leonard's North Sea trip two years earlier; Mandy appears in S09E02.
 - The ring was introduced in the S08E24 finale.
 - Sheldon earlier mentioned the Toy Story song during a friendship break.
@@ -886,7 +887,7 @@ Series no. 192 · aired 2015-11-19 · status `summary` · confidence high · sou
 
 ## S09E10 — The Earworm Reverberation
 
-Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
+Series no. 193 · aired 2015-12-10 · status `full` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon cannot place a tune he keeps humming and fears he is going mad despite his eidetic memory. After two days he identifies the Beach Boys' 'Darlin'', realises it is about how Amy improved him, interrupts her date with Dave and declares his love; they reunite and kiss.
 
@@ -901,10 +902,11 @@ Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sou
 
 **Character interactions:**
 
-- Penny confiscates Sheldon's keyboard at night; he switches to a tuba.
+- Penny confiscates Sheldon's piano keyboard at night; he switches to a tuba.
 - Amy asks Dave for another try and they apologise to each other.
 - Dave translates Sheldon's speech and urges him to kiss her.
 - Bernadette warns Amy about sleeping with a very tall man.
+- Dave kisses Amy, who pulls back; they are about to try again when Sheldon knocks.
 
 **Relationship developments:**
 
@@ -947,7 +949,6 @@ Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sou
 - **sheldon:** Claims not to like the Beach Boys because of the word 'beach' (CONFIRMED)
 - **sheldon:** Plays piano and owns a tuba (STRONGLY SUPPORTED)
 - **sheldon:** Calls Leonard his best friend, trusted with his life (CONFIRMED)
-- **howard:** Works on projects for the UN's outer space affairs (per wiki recap) (INFERRED)
 
 **Objects and locations:**
 
@@ -978,7 +979,7 @@ Series no. 193 · aired 2015-12-10 · status `summary` · confidence high · sou
 
 ## S09E11 — The Opening Night Excitation
 
-Series no. 194 · aired 2015-12-17 · status `summary` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
+Series no. 194 · aired 2015-12-17 · status `full` · confidence high · sources: tvmaze, wp-s09, fandom-episodes, tbbt-guide
 
 **Main storyline:** The men get opening-night tickets to Star Wars: The Force Awakens, which falls on Amy's birthday. A Jedi-robed ghost of Arthur Jeffries persuades Sheldon to choose Amy, and he decides to offer her intimacy; they have sex for the first time and both enjoy it, while the guys see the film with Wil Wheaton.
 
@@ -990,6 +991,7 @@ Series no. 194 · aired 2015-12-17 · status `summary` · confidence high · sou
 
 - Penny and Bernadette help Sheldon pick a present and warn Amy, who rushes off for a wax.
 - Wheaton attends in a Spock costume and enjoys being booed.
+- With Sheldon out, the guys consider giving his ticket to Stuart, reject the idea and invite Wil Wheaton instead.
 
 **Character interactions:**
 
