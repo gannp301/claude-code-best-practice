@@ -2392,13 +2392,115 @@
   "writer": "Story: Steven Molaro & Jim Reynolds & Maria Ferrari; Teleplay: Steve Holland & Tara Hernandez & Jeremy Howe",
   "us_viewers_millions": "11.89",
   "production_code": "T12.15321",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Bernadette returns to work, and she, Howard and Stuart all struggle to leave Halley at the Caltech daycare. Howard watches her there until Stuart turns up, and the two take her out to an aquarium, then claim they have just collected her, although the daycare had already phoned Bernadette.",
+  "secondary": [
+   "Bert calls into Sheldon and Amy's live Fun with Flags retrospective to announce a girlfriend, Rebecca, a personal trainer met on a geology dating site after he advertised his MacArthur grant.",
+   "The gang persuade Bert that she wants his money and he breaks up with her, then misses her and wins her back by buying a jet ski."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "bert-kibbler",
+   "rebecca-season-10",
+   "halley-wolowitz"
+  ],
+  "interactions": [
+   "Sheldon hangs up on Bert mid-broadcast and Bert calls back with his news.",
+   "Sheldon tells Rebecca to her face she is far younger and prettier than Bert, likening it to Leonard/Penny and Howard/Bernadette, and earns a time-out.",
+   "Stuart needles Howard about being a mama's boy to argue daycare is good for Halley.",
+   "Penny consoles Bert that he deserves someone who cares about him, not his money."
+  ],
+  "relationships": [
+   "Bert and Rebecca date, split on the gang's advice and reunite after a gift.",
+   "Stuart acts as a third caregiver in the Wolowitz home, cooking and sharing the separation anxiety."
+  ],
+  "emotional": [
+   "The whole household cries while getting Halley ready for daycare.",
+   "Bernadette is uneasy that sloths keep their young a year while she goes back after four months.",
+   "Bert admits he hopes money is why she likes him, then resolves to hold out for someone who loves him, then relents."
+  ],
+  "decisions": [
+   "Bernadette goes back to work despite Howard offering to work something else out.",
+   "Howard and Stuart remove Halley from daycare for an aquarium trip.",
+   "Bert breaks up with Rebecca, then reverses course."
+  ],
+  "science": [
+   "Sheldon's physicist jokes.",
+   "Sloth parental care."
+  ],
+  "pop_culture": [
+   "Fun with Flags as a live call-in web show.",
+   "MacArthur grant."
+  ],
+  "running_jokes": [
+   "Fun with Flags with Howard and Raj providing music.",
+   "Sheldon's apology after a time-out.",
+   "Stuart living off and inside the Wolowitz family."
+  ],
+  "objects_locations": [
+   "Caltech daycare center",
+   "zoo sloth exhibit",
+   "aquarium",
+   "apartment 4A dinner",
+   "a flat-screen TV and a jet ski Bert buys"
+  ],
+  "continuity": [
+   "Bernadette's maternity leave after Halley's birth (S10E11) ends here.",
+   "Bert's grant money (S10) still drives his storyline.",
+   "Bert's garage later houses Raj (S10E23)."
+  ],
+  "consequences": [
+   "Halley starts daycare.",
+   "Bert stays with Rebecca for now."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Returns to work about four months after Halley's birth.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Does impressions of Stuart and Bernadette.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bert-kibbler",
+    "fact": "Met Rebecca on a geology dating site; bought her a big flat-screen TV on the first date.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is willing to dine with Bert's date once assured she is not a geologist.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "bernadette",
+    "why": "First return to work after becoming a mother."
+   },
+   {
+    "character": "stuart",
+    "why": "Deepening role as co-carer of Halley."
+   }
+  ],
+  "contradictions": [
+   "Fandom trivia compares Rebecca to a gold-digging past girlfriend of Raj and says Howard and Stuart echo Bernadette from 'the previous episode'; not supported by the plot summaries."
+  ]
  },
  {
   "id": "S10E22",
@@ -2411,13 +2513,124 @@
   "writer": "Story: Steve Holland & Tara Hernandez & Jeremy Howe; Teleplay: Dave Goetsch & Eric Kaplan & Jim Reynolds",
   "us_viewers_millions": "12.52",
   "production_code": "T12.15322",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Humiliated when he can no longer fight in an online game, Sheldon tries 'super aging' exercises: baking croissants with Raj, juggling with Howard, riding a unicycle and finally stilts. Amy suggests a good life of solid research among loved ones would be enough, but he presses on; the stilt walk turns out to be a dream.",
+  "secondary": [
+   "Zack offers Penny a job as head of sales at his menu company; Leonard dislikes it but eventually tells her to take it, and Zack then withdraws the offer because his fiancee objects.",
+   "Tired of Bernadette mocking his magic, Howard digs out her childhood ventriloquist dummy, Tammy Jo St. Cloud, and she uses it to scare him."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "zack-johnson"
+  ],
+  "interactions": [
+   "Bernadette defends drinking while breastfeeding and bristles when Amy calls the yeast claim a myth.",
+   "Zack invites Penny and Leonard to dinner; his fiancee does not attend.",
+   "Raj says Penny will push harder if Leonard forbids the job; Bernadette says she would not let Howard work for an ex.",
+   "Amy tells Sheldon he may be quitting the unicycle just because it is hard."
+  ],
+  "relationships": [
+   "Leonard and Penny trade positions until each yields to the other over the job.",
+   "Sheldon treats Amy's reassurance as cute and keeps going."
+  ],
+  "emotional": [
+   "Sheldon fears his wunderkind days are over.",
+   "Penny is unhappy in her sales job.",
+   "Leonard feels both jealous and guilty about holding her back, and Penny does not disagree."
+  ],
+  "decisions": [
+   "Penny first declines to spare Leonard, then accepts with his blessing, only to find no offer remains.",
+   "Sheldon quits the unicycle and moves on to stilts."
+  ],
+  "science": [
+   "'Super aging' research: hard, uncomfortable mental tasks may improve brain structure.",
+   "Claim that brewer's yeast helps milk production, which Amy calls a myth."
+  ],
+  "pop_culture": [
+   "Online multiplayer gaming.",
+   "Siri, which Zack calls 'Sara'."
+  ],
+  "running_jokes": [
+   "Zack's muddled facts.",
+   "Howard's magic tricks being mocked.",
+   "Sheldon insisting on mastering trivial skills."
+  ],
+  "objects_locations": [
+   "unicycle",
+   "stilts",
+   "croissants in apartment 4B",
+   "ventriloquist dummy Tammy Jo St. Cloud",
+   "comic book store"
+  ],
+  "continuity": [
+   "Zack last appeared in S09E22.",
+   "Bernadette's child beauty pageants were mentioned in S08E14.",
+   "Fandom links Sheldon's worry to his memory lapse in S10E20.",
+   "Leonard's government project is the gyroscope confiscated in S10E23."
+  ],
+  "consequences": [
+   "Penny stays at her pharmaceutical job."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Is a skilled ventriloquist and used a dummy in childhood pageants.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Teaches Sheldon to make croissants.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Says he never learned Hindi, though earlier episodes show him speaking it.",
+    "class": "DISPUTED"
+   },
+   {
+    "character": "zack-johnson",
+    "fact": "Owns a menu company and is engaged.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Visits Bernadette's mother and retrieves the dummy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is nearing what Amy calls the peak age of Nobel winners.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Confronts fear of mental decline."
+   },
+   {
+    "character": "penny",
+    "why": "Shows her discontent with pharmaceutical sales."
+   }
+  ],
+  "contradictions": [
+   "Raj's claim of not knowing Hindi conflicts with S08-era and earlier episodes where he speaks it (fandom cites The Vengeance Formulation and The Psychic Vortex).",
+   "Zack's engagement: in S12 he is married to a different woman (fandom trivia).",
+   "Fandom trivia calls S09E22 'the second number 22nd episode' for Zack; wording is garbled."
+  ]
  },
  {
   "id": "S10E23",
@@ -2430,13 +2643,130 @@
   "writer": "Story: Chuck Lorre & Steve Holland & Alex Ayers; Teleplay: Steven Molaro & Jim Reynolds & Saladin K. Patterson",
   "us_viewers_millions": "12.39",
   "production_code": "T12.15323",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Sheldon, Leonard and Howard finish the Air Force gyroscope, only to find their lab stripped; Colonel Williams says the Department of Defense has taken over and everything further is classified. Amy is offered a summer research post at Princeton, and after first retreating Sheldon gives her a suitcase and his support, and they have unscheduled sex before she leaves.",
+  "secondary": [
+   "Raj moves out of Leonard and Penny's apartment into a room over Bert's garage.",
+   "With the project gone Howard turns clingy, until he reminds Bernadette she does the same when her projects end."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "richard-williams",
+   "halley-wolowitz"
+  ],
+  "interactions": [
+   "Raj keeps noting nobody asked him to help with the gyroscope.",
+   "The guys walk into empty apartment 3A by mistake and think they have been cleared out again.",
+   "Bernadette, Penny and Amy debate whether Sheldon can cope; the others urge Amy to go.",
+   "Raj suggests a lonely Sheldon could move back to his old room; Leonard hustles him out."
+  ],
+  "relationships": [
+   "Sheldon and Amy face their first long separation since moving in together.",
+   "Sheldon asks her to Skype regularly and to call if she works with a male scientist as tall and smart as him."
+  ],
+  "emotional": [
+   "The guys feel a year's work has vanished.",
+   "Sheldon says he will be fine, then hides in the bedroom.",
+   "Sheldon worries he will grow eccentric alone."
+  ],
+  "decisions": [
+   "Amy accepts the Princeton fellowship.",
+   "Raj takes the garage apartment.",
+   "Sheldon chooses to support her and initiates sex outside the schedule."
+  ],
+  "science": [
+   "Quantum gyroscope for military use.",
+   "Sheldon and Amy's quantum cognition project."
+  ],
+  "pop_culture": [
+   "Skype."
+  ],
+  "running_jokes": [
+   "Coitus normally being scheduled around Amy's birthday.",
+   "Sheldon folding clothes neatly even mid-passion.",
+   "Sheldon's celebratory 'whoopee' heard through the door."
+  ],
+  "objects_locations": [
+   "gyroscope lab",
+   "apartment 3A, empty",
+   "Bert's garage apartment",
+   "suitcase Sheldon gives Amy",
+   "plain oatmeal Amy makes him"
+  ],
+  "continuity": [
+   "Pays off Howard's fear from S10E02 and Zack's warning in S09E22 that the military would take the device.",
+   "Opens with flashbacks to S10E02-era scenes (fandom cites The Locomotion Reverberation).",
+   "Sheldon states Leonard's PhD is from Princeton.",
+   "Amy's departure leads into S10E24."
+  ],
+  "consequences": [
+   "The gyroscope arc ends.",
+   "Amy moves to New Jersey for the summer.",
+   "Raj no longer lives with Leonard and Penny."
+  ],
+  "character_info": [
+   {
+    "character": "amy",
+    "fact": "Is offered a summer guest research position at Princeton.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Holds a Princeton PhD according to Sheldon.",
+    "class": "DISPUTED"
+   },
+   {
+    "character": "raj",
+    "fact": "Returns Leonard and Penny's key and moves above Bert's garage.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Becomes needy between projects.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Also gets clingy when her own work projects end.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Likes plain oatmeal best.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Career opportunity at Princeton."
+   },
+   {
+    "character": "sheldon",
+    "why": "Puts Amy's career above his own comfort."
+   },
+   {
+    "character": "raj",
+    "why": "Moves out on his own again."
+   }
+  ],
+  "contradictions": [
+   "Leonard's doctorate being from Princeton clashes with other episodes' accounts of his history (fandom trivia).",
+   "Fandom goof: Leonard should no longer have had access to the taken-over lab."
+  ]
  },
  {
   "id": "S10E24",
@@ -2449,12 +2779,115 @@
   "writer": "Story: Steven Molaro & Eric Kaplan & Jim Reynolds; Teleplay: Chuck Lorre & Steve Holland & Tara Hernandez",
   "us_viewers_millions": "12.99",
   "production_code": "T12.15324",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "With Amy at Princeton, Dr. Ramona Nowitzki, Sheldon's admirer from years earlier, returns to Caltech as a postdoc and attaches herself to him. Sheldon insists she is only a colleague until she kisses him; he goes straight to the airport, flies to New Jersey and proposes to Amy at her door.",
+  "secondary": [
+   "The friends try to test and block Ramona: Raj is rejected instantly, and the group escorts her to her car between her and Sheldon.",
+   "Amy grows alarmed on learning the others had hidden Ramona from her, and Leonard's late warning call annoys Sheldon."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "ramona-nowitzki"
+  ],
+  "interactions": [
+   "Ramona brings Sheldon Swiss Toblerone and touches his arm without complaint from him.",
+   "Amy scolds Penny for failing to keep watch on Sheldon.",
+   "Raj and Stuart argue over who should ask Ramona out as a test.",
+   "Penny tells Sheldon to think of himself as a limited-edition collectible; he answers that Amy already opened the package."
+  ],
+  "relationships": [
+   "Sheldon and Amy flirt over Skype about punishing her grammar slip.",
+   "Ramona openly pursues Sheldon, who has a girlfriend.",
+   "Sheldon proposes; Amy has not answered when the episode ends."
+  ],
+  "emotional": [
+   "Amy is jealous and fearful, comparing Sheldon to a loosened ketchup bottle.",
+   "Sheldon is shocked by the kiss."
+  ],
+  "decisions": [
+   "Sheldon asks Ramona directly whether she is romantically interested.",
+   "He leaves at once for New Jersey and proposes on one knee."
+  ],
+  "science": [
+   "Ramona worked with Peter Higgs at CERN in Switzerland."
+  ],
+  "pop_culture": [
+   "Home Depot.",
+   "Guinness records.",
+   "Patrick Stewart letter about meeting his dogs.",
+   "SpongeBob episode Sheldon watches on the flight (fandom)."
+  ],
+  "running_jokes": [
+   "Sheldon's ladder shopping and the others driving him on errands.",
+   "Sheldon's signature knock at Amy's door.",
+   "Sheldon missing that someone is flirting with him."
+  ],
+  "objects_locations": [
+   "grandmother's engagement ring",
+   "Toblerone",
+   "Caltech cafeteria",
+   "Amy's Princeton apartment",
+   "apartments 4A and 4B",
+   "painting of Penny and Amy"
+  ],
+  "continuity": [
+   "Ramona first appeared in S02E06.",
+   "The ring is the Meemaw heirloom introduced earlier in the series.",
+   "Follows Amy's departure in S10E23.",
+   "Resolved in S11E01, where Amy accepts."
+  ],
+  "consequences": [
+   "The proposal cliffhanger leads to the engagement and the S11E24 wedding."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Proposes to Amy with his grandmother's ring.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Goes swimming with Ramona, unusual for him.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Corresponds with Peter Higgs and keeps a letter from Patrick Stewart.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "ramona-nowitzki",
+    "fact": "Tall, blonde former Olympic swimmer, now a postdoc at Caltech.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Loves Toblerone.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Proposes marriage."
+   },
+   {
+    "character": "amy",
+    "why": "Receives the proposal."
+   }
+  ]
  }
 ]
