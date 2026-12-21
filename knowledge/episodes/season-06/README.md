@@ -20,7 +20,7 @@
 | [S06E13](#s06e13) | The Bakersfield Expedition | 2013-01-10 | summary |
 | [S06E14](#s06e14) | The Cooper/Kripke Inversion | 2013-01-31 | summary |
 | [S06E15](#s06e15) | The Spoiler Alert Segmentation | 2013-02-07 | summary |
-| [S06E16](#s06e16) | The Tangible Affection Proof | 2013-02-14 | summary |
+| [S06E16](#s06e16) | The Tangible Affection Proof | 2013-02-14 | full |
 | [S06E17](#s06e17) | The Monster Isolation | 2013-02-21 | summary |
 | [S06E18](#s06e18) | The Contractual Obligation Implementation | 2013-03-07 | summary |
 | [S06E19](#s06e19) | The Closet Reconfiguration | 2013-03-14 | summary |
@@ -28,7 +28,7 @@
 | [S06E21](#s06e21) | The Closure Alternative | 2013-04-25 | summary |
 | [S06E22](#s06e22) | The Proton Resurgence | 2013-05-02 | summary |
 | [S06E23](#s06e23) | The Love Spell Potential | 2013-05-09 | summary |
-| [S06E24](#s06e24) | The Bon Voyage Reaction | 2013-05-16 | summary |
+| [S06E24](#s06e24) | The Bon Voyage Reaction | 2013-05-16 | full |
 
 
 <a id="s06e01"></a>
@@ -1433,7 +1433,7 @@ Series no. 126 · aired 2013-02-07 · status `summary` · confidence high · sou
 
 ## S06E16 — The Tangible Affection Proof
 
-Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
+Series no. 127 · aired 2013-02-14 · status `full` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
 **Main storyline:** On Valentine's Day, Leonard and Penny's double date with the bickering Wolowitzes sours when Penny sees an ex propose to the woman he cheated on her with. She admits commitment fears, and Leonard vows not to propose again, leaving it to her. Sheldon and Amy instead stay in, and he names her his emergency contact.
 
@@ -1460,6 +1460,7 @@ Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sou
 - Amy gives up her own romantic plan for Sheldon's tastes.
 - Sheldon trusts Amy as his emergency contact.
 - Raj meets Lucy.
+- Leonard and Penny make up, and she asks him to be her Valentine.
 
 **Emotional developments:**
 
@@ -1489,14 +1490,13 @@ Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sou
 
 - Leonard the 'Ninja of Romance'
 - Sheldon calls dibs
-- Penny's unknown surname
 
 **Character facts established:**
 
 - **penny:** Commitment fear: afraid she would eventually accept and be married forever. (CONFIRMED)
 - **leonard:** Wants any future proposal from Penny on one knee with flowers, not on a Jumbotron. (CONFIRMED)
 - **amy:** Owns a harp and likes The Canterbury Tales. (CONFIRMED)
-- **amy:** Likes monkeys and the colour grey, according to Sheldon. (CONFIRMED)
+- **amy:** Sheldon thinks Amy likes monkeys and the colour grey. (INFERRED)
 - **sheldon:** Lists Amy as his in-case-of-emergency contact. (CONFIRMED)
 - **raj:** Meets Lucy after a speech that single people are not mutants. (CONFIRMED)
 - **dale:** Attends the singles party, lonely on Valentine's Day. (CONFIRMED)
@@ -1511,7 +1511,7 @@ Series no. 127 · aired 2013-02-14 · status `summary` · confidence high · sou
 
 **Continuity and callbacks:**
 
-- Leonard promises Penny will propose; pays off in later seasons (he proposes again in S07E23 per wiki).
+- Leonard leaves the next proposal to Penny; they become engaged in S07E23.
 - First appearance of Lucy; last of Alex.
 
 **Long-term consequences:**
@@ -2162,9 +2162,9 @@ Series no. 134 · aired 2013-05-09 · status `summary` · confidence high · sou
 
 ## S06E24 — The Bon Voyage Reaction
 
-Series no. 135 · aired 2013-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
+Series no. 135 · aired 2013-05-16 · status `full` · confidence high · sources: tvmaze, wp-s06, fandom-episodes, tbbt-guide
 
-**Main storyline:** Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Leonard leaves; Lucy breaks up with Raj, and Raj finds he can talk to women while sober.
+**Main storyline:** Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Lucy breaks up with Raj, Leonard leaves, and Raj then finds he can talk to women while sober.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
 
@@ -2241,7 +2241,6 @@ Series no. 135 · aired 2013-05-16 · status `summary` · confidence high · sou
 
 **Contradictions:**
 
-- source may be wrong: the fan wiki trivia calls this the first mutual 'I love you' but also dates Penny's first to S06E08
 - Amy says she met the gang after she started dating Sheldon, though she met them before they were officially a couple
 
 **Key episode for:**
