@@ -9,8 +9,8 @@ Counted from the data files, not estimated.
 |---|---|
 | episodes total | 279 |
 | episodes metadata only | 0 |
-| episodes summarised | 279 |
-| episodes full | 0 |
+| episodes summarised | 239 |
+| episodes full | 40 |
 | characters cataloged | 473 |
 | characters with dossier | 42 |
 | relationships | 65 |
@@ -26,18 +26,18 @@ Counted from the data files, not estimated.
 
 | Season | not_started | metadata | summary | full |
 |---|---|---|---|---|
-| 1 | 0 | 0 | 17 | 0 |
-| 2 | 0 | 0 | 23 | 0 |
-| 3 | 0 | 0 | 23 | 0 |
-| 4 | 0 | 0 | 24 | 0 |
-| 5 | 0 | 0 | 24 | 0 |
-| 6 | 0 | 0 | 24 | 0 |
-| 7 | 0 | 0 | 24 | 0 |
-| 8 | 0 | 0 | 24 | 0 |
-| 9 | 0 | 0 | 24 | 0 |
-| 10 | 0 | 0 | 24 | 0 |
-| 11 | 0 | 0 | 24 | 0 |
-| 12 | 0 | 0 | 24 | 0 |
+| 1 | 0 | 0 | 14 | 3 |
+| 2 | 0 | 0 | 21 | 2 |
+| 3 | 0 | 0 | 17 | 6 |
+| 4 | 0 | 0 | 22 | 2 |
+| 5 | 0 | 0 | 20 | 4 |
+| 6 | 0 | 0 | 22 | 2 |
+| 7 | 0 | 0 | 21 | 3 |
+| 8 | 0 | 0 | 20 | 4 |
+| 9 | 0 | 0 | 21 | 3 |
+| 10 | 0 | 0 | 21 | 3 |
+| 11 | 0 | 0 | 21 | 3 |
+| 12 | 0 | 0 | 19 | 5 |
 
 Status meanings: `metadata` is title and date only; `summary` is plot researched from cited sources; `full` is every template field reviewed against sources.
 
