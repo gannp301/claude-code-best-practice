@@ -9,11 +9,11 @@ Run from the repository root:
 ```
 python3 knowledge/tools/kb.py search WORDS
 python3 knowledge/tools/kb.py episode S01E01
-python3 knowledge/tools/kb.py character sheldon
+python3 knowledge/tools/kb.py character sheldon [WORD]
 python3 knowledge/tools/kb.py relationship sheldon penny
 python3 knowledge/tools/kb.py preference sheldon [WORD]
 python3 knowledge/tools/kb.py timeline [WORD]
-python3 knowledge/tools/kb.py conflicts
+python3 knowledge/tools/kb.py conflicts [WORD]
 python3 knowledge/tools/kb.py stats
 ```
 
