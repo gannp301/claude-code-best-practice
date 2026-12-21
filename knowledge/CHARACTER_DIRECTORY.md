@@ -138,6 +138,8 @@
 | Adam West | `adam-west` | — | — | — |
 | Ellen DeGeneres | `ellen-degeneres` | — | — | — |
 | Joe Manganiello | `joe-manganiello` | — | — | — |
+| Nathan Fillion | `nathan-fillion` | — | — | Real performer, appears as self |
+| Sarah Michelle Gellar | `sarah-michelle-gellar` | — | — | Real performer, appears as self |
 
 ## Minor
 
