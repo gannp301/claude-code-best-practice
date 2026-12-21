@@ -47,7 +47,25 @@ This is evidence of good coverage and retrieval. It is not evidence of mastery.
 
 - **Structure:** `kb.py validate` checks ids, sources, episode references, claim classes, season lengths and links.
 - **Originality:** of about 21,000 episode strings, 43 shared nine or more consecutive words with a source, mostly names and lists.
-- **Accuracy sample:** four episodes chosen at random (S01E08, S04E17, S08E15, S11E09) were compared with their source text by hand. No errors were found in the main storylines or the facts checked.
+- **Accuracy sample:** four episodes chosen at random (S01E08, S04E17, S08E15, S11E09) were compared with their source text by hand. No errors were found in the main storylines or the facts checked. The later claim-by-claim review did find small faults in S08E15, so that quick check was too light.
+- **Third source:** all 279 episodes were compared with an independent fan-site guide. Every air date matched. Two director credits disagree and are logged as conflicts, one incomplete writing credit was completed, and several misspelled names were fixed.
+
+## Measured error rate
+
+Three reviewers who had not written the records checked 40 key episodes claim by claim against the source text.
+
+| Seasons | Episodes | Claims checked | Wrong | Unsupported | Imprecise |
+|---|---|---|---|---|---|
+| 1 to 4 | 13 | 793 | 5 | 6 | 20 |
+| 5 to 8 | 13 | 642 | 4 | 9 | 15 |
+| 9 to 12 | 14 | 865 | 3 | 4 | 16 |
+| **Total** | **40** | **2,300** | **12 (0.5%)** | **19 (0.8%)** | **51 (2.2%)** |
+
+All were corrected, and these 40 episodes are now `full`. The other 239 have not had this review. If they are similar, expect roughly one wrong or unsupported claim per episode or slightly fewer.
+
+- The reviewers were AI agents, and counts depend on how they split sentences into claims.
+- "Correct" means faithful to the sources. An error shared by the sources would not be caught.
+- The weakest spots were continuity notes (wrong episode cited), "contradictions" that were not contradictions, and one-off moments labelled as habits or running jokes.
 
 ## Repeat the test
 
