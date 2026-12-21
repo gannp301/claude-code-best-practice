@@ -14,7 +14,8 @@
   "origin": "New Jersey",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/beverly-hofstadter.md"
  },
  {
   "id": "bernadette",
@@ -45,7 +46,8 @@
   "summary": "Physicist",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/barry-kripke.md"
  },
  {
   "id": "angela-page",
@@ -86,7 +88,8 @@
   "origin": "Possibly New Jersey",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/alfred-hofstadter.md"
  },
  {
   "id": "brian-greene",
@@ -154,7 +157,8 @@
   "origin": "Des Moines, Iowa",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/alex-jensen.md"
  },
  {
   "id": "albino-bob",
@@ -192,7 +196,8 @@
   "summary": "TV Science Educator/Children's Party Entertainer",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/arthur-jeffries.md"
  },
  {
   "id": "bill-nye",
@@ -221,7 +226,8 @@
   "summary": "Geologist",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/bert-kibbler.md"
  },
  {
   "id": "blaine",
@@ -422,7 +428,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/recurring/anu.md"
  },
  {
   "id": "adoot-koothrappali",
@@ -640,7 +647,8 @@
   "origin": "New Jersey",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/debbie-wolowitz.md"
  },
  {
   "id": "dennis-kim",
@@ -824,7 +832,8 @@
   "first_episode": "S05E20",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/cinnamon.md"
  },
  {
   "id": "chen",
@@ -1049,7 +1058,8 @@
   "summary": "Comic Book Store Assistant Manager",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/denise.md"
  },
  {
   "id": "cynthia-season-12",
@@ -1322,7 +1332,8 @@
   "origin": "Chicago, Illinois",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/emily-sweeney.md"
  },
  {
   "id": "doug",
@@ -1421,7 +1432,8 @@
   ],
   "aliases": [
    "Georgie"
-  ]
+  ],
+  "dossier": "characters/family/george-cooper-jr.md"
  },
  {
   "id": "elliot",
@@ -1922,7 +1934,8 @@
   "summary": "Human Resources Administrator",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/janine-davis.md"
  },
  {
   "id": "gilda",
@@ -1985,7 +1998,8 @@
   "origin": "Pasadena, California",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/halley-wolowitz.md"
  },
  {
   "id": "george-cooper-sr-s-sister",
@@ -2022,7 +2036,8 @@
   "origin": "Galveston, Texas",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/george-cooper-sr.md"
  },
  {
   "id": "high-school-janitor",
@@ -2434,7 +2449,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/recurring/leslie-winkle.md"
  },
  {
   "id": "joyce-kim",
@@ -2604,7 +2620,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/family/josh-wolowitz.md"
  },
  {
   "id": "larry-fowler",
@@ -3011,7 +3028,8 @@
   "origin": "Galveston, Texas",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/missy-cooper.md"
  },
  {
   "id": "mary-cooper",
@@ -3026,7 +3044,8 @@
   "origin": "Galveston, Texas",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/mary-cooper.md"
  },
  {
   "id": "meemaw",
@@ -3044,7 +3063,8 @@
   "origin": "Oklahoma, United States",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/meemaw.md"
  },
  {
   "id": "martha",
@@ -3108,7 +3128,8 @@
   "summary": "Police officer (retired)",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/mike-rostenkowski.md"
  },
  {
   "id": "mikayla",
@@ -3135,7 +3156,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/recurring/lucy.md"
  },
  {
   "id": "lonely-larry",
@@ -3580,7 +3602,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/family/mrs-koothrappali.md"
  },
  {
   "id": "neil-degrasse-tyson",
@@ -3635,7 +3658,8 @@
   "origin": "Glendale, California",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/mrs-fowler.md"
  },
  {
   "id": "mrs-gunderson",
@@ -4212,7 +4236,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/recurring/ramona-nowitzki.md"
  },
  {
   "id": "priya-koothrappali",
@@ -4229,7 +4254,8 @@
   "origin": "New Delhi, India",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/priya-koothrappali.md"
  },
  {
   "id": "president-siebert",
@@ -4241,7 +4267,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/recurring/president-siebert.md"
  },
  {
   "id": "professor-finkleday",
@@ -4718,7 +4745,8 @@
   "summary": "Medical Doctor",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/stephanie-barnett.md"
  },
  {
   "id": "stuart",
@@ -4850,7 +4878,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/family/susan.md"
  },
  {
   "id": "sam-wolowitz",
@@ -4861,7 +4890,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/family/sam-wolowitz.md"
  },
  {
   "id": "scott-kapinski",
@@ -5244,7 +5274,8 @@
   "origin": "New Delhi, India",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/family/v-m-koothrappali.md"
  },
  {
   "id": "wyatt",
@@ -5258,7 +5289,8 @@
   "sources": [
    "fandom-characters"
   ],
-  "aliases": []
+  "aliases": [],
+  "dossier": "characters/family/wyatt.md"
  },
  {
   "id": "zack-johnson",
@@ -5272,7 +5304,8 @@
   "summary": "Vice President of his father's Menu Designing Company (formerly) Retired (currently)",
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/zack-johnson.md"
  },
  {
   "id": "toby-loobenfeld",
@@ -5747,7 +5780,8 @@
   "aliases": [],
   "sources": [
    "fandom-characters"
-  ]
+  ],
+  "dossier": "characters/recurring/wil-wheaton.md"
  },
  {
   "id": "summer-glau",
