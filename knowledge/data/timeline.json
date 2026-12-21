@@ -1,0 +1,261 @@
+[
+ {
+  "id": "T0001",
+  "date": "1979-12-17",
+  "sort": "1979-12-17",
+  "event": "Amy born (year inferred by reference pages)",
+  "class": "INFERRED",
+  "canon": "uncertain",
+  "sources": [
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "T0002",
+  "date": "1980-02-26",
+  "sort": "1980-02-26",
+  "event": "Sheldon and Missy born in Galveston",
+  "class": "DISPUTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-sheldon"
+  ]
+ },
+ {
+  "id": "T0003",
+  "date": "c. 1985",
+  "sort": "1985-12",
+  "event": "Pop-Pop dies when Sheldon is five",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s06"
+  ],
+  "episode": "S06E11"
+ },
+ {
+  "id": "T0004",
+  "date": "c. 1994",
+  "sort": "1994",
+  "event": "George Cooper Sr. dies; Sheldon said to be 14",
+  "class": "DISPUTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-sheldon",
+   "fandom-episodes"
+  ],
+  "episode": "S07E22"
+ },
+ {
+  "id": "T0005",
+  "date": "2003",
+  "sort": "2003",
+  "event": "Leonard moves into 4A",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s03"
+  ],
+  "episode": "S03E22"
+ },
+ {
+  "id": "T0006",
+  "date": "May 2010",
+  "sort": "2010-05",
+  "event": "Sheldon meets Amy",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s03"
+  ],
+  "episode": "S03E23"
+ },
+ {
+  "id": "T0007",
+  "date": "Season 5",
+  "sort": "2011-12",
+  "event": "Sheldon asks Amy to be his girlfriend",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s05"
+  ],
+  "episode": "S05E10"
+ },
+ {
+  "id": "T0008",
+  "date": "May 2015",
+  "sort": "2015-05",
+  "event": "Amy asks for a break",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s08"
+  ],
+  "episode": "S08E24"
+ },
+ {
+  "id": "T0009",
+  "date": "Late 2015",
+  "sort": "2015-11",
+  "event": "Sheldon and Amy reunite",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09"
+  ],
+  "episode": "S09E10"
+ },
+ {
+  "id": "T0010",
+  "date": "17 December 2015",
+  "sort": "2015-12-17",
+  "event": "First time Sheldon and Amy have sex",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s09"
+  ],
+  "episode": "S09E11"
+ },
+ {
+  "id": "T0011",
+  "date": "2017",
+  "sort": "2017-05",
+  "event": "Sheldon proposes; Amy accepts in S11E01",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s10",
+   "wp-s11"
+  ],
+  "episode": "S10E24"
+ },
+ {
+  "id": "T0012",
+  "date": "12 May 2018",
+  "sort": "2018-05-12",
+  "event": "Sheldon and Amy marry",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s11"
+  ],
+  "episode": "S11E24"
+ },
+ {
+  "id": "T0013",
+  "date": "2019",
+  "sort": "2019",
+  "event": "Sheldon and Amy awarded the Nobel Prize",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s12"
+  ],
+  "episode": "S12E24"
+ },
+ {
+  "id": "T0014",
+  "date": "2007-09-24",
+  "sort": "S01E01",
+  "event": "Penny moves into the apartment across from Leonard and Sheldon (date confirmed by S08E05)",
+  "episode": "S01E01",
+  "class": "STRONGLY SUPPORTED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0015",
+  "date": "Season 1",
+  "sort": "S01E04",
+  "event": "Sheldon is fired by Gablehauser and reinstated after apologizing",
+  "episode": "S01E04",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0016",
+  "date": "Season 1",
+  "sort": "S01E05",
+  "event": "Leonard has a one-night stand with Leslie Winkle",
+  "episode": "S01E05",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0017",
+  "date": "Halloween, Season 1",
+  "sort": "S01E06",
+  "event": "Leonard and Penny kiss for the first time, while she is drunk",
+  "episode": "S01E06",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0018",
+  "date": "Season 1",
+  "sort": "S01E08",
+  "event": "Raj finds alcohol lets him speak to women",
+  "episode": "S01E08",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0019",
+  "date": "Season 1",
+  "sort": "S01E16",
+  "event": "Penny kisses Leonard for his birthday",
+  "episode": "S01E16",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0020",
+  "date": "Season 1 finale",
+  "sort": "S01E17",
+  "event": "Leonard and Penny go on their first date",
+  "episode": "S01E17",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "fandom-episodes",
+   "wp-s01"
+  ]
+ },
+ {
+  "id": "T0021",
+  "date": "2003",
+  "sort": "2003",
+  "event": "Leonard moves into 4A, signs the Roommate Agreement; elevator destroyed",
+  "episode": "S03E22",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s03"
+  ]
+ }
+]
