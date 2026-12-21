@@ -1312,7 +1312,7 @@ Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sou
 
 **Main storyline:** Stuart reopens the comic book store, furnished partly with Debbie Wolowitz's den furniture, to Howard's anger. Howard then learns by phone that his mother died in her sleep while visiting his aunt in Florida, and the friends rally round him.
 
-**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Barry Kripke
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Barry Kripke, Nathan Fillion
 
 **Secondary storylines:**
 
