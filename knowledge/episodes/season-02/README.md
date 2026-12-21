@@ -34,11 +34,13 @@
 
 ## S02E01 — The Bad Fish Paradigm
 
-Series no. 18 · aired 2008-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 18 · aired 2008-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Back from their first date, Penny asks Leonard to take things slowly and then confides to Sheldon that she lied about finishing community college and fears Leonard will find her too unintelligent. Unable to keep the secret, Sheldon moves out, is passed from Raj to Howard, and finally blurts it out to Leonard while drugged with Valium. Leonard's attempt to fix things by suggesting Pasadena City College and saying he doesn't mind dating someone not smart gets Penny's door slammed on him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -136,11 +138,13 @@ Series no. 18 · aired 2008-09-22 · status `summary` · confidence high · sour
 
 ## S02E02 — The Codpiece Topology
 
-Series no. 19 · aired 2008-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 19 · aired 2008-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Seeing Penny with a new boyfriend, Eric, Leonard starts dating Leslie Winkle, who now wants a slower, real relationship. Penny and Leonard stage a competitive kissing display with their dates, after which Penny sends Eric home. Sheldon, who loathes Leslie, provokes a string theory versus loop quantum gravity argument; when Leonard sides with Sheldon, Leslie ends it.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle
+
+**Guest cast:** Travis Schuldt as Eric
 
 **Secondary storylines:**
 
@@ -223,11 +227,13 @@ Series no. 19 · aired 2008-09-29 · status `summary` · confidence high · sour
 
 ## S02E03 — The Barbarian Sublimation
 
-Series no. 20 · aired 2008-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 20 · aired 2008-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Locked out and at a low point (no acting parts, no raise, six months without sex), Penny waits in the guys' apartment and Sheldon introduces her to the online game Age of Conan. She becomes addicted and pesters him day and night. After Sheldon fails to find her a real partner, she accepts a virtual date from a character who turns out to be Howard's, and quits in horror.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle, Eric Gablehauser
+
+**Guest cast:** Mark Hames as Tom; Tyler J. Olson as Blaine
 
 **Secondary storylines:**
 
@@ -298,11 +304,13 @@ Series no. 20 · aired 2008-10-06 · status `summary` · confidence high · sour
 
 ## S02E04 — The Griffin Equivalency
 
-Series no. 21 · aired 2008-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 21 · aired 2008-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj is named to People magazine's list of visionaries under 30 for discovering a trans-Neptunian object and quickly becomes insufferable. With the guys refusing to go, Penny accompanies him to the magazine's reception; a drunk Raj introduces her to his parents over webcam as his girlfriend. The next morning, sober and tongue-tied, he apologizes and she forgives him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Eric Gablehauser, V.M. Koothrappali, Mrs. Koothrappali, Charlie Sheen
+
+**Guest cast:** Mark Harelik as Dr. Eric Gablehauser
 
 **Secondary storylines:**
 
@@ -380,11 +388,13 @@ Series no. 21 · aired 2008-10-13 · status `summary` · confidence high · sour
 
 ## S02E05 — The Euclid Alternative
 
-Series no. 22 · aired 2008-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 22 · aired 2008-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard's night work on a free-electron laser means he cannot drive Sheldon, who exhausts Penny, Howard and Raj as substitute chauffeurs. The group stages an intervention; Sheldon gets a learner's permit but is hopeless on a home driving simulator and gives up, moving into his office. Leonard reveals his experiment actually finished a week earlier and he hid it to enjoy not driving Sheldon.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Octavia Spencer as Octavia; Elena Campbell-Martinez as Maria; Livia Trevino as Lourdes
 
 **Secondary storylines:**
 
@@ -459,11 +469,13 @@ Series no. 22 · aired 2008-10-20 · status `summary` · confidence high · sour
 
 ## S02E06 — The Cooper–Nowitzki Theorem
 
-Series no. 23 · aired 2008-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 23 · aired 2008-11-03 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Graduate student Ramona Nowitzki, awed by Sheldon's work, becomes his platonic girlfriend, assistant and taskmaster, banning his leisure so he can pursue a Nobel. After a breakthrough he credits to her, she proposes calling it the Cooper-Nowitzki Theorem, and he throws her out. Another student soon approaches him the same way.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Ramona Nowitzki
+
+**Guest cast:** Riki Lindhome as Ramona Nowitzki; Emily Happe as Kathy
 
 **Secondary storylines:**
 
@@ -537,11 +549,13 @@ Series no. 23 · aired 2008-11-03 · status `summary` · confidence high · sour
 
 ## S02E07 — The Panty Piñata Polarization
 
-Series no. 24 · aired 2008-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 24 · aired 2008-11-10 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny, cut off from cable, watches America's Next Top Model at the guys' place and earns three strikes from Sheldon, who banishes her. The feud escalates through refused restaurant service, blocked Wi-Fi and laundry sabotage until Sheldon strings her underwear over a phone wire. Leonard gives Penny the number of Mary Cooper, who orders Sheldon to apologize and return the laundry.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali
+
+**Guest cast:** Analeigh Tipton as Analeigh
 
 **Secondary storylines:**
 
@@ -616,11 +630,13 @@ Series no. 24 · aired 2008-11-10 · status `summary` · confidence high · sour
 
 ## S02E08 — The Lizard–Spock Expansion
 
-Series no. 25 · aired 2008-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 25 · aired 2008-11-17 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard sneaks Dr. Stephanie Barnett into JPL to drive the Mars rover and gets it stuck in a crevasse; Leonard drives her home, where she kisses him, and they begin dating. Howard cuts Leonard off until Stephanie offers to set him up with her roommate Lisa. Because Howard had the records erased, he can't claim credit when the stuck rover finds evidence relating to water or life on Mars.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stephanie Barnett
+
+**Guest cast:** Sara Rue as Stephanie; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -703,11 +719,13 @@ Series no. 25 · aired 2008-11-17 · status `summary` · confidence high · sour
 
 ## S02E09 — The White Asparagus Triangulation
 
-Series no. 26 · aired 2008-11-24 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 26 · aired 2008-11-24 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon finds Stephanie the only tolerable girlfriend Leonard has had and wants to keep her as the group's 'Dr. McCoy', so he meddles in the romance. He joins their dinner and movie, and stages a jar-opening display of strength that ends with Leonard cutting his hand and needing stitches. Sheldon also changes Leonard's Facebook status, and Stephanie answers by updating hers to match.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stephanie Barnett
+
+**Guest cast:** Sara Rue as Stephanie
 
 **Secondary storylines:**
 
@@ -779,11 +797,13 @@ Series no. 26 · aired 2008-11-24 · status `summary` · confidence high · sour
 
 ## S02E10 — The Vartabedian Conundrum
 
-Series no. 27 · aired 2008-12-08 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 27 · aired 2008-12-08 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stephanie has effectively moved in, which Leonard denies until Penny walks him through the evidence, including his discarded Bat Signal. Bothered by the clothes she buys him and the speed of things, he keeps trying to slow down but she diverts him with sex or tears. Meanwhile Sheldon, convinced he is ill, pesters Stephanie for tests until she invents a diagnosis that bans him from speaking.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stephanie Barnett
+
+**Guest cast:** Sara Rue as Stephanie
 
 **Secondary storylines:**
 
@@ -858,11 +878,13 @@ Series no. 27 · aired 2008-12-08 · status `summary` · confidence high · sour
 
 ## S02E11 — The Bath Item Gift Hypothesis
 
-Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon treats Penny's Christmas present as an obligation to be matched and buys a whole range of bath baskets to cover every value. Leonard is courted as a collaborator by handsome physicist David Underhill, who drops him once he meets Penny; she ends it on finding nude photos of David's wife. Penny gives Sheldon a napkin signed and used by Leonard Nimoy, so overwhelming him that he hands over all the baskets and a rare hug.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, David Underhill
+
+**Guest cast:** Michael Trucco as David; Michael Hyatt as Charlotte
 
 **Secondary storylines:**
 
@@ -946,11 +968,13 @@ Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sour
 
 ## S02E12 — The Killer Robot Instability
 
-Series no. 29 · aired 2009-01-12 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 29 · aired 2009-01-12 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** The guys build the fighting robot M.O.N.T.E. for a robot league. After Howard's advances finally make Penny savage him, he retreats to bed, and Leonard calls in an old favor so she will apologize; she consoles him until he tries to kiss her and gets his nose broken. Without Howard, Sheldon refuses to forfeit a grudge match and Barry Kripke's robot destroys M.O.N.T.E.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Barry Kripke
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; John Ross Bowie as Barry Kripke
 
 **Secondary storylines:**
 
@@ -1024,11 +1048,13 @@ Series no. 29 · aired 2009-01-12 · status `summary` · confidence high · sour
 
 ## S02E13 — The Friendship Algorithm
 
-Series no. 30 · aired 2009-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 30 · aired 2009-01-19 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Needing time on a grid computer he believes Barry Kripke controls, Sheldon sets out to befriend him, turning a children's book into a flowchart friendship algorithm. It leads to a rock-climbing outing where Sheldon faints, and to Sheldon dropping Raj to make room for Kripke. Kripke turns out not to control the schedule, so Raj is restored.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Barry Kripke
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Will Deutsch as Jeremy; Jane Galloway Heitz as Mildred; Jade Zdanow as Rebecca
 
 **Secondary storylines:**
 
@@ -1100,11 +1126,13 @@ Series no. 30 · aired 2009-01-19 · status `summary` · confidence high · sour
 
 ## S02E14 — The Financial Permeability
 
-Series no. 31 · aired 2009-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 31 · aired 2009-02-02 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Short on rent and hiding from the building manager, Penny borrows from Sheldon's cash-filled snake can, then grows touchy about owing anyone. Leonard learns her ex Kurt owes her $1,800 and takes the guys to collect, returning with an IOU written in indelible ink on his forehead. Kurt later pays and uses it to win a dinner date, without mentioning Leonard's visit.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Kurt
+
+**Guest cast:** Brian Patrick Wade as Kurt
 
 **Secondary storylines:**
 
@@ -1181,11 +1209,13 @@ Series no. 31 · aired 2009-02-02 · status `summary` · confidence high · sour
 
 ## S02E15 — The Maternal Capacitance
 
-Series no. 32 · aired 2009-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 32 · aired 2009-02-09 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard's mother, psychiatrist and neuroscientist Beverly Hofstadter, visits and analyzes Penny to tears, declares Howard and Raj an ersatz marriage, and bonds with the equally clinical Sheldon. Drinking over their childhoods, Penny and Leonard end up in bed until Leonard explains it in terms of their parents and Penny throws him out.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter
 
 **Secondary storylines:**
 
@@ -1269,11 +1299,13 @@ Series no. 32 · aired 2009-02-09 · status `summary` · confidence high · sour
 
 ## S02E16 — The Cushion Saturation
 
-Series no. 33 · aired 2009-03-02 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 33 · aired 2009-03-02 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny accidentally fires a paintball into the cushion on Sheldon's spot; she and Leonard fail to hide it, and even after dry cleaning Sheldon can't be comfortable, so he team-kills her at the next match. Meanwhile Howard and Leslie Winkle have sex during a game and start an arrangement in which her control of research funds lets her dictate to him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Leslie Winkle
+
+**Guest cast:** Sara Gilbert as Leslie Winkle; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -1345,11 +1377,13 @@ Series no. 33 · aired 2009-03-02 · status `summary` · confidence high · sour
 
 ## S02E17 — The Terminator Decoupling
 
-Series no. 34 · aired 2009-03-09 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 34 · aired 2009-03-09 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Traveling by train to a San Francisco symposium to meet Nobel laureate George Smoot, the guys find actress Summer Glau in their car; Raj charms her on what turns out to be non-alcoholic beer, Howard repels her, and Leonard works up the nerve too late. Sheldon has forgotten his flash drive and needs Penny to find and email his paper, only for Smoot to reject his proposal to collaborate.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Summer Glau, George Smoot
+
+**Guest cast:** Summer Glau as Herself; Dr. George Smoot as Himself
 
 **Secondary storylines:**
 
@@ -1428,7 +1462,7 @@ Series no. 34 · aired 2009-03-09 · status `summary` · confidence high · sour
 
 ## S02E18 — The Work Song Nanocluster
 
-Series no. 35 · aired 2009-03-16 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 35 · aired 2009-03-16 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny starts making 'Penny Blossom' hair barrettes, and Sheldon turns it into an optimized assembly line that the others join. Leonard's website brings an order for a thousand from a New Jersey LGBT alliance with a one-day rush option he accidentally included, forcing an all-nighter. When the order is doubled the next morning, the guys quit.
 
@@ -1501,11 +1535,13 @@ Series no. 35 · aired 2009-03-16 · status `summary` · confidence high · sour
 
 ## S02E19 — The Dead Hooker Juxtaposition
 
-Series no. 36 · aired 2009-03-30 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 36 · aired 2009-03-30 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** The upstairs neighbors leave and aspiring actress Alicia moves in, soon getting a part as a dead hooker on CSI. The guys, except Sheldon, eagerly run her errands, leaving Penny jealous and trying to bribe them back. Penny confronts Alicia in the laundry room and loses the fight but regains her friends; Alicia turns out to be sleeping with a CSI producer.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Alicia
+
+**Guest cast:** Valerie Azlynn as Alicia; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -1583,11 +1619,13 @@ Series no. 36 · aired 2009-03-30 · status `summary` · confidence high · sour
 
 ## S02E20 — The Hofstadter Isotope
 
-Series no. 37 · aired 2009-04-13 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 37 · aired 2009-04-13 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny joins the guys at the comic book store to buy a birthday present for her nephew, and owner Stuart Bloom asks her out, winning her with a sketch of her. A jealous Leonard has Howard take him to a bar, where both strike out while Raj ends up with a large woman and wakes in her bed. Stuart's date fizzles when Sheldon ambushes him with a Batman-succession argument and Penny falls asleep.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1665,11 +1703,13 @@ Series no. 37 · aired 2009-04-13 · status `summary` · confidence high · sour
 
 ## S02E21 — The Vegas Renormalization
 
-Series no. 38 · aired 2009-04-27 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 38 · aired 2009-04-27 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leslie ends her arrangement with Howard, and Leonard and Raj take him to Las Vegas, where they secretly hire a sex worker, Mikayla, to pose as a woman after Howard's taste; he eventually asks and thanks them. Sheldon, staying home for a solo evening, locks himself out and ends up sleeping in Penny's bed while she takes the couch, with a 'Soft Kitty' lullaby.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Mikayla
+
+**Guest cast:** Jodi Lyn O'Keefe as Mikayla
 
 **Secondary storylines:**
 
@@ -1744,11 +1784,13 @@ Series no. 38 · aired 2009-04-27 · status `summary` · confidence high · sour
 
 ## S02E22 — The Classified Materials Turbulence
 
-Series no. 39 · aired 2009-05-04 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 39 · aired 2009-05-04 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Howard treats the guys to comics to celebrate his space-station toilet, then finds a flaw that will make it fail after ten flushes, and they pull an all-nighter fixing a replica. Meanwhile Stuart asks Leonard for dating advice and gets deliberately unhelpful tips, but learns the date collapsed when Penny called him by Leonard's name. Howard's fix fails in orbit.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1824,11 +1866,13 @@ Series no. 39 · aired 2009-05-04 · status `summary` · confidence high · sour
 
 ## S02E23 — The Monopolar Expedition
 
-Series no. 40 · aired 2009-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes
+Series no. 40 · aired 2009-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's National Science Foundation grant to seek magnetic monopoles at the magnetic North Pole for three months is approved, and he persuades Leonard, Howard and Raj to come as support. Cold-training in the Cheesecake Factory freezer proves pointless. Penny gives Leonard a sleeved blanket and a long hug, denies it means anything, and privately admits she wishes he weren't going.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, V.M. Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali
 
 **Secondary storylines:**
 
