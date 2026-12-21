@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Picking up hours after the Season 4 finale, Raj's apparent night with Penny sets Leonard and Howard against him, and Leonard retaliates by exposing Raj's earlier poems about Bernadette. Penny, sure she has wrecked the friend group and with her acting career stalled, plans to return to Nebraska until Raj admits they never had intercourse and her agent calls with a commercial role.",
@@ -136,6 +137,10 @@
     "character": "raj",
     "why": "Clears up what happened with Penny."
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Stacey Travis as Sandy"
   ]
  },
  {
@@ -153,7 +158,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon enjoys Penny's new armchair until he learns she picked it up off the curb, and then campaigns relentlessly to get it out of the building, convinced it is infested. After Penny refuses, Amy sits in it and something alive bites her, so the chair is thrown out.",
@@ -253,6 +259,11 @@
     "fact": "Is bad at cyber-sex talk.",
     "class": "STRONGLY SUPPORTED"
    }
+  ],
+  "guest_cast": [
+   "Aarti Mann as Priya",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  },
  {
@@ -270,7 +281,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette learns that Howard expects them to live with his mother after marriage, and agrees to a trial weekend at the Wolowitz house. Amy, meanwhile, takes Leonard rather than Sheldon as her date to a wedding of two scientists, and Sheldon goes to a model train shop and is talked into buying an HO set despite scorning that gauge.",
@@ -381,6 +393,9 @@
     "character": "sheldon",
     "why": "First strong display of jealousy over Amy."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -398,7 +413,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Raj miserable about being single, Penny introduces him to Emily, a deaf woman from her spin class, and Raj finds he can talk to her without alcohol, using Howard as interpreter. Raj showers her with gifts until his parents threaten to cut him off; when he gives up the money for love and takes the gifts back, Emily loses interest.",
@@ -502,6 +518,11 @@
     "character": "raj",
     "why": "First relationship in which he communicates sober through a deaf partner; money vs love."
    }
+  ],
+  "guest_cast": [
+   "Katie LeClerc as Emily",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  },
  {
@@ -519,7 +540,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard learns he will fly to the International Space Station as a payload specialist to install a deep-field telescope his team designed. Bernadette, afraid for him, secretly tells his mother, which enrages Howard until she apologizes. At the same time Wil Wheaton invites the guys to a party, where he and Sheldon end their feud.",
@@ -644,6 +666,12 @@
     "character": "bernadette",
     "why": "Her fear for Howard and its family root."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Kevin Sussman as Stuart Bloom",
+   "Wil Wheaton as Himself",
+   "Brent Spiner as Himself"
   ]
  },
  {
@@ -661,7 +689,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Mary Cooper visits Pasadena before a Christian cruise and spends her time with Sheldon's friends, not cooking or doting on him. Upset at being sidelined, Sheldon is told by Amy that his reaction is ordinary human emotion; caught in the rain, he falls ill and Mary nurses him.",
@@ -759,6 +788,9 @@
     "character": "sheldon",
     "why": "Confronts his own jealousy and his adult relationship with his mother."
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper"
   ]
  },
  {
@@ -776,7 +808,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard, still committed to Priya, is drawn to Alice, a comic-loving woman he meets at Stuart's store, and after advice from Penny and a Nietzsche quotation from Sheldon he goes to her apartment. He stops before sex and admits he has a girlfriend, is thrown out, then confesses to Priya, who reveals she slept with an ex; he ends the call and the relationship.",
@@ -875,6 +908,11 @@
     "character": "leonard",
     "why": "Ends the Priya relationship."
    }
+  ],
+  "guest_cast": [
+   "Courtney Ford as Alice",
+   "Aarti Mann as Priya",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -892,7 +930,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny and Bernadette shop for bridesmaid dresses without Amy, who learns of it from Howard, withdraws from everyone and turns to Sheldon for physical comfort; he negotiates her down from sex to cuddling. The women apologize and are rebuffed until Bernadette asks Amy to be maid of honor.",
@@ -1018,7 +1057,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny try a movie as friends, but with sex off the table Leonard stops deferring to her, insisting on a dam documentary and making her pay; they end up flirting with others and sniping at each other. Meanwhile Sheldon, terrified of birds, battles a jay on his windowsill, then grows attached to it once it gets inside.",
@@ -1129,6 +1169,10 @@
     "character": "leonard",
     "why": "Asserts himself with Penny."
    }
+  ],
+  "guest_cast": [
+   "Blake Berris as Kevin",
+   "Ashley Austin Morris as Laura"
   ]
  },
  {
@@ -1146,7 +1190,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Stuart asks Amy out and she accepts. Sheldon insists he doesn't mind, asks Penny out to provoke Amy, then interrupts the movie date and asks Amy to be his girlfriend, afterwards presenting a 31-page Relationship Agreement.",
@@ -1275,6 +1320,10 @@
     "character": "stuart",
     "why": "First date with Amy."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "Josh Brener as Dale"
   ]
  },
  {
@@ -1292,7 +1341,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard's high school tormentor Jimmy Speckerman messages him on Facebook and wants help with an impossible invention, glasses that turn any film 3D. After Sheldon demands an apology, a drunk Speckerman apologizes and sleeps over, but reverts to bullying in the morning.",
@@ -1401,6 +1451,9 @@
     "character": "penny",
     "why": "Recognizes she was a bully."
    }
+  ],
+  "guest_cast": [
+   "Lance Barber as Jimmy"
   ]
  },
  {
@@ -1418,7 +1471,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's indifference to Amy's news that her paper will be on the cover of Neuron causes their first fight as a couple; advised to make amends, he takes Penny to a jewelry store and returns with a tiara that wins Amy over completely. Meanwhile Bernadette reveals she does not want children, upsetting Howard until she proposes that he stay home with them while she works.",
@@ -1549,6 +1603,12 @@
     "character": "bernadette",
     "why": "Reveals dislike of children."
    }
+  ],
+  "guest_cast": [
+   "Jonathan Schmock as Jonathan",
+   "Jadon Sand as Aaron",
+   "Dusan Brown as Jeremy",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -1566,7 +1626,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "In the 100th episode, Leonard asks Penny to dinner; the date turns into a fight over getting back together, they sleep together, agree to a secret trial run and fight again. All of it turns out to be Leonard imagining the outcome while standing in the hallway; knowing he overthinks, he asks her out for real and she accepts.",
@@ -1679,6 +1740,9 @@
     "character": "penny",
     "why": "Agrees to date Leonard again."
    }
+  ],
+  "guest_cast": [
+   "Jim Turner as Reverend White"
   ]
  },
  {
@@ -1696,7 +1760,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Now dating again, Leonard and Penny treat the relationship like software under test, filing 'bug reports' that quickly become insult lists; Leonard repairs things with a shooting-range date and ends up shooting his own shoe. Raj bonds with Siri, a female voice he can talk to sober, and Sheldon launches the web show Fun with Flags with Amy.",
@@ -1821,6 +1886,10 @@
     "character": "raj",
     "why": "Siri 'romance'."
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Becky O'Donohue as Siri"
   ]
  },
  {
@@ -1838,7 +1907,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After a middle-of-the-night emergency drill, Leonard refuses to drive Sheldon to the dentist and invokes Clause 209 of the Roommate Agreement, demoting their friendship to acquaintance. Nobody else will help Sheldon, and after a power cut Leonard reinstates the agreement in exchange for appreciation and an annual 'Leonard's Day'.",
@@ -1961,6 +2031,11 @@
     "character": "howard",
     "why": "Gets his astronaut nickname."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Kevin Sussman as Stuart Bloom",
+   "Mike Massimino as Himself"
   ]
  },
  {
@@ -1978,7 +2053,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Forced by President Siebert to take vacation, Sheldon follows Feynman's example and works in Amy's neurobiology lab, where he resents menial tasks, cuts his thumb on a brain sample and faints. Howard learns Bernadette's father wants a prenup, and then learns enough about the man to postpone confronting him.",
@@ -2092,6 +2168,10 @@
     "character": "howard",
     "why": "Prenup conflict."
    }
+  ],
+  "guest_cast": [
+   "Joshua Malina as President Siebert",
+   "Nick Clifford as Phil"
   ]
  },
  {
@@ -2109,7 +2189,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "When the deranged Professor Rothman is retired, Sheldon and Kripke both claim his office and settle it with a contest at the one thing both are bad at, sports; Sheldon wins a ball-bouncing tiebreak and finds the office full of problems. Amy gives Penny a huge portrait of the two of them, which Penny hates but ends up hanging again.",
@@ -2213,6 +2294,11 @@
     "character": "amy",
     "why": "The portrait and her insecurity in friendship."
    }
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Joshua Malina as President Siebert",
+   "Lynn Phillip Seibel as Professor Rothman"
   ]
  },
  {
@@ -2230,7 +2316,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With his barber in a coma and no haircut records he will trust elsewhere, Sheldon unravels and decides to embrace chaos, wearing the wrong pajamas and drumming bongos at 3 a.m. until he finally lets Penny cut his hair, and she accidentally shaves a patch. Howard goes to Houston for astronaut training and finds it miserable.",
@@ -2355,6 +2442,11 @@
     "character": "howard",
     "why": "Begins astronaut training."
    }
+  ],
+  "guest_cast": [
+   "Vernee Watson as Althea",
+   "Peter Onorati as Angelo",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -2372,7 +2464,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj organizes an all-weekend marathon of the new Star Wars online game, but Sheldon has already promised to attend Amy's aunt Flora's 93rd birthday. Sheldon gets out of going when Amy sarcastically tells him to stay if gaming matters more, and after a painful party Amy, coached by Penny, makes a scene.",
@@ -2493,6 +2586,10 @@
     "character": "amy",
     "why": "Shows her wish to be seen with a boyfriend"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -2510,7 +2607,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny spends a residual check on vintage 1975 Mego Star Trek transporter toys for Sheldon and Leonard, who refuse to open them. Sheldon, urged by his Spock action figure in a dream, plays with his, breaks it and swaps it for Leonard's, then is haunted until the truth comes out.",
@@ -2628,6 +2726,12 @@
     "character": "sheldon",
     "why": "Spock guilt dream"
    }
+  ],
+  "guest_cast": [
+   "Leonard Nimoy as Spock",
+   "Chriselle Almeida as Lakshmi",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  },
  {
@@ -2645,7 +2749,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard is hired to maintain Stephen Hawking's wheelchair during a Caltech visit, and Sheldon, having insulted Howard's job, must do humiliating tasks before Howard will pass Hawking his Higgs boson paper. Howard had already delivered it, and Hawking meets Sheldon only to point out an arithmetic error that sinks the paper, and Sheldon faints.",
@@ -2760,6 +2865,10 @@
     "character": "howard",
     "why": "Works for Hawking"
    }
+  ],
+  "guest_cast": [
+   "Stephen Hawking as Himself",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -2770,14 +2879,15 @@
   "title": "The Stag Convergence",
   "air_date": "2012-04-26",
   "director": "Peter Chakos",
-  "writer": "Story: Billy Prady & Steve Holland & Eric Kaplan; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
+  "writer": "Story: Bill Prady & Steve Holland & Eric Kaplan; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
   "us_viewers_millions": "12.65",
   "production_code": "3X6872",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "At Howard's bachelor party, a drunk Raj's toast reveals Howard's sexual past, and Wil Wheaton records it and posts it on YouTube. Bernadette is devastated and questions the marriage until Howard's heartfelt apology, relayed through Penny, wins her back.",
@@ -2906,6 +3016,11 @@
     "character": "raj",
     "why": "His toast exposes Howard"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "John Ross Bowie as Barry Kripke",
+   "Wil Wheaton as Himself"
   ]
  },
  {
@@ -2923,7 +3038,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "NASA cancels Howard's space station mission after a Soyuz pressurization failure, then revives it with a launch just before his wedding. Terrified, Howard tries to get Mike Rostenkowski to forbid it, but Mike is delighted and finally approves of him.",
@@ -3059,6 +3175,11 @@
     "character": "sheldon",
     "why": "Amy awakens feelings"
    }
+  ],
+  "guest_cast": [
+   "Casey Sander as Mr. Rostenkowski",
+   "Karl T. Wright as Jimmy",
+   "Robert Clotworthy as Dave Roeger (v.o.)"
   ]
  },
  {
@@ -3076,7 +3197,8 @@
   "sources": [
    "tvmaze",
    "wp-s05",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Waiting in the Soyuz capsule with Mike Massimino and Dimitri Rezinov, Howard recalls the rush to marry Bernadette before leaving. After City Hall runs out of slots, the friends get ordained online and marry the couple on the apartment roof, timed to a Google satellite pass, and then everyone watches the launch.",
@@ -3213,6 +3335,12 @@
     "character": "amy",
     "why": "Sheldon takes her hand"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Casey Sander as Mr. Rostenkowski",
+   "Mike Massimino as Himself",
+   "Pasha Lychnikoff as Dimitri"
   ]
  }
 ]
