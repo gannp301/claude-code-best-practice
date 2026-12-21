@@ -1102,6 +1102,224 @@
  },
  {
   "id": "C087",
+  "topic": "George Sr.'s affair",
+  "versions": [
+   "S10E05: Sheldon at 13 found his father with another woman",
+   "YS season 7: the woman was Mary role-playing",
+   "Showrunner Holland: George never cheated; Sheldon still believes he did"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-ys",
+   "fandom-topics",
+   "tvline-ys-holland"
+  ]
+ },
+ {
+  "id": "C088",
+  "topic": "George Sr.'s drinking and character",
+  "versions": [
+   "TBBT recollections stress heavy drinking and coarseness",
+   "YS: a drinker but a caring, trying father"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-characters",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C089",
+  "topic": "Graduation beer",
+  "versions": [
+   "S07E09: George tried to give 11-year-old Sheldon a beer and Mary stopped it",
+   "YS 'Graduation': no offer shown (fan wiki)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C090",
+  "topic": "Georgie's age relative to the twins",
+  "versions": [
+   "S04E02 family tree: about three years older (32 vs 29, fan wiki)",
+   "YS: born 1975, about five years older"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "C091",
+  "topic": "Sheldon's siblings' ability",
+  "versions": [
+   "S01E04: Mary calls his siblings dim",
+   "S11E23 and YS: Georgie a successful seller and chain owner"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C092",
+  "topic": "Twins sharing a room",
+  "versions": [
+   "S01E15: Sheldon at 8 built a robot to keep Missy out of his room",
+   "YS: twins share a room until 12"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C093",
+  "topic": "Cooper family dog",
+  "versions": [
+   "S01E04: Mary mentions a family dog",
+   "Elsewhere Sheldon is terrified of dogs; fan wiki calls it inconsistent"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C094",
+  "topic": "Age at the nuclear reactor episode",
+  "versions": [
+   "S08E23: Mary puts it at 13",
+   "YS: about 9 or 10"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C095",
+  "topic": "Sheldon's school path to college",
+  "versions": [
+   "S08E08 (fan wiki): college after fifth grade at 11",
+   "YS: high school from 9 to 11"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C096",
+  "topic": "Sheldon's time in Germany",
+  "versions": [
+   "S01E11: visiting professor in Heidelberg at 15",
+   "YS: summer study trip to Germany at a younger age"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C097",
+  "topic": "Billy Sparks as bully",
+  "versions": [
+   "TBBT (S03E02, S03E05): childhood bully",
+   "YS: nemesis in pilot, later friendlier"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics",
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C098",
+  "topic": "Meemaw's temperament",
+  "versions": [
+   "S09E14 and Sheldon's memories: sweet, protective",
+   "YS: sarcastic, gambling, fun-loving"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-ys",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "C099",
+  "topic": "Origin of the engagement ring",
+  "versions": [
+   "S11E24 trivia: Meemaw's ring",
+   "S09E01 trivia: Mary's grandmother's ring, not Meemaw's"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "fandom-topics"
+  ]
+ },
+ {
+  "id": "C100",
+  "topic": "Tam friendship",
+  "versions": [
+   "S12E04: Sheldon treats Tam as an enemy for staying behind; Leonard never heard of him",
+   "YS: Sheldon's main childhood friend"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-ys"
+  ]
+ },
+ {
+  "id": "C101",
+  "topic": "Mandy's age gap with Georgie",
+  "versions": [
+   "11 years (wp-gm)",
+   "12 years (wp-ys)",
+   "29 vs 17 at meeting (fan wiki)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-gm",
+   "wp-ys",
+   "fandom-characters"
+  ]
+ },
+ {
+  "id": "C102",
+  "topic": "Builders of the device Stuart damages",
+  "versions": [
+   "Sheldon, Leonard and Howard (series article)",
+   "Sheldon and Leonard (parent series article)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-sf",
+   "wp-series"
+  ]
+ },
+ {
+  "id": "C103",
+  "topic": "Total Emmy wins for TBBT",
+  "versions": [
+   "7 wins from 46 nominations",
+   "10 wins"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-series",
+   "cbs-tbbt-finale"
+  ]
+ },
+ {
+  "id": "C104",
   "topic": "Elevator out-of-order duration",
   "versions": [
    "S01E14: two years",
@@ -1113,7 +1331,7 @@
   ]
  },
  {
-  "id": "C088",
+  "id": "C105",
   "topic": "Roommate Agreement girlfriend clauses",
   "versions": [
    "S02E10 cites Cohabitation Rider for girlfriends",
@@ -1125,7 +1343,7 @@
   ]
  },
  {
-  "id": "C089",
+  "id": "C106",
   "topic": "Origin of Sheldon's knock",
   "versions": [
    "S10E05: father with another woman",
@@ -1138,7 +1356,7 @@
   ]
  },
  {
-  "id": "C090",
+  "id": "C107",
   "topic": "Sheldon's driving status",
   "versions": [
    "S10E16: licensed for two years",
@@ -1151,7 +1369,7 @@
   ]
  },
  {
-  "id": "C091",
+  "id": "C108",
   "topic": "Spot angle to television",
   "versions": [
    "S01E01: not a direct angle",
@@ -1163,7 +1381,7 @@
   ]
  },
  {
-  "id": "C092",
+  "id": "C109",
   "topic": "Soft Kitty after season 8",
   "versions": [
    "fan wiki: not performed after season 8",
@@ -1177,7 +1395,7 @@
   ]
  },
  {
-  "id": "C093",
+  "id": "C110",
   "topic": "Cheesecake Factory stage/bar and Cuoco leg injury season",
   "versions": [
    "fan wiki: season 2",
