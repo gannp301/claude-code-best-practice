@@ -2204,13 +2204,108 @@
   "writer": "Story:  Steve Holland & Jeremy Howe & Trevor Alper ; Teleplay:  Dave Goetsch & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "13.00",
   "production_code": "T12.15619",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "After Sheldon gets a sandwich truck moved, Leonard and Penny learn he is president and sole member of the building's Tenants' Association and try to unseat him. Lease technicalities fly both ways, Amy finally votes for Leonard, and Sheldon accepts defeat by becoming the new president's vocal opposition.",
+  "secondary": [
+   "Howard repairs a drone found in the yard; Bernadette makes him and Raj trace the owner, Cynthia, via her Comic Center pin. She gives Raj her number, then sees footage of his creepy remarks and is put off."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart"
+  ],
+  "interactions": [
+   "Sheldon mocks the spelling in Penny's emailed complaint as it arrives on his phone.",
+   "Amy first sides with Sheldon when he ties the vote to their relationship, then secretly advises Leonard and Penny and raids their food as cover.",
+   "Neighbors refuse Leonard over an unattended housewarming and a Sheldon restraining order; Mrs. Petrescu does not understand the vote."
+  ],
+  "relationships": [
+   "Amy treats Sheldon's behavior as normal and picks her battles, then withdraws support over the laundry-room height rule."
+  ],
+  "emotional": [
+   "Sheldon longs for a sandwich his schedule forbids.",
+   "Leonard starts to regret winning once Sheldon vows opposition."
+  ],
+  "decisions": [
+   "Leonard runs for president, seconded by Penny.",
+   "Sheldon steps out of the race and becomes the opposition.",
+   "Raj returns the drone."
+  ],
+  "science": [
+   "Drone repair and re-syncing."
+  ],
+  "pop_culture": [
+   "Spider-Man 'great power' line (Amy).",
+   "Ant-Man reference (Leonard).",
+   "William Tell."
+  ],
+  "running_jokes": [
+   "Friday is Chinese food night.",
+   "Sheldon talks in his sleep.",
+   "Sheldon's abuse of minor authority.",
+   "Raj's small dog Cinnamon scratching him."
+  ],
+  "objects_locations": [
+   "lunch truck",
+   "Howard and Bernadette's hot tub",
+   "crashed drone",
+   "building leases",
+   "comic book store mailing list"
+  ],
+  "continuity": [
+   "Sheldon's move across the hall (S10) left him off the 4A lease in the friends' argument.",
+   "Stuart's mailing list identifies Cynthia."
+  ],
+  "consequences": [
+   "Leonard becomes Tenants' Association president with Sheldon as opposition."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Was self-appointed president and only member of the Tenants' Association and issued the fines the Hofstadters got.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Is the only signer on the 4B lease.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Argues California residency after thirty days protects his standing.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Scared Cynthia off with a creepy new smile.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Says on drone video he will skip underwear on a first date.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Wins building office over Sheldon."
+   }
+  ],
+  "contradictions": [
+   "Wikipedia says Stuart helps Raj return the drone; fandom has Stuart only identify Cynthia and give her address."
+  ]
  },
  {
   "id": "S11E20",
@@ -2223,13 +2318,110 @@
   "writer": "Story: Maria Ferrari & Anthony Del Broccolo & Tara Hernandez; Teleplay: Steve Holland & Eric Kaplan & Adam Faberman",
   "us_viewers_millions": "12.77",
   "production_code": "T12.15620",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Reclusive mathematical physicist Dr. Robert Wolcott invites Sheldon to his off-grid cabin, and Leonard, Howard and Raj go along. Sheldon admires the work but, faced with Wolcott's isolation and long-distance marriage, decides he will not give up Amy and his friends, and the group slips away.",
+  "secondary": [
+   "Penny and Bernadette throw Amy a quilting bee for a bachelorette party; she demands bad decisions, passes out at a bar after twelve minutes, and the others invent a wild night of river dancing and shirtless firemen."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "robert-wolcott"
+  ],
+  "interactions": [
+   "Wolcott confiscates the visitors' phones and shows them chairs for thinking and for brooding over wrongs.",
+   "Raj enjoys a tomato until told it was fertilized with Wolcott's own manure.",
+   "Leonard reminds Sheldon that he has Amy and good friends."
+  ],
+  "relationships": [
+   "Sheldon and Amy say they would love each other even if he were not a scientific recluse or she a wild dancer.",
+   "Penny and Bernadette lie to protect Amy's pride."
+  ],
+  "emotional": [
+   "Amy is hurt that her friends think her dull.",
+   "Sheldon misses Amy at the cabin.",
+   "Amy is pleased that Sheldon worries about her party."
+  ],
+  "decisions": [
+   "Sheldon rejects the recluse life and leaves.",
+   "Amy insists on a wild night."
+  ],
+  "science": [
+   "String theory.",
+   "Nonlinear time theory.",
+   "Non-abelian group theory; topology.",
+   "Wolcott writes notebooks backwards with mixed letters and numbers."
+  ],
+  "pop_culture": [
+   "Bruce Banner and Hulk rental car insurance.",
+   "Riverdance."
+  ],
+  "running_jokes": [
+   "Sheldon burning coded directions.",
+   "Raj excluded from the girls' party to keep him occupied.",
+   "Amy crowing that she is getting married."
+  ],
+  "objects_locations": [
+   "Wolcott's mountain cabin",
+   "quilting squares and sewing machine",
+   "bar with body shots",
+   "Wolcott's rifle"
+  ],
+  "continuity": [
+   "Raj recalls Leonard's bachelor party trip to Mexico (S09/S10 era).",
+   "Sheldon's string-theory work continues into S11E22 and S11E24."
+  ],
+  "consequences": [
+   "Wolcott's ideas feed Sheldon's string theory work toward super-asymmetry."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Refuses to have a bachelor party.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Passes out after only a little alcohol.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Wanted a bachelorette party with wildness and bad decisions.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Finds he will not trade Amy and friends for isolation.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Chooses love and friends over solitary genius."
+   },
+   {
+    "character": "amy",
+    "why": "Bachelorette party."
+   }
+  ],
+  "contradictions": [
+   "Amy's account and the friends' story of the party are invented; fandom says she had two drinks while another passage implies shots.",
+   "Fandom goof: phones were locked away, so the guys may have left without them."
+  ]
  },
  {
   "id": "S11E21",
@@ -2242,13 +2434,117 @@
   "writer": "Story: Steve Holland & Bill Prady & Eric Kaplan; Teleplay: Maria Ferrari & Andy Gordon & Tara Hernandez",
   "us_viewers_millions": "12.91",
   "production_code": "T12.15621",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Neil Gaiman's tweet makes Stuart's store busy, upsetting Sheldon, until new assistant manager Denise wins him over with a recommendation. Raj meanwhile claims sole credit for a comet Penny spotted through his telescope, and she forces him to share it after Leonard gives in.",
+  "secondary": [
+   "Amy, jealous of Sheldon's comic talk with Denise, gets coaching from her, only to find Sheldon is now talked out.",
+   "Howard and Bernadette's date night collapses when Stuart is too busy to babysit, and then he turns up at their date at home."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "denise",
+   "neil-gaiman"
+  ],
+  "interactions": [
+   "Raj argues that a monkey taking the photo would not be the discoverer, and Penny throws him out.",
+   "Raj calls himself a bad scientist until Leonard sides with him.",
+   "Denise at first doubts Amy is real."
+  ],
+  "relationships": [
+   "Penny feels Leonard failed to back her.",
+   "Amy says Sheldon should treat Denise as a friend he has not yet berated.",
+   "Sheldon compliments Amy as the whole package and smelling of books."
+  ],
+  "emotional": [
+   "Penny feels people assume she does not know what she is talking about.",
+   "Sheldon fears strangers and change at the store."
+  ],
+  "decisions": [
+   "Raj agrees to add Penny's name despite professional embarrassment.",
+   "Stuart hires Denise."
+  ],
+  "science": [
+   "Mercury at greatest elongation.",
+   "Comet discovery and credit."
+  ],
+  "pop_culture": [
+   "Neil Gaiman and his '1602' story.",
+   "DC alternate-history comic (fandom names Arrowsmith).",
+   "Black Panther.",
+   "Katy Perry's 'Roar'."
+  ],
+  "running_jokes": [
+   "Sheldon's hatred of change.",
+   "Leonard caving to whoever he talks to.",
+   "Stuart depending on the Wolowitzes."
+  ],
+  "objects_locations": [
+   "apartment building roof",
+   "telescope",
+   "comic book store",
+   "DC Universe: Rebirth omnibus"
+  ],
+  "continuity": [
+   "First appearance of Denise, later Stuart's girlfriend.",
+   "Howard's son Neil is named partly for Neil Gaiman (fandom); Howard misses meeting him.",
+   "Raj's comet success follows earlier discovery ambitions."
+  ],
+  "consequences": [
+   "The comet is credited to both Raj and Penny.",
+   "The store becomes successful and Denise joins the group's circle."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Is co-discoverer of a comet.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Is nicknamed 'Dr. Doughnuts' by his boss, briefly 'Captain Comet'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has spent thousands of dollars at the comic book store.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "stuart",
+    "fact": "Hires Denise as assistant manager.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Stands up for her own credit."
+   },
+   {
+    "character": "stuart",
+    "why": "Store takes off and Denise arrives."
+   },
+   {
+    "character": "raj",
+    "why": "Comet credit dispute."
+   }
+  ],
+  "contradictions": [
+   "Fandom trivia claims the roof set was unused since the S03 lunar laser; not checked."
+  ]
  },
  {
   "id": "S11E22",
@@ -2261,13 +2557,112 @@
   "writer": "Story: Dave Goetsch & Maria Ferrari & Tara Hernandez; Teleplay: Steve Holland & Eric Kaplan & Jeremy Howe",
   "us_viewers_millions": "11.79",
   "production_code": "T12.15622",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Sheldon needs about $500 million to build a laser experiment testing his string theory idea and tries President Siebert, Kickstarter, selling comics and finally Las Vegas, where casino security ejects him for analyzing the roulette wheel before he bets.",
+  "secondary": [
+   "Amy falls in love with an overdone, frilly, long-sleeved wedding dress; Penny and Bernadette blame each other over telling her, Penny concedes the wedding is Amy's, and Sheldon is dazzled by the dress."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "president-siebert"
+  ],
+  "interactions": [
+   "Sheldon opens with $20 million and keeps raising the request until Siebert loses patience.",
+   "Penny gives an honest opinion and Bernadette then calls the dress beautiful, leaving Penny exposed.",
+   "Bernadette jabs Penny's Cookie Monster tattoo."
+  ],
+  "relationships": [
+   "Amy hints at Sheldon when she says big things are achieved slowly over eight years.",
+   "Amy says Penny is the best-dressed person she knows and calls her a good maid of honor.",
+   "Sheldon says Amy looks beautiful and he cannot wait to marry her."
+  ],
+  "emotional": [
+   "Amy feels beautiful, then deflates at Penny's dislike.",
+   "Sheldon can hardly bear to part with his comics."
+  ],
+  "decisions": [
+   "Sheldon sells valuable comics for research.",
+   "Penny resolves the wedding should be about Amy."
+  ],
+  "science": [
+   "Black hole entropy and quantum decoherence.",
+   "2,148 lasers aimed at 20 micrograms of gold to make a microscopic black hole.",
+   "Higgs waited about fifty years for proof."
+  ],
+  "pop_culture": [
+   "Higgs boson.",
+   "Kickstarter.",
+   "Cookie Monster."
+  ],
+  "running_jokes": [
+   "Sheldon obeying traffic lights in a crime video game.",
+   "Sheldon mistaking a dress train for a railway train.",
+   "Mary no longer shipping him tuna sandwiches."
+  ],
+  "objects_locations": [
+   "wedding dress shop",
+   "comic book store",
+   "Las Vegas casino",
+   "Amy's ruffled wedding dress"
+  ],
+  "continuity": [
+   "Penny's Cookie Monster tattoo was mentioned earlier (S03 'The Launch Acceleration' per fandom title).",
+   "President Siebert returns after S05E17 (fandom).",
+   "The dress is worn in S11E24, without gloves."
+  ],
+  "consequences": [
+   "Sheldon raises only about $65,000.",
+   "Amy's dress is chosen."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Offers to design custom bathroom schedules and flags as crowdfunding rewards.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is removed from a casino for studying odds.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Chooses a frilly long-sleeved dress.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has a Cookie Monster tattoo.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Is Amy's maid of honor.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Picks her wedding dress."
+   }
+  ],
+  "contradictions": [
+   "Fandom cites a Cookie Monster tattoo reference under 'The Launch Acceleration'; episode id not verified."
+  ]
  },
  {
   "id": "S11E23",
@@ -2280,13 +2675,107 @@
   "writer": "Story: Steve Holland & Eric Kaplan & Anthony Del Broccolo; Teleplay: Dave Goetsch & Maria Ferrari & Jeremy Howe",
   "us_viewers_millions": "12.93",
   "production_code": "T12.15623",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Mary will skip the wedding unless Sheldon invites his estranged brother George, so Sheldon and Leonard fly to Texas. George, who runs a tire store chain, explains he protected Sheldon and carried the family after their father died; Sheldon apologizes and George agrees to come.",
+  "secondary": [
+   "Halley and Neil's pinkeye spreads through the friends a week before the wedding, to Amy's fury; Penny escapes it.",
+   "Raj, hunting a wedding date, finds a woman in a pharmacy line who also has pinkeye."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "george-cooper-jr",
+   "halley-wolowitz"
+  ],
+  "interactions": [
+   "George first makes Sheldon ask nicely and then refuses anyway.",
+   "Leonard returns alone and hears George's side.",
+   "Penny blocks Howard on the stairs to protect the bride."
+  ],
+  "relationships": [
+   "The Cooper brothers reconcile after about ten years without speaking.",
+   "Leonard bonds with George over being the less praised son.",
+   "Amy extends their Texas stay to hide her eye."
+  ],
+  "emotional": [
+   "George resents never being thanked while their mother was proudest of Sheldon.",
+   "Sheldon realizes hardship was not only his."
+  ],
+  "decisions": [
+   "Sheldon apologizes and sincerely invites George.",
+   "George agrees to attend."
+  ],
+  "science": [
+   "Viral versus bacterial conjunctivitis."
+  ],
+  "pop_culture": [
+   "The Walking Dead as a backup wedding theme.",
+   "Marie Curie costume.",
+   "VR goggles."
+  ],
+  "running_jokes": [
+   "George's 'Dr. Tire' title against Sheldon's insistence on being the only doctor.",
+   "Howard's pinkeye."
+  ],
+  "objects_locations": [
+   "Dr. Tire store in Dallas",
+   "motel room",
+   "pediatrician's office",
+   "wedding gift bags",
+   "train museum"
+  ],
+  "continuity": [
+   "First on-screen appearance of adult George in TBBT.",
+   "George cites money spent on Sheldon's college and study in Germany.",
+   "Leads into the wedding in S11E24."
+  ],
+  "consequences": [
+   "George attends the wedding."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Was not speaking to his brother George for about ten years.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Dressed as a sheet ghost after George threw out his Marie Curie costume.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Family money went to his college and study in Germany.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "His mother is also prouder of Sheldon than of him.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Reconciles with his brother."
+   }
+  ],
+  "contradictions": [
+   "Who escapes pinkeye: Wikipedia says only Penny; fandom trivia says Leonard, Sheldon and Penny.",
+   "Fandom: all cases are bacterial and 'not contagious', despite spreading through the group.",
+   "Fandom says Howard does not know pinkeye symptoms although earlier episodes call him prone to it."
+  ]
  },
  {
   "id": "S11E24",
@@ -2299,12 +2788,134 @@
   "writer": "Story: Chuck Lorre & Steven Molaro & Maria Ferrari; Teleplay: Steve Holland & Eric Kaplan & Tara Hernandez",
   "us_viewers_millions": "15.51",
   "production_code": "T12.15624",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s11",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Families arrive for Sheldon and Amy's wedding, with Mark Hamill officiating as a favor to Howard for returning his dog. Mary's remark about imperfection inspires super-asymmetry; bride and groom work on the math while Hamill stalls, then Penny fetches them and they marry.",
+  "secondary": [
+   "Amy's controlling mother dominates her silent father, who finally thanks Penny for telling her off.",
+   "Stuart asks Denise to the wedding.",
+   "Missy arrives pregnant and separated, catching Raj's interest."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "mary-cooper",
+   "missy-cooper",
+   "george-cooper-jr",
+   "barry-kripke",
+   "bert-kibbler",
+   "wil-wheaton",
+   "mark-hamill",
+   "mrs-fowler",
+   "larry-fowler",
+   "denise"
+  ],
+  "interactions": [
+   "Mary tells Sheldon imperfections can make things perfect.",
+   "Leonard hugs Sheldon, who says he will always be Leonard's problem.",
+   "Howard has to tell Wil Wheaton he has been replaced.",
+   "Penny orders both mothers to sit."
+  ],
+  "relationships": [
+   "Sheldon and Amy marry.",
+   "Mr. Fowler defies his wife.",
+   "Denise finds Stuart attractive when he answers Star Wars questions."
+  ],
+  "emotional": [
+   "Sheldon and Mary wish his father could be there.",
+   "Amy's vows leave Sheldon overwhelmed.",
+   "Mark Hamill chokes up."
+  ],
+  "decisions": [
+   "The couple postpone the science to marry.",
+   "Mark Hamill replaces Wil Wheaton."
+  ],
+  "science": [
+   "Super-asymmetry: allowing imperfection (knot asymmetry) into string theory; they find no prior work."
+  ],
+  "pop_culture": [
+   "Mark Hamill and Star Wars Holiday Special.",
+   "Lord of the Rings analogy.",
+   "Avengers: Infinity War.",
+   "'At Last'.",
+   "Amelia Earhart."
+  ],
+  "running_jokes": [
+   "Mrs. Fowler answering for her husband.",
+   "Barry Kripke's speech impediment in his song.",
+   "Raj's enthusiasm and Stuart's trivia."
+  ],
+  "objects_locations": [
+   "wedding venue (disputed, see contradictions)",
+   "asymmetrical bow tie",
+   "Amy's mirror used with lipstick for equations",
+   "apartments 4A and 4B"
+  ],
+  "continuity": [
+   "Wedding party set in an earlier S11 episode; dress chosen in S11E22.",
+   "Missy last appeared on screen in S01; heard in S07.",
+   "Super-asymmetry drives Season 12 to the Nobel Prize."
+  ],
+  "consequences": [
+   "Sheldon and Amy are married.",
+   "Super-asymmetry is born."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Marries Amy and co-discovers super-asymmetry with her.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Played Amelia Earhart at home, not at school, in eighth grade.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Says she knew he was special from their first meeting in the coffee shop.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Found Mark Hamill's dog, named Bark Hamill.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has a twin, Missy, pregnant with a second child and separated.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Wedding and super-asymmetry."
+   },
+   {
+    "character": "amy",
+    "why": "Wedding and super-asymmetry."
+   },
+   {
+    "character": "penny",
+    "why": "Holds the wedding together as maid of honor."
+   }
+  ],
+  "contradictions": [
+   "Fandom trivia: Mrs. Fowler was recast (Kathy Bates for Annie O'Donnell).",
+   "S01 had Mary call Sheldon's siblings dim; here George is a successful businessman (tension only).",
+   "Venue: fandom trivia calls it the Caltech Athenaeum with Kripke singing as arranged, but the S11E17 record has Amy moving the wedding to the planetarium rather than accept Kripke's singing."
+  ]
  }
 ]
