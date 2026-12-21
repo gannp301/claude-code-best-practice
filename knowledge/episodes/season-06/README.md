@@ -23,12 +23,12 @@
 | [S06E16](#s06e16) | The Tangible Affection Proof | 2013-02-14 | summary |
 | [S06E17](#s06e17) | The Monster Isolation | 2013-02-21 | summary |
 | [S06E18](#s06e18) | The Contractual Obligation Implementation | 2013-03-07 | summary |
-| [S06E19](#s06e19) | The Closet Reconfiguration | 2013-03-14 | metadata |
-| [S06E20](#s06e20) | The Tenure Turbulence | 2013-04-04 | metadata |
-| [S06E21](#s06e21) | The Closure Alternative | 2013-04-25 | metadata |
-| [S06E22](#s06e22) | The Proton Resurgence | 2013-05-02 | metadata |
-| [S06E23](#s06e23) | The Love Spell Potential | 2013-05-09 | metadata |
-| [S06E24](#s06e24) | The Bon Voyage Reaction | 2013-05-16 | metadata |
+| [S06E19](#s06e19) | The Closet Reconfiguration | 2013-03-14 | summary |
+| [S06E20](#s06e20) | The Tenure Turbulence | 2013-04-04 | summary |
+| [S06E21](#s06e21) | The Closure Alternative | 2013-04-25 | summary |
+| [S06E22](#s06e22) | The Proton Resurgence | 2013-05-02 | summary |
+| [S06E23](#s06e23) | The Love Spell Potential | 2013-05-09 | summary |
+| [S06E24](#s06e24) | The Bon Voyage Reaction | 2013-05-16 | summary |
 
 
 <a id="s06e01"></a>
@@ -1679,39 +1679,527 @@ Series no. 129 · aired 2013-03-07 · status `summary` · confidence high · sou
 
 ## S06E19 — The Closet Reconfiguration
 
-Series no. 130 · aired 2013-03-14 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 130 · aired 2013-03-14 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** Sheldon offends Bernadette by bringing take-out to dinner, so she and Howard set him loose on their junk closet, where he finds and reads a letter Howard's father sent for Howard's 18th birthday. Howard burns it unread, then regrets the loss; the friends solve this by each telling him a different version, only one of them true, so he never knows which.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Secondary storylines:**
+
+- Leonard and Raj plan a rival 1960s-style cocktail party to outdo Howard and Bernadette's dinner
+- Sheldon reports on Penny's closet: a dead goldfish and a battery-powered device that embarrasses her
+
+**Character interactions:**
+
+- Penny, Amy and Bernadette corner Sheldon in the laundry room to get the letter's contents; Penny wins with a community-property argument
+- Sheldon uses Amy as a human shield when Howard threatens him
+- Raj pretends not to know the secret until forced to admit it
+
+**Relationship developments:**
+
+- Howard and Bernadette: she apologizes for prying, he for walking out
+- Amy defends Sheldon's quirks and he objects to her holding his hand at the movies
+- Howard remains deeply hurt by a father he has not seen since age 11
+
+**Emotional developments:**
+
+- Howard is torn between curiosity and anger
+- Howard is moved by the invented accounts, especially Bernadette's photo inscription calling him the greatest gift
+- Howard wants every version to be true
+
+**Important decisions:**
+
+- Howard burns the unread letter
+- Howard chooses not to find out which story is true
+
+**Scientific concepts:**
+
+- Quantum superposition applied as 'epistemic ambivalence'
+
+**Pop culture references:**
+
+- The Goonies plot offered by Sheldon as the letter
+- Mad Men as Raj's party model
+
+**Running jokes:**
+
+- Sheldon's compulsive organizing and labelling
+- 'Closet organizer' confidentiality
+- Howard wearing clothes and heels like Bernadette's size
+
+**Character facts established:**
+
+- **howard:** Has not seen his father since age 11; received a letter from him on his 18th birthday that he never read, and burns it here. (CONFIRMED)
+- **howard:** Keeps photos of himself with his father. (CONFIRMED)
+- **sheldon:** Read passages of Bernadette's diary while organizing. (CONFIRMED)
+- **penny:** Had a dead goldfish forgotten in her closet. (CONFIRMED)
+
+**Objects and locations:**
+
+- Letter from Howard's father
+- Howard and Bernadette's closet
+- Sheldon's label maker
+- Apartment building laundry room
+
+**Continuity and callbacks:**
+
+- Howard's absent father is a long-running thread
+- Sheldon organized Penny's apartment in S01E02
+- The label-maker joke repeats S01E11
+- Sheldon's superposition advice echoes S01E17
+
+**Long-term consequences:**
+
+- The closet is reorganized
+- The letter's true content stays unknown to Howard
+
+**Key episode for:**
+
+- Howard Wolowitz: Central episode on his father's abandonment.
 
 
 <a id="s06e20"></a>
 
 ## S06E20 — The Tenure Turbulence
 
-Series no. 131 · aired 2013-04-04 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 131 · aired 2013-04-04 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** Professor Tupperman dies, opening a tenured post, and Sheldon, Leonard, Raj and Kripke compete to impress tenure committee member Janine Davis. After a nasty fight at the memorial, Leonard decides friendship matters more, then they stay to stop Kripke winning; all three friends make the shortlist on merit.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Barry Kripke, Janine Davis, Cinnamon
+
+**Secondary storylines:**
+
+- Leonard works out beside Mrs. Davis and collapses
+- Raj complains drunkenly that his parents bought him a BMW without seat warmers
+- Penny and Amy attend the memorial to help their boyfriends
+
+**Character interactions:**
+
+- Sheldon gives Mrs. Davis a Roots DVD set and asks to confirm she is black
+- Raj sends her a 90-minute video about himself
+- Penny nonverbally steers Leonard into taking her to the memorial, then reveals a low-cut dress
+- Raj, Sheldon, Leonard, Amy and Penny trade insults before the service
+
+**Relationship developments:**
+
+- Amy coaches Sheldon socially and hints that a tenured income could mean a house, marriage and children
+- Penny backs Leonard's ambitions
+- Leonard says friends matter more than tenure
+
+**Emotional developments:**
+
+- Leonard wants tenure partly to make his mother proud
+- Amy regrets not being as bold as Penny
+
+**Important decisions:**
+
+- Sheldon agrees to let Amy come to the memorial
+- Leonard nearly withdraws from the schmoozing, then returns to beat Kripke
+
+**Scientific concepts:**
+
+- Turritopsis jellyfish and biological immortality
+- Tenure and its effect on academic output
+
+**Pop culture references:**
+
+- Roots
+- Jackie Chan collection given to another committee member
+
+**Running jokes:**
+
+- Sheldon's racial insensitivity
+- Mother jokes about Sheldon's mother
+- Sheldon mimes blowing up heads
+
+**Character facts established:**
+
+- **leonard:** Hopes tenure would make his mother proud, if she took his call. (CONFIRMED)
+- **leonard:** Uses an inhaler; exercise can bring on an attack. (CONFIRMED)
+- **raj:** His parents bought him a BMW for his birthday but refused to pay for seat warmers. (CONFIRMED)
+- **leonard:** Physics colleague Professor Tupperman's death opened a tenure competition; outcome among the shortlisted three is not stated. (CONFIRMED)
+
+**Objects and locations:**
+
+- Caltech cafeteria and gym
+- Mrs. Davis's office
+- Tupperman memorial service
+- Roots DVD box set
+
+**Continuity and callbacks:**
+
+- Mrs. Davis handled Alex Jensen's harassment complaint against Sheldon earlier in Season 6 (S06E12)
+- Raj's seat-warmer complaint and Yorkie continue Season 6 threads
+
+**Long-term consequences:**
+
+- Sheldon, Leonard and Raj are shortlisted
+- Sheldon offends Mrs. Davis again with a supposed traditional handshake
+
+**Contradictions:**
+
+- source may be wrong: the fan wiki notes the tenure process shown is not how real tenure works (non-tenure-track fellows could not apply); treat as fiction
+
+**Key episode for:**
+
+- Leonard Hofstadter: Puts friendship ahead of a career prize.
 
 
 <a id="s06e21"></a>
 
 ## S06E21 — The Closure Alternative
 
-Series no. 132 · aired 2013-04-25 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 132 · aired 2013-04-25 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** Alphas is cancelled on a cliffhanger and Sheldon cannot cope, so Amy tries to cure his need for closure with exercises that stop tasks short of completion. He claims success, then secretly finishes every one after she leaves, and later phones the show's writer for the ending and dislikes it.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy, Cinnamon
+
+**Secondary storylines:**
+
+- Leonard introduces Penny to Buffy the Vampire Slayer; she realizes what she is passionate about is Leonard and their friends
+- Raj finds Lucy's blog calling him a little feminine, overacts manliness, and then learns she meant it kindly
+
+**Character interactions:**
+
+- Amy tests him with tic-tac-toe, the anthem, dominoes, a jack-in-the-box and birthday candles
+- Howard installs a camera so Raj can watch his dog
+- Penny consults Bernadette about having no passion
+- Sheldon poses as a Syfy executive and is hung up on
+
+**Relationship developments:**
+
+- Penny tells Leonard she is passionate about him and their life
+- Sheldon calls Amy a sucker behind her back after praising her
+- Sheldon absently tells Penny he loves her too
+- Raj and Lucy grow closer after he admits reading her blog
+
+**Emotional developments:**
+
+- Penny feels she lacks the enthusiasm others have, having only valued dreams of stardom
+- Raj is insecure about his masculinity
+- Amy's sexual frustration shows
+
+**Important decisions:**
+
+- Raj confesses to reading Lucy's blog
+- Penny decides her present life is exciting
+
+**Scientific concepts:**
+
+- Retraining neural pathways to reduce compulsion
+- Bernadette's love of science began with microscope organisms
+
+**Pop culture references:**
+
+- Alphas
+- Buffy the Vampire Slayer
+- Firefly and Heroes
+- Paul Blart: Mall Cop
+- Elton John
+- Taylor Swift
+
+**Running jokes:**
+
+- Sheldon's compulsive need for closure
+- Shave-and-a-haircut knock
+- Cancelled-show outrage
+
+**Character facts established:**
+
+- **sheldon:** Cannot leave things unfinished; secretly completes every interrupted exercise. (CONFIRMED)
+- **penny:** Says she never found passion in anything less exciting than her movie-star plans. (CONFIRMED)
+- **penny:** Believes a psychic told her at a bachelorette party her dreams would come true. (CONFIRMED)
+- **bernadette:** Became passionate about science on seeing microorganisms through a microscope. (CONFIRMED)
+- **raj:** Once said he would pick Gavin if he had a white name. (CONFIRMED)
+- **raj:** Got his hockey jersey at a Taylor Swift concert. (CONFIRMED)
+
+**Objects and locations:**
+
+- DVR
+- Raj's apartment and telescope-lab era office (Sheldon's former office)
+- Philip Rivers football jersey and hockey jersey
+
+**Continuity and callbacks:**
+
+- Raj occupies Sheldon's old office, vacated after S05E17
+- Ryan Cartwright of Alphas played Cole in S06E08
+- Sheldon's need for closure recurs later
+
+**Long-term consequences:**
+
+- Sheldon stays uncured
+- Raj and Lucy continue dating
+
+**Key episode for:**
+
+- Penny: Recognizes Leonard and friends as her passion.
+- Sheldon Cooper: Fullest treatment of his closure compulsion.
 
 
 <a id="s06e22"></a>
 
 ## S06E22 — The Proton Resurgence
 
-Series no. 133 · aired 2013-05-02 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 133 · aired 2013-05-02 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** Sheldon and Leonard hire their childhood TV hero, Arthur Jeffries (Professor Proton), now an 83-year-old scientist stuck doing children's parties. Disheartened, he is moved to learn he inspired their careers, is hospitalized with pacemaker trouble, and asks Sheldon to fill in at his next party as Professor Proton Jr.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries, Cinnamon
+
+**Secondary storylines:**
+
+- Howard and Bernadette dog-sit Cinnamon, lose her, and Bernadette guilts Raj for not telling them sooner that she had been found
+
+**Character interactions:**
+
+- Arthur arrives exhausted by three flights of stairs and prefers Penny's company
+- Sheldon sings Soft Kitty to him in hospital
+- Howard and Bernadette search for the dog calling in Raj's accent
+
+**Relationship developments:**
+
+- Sheldon adopts Arthur as a father figure
+- Leonard shares the childhood admiration
+- Howard and Bernadette picture themselves as parents
+
+**Emotional developments:**
+
+- Arthur resents that other scientists see him as a joke
+- Sheldon reveals he had no friends and did experiments with the show every day at 4 p.m.
+- Bernadette feels like a real mom for the first time, then doubts herself
+
+**Important decisions:**
+
+- Arthur quits mid-visit, then softens
+- Sheldon accepts the party booking
+
+**Scientific concepts:**
+
+- Egg drawn into a flask by a pressure drop
+- Potato-powered clock
+- Unnamed toy rocket launcher
+
+**Pop culture references:**
+
+- Mr. Wizard comparison
+- Professor Proton theme song
+- Gino the Neutrino puppet
+
+**Running jokes:**
+
+- Penny's scientific ignorance
+- Leonard misusing slang like 'cool'
+- Broken elevator
+- Soft Kitty
+
+**Character facts established:**
+
+- **arthur-jeffries:** 83 years old, PhD from Cornell; his puppeteer slept with his wife. (CONFIRMED)
+- **arthur-jeffries:** Has a pacemaker. (CONFIRMED)
+- **sheldon:** As a lonely child, watched Professor Proton daily and owns a signed photo and a Gino puppet from eBay. (CONFIRMED)
+- **sheldon:** Says without the show he might have been a hobo or surgeon. (CONFIRMED)
+- **raj:** Feeds Cinnamon people food such as veal chops and scampi. (CONFIRMED)
+- **leonard:** Watched Professor Proton as a child. (CONFIRMED)
+
+**Objects and locations:**
+
+- Apartment 4A stairwell
+- Raj's dog stroller
+- Signed Professor Proton photo
+- Hospital
+
+**Continuity and callbacks:**
+
+- First appearance of Arthur Jeffries; he returns in Season 7 and later as Sheldon's Jedi-style adviser (per wiki)
+- Mayim Bialik's last absence from the series
+
+**Long-term consequences:**
+
+- Sheldon becomes Professor Proton Jr. for a party
+- Start of a continuing bond with Arthur
+
+**Contradictions:**
+
+- Leonard implies the show helped make him a scientist, while S06E18 attributes his career to parental pressure
+
+**Key episode for:**
+
+- Sheldon Cooper: Meets childhood hero and future mentor.
 
 
 <a id="s06e23"></a>
 
 ## S06E23 — The Love Spell Potential
 
-Series no. 134 · aired 2013-05-09 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 134 · aired 2013-05-09 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** The women's Las Vegas trip is aborted after Amy breaks a TSA agent's nose, and they join the men's Dungeons & Dragons night run by Howard with celebrity impressions. When teasing about Sheldon and Amy's characters having sex upsets Amy, the two talk privately and he role-plays an intimate scene with the dice.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
+
+**Secondary storylines:**
+
+- Raj leaves the game for a date with Lucy, pushes her to send back her food, and she flees; they reconcile and kiss through a chain-link fence
+
+**Character interactions:**
+
+- Howard impersonates Nicolas Cage, Al Pacino and Christopher Walken
+- Penny serves alcohol as a magic potion despite Sheldon's objection
+- Bernadette casts a love spell on Sheldon and Amy's characters
+
+**Relationship developments:**
+
+- Sheldon tells Amy their relationship already feels very intimate to him and does not rule out physical intimacy
+- Amy wants more
+- Raj says Lucy's problems being bigger than his attract him
+
+**Emotional developments:**
+
+- Amy feels their friends see the relationship as a joke
+- Lucy sweats with anxiety and climbs out of the restroom window
+- Howard and the others feel guilty
+
+**Important decisions:**
+
+- Sheldon goes to comfort Amy
+- Raj kills off his character to leave
+- Sheldon finishes the love spell in game
+
+**Pop culture references:**
+
+- Dungeons & Dragons (4th edition)
+- Zachary Quinto and Leonard Nimoy as Spock
+- Garth Brooks
+- Blue Man Group
+
+**Running jokes:**
+
+- Anything-can-happen night
+- Sheldon's resistance to change
+- Raj leaving D&D early for a woman
+- Lucy escaping through windows
+
+**Character facts established:**
+
+- **amy:** Placed on the no-fly list after elbowing a TSA agent in the nose. (CONFIRMED)
+- **sheldon:** Says he never thought about intimacy with anyone before Amy and does not rule it out. (CONFIRMED)
+- **howard:** Skilled at celebrity impressions. (CONFIRMED)
+- **lucy:** Practices facing fears such as sending back food or refusing salesmen; subscribed to a gun magazine by failing to say no. (CONFIRMED)
+- **sheldon:** Bans alcohol during D&D. (CONFIRMED)
+
+**Objects and locations:**
+
+- Sheldon's new dice
+- Leonard's inhaler
+- Sheldon's bedroom
+
+**Continuity and callbacks:**
+
+- Earlier D&D games: S05E20 and S06E11
+- Lucy fled a first date the same way earlier
+- Women reach Vegas later in S08E05 (per wiki)
+- Mayim Bialik appears in every episode from here on
+
+**Long-term consequences:**
+
+- Amy is put on the no-fly list
+- Sheldon and Amy reach a new level of pretend intimacy
+
+**Key episode for:**
+
+- Amy Farrah Fowler: Turning point in physical intimacy talk.
+- Sheldon Cooper: First openness to intimacy with Amy.
 
 
 <a id="s06e24"></a>
 
 ## S06E24 — The Bon Voyage Reaction
 
-Series no. 135 · aired 2013-05-16 · status `metadata` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+Series no. 135 · aired 2013-05-16 · status `summary` · confidence high · sources: tvmaze, wp-s06, fandom-episodes
+
+**Main storyline:** Howard gets Leonard a place on a Hawking-backed North Sea expedition lasting the summer. Sheldon tries to talk him out of it, jealous and afraid, but Penny encourages him to go and teaches Sheldon to fake happiness for a friend. Leonard leaves; Lucy breaks up with Raj, and Raj finds he can talk to women while sober.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
+
+**Secondary storylines:**
+
+- Raj pressures Lucy to meet the friends; Amy tries to help, and Lucy ends it by text during the farewell party
+- Raj talks nonstop about Lucy at girls' night
+
+**Character interactions:**
+
+- Sheldon says he handles people by casting them as Star Trek characters: Leonard an unnamed redshirt, Raj Uhura
+- Sheldon toasts Leonard with the smile Penny taught him
+- Penny hugs Raj and he speaks to her sober
+
+**Relationship developments:**
+
+- Leonard and Penny exchange 'I love you' at the airport and he gives her a heart locket with his photo
+- Raj and Lucy break up
+- Sheldon calls Leonard his best friend
+
+**Emotional developments:**
+
+- Sheldon is jealous and fears being left
+- Raj feels unlovable
+- Penny misses Leonard and cries happy tears for Raj
+
+**Important decisions:**
+
+- Leonard takes the job
+- Penny supports him
+- Lucy ends the relationship
+
+**Scientific concepts:**
+
+- Hydrodynamic analogue of Unruh radiation / black holes in water
+
+**Pop culture references:**
+
+- Stephen Hawking
+- Star Trek redshirts
+- Disneyland 'It's a Small World'
+
+**Running jokes:**
+
+- Lucy hiding in restrooms
+- Sheldon's selfishness about friends' opportunities
+- Raj's whispering (ends here)
+
+**Character facts established:**
+
+- **raj:** Overcomes selective mutism after Lucy breaks up with him, speaking to Penny sober. (CONFIRMED)
+- **leonard:** Once got seasick when stuck on the It's a Small World ride. (CONFIRMED)
+- **sheldon:** Copes with people by mapping them to Star Trek characters. (CONFIRMED)
+- **lucy:** Severe social anxiety; ends relationship by text. (CONFIRMED)
+
+**Objects and locations:**
+
+- LAX curbside
+- Heart-shaped locket
+- Raj's telescope showing the ISS and Venus
+
+**Continuity and callbacks:**
+
+- Parallels the expedition finales S02E23 and S05E24
+- Penny first said 'I love you' to Leonard earlier in Season 6 (S06E08 per wiki)
+- Sheldon's Hawking jealousy recalls S05E21
+
+**Long-term consequences:**
+
+- Leonard is away at sea for the summer
+- Raj's selective mutism is gone
+
+**Contradictions:**
+
+- source may be wrong: the fan wiki trivia calls this the first mutual 'I love you' but also dates Penny's first to S06E08
+- Amy says she met the gang after she started dating Sheldon, though she met them before they were officially a couple
+
+**Key episode for:**
+
+- Rajesh Koothrappali: Loses Lucy and his selective mutism.
+- Leonard Hofstadter: Leaves for the North Sea expedition.
+- Penny: Says goodbye with mutual love.
