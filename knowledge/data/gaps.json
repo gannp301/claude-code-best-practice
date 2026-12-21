@@ -1,0 +1,100 @@
+[
+ {
+  "id": "G001",
+  "gap": "TBBT-only evidence for Sheldon's undergraduate institution",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G002",
+  "gap": "Name of Sheldon and Amy's daughter",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G003",
+  "gap": "First name of Amy's mother",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G004",
+  "gap": "Episode citations for Sheldon's Thai night, comic-book day and no-drugs promise",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G005",
+  "gap": "Whether Jim Parsons appears in Stuart Fails to Save the Universe",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G006",
+  "gap": "Episode directly stating Amy's Glendale origin",
+  "priority": "medium",
+  "status": "open",
+  "origin": "dossier-sheldon-amy"
+ },
+ {
+  "id": "G007",
+  "gap": "S01E07: Halo Night's weekday is inconsistent in the sources",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-01"
+ },
+ {
+  "id": "G008",
+  "gap": "S01E11: Cheryl is credited but neither source describes a scene",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-01"
+ },
+ {
+  "id": "G009",
+  "gap": "S01E14: fate of the time machine not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-01"
+ },
+ {
+  "id": "G010",
+  "gap": "S01E13: whether Sheldon's third teammate is the lunch lady's son or butcher is left open",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-01"
+ },
+ {
+  "id": "G011",
+  "gap": "S01E16: supporting characters Jan and Stan have no character ids",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-01"
+ },
+ {
+  "id": "G012",
+  "gap": "No verified floor plans for residences",
+  "priority": "medium",
+  "status": "open",
+  "origin": "world"
+ },
+ {
+  "id": "G013",
+  "gap": "Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D",
+  "priority": "medium",
+  "status": "open",
+  "origin": "world"
+ },
+ {
+  "id": "G014",
+  "gap": "First-use episodes of several running jokes rest on fan-wiki notes",
+  "priority": "medium",
+  "status": "open",
+  "origin": "world"
+ }
+]
