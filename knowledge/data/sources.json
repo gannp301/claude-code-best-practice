@@ -215,5 +215,176 @@
   "type": "independent trivia page",
   "reliability": "low; used only to test the base",
   "accessed": "2026-12-21"
+ },
+ {
+  "id": "tvline-tbbt-origins",
+  "title": "TVLine: TBBT began as two sitcom pitches",
+  "url": "https://www.tvline.com/2315051/the-big-bang-theory-two-sitcom-pitches-merged-one/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Origins. Seen through search-result summaries only."
+ },
+ {
+  "id": "slashfilm-prady-origins",
+  "title": "SlashFilm: real-life origins per Bill Prady",
+  "url": "https://www.slashfilm.com/1872621/the-big-bang-theory-real-life-origins-co-creator-bill-prady",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Inspiration. Seen through search-result summaries only."
+ },
+ {
+  "id": "yahoo-lorre-prady",
+  "title": "Yahoo: Prady and Lorre discuss the series and pilot",
+  "url": "https://news.yahoo.com/big-bang-theory-creators-bill-140000535.html",
+  "type": "interview",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Character inspiration. Seen through search-result summaries only."
+ },
+ {
+  "id": "aol-original-title",
+  "title": "AOL: TBBT's original title",
+  "url": "https://www.aol.com/articles/big-bang-theorys-original-title-221200015.html",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Working title. Seen through search-result summaries only."
+ },
+ {
+  "id": "tvline-casting-secrets",
+  "title": "TVLine: casting secrets revealed",
+  "url": "https://tvline.com/lists/big-bang-theory-cast-secrets-revealed-selena-gomez-sandra-bullock/",
+  "type": "press",
+  "reliability": "low",
+  "accessed": "2026-12-21",
+  "notes": "Per-claim attribution within result set approximate. Seen through search-result summaries only."
+ },
+ {
+  "id": "slashfilm-parsons-casting",
+  "title": "SlashFilm: Parsons casting",
+  "url": "https://slashfilm.com/1696265/jim-parsons-proved-chuck-lorre-wrong-big-bang-theory-casting",
+  "type": "press",
+  "reliability": "low",
+  "accessed": "2026-12-21",
+  "notes": "Lorre's doubts. Seen through search-result summaries only."
+ },
+ {
+  "id": "hr-parsons-leaving",
+  "title": "Hollywood Reporter: why Parsons walked away",
+  "url": "https://www.hollywoodreporter.com/live-feed/big-bang-theory-why-jim-parsons-walked-away-one-tvs-biggest-hits-1209940",
+  "type": "press",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Ending decision. Seen through search-result summaries only."
+ },
+ {
+  "id": "yahoo-lorre-ending",
+  "title": "Yahoo: Lorre on ending the show",
+  "url": "https://www.yahoo.com/news/chuck-lorre-ending-apos-big-114104911.html",
+  "type": "interview",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Lorre and Molaro comments. Seen through search-result summaries only."
+ },
+ {
+  "id": "looper-why-ending",
+  "title": "Looper: why the show ended",
+  "url": "https://www.looper.com/132192/the-real-reason-why-the-big-bang-theory-is-ending",
+  "type": "press",
+  "reliability": "low",
+  "accessed": "2026-12-21",
+  "notes": "Table read. Seen through search-result summaries only."
+ },
+ {
+  "id": "yahoo-blindsided",
+  "title": "Yahoo: cast blindsided",
+  "url": "https://www.yahoo.com/entertainment/jim-parsons-blindsided-big-bang-theory-cast-leave-sitcom-170813464.html",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Cast reaction. Seen through search-result summaries only."
+ },
+ {
+  "id": "slashfilm-parsons-exit",
+  "title": "SlashFilm: Parsons exit reasons",
+  "url": "https://slashfilm.com/1641285/jim-parsons-the-big-bang-theory-exit-reasons",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Reasons. Seen through search-result summaries only."
+ },
+ {
+  "id": "tvline-ending-reactions",
+  "title": "TVLine: cast reactions from new book",
+  "url": "https://tvline.com/lists/big-bang-theory-controversy-show-ending-cast-reaction-new-book/cast-reactions-2/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Radloff oral history. Seen through search-result summaries only."
+ },
+ {
+  "id": "ucla-saltzberg",
+  "title": "UCLA Newsroom: David Saltzberg",
+  "url": "https://newsroom.ucla.edu/magazine/david-saltzberg-big-bang-theory",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Consultant role. Seen through search-result summaries only."
+ },
+ {
+  "id": "npr-saltzberg",
+  "title": "NPR: the man who gets the science right",
+  "url": "https://www.npr.org/2013/09/23/224404260/the-man-who-gets-the-science-right-on-the-big-bang-theory",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Script and whiteboard process. Seen through search-result summaries only."
+ },
+ {
+  "id": "thewrap-finale",
+  "title": "TheWrap: finale viewership",
+  "url": "https://www.thewrap.com/big-bang-theory-series-finale-is-now-seasons-most-watched-show-not-counting-sports/",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Ratings. Seen through search-result summaries only."
+ },
+ {
+  "id": "cbs-tbbt-finale",
+  "title": "CBS News: finale coverage",
+  "url": "https://www.cbsnews.com/amp/philadelphia/news/big-bang-theory-draws-record-crowd-with-finale",
+  "type": "press",
+  "reliability": "medium",
+  "accessed": "2026-12-21",
+  "notes": "Ratings, Emmy totals (per-claim attribution approximate). Seen through search-result summaries only."
+ },
+ {
+  "id": "ucla-tbbt-scholarship",
+  "title": "UCLA: TBBT scholarship fund",
+  "url": "https://newsroom.ucla.edu/releases/the-big-bang-theory-creates-scholarship-fund-for-stem-students-at-ucla",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "2015 fund and 2019 expansion. Seen through search-result summaries only."
+ },
+ {
+  "id": "ucla-lorre-gift",
+  "title": "UCLA: Lorre 2024 gift",
+  "url": "https://newsroom.ucla.edu/stories/chuck-lorre-25-million-gift-to-empower-low-income-ucla-stem-students",
+  "type": "official",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "2024 pledge. Seen through search-result summaries only."
+ },
+ {
+  "id": "tvline-ys-holland",
+  "title": "TVLine: EP confirms George never cheated",
+  "url": "https://tvline.com/interviews/young-sheldon-dad-cheating-big-bang-theory-explained-1235236135",
+  "type": "interview",
+  "reliability": "high",
+  "accessed": "2026-12-21",
+  "notes": "Holland on the affair. Seen through search-result summaries only."
  }
 ]
