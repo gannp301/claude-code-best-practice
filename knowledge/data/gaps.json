@@ -78,20 +78,405 @@
  },
  {
   "id": "G012",
+  "gap": "The end of Leonard and Stephanie's relationship is not shown.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-02"
+ },
+ {
+  "id": "G013",
+  "gap": "How Penny obtained the Nimoy napkin is not detailed.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-02"
+ },
+ {
+  "id": "G014",
+  "gap": "Whether Penny's father is called Bob is uncertain.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-02"
+ },
+ {
+  "id": "G015",
+  "gap": "The expedition itself is not shown before season 3.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-02"
+ },
+ {
+  "id": "G016",
+  "gap": "Why Howard and Bernadette broke up is not shown in season 3 (explained S04E04).",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-03"
+ },
+ {
+  "id": "G017",
+  "gap": "Amy's profession is not stated in S03E23.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-03"
+ },
+ {
+  "id": "G018",
+  "gap": "The outcome of Penny's brother's trial is not given.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-03"
+ },
+ {
+  "id": "G019",
+  "gap": "How and when Howard and Bernadette resumed dating after the S03E09 reconciliation and before the S03E21 split is thin.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-03"
+ },
+ {
+  "id": "G020",
+  "gap": "S04E05: Joy and Leonard's second date is not followed up",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-04"
+ },
+ {
+  "id": "G021",
+  "gap": "S04E22: the outcome of Raj's anxiety drug beyond the episode is not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-04"
+ },
+ {
+  "id": "G022",
+  "gap": "S04E11: the car theft aftermath is not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-04"
+ },
+ {
+  "id": "G023",
+  "gap": "S04E16: results of Amy's jealousy brainwave study are not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-04"
+ },
+ {
+  "id": "G024",
+  "gap": "S04E24: what happened between Penny and Raj is only clarified in S05E01",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-04"
+ },
+ {
+  "id": "G025",
+  "gap": "No follow-up is given for the infested chair brought back in S05E02.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-05"
+ },
+ {
+  "id": "G026",
+  "gap": "Events inside Leonard's daydream in S05E13 are not canon.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-05"
+ },
+ {
+  "id": "G027",
+  "gap": "Whether Sheldon really cut the power in S05E15 is implied only.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-05"
+ },
+ {
+  "id": "G028",
+  "gap": "The prenup question raised in S05E16 is left unresolved in the season.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-05"
+ },
+ {
+  "id": "G029",
+  "gap": "Mrs. Rostenkowski appears only in a faceless cameo in S05E24.",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-05"
+ },
+ {
+  "id": "G030",
+  "gap": "S06E19: which version of the father's letter is true is never revealed",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-06"
+ },
+ {
+  "id": "G031",
+  "gap": "S06E20: who receives tenure is never stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-06"
+ },
+ {
+  "id": "G032",
+  "gap": "S06E03: what Alex found in the childhood science project is not resolved in that episode",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-06"
+ },
+ {
+  "id": "G033",
+  "gap": "S06E22: results of Arthur's hospital tests are not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-06"
+ },
+ {
+  "id": "G034",
+  "gap": "S06E24: exact route and ship of the North Sea expedition are not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-06"
+ },
+ {
+  "id": "G035",
+  "gap": "S07E02: exact length of Leonard's secret stay before being found is not stated firmly",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-07"
+ },
+ {
+  "id": "G036",
+  "gap": "S07E08: what became of Lucy's new relationship is not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-07"
+ },
+ {
+  "id": "G037",
+  "gap": "S07E18: future of Mary and Ron is not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-07"
+ },
+ {
+  "id": "G038",
+  "gap": "S07E19: which console Sheldon would buy is never decided",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-07"
+ },
+ {
+  "id": "G039",
+  "gap": "S07E24: where Sheldon is heading is not stated",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-07"
+ },
+ {
+  "id": "G040",
+  "gap": "S08E17: the animal Sheldon and Amy buy is a tortoise in one source and a turtle in the other",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-08"
+ },
+ {
+  "id": "G041",
+  "gap": "S08E21: unclear whether the closing alien scene is in-universe or a comic tag",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-08"
+ },
+ {
+  "id": "G042",
+  "gap": "S08E12: the exact terms of the move-out schedule differ between sources",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-08"
+ },
+ {
+  "id": "G043",
+  "gap": "S08E10: the sources confuse whose office is emptied at the end",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-08"
+ },
+ {
+  "id": "G044",
+  "gap": "S08E24: the woman Leonard kissed on the expedition is not named in the record",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-08"
+ },
+ {
+  "id": "G045",
+  "gap": "S09E24: the outcome of the vow renewal is not covered in Season 9",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-09"
+ },
+ {
+  "id": "G046",
+  "gap": "S09E24: what the Air Force intends with the guidance system is not resolved in Season 9",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-09"
+ },
+ {
+  "id": "G047",
+  "gap": "S09E15: how Penny's four claimed breakups with Leonard are counted is not explained",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-09"
+ },
+ {
+  "id": "G048",
+  "gap": "S09E17: Sheldon's birth date (February 26, 1980) rests on the wiki alone",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-09"
+ },
+ {
+  "id": "G049",
+  "gap": "S09E07: the year Sheldon gives for the Aquaman camera conflicts with when the statue was bought",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-09"
+ },
+ {
+  "id": "G050",
+  "gap": "S10E01: the surname of Penny's family is not given",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G051",
+  "gap": "S10E04: the baby's sex is known to Raj but not stated to viewers in the record",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G052",
+  "gap": "S10E13: sources differ on whether Bernadette's father's floor advice appears",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G053",
+  "gap": "S10E14: details about Amy's father are not given",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G054",
+  "gap": "S10E22: what Zack's fiancee is like; she never appears",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G055",
+  "gap": "S10E23: where the gyroscope project was taken is classified",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-10"
+ },
+ {
+  "id": "G056",
+  "gap": "S11E02: whether Leonard's drunk email affects his job is not resolved",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G057",
+  "gap": "S11E12: Halley is floated as flower girl but no flower girl appears at the wedding",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G058",
+  "gap": "S11E14: whether Nell's marriage survives is only reported secondhand",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G059",
+  "gap": "S11E20: sources differ on how much Amy drank",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G060",
+  "gap": "S11E22: how Sheldon's experiment would ever be funded is left open",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G061",
+  "gap": "S11E24: why Meemaw is absent is not explained on screen (a filmed explanation was cut)",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-11"
+ },
+ {
+  "id": "G062",
+  "gap": "S12E12: Penny having a sister named Lisa (wiki trivia on S12E15) is unverified against other material",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-12"
+ },
+ {
+  "id": "G063",
+  "gap": "S12E13: unclear whom the 'Miss Cornhusker of 2001' title refers to",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-12"
+ },
+ {
+  "id": "G064",
+  "gap": "S12E17: unclear whether Penny works for Zangen or Zangen is only the company in the sales meeting",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-12"
+ },
+ {
+  "id": "G065",
+  "gap": "S12E24: Penny and Leonard's baby's sex and name are not given in the Season 12 records",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-12"
+ },
+ {
+  "id": "G066",
+  "gap": "S12E22: Stuart and Denise's life after moving in together is not described",
+  "priority": "low",
+  "status": "open",
+  "origin": "season-12"
+ },
+ {
+  "id": "G067",
   "gap": "No verified floor plans for residences",
   "priority": "medium",
   "status": "open",
   "origin": "world"
  },
  {
-  "id": "G013",
+  "id": "G068",
   "gap": "Fan-wiki-only items: street address 2311 N Los Robles, Howard's house in Altadena, apartment numbers 314/306/3D",
   "priority": "medium",
   "status": "open",
   "origin": "world"
  },
  {
-  "id": "G014",
+  "id": "G069",
   "gap": "First-use episodes of several running jokes rest on fan-wiki notes",
   "priority": "medium",
   "status": "open",
