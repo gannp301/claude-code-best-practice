@@ -15,7 +15,7 @@
 | [S02E08](#s02e08) | The Lizard–Spock Expansion | 2008-11-17 | summary |
 | [S02E09](#s02e09) | The White Asparagus Triangulation | 2008-11-24 | summary |
 | [S02E10](#s02e10) | The Vartabedian Conundrum | 2008-12-08 | summary |
-| [S02E11](#s02e11) | The Bath Item Gift Hypothesis | 2008-12-15 | summary |
+| [S02E11](#s02e11) | The Bath Item Gift Hypothesis | 2008-12-15 | full |
 | [S02E12](#s02e12) | The Killer Robot Instability | 2009-01-12 | summary |
 | [S02E13](#s02e13) | The Friendship Algorithm | 2009-01-19 | summary |
 | [S02E14](#s02e14) | The Financial Permeability | 2009-02-02 | summary |
@@ -27,7 +27,7 @@
 | [S02E20](#s02e20) | The Hofstadter Isotope | 2009-04-13 | summary |
 | [S02E21](#s02e21) | The Vegas Renormalization | 2009-04-27 | summary |
 | [S02E22](#s02e22) | The Classified Materials Turbulence | 2009-05-04 | summary |
-| [S02E23](#s02e23) | The Monopolar Expedition | 2009-05-11 | summary |
+| [S02E23](#s02e23) | The Monopolar Expedition | 2009-05-11 | full |
 
 
 <a id="s02e01"></a>
@@ -878,7 +878,7 @@ Series no. 27 · aired 2008-12-08 · status `summary` · confidence high · sour
 
 ## S02E11 — The Bath Item Gift Hypothesis
 
-Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
+Series no. 28 · aired 2008-12-15 · status `full` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon treats Penny's Christmas present as an obligation to be matched and buys a whole range of bath baskets to cover every value. Leonard is courted as a collaborator by handsome physicist David Underhill, who drops him once he meets Penny; she ends it on finding nude photos of David's wife. Penny gives Sheldon a napkin signed and used by Leonard Nimoy, so overwhelming him that he hands over all the baskets and a rare hug.
 
@@ -938,7 +938,7 @@ Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sour
 - **sheldon:** Does not celebrate Christmas trees, calling them appropriated Saturnalia custom. (CONFIRMED)
 - **sheldon:** Owns a napkin autographed and used by Leonard Nimoy, which he treats as a DNA source. (CONFIRMED)
 - **penny:** Is 22 (stated by David about her). (CONFIRMED)
-- **penny:** Served Leonard Nimoy and got him to sign a napkin for Sheldon (napkin given; how obtained not detailed). (INFERRED)
+- **penny:** Gives Sheldon a napkin autographed and used by Leonard Nimoy. (CONFIRMED)
 - **leonard:** Hurts his leg when David's motorcycle falls on it. (CONFIRMED)
 
 **Objects and locations:**
@@ -952,7 +952,7 @@ Series no. 28 · aired 2008-12-15 · status `summary` · confidence high · sour
 
 - Echoes Penny's S02E01 fear that Leonard is too smart for her.
 - Napkin referenced often later, especially around Wil Wheaton (wiki).
-- Wiki: Bottle City of Kandor turns up in Leonard's closet in a later episode.
+- Wiki: the Bottle City of Kandor had earlier turned up in Leonard's closet in S01E09.
 
 **Long-term consequences:**
 
@@ -1866,7 +1866,7 @@ Series no. 39 · aired 2009-05-04 · status `summary` · confidence high · sour
 
 ## S02E23 — The Monopolar Expedition
 
-Series no. 40 · aired 2009-05-11 · status `summary` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
+Series no. 40 · aired 2009-05-11 · status `full` · confidence high · sources: tvmaze, wp-s02, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon's National Science Foundation grant to seek magnetic monopoles at the magnetic North Pole for three months is approved, and he persuades Leonard, Howard and Raj to come as support. Cold-training in the Cheesecake Factory freezer proves pointless. Penny gives Leonard a sleeved blanket and a long hug, denies it means anything, and privately admits she wishes he weren't going.
 
@@ -1876,7 +1876,7 @@ Series no. 40 · aired 2009-05-11 · status `summary` · confidence high · sour
 
 **Secondary storylines:**
 
-- Raj argues with his parents and Howard with his mother about the trip.
+- Raj argues with his parents about the trip, and Howard puts his mother on the phone with them.
 - Sheldon pulls 'Bazinga' pranks on Leonard.
 
 **Character interactions:**
@@ -1899,7 +1899,7 @@ Series no. 40 · aired 2009-05-11 · status `summary` · confidence high · sour
 **Important decisions:**
 
 - Leonard goes despite Penny.
-- The three join the expedition for career gain.
+- The three agree to go: Leonard and Raj see a career boost, Howard gives in to peer pressure.
 
 **Scientific concepts:**
 
