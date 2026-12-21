@@ -10,7 +10,7 @@
   "writer": "Story: Chuck Lorre & Steve Holland & Tara Hernandez; Teleplay: Steven Molaro & Eric Kaplan & Jim Reynolds",
   "us_viewers_millions": "15.82",
   "production_code": "T12.15303",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s10",
@@ -71,7 +71,7 @@
   "running_jokes": [
    "Sheldon's diagrams to solve who-goes-where logistics.",
    "Sheldon calling through the bedroom wall at Leonard and Penny.",
-   "Penny's family wine/beer drinking and Randall's drug-making history."
+   "Penny's family trading barbs about drinking, drugs and Randall's jail time."
   ],
   "objects_locations": [
    "Amy's harp",
@@ -159,7 +159,8 @@
    "Katey Sagal as Susan",
    "Jack McBrayer as Randall",
    "Dean Norris as Colonel Williams"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S10E02",
@@ -1310,7 +1311,7 @@
   "writer": "Story: Chuck Lorre & Steve Holland & Maria Ferrari ; Teleplay: Steven Molaro & Eric Kaplan & Tara Hernandez",
   "us_viewers_millions": "15.96",
   "production_code": "T12.15311",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s10",
@@ -1348,7 +1349,8 @@
   "emotional": [
    "Howard misses his mother.",
    "Raj is hurt that friends seem to think he has done nothing.",
-   "Halley's cry sounds like Debbie Wolowitz, unsettling everyone."
+   "Halley's cry sounds like Debbie Wolowitz, unsettling everyone.",
+   "Raj complains that after nine months of helping Bernadette he should be with the couple rather than shut out."
   ],
   "decisions": [
    "The baby is named Halley, after the comet.",
@@ -1447,7 +1449,8 @@
    "Kevin Sussman as Stuart",
    "Vernee Watson as Althea",
    "Pamela Adlon as Halley"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S10E12",
@@ -2899,7 +2902,7 @@
   "writer": "Story: Steven Molaro & Eric Kaplan & Jim Reynolds; Teleplay: Chuck Lorre & Steve Holland & Tara Hernandez",
   "us_viewers_millions": "12.99",
   "production_code": "T12.15324",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s10",
@@ -2952,7 +2955,7 @@
    "SpongeBob episode Sheldon watches on the flight (fandom)."
   ],
   "running_jokes": [
-   "Sheldon's ladder shopping and the others driving him on errands.",
+   "Leonard grumbling about running Sheldon's errands while Amy is away.",
    "Sheldon's signature knock at Amy's door.",
    "Sheldon missing that someone is flirting with him."
   ],
@@ -3013,6 +3016,7 @@
   "guest_cast": [
    "Kevin Sussman as Stuart",
    "Riki Lindhome as Ramona Nowitzki"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
