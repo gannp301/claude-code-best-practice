@@ -1,0 +1,651 @@
+{
+ "nodes": [
+  {
+   "id": "sheldon",
+   "name": "Sheldon Cooper",
+   "tier": "main"
+  },
+  {
+   "id": "leonard",
+   "name": "Leonard Hofstadter",
+   "tier": "main"
+  },
+  {
+   "id": "penny",
+   "name": "Penny",
+   "tier": "main"
+  },
+  {
+   "id": "howard",
+   "name": "Howard Wolowitz",
+   "tier": "main"
+  },
+  {
+   "id": "raj",
+   "name": "Rajesh Koothrappali",
+   "tier": "main"
+  },
+  {
+   "id": "amy",
+   "name": "Amy Farrah Fowler",
+   "tier": "main"
+  },
+  {
+   "id": "bernadette",
+   "name": "Bernadette Rostenkowski-Wolowitz",
+   "tier": "main"
+  },
+  {
+   "id": "stuart",
+   "name": "Stuart Bloom",
+   "tier": "main"
+  },
+  {
+   "id": "mary-cooper",
+   "name": "Mary Cooper",
+   "tier": "family"
+  },
+  {
+   "id": "meemaw",
+   "name": "Meemaw",
+   "tier": "family"
+  },
+  {
+   "id": "missy-cooper",
+   "name": "Missy Cooper",
+   "tier": "family"
+  },
+  {
+   "id": "george-cooper-jr",
+   "name": "George Cooper Jr.",
+   "tier": "family"
+  },
+  {
+   "id": "george-cooper-sr",
+   "name": "George Cooper Sr.",
+   "tier": "family"
+  },
+  {
+   "id": "barry-kripke",
+   "name": "Barry Kripke",
+   "tier": "recurring"
+  },
+  {
+   "id": "wil-wheaton",
+   "name": "Wil Wheaton",
+   "tier": "recurring"
+  },
+  {
+   "id": "leslie-winkle",
+   "name": "Leslie Winkle",
+   "tier": "recurring"
+  },
+  {
+   "id": "arthur-jeffries",
+   "name": "Arthur Jeffries",
+   "tier": "recurring"
+  },
+  {
+   "id": "beverly-hofstadter",
+   "name": "Beverly Hofstadter",
+   "tier": "family"
+  },
+  {
+   "id": "president-siebert",
+   "name": "President Siebert",
+   "tier": "recurring"
+  },
+  {
+   "id": "janine-davis",
+   "name": "Janine Davis",
+   "tier": "recurring"
+  },
+  {
+   "id": "ramona-nowitzki",
+   "name": "Ramona Nowitzki",
+   "tier": "recurring"
+  },
+  {
+   "id": "alex-jensen",
+   "name": "Alex Jensen",
+   "tier": "recurring"
+  },
+  {
+   "id": "bert-kibbler",
+   "name": "Bert Kibbler",
+   "tier": "recurring"
+  },
+  {
+   "id": "alfred-hofstadter",
+   "name": "Alfred Hofstadter",
+   "tier": "family"
+  },
+  {
+   "id": "priya-koothrappali",
+   "name": "Priya Koothrappali",
+   "tier": "family"
+  },
+  {
+   "id": "stephanie-barnett",
+   "name": "Stephanie Barnett",
+   "tier": "recurring"
+  },
+  {
+   "id": "zack-johnson",
+   "name": "Zack Johnson",
+   "tier": "recurring"
+  },
+  {
+   "id": "wyatt",
+   "name": "Wyatt",
+   "tier": "family"
+  },
+  {
+   "id": "debbie-wolowitz",
+   "name": "Debbie Wolowitz",
+   "tier": "family"
+  },
+  {
+   "id": "sam-wolowitz",
+   "name": "Sam Wolowitz",
+   "tier": "family"
+  },
+  {
+   "id": "mike-rostenkowski",
+   "name": "Mike Rostenkowski",
+   "tier": "family"
+  },
+  {
+   "id": "josh-wolowitz",
+   "name": "Josh Wolowitz",
+   "tier": "family"
+  },
+  {
+   "id": "emily-sweeney",
+   "name": "Emily Sweeney",
+   "tier": "recurring"
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy",
+   "tier": "recurring"
+  },
+  {
+   "id": "anu",
+   "name": "Anu",
+   "tier": "recurring"
+  },
+  {
+   "id": "v-m-koothrappali",
+   "name": "V.M. Koothrappali",
+   "tier": "family"
+  },
+  {
+   "id": "denise",
+   "name": "Denise",
+   "tier": "recurring"
+  },
+  {
+   "id": "mrs-fowler",
+   "name": "Mrs. Fowler",
+   "tier": "family"
+  }
+ ],
+ "edges": [
+  {
+   "source": "sheldon",
+   "target": "leonard",
+   "type": "platonic, professional, family",
+   "weight": 5,
+   "end_status": "Intact at the finale: neighbours and close friends; Sheldon publicly thanks him (S12E24)."
+  },
+  {
+   "source": "sheldon",
+   "target": "penny",
+   "type": "platonic, family (chosen sibling)",
+   "weight": 5,
+   "end_status": "Intact and deep: platonic, sibling-like, named in the Nobel speech (S12E24)."
+  },
+  {
+   "source": "sheldon",
+   "target": "howard",
+   "type": "platonic, professional, antagonistic",
+   "weight": 4,
+   "end_status": "Friends with a standing rivalry; warmer than at the start but never equal in Sheldon's telling."
+  },
+  {
+   "source": "sheldon",
+   "target": "raj",
+   "type": "platonic, professional",
+   "weight": 3,
+   "end_status": "Friends at the finale."
+  },
+  {
+   "source": "sheldon",
+   "target": "amy",
+   "type": "romantic, professional",
+   "weight": 5,
+   "end_status": "Married; joint Nobel laureates (S12E24)."
+  },
+  {
+   "source": "sheldon",
+   "target": "bernadette",
+   "type": "platonic",
+   "weight": 3,
+   "end_status": "Friends."
+  },
+  {
+   "source": "sheldon",
+   "target": "stuart",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friendly acquaintance within the group."
+  },
+  {
+   "source": "leonard",
+   "target": "penny",
+   "type": "romantic",
+   "weight": 5,
+   "end_status": "Married and expecting (S12E24)."
+  },
+  {
+   "source": "leonard",
+   "target": "howard",
+   "type": "platonic, professional",
+   "weight": 3,
+   "end_status": "Friends and co-workers."
+  },
+  {
+   "source": "leonard",
+   "target": "raj",
+   "type": "platonic",
+   "weight": 3,
+   "end_status": "Friends."
+  },
+  {
+   "source": "leonard",
+   "target": "amy",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friends and neighbours."
+  },
+  {
+   "source": "leonard",
+   "target": "bernadette",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friends."
+  },
+  {
+   "source": "leonard",
+   "target": "stuart",
+   "type": "platonic, rival (early)",
+   "weight": 2,
+   "end_status": "Friends."
+  },
+  {
+   "source": "penny",
+   "target": "howard",
+   "type": "platonic (after harassment)",
+   "weight": 3,
+   "end_status": "Friends, rarely alone together."
+  },
+  {
+   "source": "penny",
+   "target": "raj",
+   "type": "platonic (briefly sexualised)",
+   "weight": 3,
+   "end_status": "Friends and confidants."
+  },
+  {
+   "source": "penny",
+   "target": "amy",
+   "type": "platonic",
+   "weight": 5,
+   "end_status": "Best friends, acknowledged on both sides (S11E12)."
+  },
+  {
+   "source": "penny",
+   "target": "bernadette",
+   "type": "platonic, professional",
+   "weight": 4,
+   "end_status": "Close friends and colleagues (S12E17)."
+  },
+  {
+   "source": "penny",
+   "target": "stuart",
+   "type": "platonic (briefly romantic)",
+   "weight": 1,
+   "end_status": "Friends."
+  },
+  {
+   "source": "howard",
+   "target": "raj",
+   "type": "platonic (quasi-marital), professional",
+   "weight": 5,
+   "end_status": "Together as best friends; the series' last big crisis for Raj resolves with Howard (S12E22)."
+  },
+  {
+   "source": "howard",
+   "target": "amy",
+   "type": "platonic, professional",
+   "weight": 2,
+   "end_status": "Friends and collaborators."
+  },
+  {
+   "source": "howard",
+   "target": "bernadette",
+   "type": "romantic",
+   "weight": 5,
+   "end_status": "Married with two children."
+  },
+  {
+   "source": "howard",
+   "target": "stuart",
+   "type": "platonic, antagonistic (at times)",
+   "weight": 3,
+   "end_status": "Friends; Stuart babysits at the finale (S12E24)."
+  },
+  {
+   "source": "raj",
+   "target": "amy",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friends."
+  },
+  {
+   "source": "raj",
+   "target": "bernadette",
+   "type": "platonic (one-sided crush early)",
+   "weight": 2,
+   "end_status": "Friends."
+  },
+  {
+   "source": "raj",
+   "target": "stuart",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friends."
+  },
+  {
+   "source": "amy",
+   "target": "bernadette",
+   "type": "platonic",
+   "weight": 3,
+   "end_status": "Friends."
+  },
+  {
+   "source": "amy",
+   "target": "stuart",
+   "type": "platonic (one date)",
+   "weight": 1,
+   "end_status": "Friends."
+  },
+  {
+   "source": "bernadette",
+   "target": "stuart",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Friendly; he babysits for them (S12E24)."
+  },
+  {
+   "source": "sheldon",
+   "target": "mary-cooper",
+   "type": "family",
+   "weight": 5,
+   "end_status": "Close; attends wedding (S11E24)."
+  },
+  {
+   "source": "sheldon",
+   "target": "meemaw",
+   "type": "family",
+   "weight": 3,
+   "end_status": "Affectionate. Young Sheldon material on her is expanded universe."
+  },
+  {
+   "source": "sheldon",
+   "target": "missy-cooper",
+   "type": "family (twin)",
+   "weight": 2,
+   "end_status": "Connected; attends wedding."
+  },
+  {
+   "source": "sheldon",
+   "target": "george-cooper-jr",
+   "type": "family",
+   "weight": 2,
+   "end_status": "Reconciled."
+  },
+  {
+   "source": "sheldon",
+   "target": "george-cooper-sr",
+   "type": "family (memory)",
+   "weight": 2,
+   "end_status": "Sheldon reassesses him more kindly. The S10E05 memory is revised by Young Sheldon (expanded universe; DISPUTED)."
+  },
+  {
+   "source": "sheldon",
+   "target": "barry-kripke",
+   "type": "professional, antagonistic",
+   "weight": 2,
+   "end_status": "Colleagues; needling."
+  },
+  {
+   "source": "sheldon",
+   "target": "wil-wheaton",
+   "type": "antagonistic then platonic",
+   "weight": 3,
+   "end_status": "Friendly."
+  },
+  {
+   "source": "sheldon",
+   "target": "leslie-winkle",
+   "type": "professional, antagonistic",
+   "weight": 2,
+   "end_status": "Unresolved rivalry; she fades from the series."
+  },
+  {
+   "source": "sheldon",
+   "target": "arthur-jeffries",
+   "type": "mentor (idealised), platonic",
+   "weight": 3,
+   "end_status": "Arthur dead; survives as inner adviser."
+  },
+  {
+   "source": "sheldon",
+   "target": "beverly-hofstadter",
+   "type": "platonic",
+   "weight": 2,
+   "end_status": "Cordial."
+  },
+  {
+   "source": "sheldon",
+   "target": "president-siebert",
+   "type": "professional",
+   "weight": 2,
+   "end_status": "Working relationship."
+  },
+  {
+   "source": "sheldon",
+   "target": "janine-davis",
+   "type": "professional",
+   "weight": 1,
+   "end_status": "Professional."
+  },
+  {
+   "source": "sheldon",
+   "target": "ramona-nowitzki",
+   "type": "romantic (one-sided), professional",
+   "weight": 2,
+   "end_status": "Over; Sheldon chooses Amy."
+  },
+  {
+   "source": "sheldon",
+   "target": "alex-jensen",
+   "type": "professional",
+   "weight": 1,
+   "end_status": "Disappears after S6; fate UNKNOWN."
+  },
+  {
+   "source": "sheldon",
+   "target": "bert-kibbler",
+   "type": "professional, platonic",
+   "weight": 2,
+   "end_status": "Acquaintances."
+  },
+  {
+   "source": "leonard",
+   "target": "beverly-hofstadter",
+   "type": "family",
+   "weight": 4,
+   "end_status": "Reconciled on his side; warmer."
+  },
+  {
+   "source": "leonard",
+   "target": "alfred-hofstadter",
+   "type": "family",
+   "weight": 2,
+   "end_status": "Cordial."
+  },
+  {
+   "source": "leonard",
+   "target": "leslie-winkle",
+   "type": "romantic (casual), professional",
+   "weight": 2,
+   "end_status": "Over."
+  },
+  {
+   "source": "leonard",
+   "target": "priya-koothrappali",
+   "type": "romantic",
+   "weight": 3,
+   "end_status": "Ended."
+  },
+  {
+   "source": "leonard",
+   "target": "stephanie-barnett",
+   "type": "romantic",
+   "weight": 1,
+   "end_status": "Ended; no on-screen breakup found (UNKNOWN)."
+  },
+  {
+   "source": "penny",
+   "target": "zack-johnson",
+   "type": "romantic (past), platonic",
+   "weight": 2,
+   "end_status": "Friendly; he is married to Marissa."
+  },
+  {
+   "source": "penny",
+   "target": "wyatt",
+   "type": "family",
+   "weight": 2,
+   "end_status": "Close."
+  },
+  {
+   "source": "penny",
+   "target": "beverly-hofstadter",
+   "type": "family (in-law)",
+   "weight": 3,
+   "end_status": "Good."
+  },
+  {
+   "source": "howard",
+   "target": "debbie-wolowitz",
+   "type": "family",
+   "weight": 4,
+   "end_status": "Ended by her death."
+  },
+  {
+   "source": "howard",
+   "target": "sam-wolowitz",
+   "type": "family (absent)",
+   "weight": 2,
+   "end_status": "Never reconciled."
+  },
+  {
+   "source": "howard",
+   "target": "mike-rostenkowski",
+   "type": "family (in-law)",
+   "weight": 2,
+   "end_status": "Wary acceptance."
+  },
+  {
+   "source": "howard",
+   "target": "josh-wolowitz",
+   "type": "family (half-brother)",
+   "weight": 1,
+   "end_status": "Never seen again."
+  },
+  {
+   "source": "raj",
+   "target": "emily-sweeney",
+   "type": "romantic",
+   "weight": 3,
+   "end_status": "Ended by S10."
+  },
+  {
+   "source": "raj",
+   "target": "lucy",
+   "type": "romantic",
+   "weight": 2,
+   "end_status": "Ended (S07E20)."
+  },
+  {
+   "source": "raj",
+   "target": "anu",
+   "type": "romantic (arranged)",
+   "weight": 3,
+   "end_status": "Apparently over (STRONGLY SUPPORTED)."
+  },
+  {
+   "source": "raj",
+   "target": "priya-koothrappali",
+   "type": "family",
+   "weight": 2,
+   "end_status": "Family tie; her last appearance is a call around her breakup."
+  },
+  {
+   "source": "raj",
+   "target": "v-m-koothrappali",
+   "type": "family",
+   "weight": 3,
+   "end_status": "Affectionate, less dependent."
+  },
+  {
+   "source": "stuart",
+   "target": "denise",
+   "type": "romantic, professional",
+   "weight": 3,
+   "end_status": "Together."
+  },
+  {
+   "source": "stuart",
+   "target": "debbie-wolowitz",
+   "type": "platonic, professional (caregiver)",
+   "weight": 2,
+   "end_status": "Ended by her death."
+  },
+  {
+   "source": "mary-cooper",
+   "target": "beverly-hofstadter",
+   "type": "antagonistic",
+   "weight": 1,
+   "end_status": "Strained."
+  },
+  {
+   "source": "mary-cooper",
+   "target": "alfred-hofstadter",
+   "type": "platonic, possibly romantic",
+   "weight": 1,
+   "end_status": "Friendly; extent UNKNOWN."
+  },
+  {
+   "source": "amy",
+   "target": "mrs-fowler",
+   "type": "family",
+   "weight": 2,
+   "end_status": "Tentative thaw."
+  }
+ ]
+}
