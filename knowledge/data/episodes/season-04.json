@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon, prodded by Penny, takes Amy on a first date, with Penny driving and chaperoning, after revealing that he and Amy are considering having a child by in vitro fertilisation. The meal turns into a statistical audit of Penny's sexual history; Sheldon leaves still keen on a baby until Penny threatens to tell his mother.",
@@ -140,6 +141,11 @@
     "character": "sheldon",
     "why": "First date with Amy."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Mayim Bialik as Amy Farrah Fowler",
+   "Vernee Watson as Althea"
   ]
  },
  {
@@ -157,7 +163,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon calculates he will narrowly miss the technological singularity and tries to lengthen his life with cruciferous vegetables and jogging. After flatulence and a tumble on the stairs, he retreats to his bedroom and interacts through a wheeled remote-presence unit, the Mobile Virtual Presence Device, which Penny calls Shelbot. A chance to have Steve Wozniak sign his Apple II ends with him falling on the stairs and wrecking it.",
@@ -259,6 +266,9 @@
     "character": "sheldon",
     "why": "Debut of Shelbot and his immortality anxiety."
    }
+  ],
+  "guest_cast": [
+   "Steve Wozniak as Himself"
   ]
  },
  {
@@ -276,7 +286,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Amy prove so alike that the friends find the pair unbearable, then they split when Amy ranks neurobiology above theoretical physics. Sheldon fills the gap by acquiring cats until there are 25, so Leonard summons Mary Cooper, who uses reverse psychology to push him back to Amy.",
@@ -385,6 +396,10 @@
     "character": "mary-cooper",
     "why": "Engineers the reconciliation."
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "Mayim Bialik as Amy Farrah Fowler"
   ]
  },
  {
@@ -402,7 +417,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny learns that Howard and Bernadette split after Bernadette caught Howard having cybersex with a troll in World of Warcraft. Penny sets up a talk; Howard admits he felt rejected over their lack of sex, Bernadette says she was waiting for his move, and they start again slowly.",
@@ -507,6 +523,12 @@
     "character": "bernadette",
     "why": "Returns as a series regular."
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Katee Sackhoff as Herself",
+   "George Takei as Himself"
   ]
  },
  {
@@ -524,7 +546,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy asks Sheldon to meet her mother and he reads it as a step to boyfriend status, so he tries to vanish: scrubbing his online traces, altering the building number and leaving in disguise. Amy explains she only wants her mother off her back, and over Skype they claim to be sexually active.",
@@ -622,6 +645,14 @@
     "character": "sheldon",
     "why": "First clear display of his fear of commitment with Amy."
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette",
+   "Mayim Bialik as Amy Farrah Fowler",
+   "Kevin Sussman as Stuart Bloom",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Charlotte Newhouse as Joy",
+   "Annie O'Donnell as Mrs. Fowler"
   ]
  },
  {
@@ -639,7 +670,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj's sister Priya stops over in Pasadena and spends the night with Leonard, secretly repeating a liaison from about five years earlier despite his 2005 pinkie swear with Howard never to pursue her. Sheldon builds an absurdly detailed cover story about a bartender named Maggie McGarry, but Leonard confesses to Raj.",
@@ -747,6 +779,9 @@
     "character": "raj",
     "why": "Priya's debut and the breach of trust."
    }
+  ],
+  "guest_cast": [
+   "Aarti Mann as Priya"
   ]
  },
  {
@@ -764,7 +799,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard needs security clearance for a Department of Defense project, and FBI agent Angela Page interviews his friends. Sheldon lets slip that Howard crashed the Mars rover to impress a woman, which sinks the clearance. Howard rejects every apology until Sheldon offers him his couch spot, then reclaims it 94 seconds later.",
@@ -867,6 +903,10 @@
     "character": "howard",
     "why": "Loses a career opportunity because of Sheldon."
    }
+  ],
+  "guest_cast": [
+   "Eliza Dushku as Angela",
+   "Dr. Neil deGrasse Tyson as Himself"
   ]
  },
  {
@@ -884,7 +924,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The men queue for a screening of Raiders of the Lost Ark with 21 extra seconds, but Wil Wheaton and friends are waved in ahead and the guys are shut out. Sheldon steals the film print and is chased by the audience in a parody of the film.",
@@ -982,6 +1023,12 @@
     "character": "amy",
     "why": "First girls' night and first claim of best-friendship."
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette",
+   "Mayim Bialik as Amy Farrah Fowler",
+   "Wil Wheaton as Himself",
+   "Eric Andre as Joey"
   ]
  },
  {
@@ -999,7 +1046,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny's father Wyatt visits, and because he adores Leonard she asks Leonard to pose as her boyfriend again. Leonard milks it until Penny confesses; Wyatt is hurt by the lie, then privately begs Leonard not to give up on her.",
@@ -1097,6 +1145,10 @@
     "character": "leonard",
     "why": "Gains Wyatt's blessing."
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette",
+   "Keith Carradine as Wyatt"
   ]
  },
  {
@@ -1114,7 +1166,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy reacts with involuntary arousal to Penny's ex Zack and does not recognise the feeling. Sheldon prefers an alien-parasite diagnosis, then arranges for her to sleep with Zack after misreading Penny's advice. Zack's slowness puts Amy off, and holding Sheldon's hand afterwards does nothing for her.",
@@ -1209,6 +1262,11 @@
     "character": "sheldon",
     "why": "73 speech."
    }
+  ],
+  "guest_cast": [
+   "Melissa Rauch as Bernadette",
+   "Mayim Bialik as Amy Farrah Fowler",
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -1226,7 +1284,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny is dating Zack again; after the guys mock Zack and apologise, they recruit him as Superman for a Justice League group costume at Stuart's New Year's Eve contest. Penny balks at being Wonder Woman until a talk with Leonard reveals she is with Zack mainly to avoid being alone on the holiday.",
@@ -1318,6 +1377,10 @@
     "character": "penny",
     "why": "Admits lingering feelings for Leonard."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -1335,7 +1398,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard proposes a smartphone app that solves differential equations with Howard and Raj. Sheldon takes over, is voted out, sabotages them with a theremin and loses his rides. Penny gets him to apologise by letting him do it sarcastically, but he is soon ejected again and ends up coding her shoe app.",
@@ -1436,7 +1500,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The group attends a science symposium with a Big Sur spa, with Penny along as Amy's guest. Bernadette's tall ex, Glenn, triggers Howard's insecurity, leading to bed-swapping in which Penny and Leonard nearly hook up until Raj interrupts. The next day's panel collapses into personal attacks.",
@@ -1546,6 +1611,9 @@
     "character": "leonard",
     "why": "Near reunion with Penny."
    }
+  ],
+  "guest_cast": [
+   "Rick Fox as Glenn"
   ]
  },
  {
@@ -1563,7 +1631,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's condescending lecture on topological insulators is mocked on Twitter, so at Amy's suggestion he pays Penny for acting lessons. Working through a Star Trek fan-fiction script he wrote at ten, with Penny as Spock and himself as his mother, he breaks down crying and Penny phones Mary.",
@@ -1668,7 +1737,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "President Siebert needs the physicists at a donor fundraiser; Sheldon refuses until Amy warns him money might go to other departments, then offends the benefactors. Wealthy Mrs. Latham takes a liking to Leonard, who first refuses to trade sex for funding, then sleeps with her after she promises the donation regardless.",
@@ -1746,6 +1816,10 @@
     "character": "leonard",
     "why": "Sleeps with a donor and becomes a department joke."
    }
+  ],
+  "guest_cast": [
+   "Jessica Walter as Mrs. Latham",
+   "Joshua Malina as President Siebert"
   ]
  },
  {
@@ -1763,7 +1837,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Priya returns and she and Leonard openly start dating despite Raj's ban. Bernadette makes Howard choose between her and his mother; he moves in with her, expects to be mothered and is soon thrown out, going home to a brisket.",
@@ -1864,6 +1939,10 @@
     "character": "bernadette",
     "why": "Sets limits with Howard."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Aarti Mann as Priya"
   ]
  },
  {
@@ -1881,7 +1960,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Leonard now dining at Raj's, Amy tells Sheldon that Leonard, not he, is the group's nucleus. Sheldon assembles a new circle of Stuart, Kripke, Zack and, by Twitter, LeVar Burton, but they ignore his agenda and he returns to the old friends, who have missed him.",
@@ -1981,6 +2061,13 @@
     "character": "penny",
     "why": "Snowflake moment."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "John Ross Bowie as Barry Kripke",
+   "Brian Thomas Smith as Zack",
+   "Aarti Mann as Priya",
+   "LeVar Burton as Himself"
   ]
  },
  {
@@ -1998,7 +2085,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Priya reshapes Leonard with contacts and new clothes and makes him promise to cut ties with Penny. He botches it, Penny crashes their dinner, and when he finally tells her the truth she agrees to keep her distance and kisses him goodbye.",
@@ -2101,6 +2189,9 @@
     "character": "leonard",
     "why": "Gives up Penny's friendship for Priya."
    }
+  ],
+  "guest_cast": [
+   "Aarti Mann as Priya"
   ]
  },
  {
@@ -2118,7 +2209,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's World of Warcraft account is hacked and stripped. Howard traces the thief, Todd Zarnecki, to Carlsbad, but Todd refuses and seizes Sheldon's bat'leth. After the car breaks down, Penny drives them back, kicks Todd in the groin and gets everything restored.",
@@ -2217,6 +2309,12 @@
     "character": "penny",
     "why": "Rescues the guys' quest."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Aarti Mann as Priya",
+   "Christopher Douglas Reed as Todd",
+   "Lanny Joon as Officer Shin"
   ]
  },
  {
@@ -2234,7 +2332,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny tells Amy that Bernadette may break up with Howard, and the rumour runs through the group just as Howard decides to propose. Raj, who has a crush on Bernadette, hopes for rejection, but she accepts.",
@@ -2336,6 +2435,12 @@
     "character": "raj",
     "why": "Loses hope."
    }
+  ],
+  "guest_cast": [
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali",
+   "Aarti Mann as Priya",
+   "Brian Greene as Himself"
   ]
  },
  {
@@ -2353,7 +2458,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Priya uses legal skill to void Sheldon's Roommate Agreement charges. Sheldon joins the women's night out, dances with them and takes a drunk Amy home, where she urges him to fight dirty and kisses him. He then forces Leonard to sign a new agreement by threatening to tell Priya's parents about them.",
@@ -2457,6 +2563,12 @@
     "character": "amy",
     "why": "First open romantic move."
    }
+  ],
+  "guest_cast": [
+   "Aarti Mann as Priya",
+   "Arnold Chun as Ho-Jun",
+   "Jeff Blum as Waiter",
+   "Tom Yi as Dispatcher (V.O.)"
   ]
  },
  {
@@ -2474,7 +2586,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Priya invites Howard and Bernadette to dinner, and Amy and Penny use Bernadette as a spy code-named Wildebeest to plant false news about Penny. The lies about a film with Angelina Jolie and an astronaut boyfriend unravel and Bernadette cracks.",
@@ -2562,6 +2675,11 @@
     "character": "bernadette",
     "why": "First display of temper."
    }
+  ],
+  "guest_cast": [
+   "Aarti Mann as Priya",
+   "Tiffany Dupont as Angela",
+   "Whitney Avalon as Elsie"
   ]
  },
  {
@@ -2579,7 +2697,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard's mother likes Bernadette over lunch, but collapses in the bathroom as he tells her of the engagement. It proves to be food poisoning, not a heart attack; Bernadette, who blamed herself, yells at Howard in a voice like his mother's.",
@@ -2680,6 +2799,12 @@
     "character": "howard",
     "why": "Mother learns of the engagement."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Aarti Mann as Priya",
+   "Phil Abrams as Dr. Bernstein",
+   "Sharon Omi as Nurse in Biohazard Suit"
   ]
  },
  {
@@ -2697,7 +2822,8 @@
   "sources": [
    "tvmaze",
    "wp-s04",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette earns her PhD and a lucrative drug-company job. With Leonard and Priya loud at Raj's, Raj moves in with Sheldon. Leonard learns Priya is returning to India and reveals their relationship to her parents, and Penny, after admitting regret over Leonard, wakes in bed with Raj.",
@@ -2820,6 +2946,12 @@
     "character": "raj",
     "why": "Night with Penny."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Aarti Mann as Priya",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  }
 ]
