@@ -6,15 +6,15 @@ The decision is PRODUCTION ONLY; finale events are TBBT canon.
 
 ## The decision
 - In March 2017 CBS renewed the show for seasons 11 and 12 (wp-series).
-- Jim Parsons told Lorre and Molaro he wanted season 12 to be his last, and the producers chose to end the show rather than continue without him (hr-parsons-leaving, yahoo-lorre-ending).
-- The cast learned of it around an August 2018 table read; accounts say several were caught off guard (looper-why-ending, yahoo-blindsided).
-- Lorre said the choice to leave was not his to make; Molaro said a version without Parsons did not seem right, since the show was the ensemble (yahoo-lorre-ending, paraphrased).
+- Jim Parsons told Lorre and Molaro he wanted season 12 to be his last, and the producers chose to end the show rather than continue without him (yahoo-blindsided, tvline-ending-reactions). CBS and Warner Bros. had been in early talks about a season 13 (hr-parsons-leaving).
+- The producers waited about a week; the cast was told on 22 August 2018 after a table read, with Parsons breaking the news himself (looper-why-ending, citing Deadline; tvline-ending-reactions). Several were caught off guard (yahoo-blindsided).
+- Creator commentary: Lorre said he would have supported either outcome, felt at some point the call was not his, and did not want to lose any principal; he would gladly have continued (yahoo-lorre-ending). Molaro said a version without Parsons did not seem right, since the show was the ensemble (tvline-ending-reactions, quoting Radloff's book).
 
 ## Parsons's reasons
-Coverage reports that he wanted to try other things, partly thinking about how short life can be given his father's early death, and that holding the show's future in his hands made him uneasy (slashfilm-parsons-exit; second-hand).
+Parsons has said he suspected the last two-year contract would be his final one. He later described exhaustion, a dying dog, a foot injury during a Broadway run, and thoughts of his father's death at 52 as prompting him to try other things (slashfilm-parsons-exit, citing his 2020 talk with David Tennant). In 2019 he also said nothing negative drove the choice (hr-parsons-leaving).
 
 ## Behind the scenes
-Radloff's oral history, as reported, says Cuoco and Galecki were upset and a first run-through was awkward; tensions had eased by the next one (tvline-ending-reactions). These are participants' recollections reported second-hand.
+Radloff's oral history, as reported, says Galecki and Cuoco were upset, Galecki mainly that Parsons had not spoken to the cast first; a run-through the next day was icy and tensions had eased by the following one (tvline-ending-reactions, yahoo-blindsided). These are participants' recollections reported second-hand.
 
 ## Broadcast
 - The hour-long, two-part finale aired on 16 May 2019, bringing the total to 279 episodes (wp-series).
