@@ -21,5 +21,15 @@
    "Q0437"
   ],
   "method": "Same agent and rules. The miss came from an ambiguous question, since reworded."
+ },
+ {
+  "date": "2026-12-21",
+  "set": "independent round 2 (three JetPunk quizzes)",
+  "asked": 40,
+  "correct": 39,
+  "wrong": [
+   "Q0595"
+  ],
+  "method": "Fresh agent, same rules. Q0595 is partial: the total was counted from named people, not stated in a record. Human players averaged about 54% on these questions."
  }
 ]
