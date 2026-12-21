@@ -35,11 +35,13 @@
 
 ## S07E01 — The Hofstadter Insufficiency
 
-Series no. 136 · aired 2013-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 136 · aired 2013-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Leonard still on the North Sea research ship, Penny and Sheldon keep each other company while missing him. A phone call finds Leonard partying happily, which upsets Penny until Sheldon reveals that Leonard asked him to look after her. An attempt to trade secrets hurts Sheldon's feelings and ends with Penny apologising with a hug.
 
 **Characters:** Sheldon Cooper, Penny, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Janine Davis
+
+**Guest cast:** Regina King as Mrs. Davis; Sophie Oda as Grace; Aaron Takahashi as Scientist; Alex Ball as Waiter
 
 **Secondary storylines:**
 
@@ -135,11 +137,13 @@ Series no. 136 · aired 2013-09-26 · status `summary` · confidence high · sou
 
 ## S07E02 — The Deception Verification
 
-Series no. 137 · aired 2013-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 137 · aired 2013-09-26 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard returns from the expedition early and hides in Penny's apartment for a few days alone with her. Sheldon deduces that someone is there, assumes Penny is cheating, and bursts in with Amy to find Leonard. Sheldon feels betrayed and refuses to believe anything Leonard says until Howard's tearful plea ends the feud.
 
 **Characters:** Sheldon Cooper, Penny, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart Bloom; Barak Hardley as Pizza Delivery Guy
 
 **Secondary storylines:**
 
@@ -234,11 +238,13 @@ Series no. 137 · aired 2013-09-26 · status `summary` · confidence high · sou
 
 ## S07E03 — The Scavenger Vortex
 
-Series no. 138 · aired 2013-10-03 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 138 · aired 2013-10-03 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** After his friends skip his mystery dinner, Raj stages a ten-clue scavenger hunt across Pasadena for a hidden gold coin. Teams are drawn from a hat, pairing Sheldon with Penny, Howard with Amy, and Leonard with Bernadette. Raj has secretly slipped a coin into everyone's pocket so all win, which enrages the competitors.
 
 **Characters:** Sheldon Cooper, Penny, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -336,11 +342,13 @@ Series no. 138 · aired 2013-10-03 · status `summary` · confidence high · sou
 
 ## S07E04 — The Raiders Minimization
 
-Series no. 139 · aired 2013-10-10 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 139 · aired 2013-10-10 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy remarks that Indiana Jones makes no difference to the outcome of Raiders of the Lost Ark, ruining one of Sheldon's favourite films for him. He retaliates by watching her beloved Little House on the Prairie with her and picking apart its historical errors. She calls out the revenge and asks him to say when he is angry instead.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Stuart Bloom, Bernadette Rostenkowski-Wolowitz, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -436,11 +444,13 @@ Series no. 139 · aired 2013-10-10 · status `summary` · confidence high · sou
 
 ## S07E05 — The Workplace Proximity
 
-Series no. 140 · aired 2013-10-17 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 140 · aired 2013-10-17 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy takes a temporary neurobiology consulting project at Caltech. Sheldon is content until Howard says working alongside a partner would be awful, then withdraws an approval Amy never asked for and embarrasses her in front of new colleagues. His late-night apology insults her again.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Rajesh Koothrappali, Leonard Hofstadter, Penny
+
+**Guest cast:** Todd Eric Andrews as Dr. Gunderson; Ayumi Izuka as Scientist
 
 **Secondary storylines:**
 
@@ -532,11 +542,13 @@ Series no. 140 · aired 2013-10-17 · status `summary` · confidence high · sou
 
 ## S07E06 — The Romance Resonance
 
-Series no. 141 · aired 2013-10-24 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 141 · aired 2013-10-24 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon apparently works out how to synthesise a new stable super-heavy element, and a Chinese team confirms it. He then finds he misread units and was off by a factor of ten thousand, so the acclaim torments him as fraud. Amy delights him by saying she is not proud of him.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Rajesh Koothrappali
+
+**Guest cast:** Tom Fonss as Student
 
 **Secondary storylines:**
 
@@ -637,11 +649,13 @@ Series no. 141 · aired 2013-10-24 · status `summary` · confidence high · sou
 
 ## S07E07 — The Proton Displacement
 
-Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Arthur Jeffries (Professor Proton) asks Leonard rather than Sheldon to review his paper on vacuum tubes. A jealous Sheldon annoys him, then recruits Bill Nye as a replacement idol, who soon abandons him. After Leonard explains why he values Sheldon, Arthur lets Sheldon review the paper.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Amy Farrah Fowler, Arthur Jeffries, Bill Nye, Rajesh Koothrappali, Howard Wolowitz, Penny, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries; Bill Nye as Himself
 
 **Secondary storylines:**
 
@@ -736,11 +750,13 @@ Series no. 142 · aired 2013-11-07 · status `summary` · confidence high · sou
 
 ## S07E08 — The Itchy Brain Simulation
 
-Series no. 143 · aired 2013-11-14 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 143 · aired 2013-11-14 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard finds a DVD rented on Sheldon's card that was never returned seven years earlier. Sheldon agrees not to pester him if Leonard wears a horribly itchy sweater until it is resolved. After rash and dead ends, Sheldon admits he paid the fine years ago and saved it as a lesson.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Lucy
+
+**Guest cast:** Kate Micucci as Lucy; Morgan Hewitt as Lizzy
 
 **Secondary storylines:**
 
@@ -824,11 +840,13 @@ Series no. 143 · aired 2013-11-14 · status `summary` · confidence high · sou
 
 ## S07E09 — The Thanksgiving Decoupling
 
-Series no. 144 · aired 2013-11-21 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 144 · aired 2013-11-21 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** The gang spends Thanksgiving at Mrs. Wolowitz's house while she is laid up with gout. Penny learns that the 'joke' Las Vegas wedding she had with Zack years earlier was legally real, hurting Leonard, and Zack comes over to sign annulment papers. Penny and Leonard fight and then reconcile.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Zack Johnson, Mike Rostenkowski
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Casey Sander as Mr. Rostenkowski; Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -923,11 +941,13 @@ Series no. 144 · aired 2013-11-21 · status `summary` · confidence high · sou
 
 ## S07E10 — The Discovery Dissipation
 
-Series no. 145 · aired 2013-12-05 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 145 · aired 2013-12-05 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Fame over the accidental super-heavy element leads Sheldon to walk out of an NPR interview, until Wil Wheaton's advice helps him embrace it. Leonard then finds the element does not exist because data was faked, and Sheldon feels robbed. Sheldon issues a retraction and endures Kripke's taunts before fighting with Leonard on air.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Rajesh Koothrappali, Wil Wheaton, Barry Kripke, Ira Flatow
+
+**Guest cast:** Wil Wheaton as Himself; John Ross Bowie as Barry Kripke; Ira Flatow as Himself
 
 **Secondary storylines:**
 
@@ -1020,11 +1040,13 @@ Series no. 145 · aired 2013-12-05 · status `summary` · confidence high · sou
 
 ## S07E11 — The Cooper Extraction
 
-Series no. 146 · aired 2013-12-12 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 146 · aired 2013-12-12 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group imagines how their lives would look had he not been part of them, in a series of fantasy scenarios. He returns with a nephew, and Leonard shows Amy that her photo is on Sheldon's screensaver.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Zack Johnson, Mary Cooper
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; Kevin Sussman as Stuart Bloom; Carol Ann Susi as Mrs. Wolowitz; Brian Thomas Smith as Zack
 
 **Secondary storylines:**
 
@@ -1118,11 +1140,13 @@ Series no. 146 · aired 2013-12-12 · status `summary` · confidence high · sou
 
 ## S07E12 — The Hesitation Ramification
 
-Series no. 147 · aired 2014-01-02 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 147 · aired 2014-01-02 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny lands a small role on NCIS but her scene is cut. Trying to comfort her, Leonard admits he does not think she will make it, then tries to make amends with a Star Wars video audition opportunity. A drunk, despairing Penny proposes, and Leonard's hesitation leaves them both unsure.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Marcus Folmar as Security Guard; Lexie Contursi as Girl; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1209,11 +1233,13 @@ Series no. 147 · aired 2014-01-02 · status `summary` · confidence high · sou
 
 ## S07E13 — The Occupation Recalibration
 
-Series no. 148 · aired 2014-01-09 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 148 · aired 2014-01-09 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** The day after her drunk proposal, Penny tells Leonard he was right not to accept, that she does not want to break up, and that she has quit the Cheesecake Factory to act full time. Leonard struggles to sound supportive. Sheldon, on forced vacation, tags along with her and backs her, and Leonard finally admits he is proud of her courage.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Bert Kibbler, Captain Sweatpants
+
+**Guest cast:** Brian Posehn as Bert; Josh Peck as Jesse; Ian Scott Rudolph as Captain Sweatpants; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1308,11 +1334,13 @@ Series no. 148 · aired 2014-01-09 · status `summary` · confidence high · sou
 
 ## S07E14 — The Convention Conundrum
 
-Series no. 149 · aired 2014-01-30 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 149 · aired 2014-01-30 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** The guys fail to get Comic-Con tickets, so Sheldon decides to run his own convention and approaches James Earl Jones at a sushi restaurant. Jones takes a liking to him and drags him on a night on the town, then offers all of them Comic-Con entry as his guests.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Howard Wolowitz, Rajesh Koothrappali, Penny, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, James Earl Jones, Carrie Fisher
+
+**Guest cast:** James Earl Jones as Himself; Carrie Fisher as Herself
 
 **Secondary storylines:**
 
@@ -1395,11 +1423,13 @@ Series no. 149 · aired 2014-01-30 · status `summary` · confidence high · sou
 
 ## S07E15 — The Locomotive Manipulation
 
-Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** For Valentine's Day Amy arranges a Napa Valley wine train trip with Howard and Bernadette, choosing a vintage train to lure Sheldon. He bonds with train enthusiast Eric and ignores her until she confronts him. Sheldon angrily offers mock romance and kisses her, then keeps going because he likes it.
 
 **Characters:** Sheldon Cooper, Amy Farrah Fowler, Howard Wolowitz, Bernadette Rostenkowski-Wolowitz, Leonard Hofstadter, Penny, Rajesh Koothrappali
+
+**Guest cast:** Tania Raymonde as Yvette; Eric Petersen as Eric; Alex Ball as Waiter
 
 **Secondary storylines:**
 
@@ -1492,11 +1522,13 @@ Series no. 150 · aired 2014-02-06 · status `summary` · confidence high · sou
 
 ## S07E16 — The Table Polarization
 
-Series no. 151 · aired 2014-02-27 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 151 · aired 2014-02-27 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard buys a dining table with Penny's encouragement, which Sheldon fights as an unwanted change. Told that Amy has changed him too, Sheldon goes to break up with her, but she steers his anger toward Leonard instead. Sheldon's sadness eventually sends everyone back to the coffee table.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Amy Farrah Fowler, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Mike Rostenkowski, Mike Massimino
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Casey Sander as Mr. Rostenkowski; Christopher Neiman as Dr. Dreyfus; Mike Massimino as Himself
 
 **Secondary storylines:**
 
@@ -1584,11 +1616,13 @@ Series no. 151 · aired 2014-02-27 · status `summary` · confidence high · sou
 
 ## S07E17 — The Friendship Turbulence
 
-Series no. 152 · aired 2014-03-06 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 152 · aired 2014-03-06 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bernadette asks why Sheldon is mean to Howard, and Sheldon recites years of pranks. Howard tries to repair things by inviting Sheldon to a NASA talk in Houston. During severe turbulence on the flight, each admits the other is a friend he would badly miss.
 
 **Characters:** Sheldon Cooper, Howard Wolowitz, Leonard Hofstadter, Penny, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily Sweeney; Gilda Stratton as Flight Attendant V.O
 
 **Secondary storylines:**
 
@@ -1684,11 +1718,13 @@ Series no. 152 · aired 2014-03-06 · status `summary` · confidence high · sou
 
 ## S07E18 — The Mommy Observation
 
-Series no. 153 · aired 2014-03-13 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 153 · aired 2014-03-13 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** After the NASA talk, Sheldon drops in on his mother and sees her with a man, Ron, through the window. He condemns her hypocrisy and is sent to his old room until Howard shares his own regret about driving away his mother's suitor. Sheldon resolves to accept her outwardly and judge inwardly.
 
 **Characters:** Sheldon Cooper, Howard Wolowitz, Mary Cooper, Leonard Hofstadter, Penny, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Laurie Metcalf as Mary Cooper; Kevin Sussman as Stuart Bloom
 
 **Secondary storylines:**
 
@@ -1784,11 +1820,13 @@ Series no. 153 · aired 2014-03-13 · status `summary` · confidence high · sou
 
 ## S07E19 — The Indecision Amalgamation
 
-Series no. 154 · aired 2014-04-03 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 154 · aired 2014-04-03 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Three friends face choices: Sheldon cannot pick between a PlayStation 4 and an Xbox One, Penny must decide whether to take the Serial Apeist sequel, and Raj must handle Emily and a returning Lucy. Penny takes the role and Raj dates both, while Sheldon never decides.
 
 **Characters:** Sheldon Cooper, Penny, Rajesh Koothrappali, Leonard Hofstadter, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Howard Wolowitz, Emily Sweeney, Wil Wheaton
+
+**Guest cast:** Wil Wheaton as Himself; Laura Spencer as Emily Sweeney; Fernando Rivera as Salesperson; Rod Keller as Customer
 
 **Secondary storylines:**
 
@@ -1877,11 +1915,13 @@ Series no. 154 · aired 2014-04-03 · status `summary` · confidence high · sou
 
 ## S07E20 — The Relationship Diremption
 
-Series no. 155 · aired 2014-04-10 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 155 · aired 2014-04-10 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** New evidence for primordial gravitational waves leaves Sheldon feeling he wasted twenty years on unprovable string theory. Prompted by Penny's breakup analogy and Cosmopolitan advice, he purges his string theory books, gets a new haircut and hunts for a new field, ending up drunk and waking beside a geology book.
 
 **Characters:** Sheldon Cooper, Penny, Leonard Hofstadter, Amy Farrah Fowler, Howard Wolowitz, Rajesh Koothrappali, Bernadette Rostenkowski-Wolowitz, Emily Sweeney, Barry Kripke, Stephen Hawking
+
+**Guest cast:** Laura Spencer as Emily Sweeney; John Ross Bowie as Barry Kripke; Stephen Hawking as Himself
 
 **Secondary storylines:**
 
@@ -1978,11 +2018,13 @@ Series no. 155 · aired 2014-04-10 · status `summary` · confidence high · sou
 
 ## S07E21 — The Anything Can Happen Recurrence
 
-Series no. 156 · aired 2014-04-24 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 156 · aired 2014-04-24 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** With Sheldon hunting a new research field and Penny unhappy on her film, Anything Can Happen Thursday is revived and the group catches Amy and Bernadette out after they lied to dodge the complaining. Penny takes Sheldon to a psychic who says committing to Amy will solve his problems, and Amy later tries to make amends in a schoolgirl uniform.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Guest cast:** Carol Ann Susi as Mrs. Wolowitz; Laura Spencer as Emily Sweeney; Kimberly Hebert Gregory as Ms. Davora
 
 **Secondary storylines:**
 
@@ -2066,11 +2108,13 @@ Series no. 156 · aired 2014-04-24 · status `summary` · confidence high · sou
 
 ## S07E22 — The Proton Transmogrification
 
-Series no. 157 · aired 2014-05-01 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 157 · aired 2014-05-01 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Arthur Jeffries dies just before the guys' Star Wars Day marathon. Sheldon insists he is unaffected, then dreams of Arthur as a Jedi ghost who advises him to cherish the people still with him; he wakes and hugs Leonard.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Arthur Jeffries
+
+**Guest cast:** Bob Newhart as Professor Proton - Arthur Jeffries
 
 **Secondary storylines:**
 
@@ -2161,11 +2205,13 @@ Series no. 157 · aired 2014-05-01 · status `summary` · confidence high · sou
 
 ## S07E23 — The Gorilla Dissolution
 
-Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** Penny is fired from Serial Ape-ist 2 after Leonard defends her against the director, and Wil Wheaton loses his job too. Deciding she needs Leonard rather than fame, she says they should marry; he produces a ring he has carried for years and they become engaged.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, Emily Sweeney
+
+**Guest cast:** Wil Wheaton as Himself; Carol Ann Susi as Mrs. Wolowitz; Laura Spencer as Emily Sweeney; Steve Valentine as Kenneth; Beau Casper Smart as Travis; Kalika Kauahi as Marta
 
 **Secondary storylines:**
 
@@ -2248,11 +2294,13 @@ Series no. 158 · aired 2014-05-08 · status `summary` · confidence high · sou
 
 ## S07E24 — The Status Quo Combustion
 
-Series no. 159 · aired 2014-05-15 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes
+Series no. 159 · aired 2014-05-15 · status `summary` · confidence high · sources: tvmaze, wp-s07, fandom-episodes, tbbt-guide
 
 **Main storyline:** After Leonard and Penny announce their engagement, a run of changes overwhelms Sheldon: the university refuses his switch to inflationary cosmology, Leonard wants to live with Penny, Amy floats moving in, and the comic book store burns. He leaves town by train despite Leonard finding him at the station.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Carol Ann Susi as Mrs. Wolowitz; Kevin Sussman as Stuart Bloom; Monica Garcia as Maria
 
 **Secondary storylines:**
 
