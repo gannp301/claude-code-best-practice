@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard and Penny renew their vows before both families, after a night that left Sheldon and Leonard suspecting Mary slept with Alfred; both deny it, but say they plan to visit each other, which enrages Beverly. Penny's parents and brother arrive, with Susan anxious that Randall's prison record will make the family look like white trash. Bernadette officiates, and the ceremony succeeds despite the tensions.",
@@ -148,6 +149,16 @@
   ],
   "contradictions": [
    "source may be wrong: fandom lists story credit as Lorre/Holland/Reynolds, but episode metadata credits Tara Hernandez."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter",
+   "Laurie Metcalf as Mary Cooper",
+   "Judd Hirsch as Alfred",
+   "Keith Carradine as Wyatt",
+   "Katey Sagal as Susan",
+   "Jack McBrayer as Randall",
+   "Dean Norris as Colonel Williams"
   ]
  },
  {
@@ -165,7 +176,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Howard and Leonard fear the Air Force will turn their guidance system into a weapon or classify it, while Sheldon is delighted to join the military-industrial complex. Colonel Williams praises Howard as the main mind behind the project and asks for a cantaloupe-sized version, mentioning that MIT people think four months is possible. Sheldon, ordered to stay silent, bursts out promising two months.",
@@ -280,6 +292,10 @@
   "contradictions": [
    "source may be wrong: fandom says Williams is a 'Captain' in its credits; he is a Colonel elsewhere.",
    "source may be wrong: one fandom line says Howard and Leonard attended the explanation and Williams names MIT as his alma mater; treat only as fandom detail."
+  ],
+  "guest_cast": [
+   "Dean Norris as Colonel Williams",
+   "Josh Zuckerman as Marty"
   ]
  },
  {
@@ -297,7 +313,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon, Leonard and Howard are exhausted by the deadline Sheldon set. After a dream in which The Flash pushes an energy drink on him, Sheldon tries one, then decides he is addicted. He finally breaks down, confessing he cannot solve the math, and the three tell Colonel Williams they need about two years, which he accepts calmly.",
@@ -401,6 +418,12 @@
   ],
   "contradictions": [
    "Fandom trivia calls this Sheldon's first energy drink, yet itself notes S8E13, S2E2 and S4E7 mention him drinking Red Bull before."
+  ],
+  "guest_cast": [
+   "Brian George as Dr. Koothrappali",
+   "Dean Norris as Colonel Williams",
+   "Brian Posehn as Bert",
+   "Brandon Jones as The Flash"
   ]
  },
  {
@@ -418,7 +441,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "A burst pipe makes Amy's apartment uninhabitable for five weeks. Leonard and Penny steer her toward 4A, and when Amy frames it as a compatibility experiment, Sheldon agrees to live with her in 4B while the Hofstadters get 4A to themselves. Night one is rough: Sheldon tosses, pushes Amy out of bed, and the next morning a fight about scientific integrity turns into making out.",
@@ -535,7 +559,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon and Amy quarrel over his bathroom schedule, and he talks of seeing other women. Over ice cream he tells Penny, his first confidant on the matter, that at 13 he found his father with another woman, which is why he knocks three times and why he fears their bickering will end with him hurting Amy. Leonard coaches Amy to hold firm; Sheldon returns, drops the schedule and invites her to share a toothbrush holder.",
@@ -644,6 +669,9 @@
    "Young Sheldon retcons the affair as a misunderstanding (the woman was Mary role-playing).",
    "Knock origin conflicts with S2's The Staircase Implementation and early episodes lacking the triple knock (per fandom).",
    "source may be wrong: Sheldon claims A-flat but whistles F-sharp despite perfect pitch (fandom goof)."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart"
   ]
  },
  {
@@ -661,7 +689,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon surprises Amy with a brunch after mocking her wish to have guests, inviting Stuart, Bert and a Romanian neighbor, Mrs. Petrescu. Stuart is hurt to learn it is a practice run for better guests; Sheldon apologizes, praises him, and the two get tipsy trading compliments while Amy cleans up.",
@@ -757,6 +786,15 @@
   ],
   "contradictions": [
    "Sheldon's caution opening champagne differs from the quick opening in The Champagne Reflection (fandom trivia)."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Posehn as Bert",
+   "Michelle Arthur as Mrs. Petrescu",
+   "Joshua Banday as Nolan",
+   "Bryan Safi as Daniel",
+   "Tucker Albrizzi as Christopher",
+   "Jareb Dauplaise as Jeff"
   ]
  },
  {
@@ -774,7 +812,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon learns, via Bernadette, Howard and Leonard, that Amy's apartment was repaired two weeks ago and she has been lying to keep living with him. He forgives her and agrees to stay, but is torn about which home is his, dreams that Leonard and Penny turned his old room into a sex dungeon, and chooses Amy after an absorbing discussion of Buridan's donkey.",
@@ -897,7 +936,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy uses skin cells from herself and Sheldon to grow a primitive neural network by transdifferentiation. Seeing their joint DNA succeed, Sheldon decides they should have a child at once; Amy refuses. His seduction campaign of rose petals, jazz, brandy and flamenco fails until the dance nearly gets through to her.",
@@ -999,6 +1039,9 @@
     "fact": "Is not ready to have a baby in Season 10.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Maria Canals-Barrera as Isabella"
   ]
  },
  {
@@ -1009,14 +1052,15 @@
   "title": "The Geology Elevation",
   "air_date": "2016-11-17",
   "director": "Mark Cendrowski",
-  "writer": "Story: Chuck Lorre & Erik Kaplan & Maria Ferrari ; Teleplay: Steve Holland & Jim Reynolds & Jeremy Howe",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Maria Ferrari ; Teleplay: Steve Holland & Jim Reynolds & Jeremy Howe",
   "us_viewers_millions": "14.34",
   "production_code": "T12.15309",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bert wins a MacArthur Fellowship (over $625,000) for endolith research, and Sheldon's professional jealousy drives him to injure himself repeatedly. Stephen Hawking tells him he envies others too, having no Nobel. Sheldon makes peace and goes with Bert to a taping of The Ellen DeGeneres Show.",
@@ -1114,6 +1158,12 @@
   ],
   "contradictions": [
    "Leonard's bedwetting is said to have lasted until college, but S05E11 put it at age 14 (fandom goof)."
+  ],
+  "guest_cast": [
+   "John Ross Bowie as Barry Kripke",
+   "Brian Posehn as Bert",
+   "Stephen Hawking as Himself",
+   "Kunal Dudheker as Tour Guide"
   ]
  },
  {
@@ -1124,14 +1174,15 @@
   "title": "The Property Division Collision",
   "air_date": "2016-12-01",
   "director": "Mark Cendrowski",
-  "writer": "Story: Steve Holland & Bill Prady & Steve Goetsch ; Teleplay: Steven Molaro & Maria Ferrari & Tara Hernandez",
+  "writer": "Story: Steve Holland & Bill Prady & Dave Goetsch ; Teleplay: Steven Molaro & Maria Ferrari & Tara Hernandez",
   "us_viewers_millions": "14.54",
   "production_code": "T12.15310",
   "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Returning Amy's ugly painting of her and Penny, Sheldon and Leonard begin dividing their shared property. A fight over the apartment flag escalates into petty warfare, and Sheldon rents his old room to an elderly stranger, Theodore, who explains that their anger is grief at parting. Sheldon concedes the flag.",
@@ -1242,6 +1293,10 @@
   ],
   "contradictions": [
    "Fandom trivia says Amy thinks the painting is worth more because the artist died by suicide; treat as unverified detail."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christopher Lloyd as Theodore"
   ]
  },
  {
@@ -1259,7 +1314,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette's labor coincides with Amy's birthday and Sheldon and Amy's annual sex date, which is repeatedly interrupted, first by a false alarm. At the hospital the friends reflect on ten years of change. Halley Wolowitz is born, and her parents make a discouraged Raj her godfather; the couple later celebrate after a Harry Potter theme park trip.",
@@ -1386,6 +1442,11 @@
   ],
   "contradictions": [
    "Fandom trivia notes the pregnancy timeline implies at least ten months since S09's Valentine episode."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Vernee Watson as Althea",
+   "Pamela Adlon as Halley"
   ]
  },
  {
@@ -1403,7 +1464,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After the holidays, Sheldon and Amy recount a Texas visit where Sheldon told Mary they live together and she was thrilled, admitting she never expected him to find a partner. Hurt, Sheldon acted out as the oddball she imagined, even getting an ear pierced. Amy points out he is not alone.",
@@ -1509,6 +1571,11 @@
   ],
   "contradictions": [
    "Mary's lecture reference to a girlfriend of Sheldon's father conflicts with Young Sheldon's retcon (fandom trivia says Mary knew of the cheating)."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Laurie Metcalf as Mary Cooper",
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -1526,7 +1593,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny, daydreaming of a romantic Leonard, sees instead a husband in his underwear playing games, and complains he has stopped trying; Leonard insists he alone has worked at the marriage. She takes Amy on the spa weekend meant for him. Sheldon and Leonard follow, and Sheldon drafts the Hofstadters their own Relationship Agreement.",
@@ -1637,7 +1705,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon beta-tests an MIT emotion detector (claimed 85% accuracy) to read people, and it exposes Leonard's anger that Penny invited her brother Randall to stay while he job-hunts at her company. Seeing what he misses upsets Sheldon until Amy reassures him. Penny calls off the visit, planning to blame it on Leonard.",
@@ -1737,6 +1806,12 @@
   "contradictions": [
    "Fandom says Howard learned to sign while Raj dated Emily, so his interpreting is questionable.",
    "Deaf Emily is not in ids.txt, so omitted from characters."
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney",
+   "Kate Micucci as Lucy",
+   "Alessandra Torresani as Claire",
+   "Katie LeClerc as Emily"
   ]
  },
  {
@@ -1754,7 +1829,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With the gyroscope finished to specification, Sheldon thinks it can be smaller still, so Leonard sends him on a train-driving day in Nevada to get him out of the way. Then Colonel Williams demands Sheldon's smaller version, but Sheldon, enamored of real engines, will not return until offered hands-on work building it.",
@@ -1844,6 +1920,11 @@
     "character": "sheldon",
     "why": "Deep train-engineering obsession and theory doubts."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Dean Norris as Colonel Williams",
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -1861,7 +1942,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "On date night, stood-up Bert envies Sheldon and Amy except that they have sex only once a year, revealing Sheldon told people, including a cafeteria lady. Amy is furious. Sheldon learns about privacy, shares a secret (he has had a driver's license for two years) and announces he will stop discussing personal habits, then overshares again.",
@@ -1966,6 +2048,10 @@
   ],
   "contradictions": [
    "Fandom notes Sheldon calls this their first fight since cohabiting although earlier episodes showed quarrels."
+  ],
+  "guest_cast": [
+   "Brian Posehn as Bert",
+   "Brian George as Dr. Koothrappali"
   ]
  },
  {
@@ -1983,7 +2069,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj makes Sheldon his financial manager and is told debt and rent rule out San Diego Comic-Con. Penny decides to go to please Leonard, though both expect her to be miserable; Sheldon and Amy expose the truth, relieving everyone. Howard and Leonard finally skip it, leaving only Sheldon planning to go.",
@@ -2058,6 +2145,10 @@
     "fact": "Does not actually want to attend Comic-Con.",
     "class": "CONFIRMED"
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -2075,7 +2166,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Unable to pay rent, Raj moves into Sheldon's old room in 4A, unsettling Sheldon. Beverly, consulted by phone, says the room is Sheldon's escape hatch and that the Hofstadters use a roommate as a buffer. The friction drives Raj out in the night; the couples resolve their doubts and invite him back.",
@@ -2163,6 +2255,10 @@
     "character": "raj",
     "why": "Becomes homeless and moves in."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Christine Baranski as Beverly Hofstadter"
   ]
  },
  {
@@ -2180,7 +2276,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon joins Amy's study of consciousness and decision timing to test the Copenhagen interpretation. Being politely cooperative produces poor work; insults spark real progress, so they set ground rules that encourage antagonism.",
@@ -2270,6 +2367,9 @@
     "character": "sheldon",
     "why": "First research with Amy."
    }
+  ],
+  "guest_cast": [
+   "Pamela Adlon as Halley (O.S.)"
   ]
  },
  {
@@ -2287,7 +2387,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Splitting himself between the Air Force project and Amy's, Sheldon catches a cold, takes medicine and wakes with no memory and a missing classified notebook. Phone location history leads to a cowboy bar where he bought a round and told everyone the secret after making them pinky-swear; he recovers the notebook.",
@@ -2379,6 +2480,10 @@
   ],
   "contradictions": [
    "Sheldon's memory gap clashes with his eidetic memory (fandom trivia), though sources attribute it to cold medicine."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Joel Murray as Doug"
   ]
  },
  {
@@ -2396,7 +2501,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette returns to work, and she, Howard and Stuart all struggle to leave Halley at the Caltech daycare. Howard watches her there until Stuart turns up, and the two take her out to an aquarium, then claim they have just collected her, although the daycare had already phoned Bernadette.",
@@ -2500,6 +2606,11 @@
   ],
   "contradictions": [
    "Fandom trivia compares Rebecca to a gold-digging past girlfriend of Raj and says Howard and Stuart echo Bernadette from 'the previous episode'; not supported by the plot summaries."
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Brian Posehn as Bert",
+   "April Bowlby as Rebecca"
   ]
  },
  {
@@ -2517,7 +2628,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Humiliated when he can no longer fight in an online game, Sheldon tries 'super aging' exercises: baking croissants with Raj, juggling with Howard, riding a unicycle and finally stilts. Amy suggests a good life of solid research among loved ones would be enough, but he presses on; the stilt walk turns out to be a dream.",
@@ -2630,6 +2742,9 @@
    "Raj's claim of not knowing Hindi conflicts with S08-era and earlier episodes where he speaks it (fandom cites The Vengeance Formulation and The Psychic Vortex).",
    "Zack's engagement: in S12 he is married to a different woman (fandom trivia).",
    "Fandom trivia calls S09E22 'the second number 22nd episode' for Zack; wording is garbled."
+  ],
+  "guest_cast": [
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -2647,7 +2762,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon, Leonard and Howard finish the Air Force gyroscope, only to find their lab stripped; Colonel Williams says the Department of Defense has taken over and everything further is classified. Amy is offered a summer research post at Princeton, and after first retreating Sheldon gives her a suitcase and his support, and they have unscheduled sex before she leaves.",
@@ -2766,6 +2882,10 @@
   "contradictions": [
    "Leonard's doctorate being from Princeton clashes with other episodes' accounts of his history (fandom trivia).",
    "Fandom goof: Leonard should no longer have had access to the taken-over lab."
+  ],
+  "guest_cast": [
+   "Dean Norris as Colonel Williams",
+   "Kimberly D. Brooks as Computer Voice, V.O."
   ]
  },
  {
@@ -2783,7 +2903,8 @@
   "sources": [
    "tvmaze",
    "wp-s10",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Amy at Princeton, Dr. Ramona Nowitzki, Sheldon's admirer from years earlier, returns to Caltech as a postdoc and attaches herself to him. Sheldon insists she is only a colleague until she kisses him; he goes straight to the airport, flies to New Jersey and proposes to Amy at her door.",
@@ -2888,6 +3009,10 @@
     "character": "amy",
     "why": "Receives the proposal."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart",
+   "Riki Lindhome as Ramona Nowitzki"
   ]
  }
 ]
