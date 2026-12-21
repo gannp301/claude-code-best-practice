@@ -10,7 +10,7 @@
   "writer": "Story: Jim Reynolds & Maria Ferrari & Tara Hernandez; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
   "us_viewers_millions": "18.08",
   "production_code": "4X6751",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s08",
@@ -21,7 +21,7 @@
   "main_story": "Forty-five days into his solo train journey, Sheldon is stranded in Kingman, Arizona after all his belongings, including his pants, are stolen. He phones Leonard, who drives out with Amy; on the way back Sheldon admits he avoided calling Amy because he was ashamed he could not manage alone.",
   "secondary": [
    "Bernadette gets Penny an interview for a pharmaceutical sales job with Dan; Penny flounders, but the two bond over their shared fear of Bernadette and she is hired.",
-   "Howard finds Stuart still living with Howard's recovered mother, and their pet names for each other make Howard feel replaced.",
+   "Howard finds Stuart still living with Howard's recovered mother, and their pet names and closeness unsettle him.",
    "Penny debuts a short pixie haircut, which Sheldon cannot face on his return."
   ],
   "characters": [
@@ -102,7 +102,7 @@
    },
    {
     "character": "sheldon",
-    "fact": "Calls 'shotgun' only covertly when in a police station.",
+    "fact": "Whispers his claim to ride shotgun to Amy because he will not yell it in a police station.",
     "class": "CONFIRMED"
    },
    {
@@ -112,13 +112,11 @@
    },
    {
     "character": "penny",
-    "fact": "Now does yoga in her spare time.",
+    "fact": "Is seen doing yoga in apartment 4A.",
     "class": "CONFIRMED"
    }
   ],
-  "contradictions": [
-   "source may be wrong: the wiki extended plot has Howard untinting his car windows to show off a 'hot girlfriend'; the speaker is probably Raj (who is dating Emily)."
-  ],
+  "contradictions": [],
   "key_for": [
    {
     "character": "penny",
@@ -132,7 +130,8 @@
   "guest_cast": [
    "Stephen Root as Dan",
    "Carol Ann Susi as Mrs. Wolowitz"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S08E02",
@@ -891,7 +890,7 @@
   "writer": "Story: Jim Reynolds & Steve Holland & Jeremy Howe; Teleplay: Steven Molaro & Eric Kaplan & Maria Ferrari",
   "us_viewers_millions": "16.56",
   "production_code": "4X6757",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s08",
@@ -919,7 +918,8 @@
   "interactions": [
    "Sheldon proposes attending as aliens, then plays along with Penny's description of post-prom rituals.",
    "Emily and Bernadette spar over dark versus sanitized fairy tales.",
-   "Howard chokes Stuart for involving more of his family."
+   "Howard chokes Stuart for involving more of his family.",
+   "Leonard jokes that all their friends are having sex, and Penny's 'alien organs' teasing at the door sets off Sheldon's panic."
   ],
   "relationships": [
    "Sheldon says 'I love you' to Amy, who had been about to say it first.",
@@ -996,7 +996,7 @@
    },
    {
     "character": "leonard",
-    "fact": "Was much shorter than Penny would have been at prom age and had a chess club.",
+    "fact": "Says he was much shorter in his prom years, and mentions old chess club buddies.",
     "class": "CONFIRMED"
    },
    {
@@ -1032,7 +1032,8 @@
    "Kara Luiz as Jeanie",
    "Laura Spencer as Emily Sweeney",
    "Carol Ann Susi as Mrs. Wolowitz"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S08E09",
@@ -1839,7 +1840,7 @@
   "writer": "Story: Jim Reynolds & Maria Ferrari & Jeremy Howe; Teleplay: Steven Molaro & Eric Kaplan & Steve Holland",
   "us_viewers_millions": "17.49",
   "production_code": "4X6764",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s08",
@@ -1868,7 +1869,8 @@
    "Sheldon gives Kripke the email sheldon@bazinga.biz.",
    "Penny teaches Sheldon to picture a pen and let go.",
    "Amy offers Penny cash to make up for the experiment.",
-   "Sheldon tells Howard that unlike him at his father's death, Howard has friends to help."
+   "Sheldon tells Howard that unlike him at his father's death, Howard has friends to help.",
+   "Before the toast, Stuart, Raj, Penny and Sheldon each share what they will remember about Mrs. Wolowitz."
   ],
   "relationships": [
    "Sheldon feels betrayed that Amy aided a rival.",
@@ -1890,8 +1892,7 @@
   "pop_culture": [
    "Nathan Fillion, Firefly, Dr. Horrible",
    "Game of Thrones",
-   "Edison",
-   "Let it go"
+   "Edison"
   ],
   "running_jokes": [
    "Stuart accused of burning his own store",
@@ -1936,12 +1937,12 @@
    },
    {
     "character": "penny",
-    "fact": "Solved puzzles faster than Leonard and than the monkeys, except one on Adderall (the comparison covered both of them).",
-    "class": "STRONGLY SUPPORTED"
+    "fact": "Opened a puzzle box Leonard found hard; Amy and Sheldon report faster times than the monkeys, apart from one monkey on Adderall (covering both Penny and Leonard).",
+    "class": "CONFIRMED"
    },
    {
     "character": "sheldon",
-    "fact": "Owns the email address sheldon@bazinga.biz.",
+    "fact": "As a joke, tells Kripke to send his paper to sheldon@bazinga.biz.",
     "class": "CONFIRMED"
    },
    {
@@ -1968,7 +1969,8 @@
    "John Ross Bowie as Barry Kripke",
    "Nathan Fillion as Customer",
    "Angela Relucio as Hostess"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  },
  {
   "id": "S08E16",
@@ -2780,7 +2782,7 @@
   "main_story": "Bad weather cancels Leonard's flight to give the commencement speech at his New Jersey high school, so Penny arranges a Skype address. He abandons a dull speech to tell lonely, clever students that life improves after graduation.",
   "secondary": [
    "Raj's expensive quadcopter leads his father to cut his allowance, which Raj replaces by playing his divorcing parents against each other.",
-   "Howard dismantles the drone and finally calls tech support, after which it goes haywire."
+   "Howard, who with Sheldon is trying to get the drone working, takes it apart and finally calls tech support, after which it goes haywire."
   ],
   "characters": [
    "sheldon",
@@ -3034,7 +3036,7 @@
   "writer": "Story: Chuck Lorre & Jim Reynolds & Maria Ferrari; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
   "us_viewers_millions": "14.64",
   "production_code": "4X6774",
-  "status": "summary",
+  "status": "full",
   "sources": [
    "tvmaze",
    "wp-s08",
@@ -3075,7 +3077,7 @@
    "Penny is upset but tries to move past the kiss."
   ],
   "decisions": [
-   "Leonard and Penny elope.",
+   "Penny suggests driving to Las Vegas that night to marry, and Leonard agrees.",
    "Leonard confesses.",
    "Amy steps back."
   ],
@@ -3102,7 +3104,7 @@
   "continuity": [
    "North Sea expedition (S06E24/S07E01).",
    "Kiss confession echoes S05E07.",
-   "The ring and break continue into Season 9."
+   "The season ends on the cliffhanger of the break and the ring."
   ],
   "consequences": [
    "Sheldon and Amy are on a break.",
@@ -3171,6 +3173,7 @@
   "guest_cast": [
    "Kevin Sussman as Stuart",
    "Laura Spencer as Emily Sweeney"
-  ]
+  ],
+  "reviewed": "2026-12-21"
  }
 ]
