@@ -2743,13 +2743,108 @@
   "writer": "Story: Steven Molaro & Eric Kaplan & Adam Faberman; Teleplay: Jim Reynolds & Steve Holland & Tara Hernandez",
   "us_viewers_millions": "16.44",
   "production_code": "4X5322",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s07",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "With Sheldon hunting a new research field and Penny unhappy on her film, Anything Can Happen Thursday is revived and the group catches Amy and Bernadette out after they lied to dodge the complaining. Penny takes Sheldon to a psychic who says committing to Amy will solve his problems, and Amy later tries to make amends in a schoolgirl uniform.",
+  "secondary": [
+   "Howard and Raj preview House of 1000 Corpses so Raj can look cool for Emily; she finds it disturbing too, but it turns her on",
+   "Leonard stays on for dinner with Amy and Bernadette"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "emily-sweeney"
+  ],
+  "interactions": [
+   "Sheldon bangs on the bar window demanding why they lied",
+   "Penny calls Howard to report Bernadette's lie",
+   "Penny and Sheldon trade fortune cookies",
+   "Sheldon storms out of the psychic calling it malarkey"
+  ],
+  "relationships": [
+   "Amy tells Leonard she envies how at ease Sheldon is with Penny",
+   "Leonard claims his relationship with Penny is built on honesty though the others know she lies to him",
+   "Raj and Emily continue dating"
+  ],
+  "emotional": [
+   "Sheldon is unsettled by the psychic's accurate description of Amy",
+   "Amy and Bernadette feel guilty"
+  ],
+  "decisions": [
+   "Penny leaves the others to have her own night with Sheldon",
+   "Raj watches the film with Emily"
+  ],
+  "science": [
+   "Candidate fields after string theory: cosmology, dark matter, CP violation in neutrinos, proton decay, axions"
+  ],
+  "pop_culture": [
+   "House of 1000 Corpses",
+   "The Sound of Music",
+   "Star Trek",
+   "Gravity",
+   "Lord of the Rings re-enactment in Griffith Park"
+  ],
+  "running_jokes": [
+   "Anything Can Happen Thursday",
+   "Sheldon's scorn for psychics",
+   "Debbie's shouting from offstage"
+  ],
+  "objects_locations": [
+   "Asian fusion restaurant",
+   "Psychic's parlor",
+   "Bar",
+   "Mrs. Wolowitz's house",
+   "Catholic schoolgirl uniform",
+   "Watch for Leonard's birthday"
+  ],
+  "continuity": [
+   "Anything Can Happen Thursday began in S02E20",
+   "Penny consulted a psychic in S03E12",
+   "Sheldon dismissed psychics in S01E17"
+  ],
+  "consequences": [
+   "Sheldon is told to commit to Amy to resolve his troubles",
+   "Bernadette reveals Penny bought Leonard's birthday watch with his own money"
+  ],
+  "contradictions": [],
+  "character_info": [
+   {
+    "character": "raj",
+    "fact": "Gets Cinnamon to take pills by hiding them in food.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "emily-sweeney",
+    "fact": "Favorite horror film is House of 1000 Corpses, which disturbs and arouses her; was once a nanny.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Took money from Leonard's wallet to buy his birthday watch.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Fortune cookies: only Oreos or Nutter Butters would contain anything that solves problems.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Psychic pushes him toward committing to Amy."
+   }
+  ]
  },
  {
   "id": "S07E22",
@@ -2762,13 +2857,124 @@
   "writer": "Story: Jim Reynolds & Maria Ferrari & Jeremy Howe; Teleplay: Steven Molaro & Eric Kaplan & Steve Holland",
   "us_viewers_millions": "16.07",
   "production_code": "4X5317",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s07",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Arthur Jeffries dies just before the guys' Star Wars Day marathon. Sheldon insists he is unaffected, then dreams of Arthur as a Jedi ghost who advises him to cherish the people still with him; he wakes and hugs Leonard.",
+  "secondary": [
+   "Leonard and Penny attend the funeral; he regrets turning down her proposal, and she proposes again so he can reject her and even the score",
+   "Amy and Bernadette bake a Death Star cake and say what drew them to science"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "arthur-jeffries"
+  ],
+  "interactions": [
+   "Leonard breaks the news and tries to hug Sheldon",
+   "Leonard mourns aloud so Penny can cry",
+   "Dream Arthur swings a lightsaber and cuts himself",
+   "Howard and Raj start the films at Episode IV without Sheldon"
+  ],
+  "relationships": [
+   "Leonard and Penny: proposals now counted 2 to 1; he says he loves her but not to marry yet",
+   "Sheldon sees Arthur as his Obi-Wan",
+   "Amy sees the death hit Sheldon harder than he admits"
+  ],
+  "emotional": [
+   "Sheldon mourns the men he looked up to: his Pop-Pop, his father and past Doctors",
+   "Penny realizes she has lost almost no one and struggles to cry",
+   "Leonard reflects on regrets"
+  ],
+  "decisions": [
+   "Sheldon skips the funeral",
+   "Leonard declines the new proposal for now"
+  ],
+  "science": [
+   "Amy's and Bernadette's routes into science"
+  ],
+  "pop_culture": [
+   "Star Wars Day, May the Fourth",
+   "Star Wars Holiday Special / Life Day",
+   "The Phantom Menace",
+   "Dagobah",
+   "Doctor Who",
+   "Klingon"
+  ],
+  "running_jokes": [
+   "Penny annoyed she understands Star Wars references",
+   "Arguments over viewing order",
+   "Proposal tally"
+  ],
+  "objects_locations": [
+   "Funeral memorial room",
+   "Death Star cake",
+   "Lightsaber"
+  ],
+  "continuity": [
+   "Third appearance of Arthur Jeffries (after S06E22)",
+   "Sheldon gives his age at his father's death as 14, as in S07E09",
+   "Penny's proposal from S07E12"
+  ],
+  "consequences": [
+   "Arthur is dead but continues to appear to Sheldon in dreams",
+   "Sheldon resolves to appreciate those around him"
+  ],
+  "contradictions": [
+   "Father's death at 14 conflicts with S01E11, where at 15 in Germany his mother flew home to help his father",
+   "Amy says her mother barred her from Girl Scouts, while S04E22 has her saying she spent two years in the Cub Scouts"
+  ],
+  "character_info": [
+   {
+    "character": "arthur-jeffries",
+    "fact": "Dies; funeral held on Star Wars Day. He had an ex-wife.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Had never been to a funeral; her pet pig ended up in a barbecue.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Mother forbade Girl Scouts; Amy found science after borrowing a biology book to look up a slur.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Became interested in science hoping to cure shortness.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Regrets not travelling, not taking risks, not learning a language and refusing Penny.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Lost his father at 14 and Pop-Pop.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Loses Professor Proton and learns to value the living."
+   },
+   {
+    "character": "leonard",
+    "why": "Rethinks regrets about marriage."
+   }
+  ]
  },
  {
   "id": "S07E23",
@@ -2781,13 +2987,114 @@
   "writer": "Story: Chuck Lorre & Jim Reynolds & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Eric Kaplan",
   "us_viewers_millions": "14.42",
   "production_code": "4X5323",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s07",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "Penny is fired from Serial Ape-ist 2 after Leonard defends her against the director, and Wil Wheaton loses his job too. Deciding she needs Leonard rather than fame, she says they should marry; he produces a ring he has carried for years and they become engaged.",
+  "secondary": [
+   "A treadmill slides down the stairs and breaks Debbie's leg; Howard and Bernadette care for her and then get a nurse",
+   "Sheldon and Raj see Emily at the movies with her tattoo artist; she explains and spends the night with Raj"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "wil-wheaton",
+   "emily-sweeney"
+  ],
+  "interactions": [
+   "The British director Kenneth mocks the film and throws Leonard and Penny off set",
+   "Sheldon makes English breakfast tea instead of chai",
+   "Sheldon tells Raj to hold out against sex"
+  ],
+  "relationships": [
+   "Leonard and Penny engaged",
+   "Raj and Emily sleep together for the first time",
+   "Sheldon feels secure because the Relationship Agreement bars Amy from touching other men"
+  ],
+  "emotional": [
+   "Penny reassesses her life",
+   "Leonard fears she is settling out of self-pity",
+   "Raj is jealous"
+  ],
+  "decisions": [
+   "Penny chooses Leonard over fame",
+   "Howard and Bernadette hire help"
+  ],
+  "science": [],
+  "pop_culture": [
+   "Spider-Man film",
+   "Sharknado 2",
+   "Schindler's List"
+  ],
+  "running_jokes": [
+   "Putz (Howard and Bernadette as 'Team Putz')",
+   "Penny's gorilla movie",
+   "Sheldon's 3-D glasses hygiene"
+  ],
+  "objects_locations": [
+   "Treadmill",
+   "Movie set",
+   "Diamond ring kept in Leonard's wallet",
+   "Bar"
+  ],
+  "continuity": [
+   "Earlier proposals: S05E23, S06E16, S07E12, S07E22",
+   "Bernadette called Howard a putz in S04E23",
+   "Howard's old bedroom"
+  ],
+  "consequences": [
+   "Penny's film role and income end",
+   "Debbie is laid up for six to eight weeks",
+   "Wheaton goes to audition for Sharknado 2"
+  ],
+  "contradictions": [
+   "Howard and Bernadette end with a nurse here, and S07E24 says more than one has since quit"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Has carried an engagement ring in his wallet for a couple of years, from around his first proposal.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Fired from Serial Ape-ist 2; concludes fame and money will not make her happy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "emily-sweeney",
+    "fact": "Has three tattoos; dated her tattoo artist once to end his asking.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has a pierced belly button.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Becomes engaged to Penny."
+   },
+   {
+    "character": "penny",
+    "why": "Career setback and engagement."
+   },
+   {
+    "character": "raj",
+    "why": "Relationship with Emily becomes sexual."
+   }
+  ]
  },
  {
   "id": "S07E24",
@@ -2800,12 +3107,126 @@
   "writer": "Story: Eric Kaplan & Jim Reynolds & Jeremy Howe; Teleplay: Steven Molaro & Steve Holland & Tara Hernandez",
   "us_viewers_millions": "16.73",
   "production_code": "4X5324",
-  "status": "metadata",
+  "status": "summary",
   "sources": [
    "tvmaze",
    "wp-s07",
    "fandom-episodes"
   ],
-  "confidence": "high"
+  "confidence": "high",
+  "main_story": "After Leonard and Penny announce their engagement, a run of changes overwhelms Sheldon: the university refuses his switch to inflationary cosmology, Leonard wants to live with Penny, Amy floats moving in, and the comic book store burns. He leaves town by train despite Leonard finding him at the station.",
+  "secondary": [
+   "Howard and Bernadette keep losing nurses for Debbie; Penny quits almost at once and Stuart, homeless after the fire, takes the job and loves it",
+   "Raj celebrates having slept with Emily"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "stuart",
+   "beverly-hofstadter"
+  ],
+  "interactions": [
+   "Leonard tells Beverly, who already heard from Sheldon",
+   "Penny phones her mother",
+   "Leonard tracks Sheldon's phone to the station",
+   "Amy attacks Leonard with a pillow"
+  ],
+  "relationships": [
+   "Beverly accepts Penny because Sheldon is fond of her",
+   "Sheldon rejects Amy's cohabitation idea",
+   "Stuart and Debbie quickly become close",
+   "Leonard and Sheldon admit they will miss each other"
+  ],
+  "emotional": [
+   "Sheldon hits a breaking point from change",
+   "Amy is distraught",
+   "Stuart is at rock bottom",
+   "Leonard wants Beverly's approval"
+  ],
+  "decisions": [
+   "Sheldon takes a sabbatical and boards a train",
+   "Penny urges letting him go",
+   "Stuart accepts the caregiver job and lodging"
+  ],
+  "science": [
+   "String theory versus inflationary cosmology"
+  ],
+  "pop_culture": [
+   "Freaky Friday",
+   "Padawan from Star Wars"
+  ],
+  "running_jokes": [
+   "Sheldon's resistance to change",
+   "Strawberry Quik as comfort",
+   "Debbie's abuse of caregivers",
+   "The balloon Sheldon once chased"
+  ],
+  "objects_locations": [
+   "Burned comic book store",
+   "Union Station",
+   "Strawberry Quik",
+   "Wolowitz house"
+  ],
+  "continuity": [
+   "Sheldon tried to leave Pasadena in S03E13",
+   "Train trip relates to S07E15",
+   "Coconut suggestion echoes S05E20",
+   "Third season finale in a row with a departure"
+  ],
+  "consequences": [
+   "Stuart moves in with Mrs. Wolowitz",
+   "Comic book store closed by fire",
+   "Sheldon leaves indefinitely"
+  ],
+  "contradictions": [
+   "Penny speaks of her brother's prison release window, to be checked against other mentions of him"
+  ],
+  "character_info": [
+   {
+    "character": "stuart",
+    "fact": "Store and apartment above it burned in a hot-plate fire; becomes Debbie's caregiver.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "His mother's first name is Debbie.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Her brother is in prison, with 12 to 18 months to go.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Siebert refuses his field change because he was hired and funded for string theory.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Leonard knows his phone password ever since Sheldon wandered off after a balloon.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Cannot cook well; Leonard cooks.",
+    "class": "INFERRED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Leaves Pasadena after mounting change."
+   },
+   {
+    "character": "stuart",
+    "why": "Loses store and gains a new home."
+   }
+  ]
  }
 ]
