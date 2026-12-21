@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Physicists Leonard and Sheldon abandon a visit to a high-IQ sperm bank and come home to find Penny, an aspiring actress, moving in across the hall. Smitten, Leonard has her over for takeout, lets her use their shower, and then agrees to collect her TV from her ex, Kurt. Kurt sends Leonard and Sheldon home without the TV or their pants, and Penny treats the guys to dinner.",
@@ -167,6 +168,10 @@
     "character": "sheldon",
     "why": "Series introduction of his spot and habits"
    }
+  ],
+  "guest_cast": [
+   "Brian Patrick Wade as Kurt",
+   "Vernee Watson as Althea"
   ]
  },
  {
@@ -184,7 +189,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After hauling Penny's flat-pack furniture upstairs, Sheldon is so disturbed by her messy apartment that he sneaks in at night to clean it, and Leonard ends up helping. Penny is furious when she wakes. She calms down after venting to the silent Raj, forgives Leonard when he apologizes, and lets the guys help with her media center, which she finishes herself while they overengineer it.",
@@ -328,7 +334,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Seeing Penny kiss a man at her door sends Leonard into a slump. The guys push him to date a colleague, and Leslie Winkle proposes skipping to a kiss, then turns him down for lack of arousal. Sheldon points out that Penny never rejected him, so Leonard asks her to dinner; she assumes it is a group outing, and the evening ends with Leonard concussed and unwilling to call it a date.",
@@ -441,6 +448,12 @@
     "character": "leonard",
     "why": "First dinner with Penny and first kiss with Leslie"
    }
+  ],
+  "guest_cast": [
+   "Sara Gilbert as Leslie Winkle",
+   "Allen Nabors as Doug",
+   "Sherry Weston as Instructor",
+   "Treisa Gary as Waitress"
   ]
  },
  {
@@ -458,7 +471,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon insults Dr. Eric Gablehauser, the new physics department head, and is fired. Refusing to apologize, he drifts through odd projects: egg experiments, glow-in-the-dark fish nightlights and weaving on a loom. Leonard calls Sheldon's mother, Mary, who makes him apologize; he is reinstated after she charms Gablehauser.",
@@ -576,6 +590,11 @@
     "character": "mary-cooper",
     "why": "First appearance"
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "Mark Harelik as Dr. Eric Gablehauser",
+   "Sierra Edwards as Summer"
   ]
  },
  {
@@ -593,7 +612,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leslie recruits Leonard to play cello in the physics department string quartet and, after a rehearsal at the apartment, seduces him. Leonard decides to pursue a real relationship with her over an imagined one with Penny, but Leslie says she only needed a one-night release and is set until the new year. Penny reassures him that someone right for him exists.",
@@ -693,6 +713,9 @@
     "character": "leonard",
     "why": "First on-screen hookup, with Leslie"
    }
+  ],
+  "guest_cast": [
+   "Sara Gilbert as Leslie Winkle"
   ]
  },
  {
@@ -710,7 +733,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The guys accept Penny's Halloween party invitation because of the costumes, then flounder socially. Kurt arrives and manhandles Leonard, who leaves. A drunk, upset Penny follows him, and they kiss; Leonard stops it going further because she has been drinking, then crows at a watching Kurt after a second kiss.",
@@ -822,6 +846,13 @@
     "character": "raj",
     "why": "Sleeps with Cheryl without saying a word"
    }
+  ],
+  "guest_cast": [
+   "Erin Allin O'Reilly as Cheryl",
+   "Brian Patrick Wade as Kurt",
+   "Rachel Cannon as Patty",
+   "Kimberly Kevon Williams as Vicki",
+   "Cynthia Holloway as Roberta"
   ]
  },
  {
@@ -839,7 +870,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Christy, Penny's promiscuous not-quite-relative from Nebraska, arrives to stay and Howard promptly beds her, then moves her into his mother's house. Without him the group cannot function, so the others go to retrieve him and find Christy fighting with Mrs. Wolowitz. She leaves, and Howard returns to game night.",
@@ -949,6 +981,11 @@
     "character": "howard",
     "why": "First fling to disrupt the group"
    }
+  ],
+  "guest_cast": [
+   "Brooke D'Orsay as Christy",
+   "James Hong as Chen",
+   "Carol Ann Susi as Mrs. Wolowitz"
   ]
  },
  {
@@ -966,7 +1003,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Raj's parents arrange a date for him with Lalita Gupta, a childhood acquaintance now studying dentistry, though he cannot speak to women. While Penny practises bartending, a Grasshopper reveals that alcohol lets him talk. On the date he turns into an obnoxious drunk, and Lalita, charmed by Sheldon, leaves to eat with Sheldon instead.",
@@ -1075,6 +1113,11 @@
     "character": "penny",
     "why": "Starts bartending shifts"
    }
+  ],
+  "guest_cast": [
+   "Sarayu Rao as Lalita",
+   "Brian George as Dr. Koothrappali",
+   "Alice Amter as Mrs. Koothrappali"
   ]
  },
  {
@@ -1092,7 +1135,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard finds, in the trash, an invitation to present his and Sheldon's joint supersolids research. Sheldon refuses to present and forbids Leonard to, so Leonard goes alone. Sheldon shows up to mock him, tries to explode Leonard's head with his mind, and the two scuffle; Howard posts the video online.",
@@ -1205,6 +1249,10 @@
     "character": "sheldon",
     "why": "Physical fight with Leonard"
    }
+  ],
+  "guest_cast": [
+   "Talbott Chin as Chinese Leonard",
+   "Howard Chan as Chinese Sheldon"
   ]
  },
  {
@@ -1222,7 +1270,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny lands the part of Mimi in Rent but sings badly, so Leonard invents a symposium to skip the show. Sheldon finds the lie too flimsy and replaces it with an intervention for a fictional drug-addicted cousin, Leo, then hires research assistant Toby Loobenfeld to play him. Leonard still has to watch a recording, and Penny warms to 'Leo'.",
@@ -1315,6 +1364,9 @@
     "character": "sheldon",
     "why": "First elaborate Sheldon lie"
    }
+  ],
+  "guest_cast": [
+   "D.J. Qualls as Toby"
   ]
  },
  {
@@ -1332,7 +1384,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny mentions her Nebraska relatives were sick, and Sheldon soon falls ill and becomes unbearably needy. Leonard, Howard and Raj flee to a Planet of the Apes marathon, leaving Penny stuck nursing him. When Leonard's glasses break he sneaks home for spares, guided by remote camera, gets caught and abandoned with the patient, and knocks himself into a pillar.",
@@ -1450,6 +1503,10 @@
     "character": "penny",
     "why": "First time caring for Sheldon"
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Erin Allin O'Reilly as Cheryl"
   ]
  },
  {
@@ -1467,7 +1524,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Fifteen-year-old prodigy Dennis Kim arrives and outshines Sheldon, who gives up string theory and meddles unbearably in his friends' work, then pursues a Nobel Peace Prize with a plan to copy Jerusalem in the Mexican desert. The guys engineer a distraction with girls; Dennis leaves with one, and Sheldon happily resumes his research.",
@@ -1581,6 +1639,12 @@
     "character": "sheldon",
     "why": "First serious crisis of intellectual confidence"
    }
+  ],
+  "guest_cast": [
+   "Mark Harelik as Dr. Eric Gablehauser",
+   "Austin Lee as Dennis Kim",
+   "Joel Brooks as Professor Goldfarb",
+   "Emma Degerstedt as Emma"
   ]
  },
  {
@@ -1598,7 +1662,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The guys enter the university Physics Bowl, but Sheldon's domineering gets him kicked off, softened by a Batman cookie jar. Sheldon fields a rival team of near-random staff while the others recruit Leslie. On the last question only Sheldon's janitor, a former Soviet physicist, knows the answer; Sheldon rejects it and loses.",
@@ -1710,6 +1775,13 @@
     "character": "leslie-winkle",
     "why": "Beats Sheldon with the guys"
    }
+  ],
+  "guest_cast": [
+   "Sara Gilbert as Leslie Winkle",
+   "Mark Harelik as Dr. Eric Gablehauser",
+   "Adam Gregor as Dimitri",
+   "Sandra Marquez as Woman",
+   "Sergio Enrique as Son"
   ]
  },
  {
@@ -1727,7 +1799,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard wins an $800 auction for what he thinks is a miniature of the 1960 Time Machine prop; it is full size. Hauling it up blocks the stairs, Penny loses a shift and berates their childish toys, and Leonard moves to sell his collection. Sheldon points out her own cute collectibles, she apologizes, and Leonard reconsiders.",
@@ -1821,6 +1894,9 @@
     "character": "leonard",
     "why": "Nearly gives up collecting to impress Penny"
    }
+  ],
+  "guest_cast": [
+   "Andrew Walker as Mike"
   ]
  },
  {
@@ -1838,7 +1914,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon's attractive twin, Missy, visits to get his signature on papers from their late father's estate. Leonard, Howard and Raj compete for her, and Leonard tricks Sheldon into policing her genetic future until Missy forces him to back off. She turns down Leonard and Howard; Raj, on a trial drug, nearly succeeds until it wears off.",
@@ -1950,6 +2027,9 @@
     "character": "raj",
     "why": "Second method (medication) for talking to women"
    }
+  ],
+  "guest_cast": [
+   "Courtney Henggeler as Missy"
   ]
  },
  {
@@ -1967,7 +2047,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny learns Leonard has never had a birthday party and organizes a surprise one, blackmailing Sheldon to cooperate. Howard must keep Leonard away, fakes a peanut reaction, and then really eats the bar when Sheldon's shopping overruns. Leonard misses the party, but Penny gives him a birthday kiss.",
@@ -2077,6 +2158,12 @@
     "character": "howard",
     "why": "Deliberately triggers his allergy for a friend"
    }
+  ],
+  "guest_cast": [
+   "Vernee Watson as Althea",
+   "Judith Moreland as Jan",
+   "Ronald Hunter as Dan",
+   "Chuck Carter as Stan"
   ]
  },
  {
@@ -2094,7 +2181,8 @@
   "sources": [
    "tvmaze",
    "wp-s01",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny dumps Mike for blogging about their sex life; Leonard's sympathetic counsel sends her back, only to find Mike with another woman. Leonard then asks her out and she accepts. Both fear ruining the friendship, Sheldon offers Schrödinger's cat, and a kiss convinces Penny the cat is alive.",
@@ -2208,6 +2296,9 @@
     "character": "sheldon",
     "why": "Schrödinger's cat advice"
    }
+  ],
+  "guest_cast": [
+   "James Hong as Chen"
   ]
  }
 ]
