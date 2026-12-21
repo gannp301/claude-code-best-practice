@@ -35,11 +35,13 @@
 
 ## S08E01 — The Locomotion Interruption
 
-Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Forty-five days into his solo train journey, Sheldon is stranded in Kingman, Arizona after all his belongings, including his pants, are stolen. He phones Leonard, who drives out with Amy; on the way back Sheldon admits he avoided calling Amy because he was ashamed he could not manage alone.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Dan, Officer Hernandez
+
+**Guest cast:** Stephen Root as Dan; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -132,11 +134,13 @@ Series no. 160 · aired 2014-09-22 · status `summary` · confidence high · sou
 
 ## S08E02 — The Junior Professor Solution
 
-Series no. 161 · aired 2014-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 161 · aired 2014-09-22 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Caltech resolves Sheldon's field change by making him a junior professor, free to research what he likes if he teaches a graduate class. Only Howard enrolls, hoping to start a doctorate; Sheldon tries to humiliate him, Howard retaliates as a disruptive student, and they end the feud trading science questions.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Janine Davis
+
+**Guest cast:** Regina King as Mrs. Davis
 
 **Secondary storylines:**
 
@@ -229,11 +233,13 @@ Series no. 161 · aired 2014-09-22 · status `summary` · confidence high · sou
 
 ## S08E03 — The First Pitch Insufficiency
 
-Series no. 162 · aired 2014-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 162 · aired 2014-09-29 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** NASA has Howard throw the ceremonial first pitch at an Angels game for Space Day, but he cannot reach the plate despite coaching from Bernadette. He has a Mars rover prototype deliver the ball, and it crawls so slowly that the crowd boos.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Mike Massimino
+
+**Guest cast:** Mike Massimino as Himself
 
 **Secondary storylines:**
 
@@ -323,11 +329,13 @@ Series no. 162 · aired 2014-09-29 · status `summary` · confidence high · sou
 
 ## S08E04 — The Hook-Up Reverberation
 
-Series no. 163 · aired 2014-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 163 · aired 2014-10-06 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj introduces Emily to Penny and Leonard, and Emily turns out to resent Penny for once hooking up with Raj. An apology brokered by Raj restores surface politeness, but each woman privately says she hates the other.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily Sweeney
 
 **Secondary storylines:**
 
@@ -409,7 +417,7 @@ Series no. 163 · aired 2014-10-06 · status `summary` · confidence high · sou
 
 ## S08E05 — The Focus Attenuation
 
-Series no. 164 · aired 2014-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 164 · aired 2014-10-13 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon argues the guys have invented nothing lately because girlfriends distract them, so they hold a weekend brainstorm that collapses into old robot-girlfriend lists, Back to the Future Part II, internet detours and finally Ghostbusters. The women go to Las Vegas.
 
@@ -490,7 +498,7 @@ Series no. 164 · aired 2014-10-13 · status `summary` · confidence high · sou
 
 ## S08E06 — The Expedition Approximation
 
-Series no. 165 · aired 2014-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 165 · aired 2014-10-20 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Raj consider a dark matter expedition in a working salt mine and test themselves in Caltech's hot steam tunnels, with Amy on standby. Sheldon confesses fear of starting over in a new field, then flees from rats and abandons Raj after eleven minutes.
 
@@ -581,11 +589,13 @@ Series no. 165 · aired 2014-10-20 · status `summary` · confidence high · sou
 
 ## S08E07 — The Misinterpretation Agitation
 
-Series no. 166 · aired 2014-10-30 · status `summary` · confidence medium · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 166 · aired 2014-10-30 · status `summary` · confidence medium · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Dr. Oliver Lorvis, a celebrity urologist and Penny's biggest client, misreads her sales flirting and turns up at her building with roses. His memorabilia-filled basement captivates the guys until he locks them in to get Penny alone.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Oliver Lorvis
+
+**Guest cast:** Billy Bob Thornton as Dr. Oliver Lorvis; Annie O'Donnell as Mrs. Lorvis (O.S.)
 
 **Secondary storylines:**
 
@@ -663,11 +673,13 @@ Series no. 166 · aired 2014-10-30 · status `summary` · confidence medium · s
 
 ## S08E08 — The Prom Equivalency
 
-Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Finding Penny's old prom dress, the women stage a do-over prom on the roof. Sheldon panics about expected post-prom sex, then tells Amy he loves her for the first time, leaving her panicking.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney, Jeanie
+
+**Guest cast:** Kara Luiz as Jeanie; Laura Spencer as Emily Sweeney; Carol Ann Susi as Mrs. Wolowitz
 
 **Secondary storylines:**
 
@@ -762,7 +774,7 @@ Series no. 167 · aired 2014-11-06 · status `summary` · confidence high · sou
 
 ## S08E09 — The Septum Deviation
 
-Series no. 168 · aired 2014-11-13 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 168 · aired 2014-11-13 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Leonard needs surgery for a deviated septum, and Sheldon catalogues the dangers until Leonard fakes reconsidering and secretly takes an earlier slot. Amy lets it slip; at the hospital a small quake and blackout send Sheldon rushing to Leonard, and he runs into a glass door.
 
@@ -857,11 +869,13 @@ Series no. 168 · aired 2014-11-13 · status `summary` · confidence high · sou
 
 ## S08E10 — The Champagne Reflection
 
-Series no. 169 · aired 2014-11-20 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 169 · aired 2014-11-20 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Clearing out the late Professor Roger Abbott's office, Leonard, Howard and Raj find champagne meant for a first great discovery; his notebooks of numbers prove to be a calorie diary. They resolve to open it in his honor when one of them discovers something.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Dan, LeVar Burton, Barry Kripke
+
+**Guest cast:** Stephen Root as Dan; LeVar Burton as Himself; John Ross Bowie as Barry Kripke; Paul Wilson as Professor Thorne
 
 **Secondary storylines:**
 
@@ -946,11 +960,13 @@ Series no. 169 · aired 2014-11-20 · status `summary` · confidence high · sou
 
 ## S08E11 — The Clean Room Infiltration
 
-Series no. 170 · aired 2014-12-11 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 170 · aired 2014-12-11 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy hosts a Victorian Christmas Eve while Leonard and Howard's clean-room experiment is invaded by a pigeon. Sheldon, annoyed at a public mistletoe kiss, buys Amy a gift to make her feel guilty, but she loves it and gives him cookies made from his Meemaw's recipe.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Venkatesh Koothrappali, Santa
+
+**Guest cast:** Brian George as Dr. Koothrappali; Dakin Matthews as Santa
 
 **Secondary storylines:**
 
@@ -1035,7 +1051,7 @@ Series no. 170 · aired 2014-12-11 · status `summary` · confidence high · sou
 
 ## S08E12 — The Space Probe Disintegration
 
-Series no. 171 · aired 2015-01-08 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 171 · aired 2015-01-08 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Amy and Penny demand a day of their choosing, and while the guys wait through clothes shopping, Sheldon and Leonard argue over compromise until Leonard says Sheldon keeps him from living with Penny. A tearful reconciliation yields a gradual move-out plan.
 
@@ -1130,11 +1146,13 @@ Series no. 171 · aired 2015-01-08 · status `summary` · confidence high · sou
 
 ## S08E13 — The Anxiety Optimization
 
-Series no. 172 · aired 2015-01-29 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 172 · aired 2015-01-29 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stuck on proton decay, Sheldon copies Penny's hated-workout logic and tries to raise his anxiety to an optimal level. Days of irritation, noise, Red Bull and no sleep end in hallucinations until Leonard and Penny sing him to sleep with Soft Kitty, after which his work progresses.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily Sweeney; Ed Lieberman as Man
 
 **Secondary storylines:**
 
@@ -1219,11 +1237,13 @@ Series no. 172 · aired 2015-01-29 · status `summary` · confidence high · sou
 
 ## S08E14 — The Troll Manifestation
 
-Series no. 173 · aired 2015-02-05 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 173 · aired 2015-02-05 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** An idea from Leonard about space-time as a superfluid becomes a paper that he and Sheldon post online. A troll called GeneralRelativity mocks it, and when they confront him on video he is Stephen Hawking, who liked the paper and was bored.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stephen Hawking
+
+**Guest cast:** Jim Meskimen as Doctor V.O./Man V.O.; Stephen Hawking as Himself
 
 **Secondary storylines:**
 
@@ -1308,11 +1328,13 @@ Series no. 173 · aired 2015-02-05 · status `summary` · confidence high · sou
 
 ## S08E15 — The Comic Book Store Regeneration
 
-Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Stuart reopens the comic book store, furnished partly with Debbie Wolowitz's den furniture, to Howard's anger. Howard then learns by phone that his mother died in her sleep while visiting his aunt in Florida, and the friends rally round him.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Barry Kripke, Nathan Fillion
+
+**Guest cast:** John Ross Bowie as Barry Kripke; Nathan Fillion as Customer; Angela Relucio as Hostess
 
 **Secondary storylines:**
 
@@ -1399,11 +1421,13 @@ Series no. 174 · aired 2015-02-19 · status `summary` · confidence high · sou
 
 ## S08E16 — The Intimacy Acceleration
 
-Series no. 175 · aired 2015-02-26 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 175 · aired 2015-02-26 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Penny run a question-and-eye-contact experiment meant to create rapid intimacy. They do not fall in love but grow closer, and Sheldon reveals that it is his birthday before walking into a surprise party.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily Sweeney; Stephanie Escajeda as Cindy; Molly Morgan as Hostess; Max Alder as Zombie
 
 **Secondary storylines:**
 
@@ -1496,11 +1520,13 @@ Series no. 175 · aired 2015-02-26 · status `summary` · confidence high · sou
 
 ## S08E17 — The Colonization Application
 
-Series no. 176 · aired 2015-03-05 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 176 · aired 2015-03-05 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Sheldon and Amy go to adopt a tortoise/turtle together, but Amy learns he has applied to colonize Mars without consulting her. She wants a shared future, so he invites her and they apply as a couple.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Emily Sweeney
+
+**Guest cast:** Laura Spencer as Emily Sweeney
 
 **Secondary storylines:**
 
@@ -1580,11 +1606,13 @@ Series no. 176 · aired 2015-03-05 · status `summary` · confidence high · sou
 
 ## S08E18 — The Leftover Thermalization
 
-Series no. 177 · aired 2015-03-12 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 177 · aired 2015-03-12 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Scientific American credits 'Dr. Cooper and his team' for the superfluid theory, omitting Leonard. When a power cut thaws Debbie's freezer, Howard invites everyone to eat the last meals she cooked, and Sheldon and Leonard's quarrel threatens the dinner until Bernadette intervenes.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom
+
+**Guest cast:** Kevin Sussman as Stuart
 
 **Secondary storylines:**
 
@@ -1671,11 +1699,13 @@ Series no. 177 · aired 2015-03-12 · status `summary` · confidence high · sou
 
 ## S08E19 — The Skywalker Incursion
 
-Series no. 178 · aired 2015-04-02 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 178 · aired 2015-04-02 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Driving to a UC Berkeley lecture on their paper with time to spare, Sheldon and Leonard detour to Skywalker Ranch. Sheldon bolts past security and is tasered; they are released with a warning and a ban, having missed the lecture.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Tate Ellington as Mitchell; Michael Dempsey as Security Guard; Mark Barrett as Security Guard #2 (V.O.)
 
 **Secondary storylines:**
 
@@ -1756,11 +1786,13 @@ Series no. 178 · aired 2015-04-02 · status `summary` · confidence high · sou
 
 ## S08E20 — The Fortification Implementation
 
-Series no. 179 · aired 2015-04-09 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 179 · aired 2015-04-09 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Upset at not being invited to a symposium at a former Richard Feynman home, Sheldon tells Amy how his siblings left him out of blanket forts, so they build one together. It ends in their first sleepover, strictly platonic.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Wil Wheaton, Josh Wolowitz
+
+**Guest cast:** Wil Wheaton as Himself; Matt Bennett as Josh; Kevin Smith as Himself, V.O.; Rena Strober as Caller, V.O.
 
 **Secondary storylines:**
 
@@ -1852,11 +1884,13 @@ Series no. 179 · aired 2015-04-09 · status `summary` · confidence high · sou
 
 ## S08E21 — The Communication Deterioration
 
-Series no. 180 · aired 2015-04-16 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 180 · aired 2015-04-16 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Raj, writing a NASA proposal for contacting aliens, drops Sheldon and Howard for taking over and works with Leonard, then invites them back after converging on their idea. A group squabble about being left out follows.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz
+
+**Guest cast:** Sara Erikson as Gwen; Kelli Goss as Chelsea; Phoebe Neidhardt as Casting Assistant; Mark Maitre as Alien; Jeff Jingle as Alien 2
 
 **Secondary storylines:**
 
@@ -1945,11 +1979,13 @@ Series no. 180 · aired 2015-04-16 · status `summary` · confidence high · sou
 
 ## S08E22 — The Graduation Transmission
 
-Series no. 181 · aired 2015-04-23 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 181 · aired 2015-04-23 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Bad weather cancels Leonard's flight to give the commencement speech at his New Jersey high school, so Penny arranges a Skype address. He abandons a dull speech to tell lonely, clever students that life improves after graduation.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Venkatesh Koothrappali, Mrs. Koothrappali
+
+**Guest cast:** Brian George as Dr. Koothrappali; Alice Amter as Mrs. Koothrappali; Robert Clotworthy as Headmaster Edwards; Matt Mittelman as Tech Support, v.o.; Katherine Von Till as Tech Support. v.o. recording
 
 **Secondary storylines:**
 
@@ -2026,11 +2062,13 @@ Series no. 181 · aired 2015-04-23 · status `summary` · confidence high · sou
 
 ## S08E23 — The Maternal Combustion
 
-Series no. 182 · aired 2015-04-30 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 182 · aired 2015-04-30 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** Mary Cooper and Beverly Hofstadter visit to see their sons receive an award, both doting on Sheldon while Leonard seethes. The mothers clash over religion versus psychoanalysis, make peace, and Beverly attempts an awkward hug with Leonard.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Mary Cooper, Beverly Hofstadter
+
+**Guest cast:** Christine Baranski as Beverly Hofstadter; Laurie Metcalf as Mary Cooper; Kevin Sussman as Stuart
 
 **Secondary storylines:**
 
@@ -2125,11 +2163,13 @@ Series no. 182 · aired 2015-04-30 · status `summary` · confidence high · sou
 
 ## S08E24 — The Commitment Determination
 
-Series no. 183 · aired 2015-05-07 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes
+Series no. 183 · aired 2015-05-07 · status `summary` · confidence high · sources: tvmaze, wp-s08, fandom-episodes, tbbt-guide
 
 **Main storyline:** On the fifth anniversary of their first date, Sheldon interrupts making out to ask about watching The Flash, and Amy asks for time apart; alone, he takes out an engagement ring. Leonard and Penny decide to elope to Las Vegas, but on the way he confesses kissing another woman on the North Sea expedition.
 
 **Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Bernadette Rostenkowski-Wolowitz, Stuart Bloom, Emily Sweeney
+
+**Guest cast:** Kevin Sussman as Stuart; Laura Spencer as Emily Sweeney
 
 **Secondary storylines:**
 
