@@ -6,8 +6,8 @@ Production and reception data (PRODUCTION ONLY).
 
 ## Awards
 - Nominated for the Emmy for Outstanding Comedy Series from 2011 to 2014 (wp-series).
-- Parsons won Lead Actor in a Comedy Series four times (wp-series, cbs-tbbt-finale).
-- Total Emmys: Wikipedia gives 7 wins from 46 nominations; search coverage gave 10 wins (cbs-tbbt-finale). DISPUTED; the higher figure may count categories differently (INFERRED).
+- Parsons won Lead Actor in a Comedy Series four times (wp-series, hr-parsons-leaving, thewrap-finale).
+- Total Emmys: Wikipedia gives 7 wins from 46 nominations (wp-series); press accounts give 10 wins (hr-parsons-leaving, thewrap-finale, tvline-tbbt-origins), one of them from 52 nominations (hr-parsons-leaving). DISPUTED; they may count categories differently (INFERRED).
 - Parsons won a Golden Globe in 2011 (wp-series).
 - 2009 Television Critics Association awards: best comedy, and an individual award for Parsons (wp-series).
 - People's Choice wins include 2010, 2013 and 2016; a UK National Television Award in 2016 (wp-series).
@@ -19,8 +19,8 @@ Production and reception data (PRODUCTION ONLY).
 - "The Bakersfield Expedition" (S06E13) reached 20 million (wp-series).
 - The season 7 episode "The Deception Verification" hit 20.44 million (wp-series).
 - Seven seasons finished in the top ten, and it ranked first in season 11 (wp-series).
-- Finale: about 18.5 million live viewers and 23.44 million with three days of delayed viewing (thewrap-finale, cbs-tbbt-finale); one AP-based report said 18 million overnight.
-- It was described as the longest-running multi-camera series by episode count at its end (cbs-tbbt-finale).
+- Finale: 18.5 million live viewers (cbs-tbbt-finale, an AP report); 18 million overnight and 23.44 million with three days of delayed viewing (thewrap-finale).
+- At 279 episodes it was described as the longest-running multi-camera series (cbs-tbbt-finale, thewrap-finale).
 
 ## Syndication and abroad
 - Off-network sales set a reported price record for a sitcom; TBS exposure was credited with helping growth (wp-series).
@@ -29,9 +29,9 @@ Production and reception data (PRODUCTION ONLY).
 - A Belarusian show, The Theorists, copied it without licence in 2010 and stopped when its actors quit (wp-series).
 
 ## Science and education
-- In 2015 the cast, crew and Lorre's foundation created a UCLA scholarship endowment for STEM students, described as the first UCLA scholarship named for a television series (ucla-tbbt-scholarship).
-- In 2019 it was expanded to include graduate fellowships, supporting 10 undergraduates a year (ucla-tbbt-scholarship).
-- In 2024 Lorre's foundation pledged 24.5 million dollars for a Chuck Lorre Scholars Program and the endowment (ucla-lorre-gift). Later payment and progress were not checked.
+- In 2015 the cast, crew and Lorre's foundation, with the studio, network and partners, endowed a UCLA scholarship for low-income STEM students, more than 4 million dollars at launch; UCLA called it the first such endowment from a television series' cast and crew (ucla-tbbt-scholarship).
+- In 2019 it was expanded to include graduate fellowships (ucla-lorre-gift).
+- In 2024 Lorre's foundation pledged 24.5 million dollars for a Chuck Lorre Scholars Program and the endowment, to support up to 80 undergraduates a year; 78 students had been supported by then (ucla-lorre-gift). Later payment and progress were not checked.
 
 ## Franchise and culture
 - Led to Young Sheldon (wp-ys), Georgie & Mandy's First Marriage (wp-gm) and Stuart Fails to Save the Universe (wp-sf).
