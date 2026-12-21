@@ -1,0 +1,2825 @@
+[
+ {
+  "id": "S04E01",
+  "season": 4,
+  "episode": 1,
+  "number": 64,
+  "title": "The Robotic Manipulation",
+  "air_date": "2010-09-23",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Dave Goetsch; Teleplay: Steven Molaro & Eric Kaplan & Steve Holland",
+  "us_viewers_millions": "14.04",
+  "production_code": "3X6651",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon, prodded by Penny, takes Amy on a first date, with Penny driving and chaperoning, after revealing that he and Amy are considering having a child by in vitro fertilisation. The meal turns into a statistical audit of Penny's sexual history; Sheldon leaves still keen on a baby until Penny threatens to tell his mother.",
+  "secondary": [
+   "Howard 'borrows' a JPL robotic arm built for space-station repairs, uses it for dinner service and massage, then for masturbation; it locks on and Leonard and Raj take him to the emergency room.",
+   "A nurse, Althea, frees him by simply switching off the controlling computer; a closing phone call says it has happened again."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "althea-davis"
+  ],
+  "interactions": [
+   "Penny meets Amy for the first time and struggles to make small talk in the car.",
+   "Howard programs the arm to make a rude finger gesture at Sheldon.",
+   "Leonard refuses to chauffeur Sheldon since the date was Penny's idea.",
+   "Sheldon asks Penny whether she would carry the child as a surrogate."
+  ],
+  "relationships": [
+   "Sheldon insists Amy is a friend, not a girlfriend, four months into their contact.",
+   "Howard coins the couple name 'Shamy'.",
+   "Leonard and Penny remain broken up."
+  ],
+  "emotional": [
+   "Penny is stung by Sheldon's estimate of her partners and briefly doubts her own denial of Amy's blunt label.",
+   "Howard is humiliated when the nurse announces his problem over the PA."
+  ],
+  "decisions": [
+   "Sheldon agrees to a date before any fertility clinic visit.",
+   "Sheldon drops the IVF plan once Penny threatens to tell Mary."
+  ],
+  "science": [
+   "In vitro fertilisation",
+   "Robotics for extravehicular ISS repair",
+   "Statistical extrapolation",
+   "Stimulation of the brain's pleasure centres",
+   "Winter solstice day length"
+  ],
+  "pop_culture": [
+   "Terminator (Sarah Connor)",
+   "Country Bear Jamboree",
+   "Aquaman",
+   "Winnie the Pooh",
+   "George Foreman grill"
+  ],
+  "running_jokes": [
+   "Sheldon's repeated knock on Penny's door",
+   "Howard and his mother shouting through the house",
+   "Sheldon cannot drive and needs rides",
+   "Penny's check-engine light"
+  ],
+  "objects_locations": [
+   "Wolowitz Programmable Hand (robot arm)",
+   "Howard's bedroom",
+   "Hospital emergency room",
+   "Penny's car",
+   "Restaurant where the date takes place"
+  ],
+  "continuity": [
+   "Follows the Amy meeting of S03E23.",
+   "Season opens about three months after the Season 3 finale (fan wiki)."
+  ],
+  "consequences": [
+   "Penny enters Amy's life, the start of a long friendship.",
+   "Sheldon and Amy continue dating without the IVF plan."
+  ],
+  "contradictions": [
+   "Sheldon treats this as his first date, but earlier episodes show him at dinners with women (e.g. Ramona, the S03E12 double date); fan wiki flags this.",
+   "Sheldon's partner estimate relies on data that conflict with Penny's S02E03 history; it is his guess, not fact."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "His only earlier 'date' he acknowledges as not counting: a Teens for Jesus Fourth of July event with his sister.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Summarises his Texas childhood as hell.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he cannot comfortably repeat strong language because of his Christian upbringing.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she began dating at 14.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Denies Sheldon's estimate of 31 sexual partners.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Dates once a year under a deal with her mother in exchange for silence on the subject.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Treats dandruff with a medicated shampoo.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Borrowed the robot arm from a secure JPL locker without permission.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "Her first full episode as part of Sheldon's life and first meeting with Penny."
+   },
+   {
+    "character": "sheldon",
+    "why": "First date with Amy."
+   }
+  ]
+ },
+ {
+  "id": "S04E02",
+  "season": 4,
+  "episode": 2,
+  "number": 65,
+  "title": "The Cruciferous Vegetable Amplification",
+  "air_date": "2010-09-30",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Lee Aronsohn & Steve Holland; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
+  "us_viewers_millions": "13.05",
+  "production_code": "3X6652",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon calculates he will narrowly miss the technological singularity and tries to lengthen his life with cruciferous vegetables and jogging. After flatulence and a tumble on the stairs, he retreats to his bedroom and interacts through a wheeled remote-presence unit, the Mobile Virtual Presence Device, which Penny calls Shelbot. A chance to have Steve Wozniak sign his Apple II ends with him falling on the stairs and wrecking it.",
+  "secondary": [
+   "Penny owes Leonard over $1,400 for food, gas and rent; Howard and Raj tease her until she sarcastically offers to sell her underwear to cover it."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "steve-wozniak"
+  ],
+  "interactions": [
+   "Leonard is forced to haul Shelbot to work and to the Cheesecake Factory.",
+   "Shelbot approaches Steve Wozniak at a nearby table.",
+   "Penny sings 'Soft Kitty' to Shelbot while Sheldon accompanies on recorder."
+  ],
+  "relationships": [
+   "Penny again acts as Sheldon's comforter at bedtime.",
+   "Penny is financially dependent on Leonard even after their breakup."
+  ],
+  "emotional": [
+   "Sheldon is distressed at missing future discoveries.",
+   "Sheldon, shaken by the fall and broken computer, seeks Penny's lullaby."
+  ],
+  "decisions": [
+   "Sheldon switches from diet and exercise to living through the MVPD."
+  ],
+  "science": [
+   "Technological singularity and mind uploading",
+   "Cruciferous vegetables and digestion",
+   "Telepresence robotics",
+   "Cold fusion and unified field theory (things he fears missing)",
+   "1911 Solvay Conference photograph"
+  ],
+  "pop_culture": [
+   "Apple II and Steve Wozniak",
+   "Greensleeves"
+  ],
+  "running_jokes": [
+   "Sheldon's spot (defended even via the screen)",
+   "Roommate Agreement clauses",
+   "Soft Kitty",
+   "Triple knock, done here with the robot"
+  ],
+  "objects_locations": [
+   "Mobile Virtual Presence Device (Shelbot)",
+   "Vintage Apple II",
+   "Apartment staircase",
+   "Cheesecake Factory"
+  ],
+  "continuity": [
+   "Roommate Agreement section 74c obliges Leonard to help if a roommate becomes a robot.",
+   "Echoes Sheldon's earlier talk of brains in jars and android bodies (fan wiki)."
+  ],
+  "consequences": [
+   "The Apple II is broken."
+  ],
+  "contradictions": [
+   "Wikipedia says Sheldon also breaks an ankle in the fall; the fan-wiki page mentions only the broken computer.",
+   "Fan wiki: on-screen family tree shows George Jr. as 32, which clashes with his Young Sheldon birth year of 1975."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Family tree shown in the episode lists him as 29, the same as Missy.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Had an Uncle Carl killed by a badger and thinks such a death is genetic.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Owns a vintage Apple II.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Wants to survive until minds can be moved into machines.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Plays the recorder.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Owes Leonard more than $1,400 at this point.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Debut of Shelbot and his immortality anxiety."
+   }
+  ]
+ },
+ {
+  "id": "S04E03",
+  "season": 4,
+  "episode": 3,
+  "number": 66,
+  "title": "The Zazzy Substitution",
+  "air_date": "2010-10-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady & Jim Reynolds; Teleplay: Lee Aronsohn & Steven Molaro & Maria Ferrari",
+  "us_viewers_millions": "12.59",
+  "production_code": "3X6653",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon and Amy prove so alike that the friends find the pair unbearable, then they split when Amy ranks neurobiology above theoretical physics. Sheldon fills the gap by acquiring cats until there are 25, so Leonard summons Mary Cooper, who uses reverse psychology to push him back to Amy.",
+  "secondary": [
+   "Sheldon and Amy invent the game Counterfactuals, which Leonard fails at.",
+   "Displaced to Penny's apartment, Howard works on Penny's feet with a pumice stone and Raj gets drunk and obnoxious.",
+   "The couple end up paying people $20 to take the cats."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "mary-cooper"
+  ],
+  "interactions": [
+   "Amy dismisses Howard for having only a master's degree.",
+   "Amy calls theoretical physics cute during a tour of Caltech.",
+   "Amy wipes jelly from Sheldon's mouth, their first touch, which both regret.",
+   "Mary tells Sheldon she disapproves of Amy to drive him toward her."
+  ],
+  "relationships": [
+   "First breakup and reconciliation of Sheldon and Amy.",
+   "Sheldon concedes Amy is more like him than anyone he has met.",
+   "They agree 65% of the problem was his fault."
+  ],
+  "emotional": [
+   "Sheldon masks the loss of Amy with a growing cat collection."
+  ],
+  "decisions": [
+   "Leonard calls Mary Cooper to intervene.",
+   "Sheldon and Amy resume the relationship and give the cats away."
+  ],
+  "science": [
+   "Neurobiology versus theoretical physics",
+   "Entropy",
+   "Manhattan Project physicists (cat names)"
+  ],
+  "pop_culture": [
+   "Jersey Shore",
+   "John Lennon and Yoko Ono"
+  ],
+  "running_jokes": [
+   "Sheldon denies Amy is his girlfriend",
+   "Mary's manipulation of Sheldon",
+   "Raj cannot talk to women without alcohol",
+   "'Shamy' (Amy objects to it)"
+  ],
+  "objects_locations": [
+   "25 cats, including Zazzles and Dr. Robert Oppenheimer",
+   "Cheesecake Factory",
+   "Caltech cafeteria",
+   "Laundry room"
+  ],
+  "continuity": [
+   "Mary was last seen in S03E01.",
+   "Fan wiki: Sheldon once mentioned losing a childhood cat named Lucky; S01E03 said cats give him asthma."
+  ],
+  "consequences": [
+   "The relationship survives its first fight."
+  ],
+  "contradictions": [
+   "Sheldon keeps many cats despite the cat asthma Leonard cited in S01E03 and pet ban noted in the Roommate Agreement (fan wiki).",
+   "Sheldon labels different cats as Richard Feynman in two scenes (production goof)."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Names his cats after Manhattan Project physicists; Zazzles, so called for being 'zazzy', is the favourite.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Recalls eight months of enduring Penny's country music, pumice stone and Jersey Shore documentaries.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an Uncle Stumpy, born Edward, renamed after a wood-chipper accident.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Had an Aunt Nancy whose cats ate her body after she died.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Likes cats for their indifference.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Wears feminine hygiene products all the time.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "First breakup with Sheldon."
+   },
+   {
+    "character": "mary-cooper",
+    "why": "Engineers the reconciliation."
+   }
+  ]
+ },
+ {
+  "id": "S04E04",
+  "season": 4,
+  "episode": 4,
+  "number": 67,
+  "title": "The Hot Troll Deviation",
+  "air_date": "2010-10-14",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Adam Faberman; Teleplay: Bill Prady & Lee Aronsohn & Maria Ferrari",
+  "us_viewers_millions": "12.57",
+  "production_code": "3X6654",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny learns that Howard and Bernadette split after Bernadette caught Howard having cybersex with a troll in World of Warcraft. Penny sets up a talk; Howard admits he felt rejected over their lack of sex, Bernadette says she was waiting for his move, and they start again slowly.",
+  "secondary": [
+   "Raj moves a huge mahogany desk into Sheldon's office, starting a prank war with foam weapons, smells and chemicals that ends in an explosion and Raj's surrender.",
+   "Howard is coached in fantasies by George Takei and Katee Sackhoff."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "george-takei",
+   "katee-sackhoff"
+  ],
+  "interactions": [
+   "Howard hides under the table on seeing Bernadette.",
+   "Howard uses a recording of Sheldon's knock to get Penny to open the door.",
+   "Howard guilts Penny into phoning Bernadette.",
+   "Sheldon and Raj fight with marshmallow and Nerf guns."
+  ],
+  "relationships": [
+   "Howard and Bernadette reunite; she asks him to be patient about sex.",
+   "Penny brokers the reunion."
+  ],
+  "emotional": [
+   "Howard is embarrassed by the reason for the breakup and hopeful again afterwards."
+  ],
+  "decisions": [
+   "Penny agrees to help.",
+   "Raj buys his own desk after Sheldon refuses to fund one."
+  ],
+  "science": [
+   "Whether slow xenon particles would emit light",
+   "Hydrogen sulfide and ammonia"
+  ],
+  "pop_culture": [
+   "World of Warcraft",
+   "Battlestar Galactica",
+   "Star Trek",
+   "Gulliver's Travels (Brobdingnagian)",
+   "Babylon 5"
+  ],
+  "running_jokes": [
+   "Howard's fantasy advisers",
+   "Howard's mother yelling",
+   "Escalating tit-for-tat"
+  ],
+  "objects_locations": [
+   "Raj's oversized desk",
+   "Sheldon's office",
+   "Howard's bedroom",
+   "Cheesecake Factory",
+   "Glow-in-the-dark ant farm"
+  ],
+  "continuity": [
+   "Bernadette last appeared in S03E14 and returns here as a series regular.",
+   "The Howard-Bernadette pairing began in S03E05."
+  ],
+  "consequences": [
+   "Glissinda the Troll turns out to be Steve Patterson of Facilities Management.",
+   "Howard and Bernadette's relationship resumes for good."
+  ],
+  "contradictions": [
+   "Fan wiki says the in-game meeting place and in-game sex are not possible in the real World of Warcraft."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "His World of Warcraft alter ego is called Wolowizard.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Uses fantasy versions of celebrities as romantic advisers.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "About a quarter inch taller than Howard.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Cannot eat melon.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has five siblings: three brothers and two sisters, one being Priya.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Gets Bernadette back."
+   },
+   {
+    "character": "bernadette",
+    "why": "Returns as a series regular."
+   }
+  ]
+ },
+ {
+  "id": "S04E05",
+  "season": 4,
+  "episode": 5,
+  "number": 68,
+  "title": "The Desperation Emanation",
+  "air_date": "2010-10-21",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Lee Aronsohn & Dave Goetsch; Teleplay: Chuck Lorre & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "13.05",
+  "production_code": "3X6655",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Amy asks Sheldon to meet her mother and he reads it as a step to boyfriend status, so he tries to vanish: scrubbing his online traces, altering the building number and leaving in disguise. Amy explains she only wants her mother off her back, and over Skype they claim to be sexually active.",
+  "secondary": [
+   "Feeling like the only single one, Leonard fails at picking up women by posing as an Apple Genius Bar worker, then invokes the 'Girlfriend Pact' with Howard.",
+   "Bernadette's friend Joy is a crude, sweaty disaster of a date, but Leonard accepts a second one when sex looks likely."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "howard",
+   "raj",
+   "bernadette",
+   "amy",
+   "stuart",
+   "joy",
+   "mrs-fowler"
+  ],
+  "interactions": [
+   "Sheldon offers Amy to Leonard since Leonard wants a girlfriend.",
+   "Leonard lies that Sheldon is out and Amy leaves at once.",
+   "Sheldon floats trying sex, then says Bazinga."
+  ],
+  "relationships": [
+   "Sheldon still refuses the girlfriend label.",
+   "Howard repays Leonard for the S03E05 set-up.",
+   "Howard, Raj and even Stuart are dating someone."
+  ],
+  "emotional": [
+   "Leonard feels lonely and desperate.",
+   "Sheldon panics at commitment and is relieved by the ruse."
+  ],
+  "decisions": [
+   "Leonard agrees to go to Joy's cousin's wedding.",
+   "Sheldon joins Amy's deception of her mother."
+  ],
+  "science": [
+   "Amy's theory of a pheromonal smell of desperation",
+   "Model rocketry"
+  ],
+  "pop_culture": [
+   "'Bernadette' by the Four Tops",
+   "Wonder Woman",
+   "Apple Genius Bar"
+  ],
+  "running_jokes": [
+   "Girlfriend Pact",
+   "'Girl who is a friend'",
+   "Bazinga",
+   "Howard's mother (voice)"
+  ],
+  "objects_locations": [
+   "Comic book store",
+   "Apartment 4A",
+   "Howard's house",
+   "Building lobby",
+   "Sheldon's disguise with his S02E23 expedition coat"
+  ],
+  "continuity": [
+   "Penny is absent and unmentioned (Kaley Cuoco's broken leg).",
+   "Howard's ringtone recalls his S03E09 serenade."
+  ],
+  "consequences": [
+   "Amy's mother now believes her daughter has an active sex life."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "His ringtone for Bernadette is 'Bernadette' by the Four Tops.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Claims to be dating a deaf woman.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Avoids commitment to Amy to the point of hiding from her.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Her lab colleagues keep quiet about a lost dish of a lab-made supervirus.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "She and Sheldon keep a shared word of the day.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First clear display of his fear of commitment with Amy."
+   }
+  ]
+ },
+ {
+  "id": "S04E06",
+  "season": 4,
+  "episode": 6,
+  "number": 69,
+  "title": "The Irish Pub Formulation",
+  "air_date": "2010-10-28",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Steven Molaro; Teleplay: Bill Prady & Eric Kaplan & Maria Ferrari",
+  "us_viewers_millions": "13.04",
+  "production_code": "3X6656",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Raj's sister Priya stops over in Pasadena and spends the night with Leonard, secretly repeating a liaison from about five years earlier despite his 2005 pinkie swear with Howard never to pursue her. Sheldon builds an absurdly detailed cover story about a bartender named Maggie McGarry, but Leonard confesses to Raj.",
+  "secondary": [
+   "Confessions spiral among the friends: a ruined phone, false American customs, ground moths in food and a borrowed toothbrush.",
+   "Sheldon plays a 1980s text adventure game."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "howard",
+   "raj",
+   "priya-koothrappali"
+  ],
+  "interactions": [
+   "Sheldon catches Priya leaving in the morning.",
+   "Sheldon supplies a phone message and an orangutan hair sample as Maggie's proof.",
+   "Sheldon ends his friendship with Raj over the toothbrush, then reverses it for a smoking talking Thomas the Tank Engine.",
+   "Sheldon serves Leonard a snow cone made with mango caterpillar."
+  ],
+  "relationships": [
+   "Leonard and Priya restart; she says her parents want her with an Indian man.",
+   "Raj forgives Leonard on hearing Priya broke his heart."
+  ],
+  "emotional": [
+   "Leonard considers looking for a job in India; Priya discourages him."
+  ],
+  "decisions": [
+   "Leonard chooses truth over Sheldon's alibi."
+  ],
+  "science": [
+   "Thermodynamic fluctuations seminar",
+   "Moth and caterpillar experiments on food"
+  ],
+  "pop_culture": [
+   "Zork-style text adventure",
+   "Caprica",
+   "Thomas the Tank Engine",
+   "Darth Vader and Ewoks"
+  ],
+  "running_jokes": [
+   "Sheldon cannot keep a simple secret",
+   "Sheldon's elaborate lies",
+   "Train obsession"
+  ],
+  "objects_locations": [
+   "Caltech cafeteria",
+   "Lucky Baldwin's pub (in the cover story)",
+   "Bob's Big Boy (2005 oath)",
+   "Talking Thomas toy"
+  ],
+  "continuity": [
+   "Sheldon's lie-building recalls S01E10 and S02E01.",
+   "His April 2005 memory of Bob's Big Boy fits the old Tuesday routine of S01."
+  ],
+  "consequences": [
+   "Priya's history with Leonard is out; the affair resumes later in the season."
+  ],
+  "contradictions": [
+   "Priya is presented as known to the gang from before the pilot though never previously seen."
+  ],
+  "character_info": [
+   {
+    "character": "raj",
+    "fact": "Has a younger sister, Priya.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Admits he has used Sheldon's toothbrush.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Is one thirty-second Cherokee.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Secretly put ground moths in Leonard's food as an experiment.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has an oddly shaped uvula.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Once tricked Raj with invented American holiday customs and dropped Raj's iPhone into a urinal.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "priya-koothrappali",
+    "fact": "Passing through Los Angeles on her way to Toronto.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "His history with Priya is revealed."
+   },
+   {
+    "character": "raj",
+    "why": "Priya's debut and the breach of trust."
+   }
+  ]
+ },
+ {
+  "id": "S04E07",
+  "season": 4,
+  "episode": 7,
+  "number": 70,
+  "title": "The Apology Insufficiency",
+  "air_date": "2010-11-04",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Maria Ferrari; Teleplay: Bill Prady & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "14.00",
+  "production_code": "3X6657",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Howard needs security clearance for a Department of Defense project, and FBI agent Angela Page interviews his friends. Sheldon lets slip that Howard crashed the Mars rover to impress a woman, which sinks the clearance. Howard rejects every apology until Sheldon offers him his couch spot, then reclaims it 94 seconds later.",
+  "secondary": [
+   "Leonard rehearses a confidence act and tries it on Agent Page, who has a Navy SEAL husband.",
+   "Raj, loosened by rum cake, panics about deportation during his interview.",
+   "Guilt gives Sheldon sleeplessness and a dream of a Gorn in his seat."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "angela-page",
+   "neil-degrasse-tyson",
+   "gorn"
+  ],
+  "interactions": [
+   "Penny, tending bar, hears Sheldon out and pours him a shot.",
+   "Sheldon tries a praise poem on Agent Page and nearly implicates Leonard.",
+   "Penny and Leonard settle a bet over how long Howard keeps the spot."
+  ],
+  "relationships": [
+   "Sheldon-Howard friendship strained by real career damage.",
+   "Penny serves as Sheldon's sounding board."
+  ],
+  "emotional": [
+   "Sheldon feels guilt he cannot at first identify.",
+   "Howard is angry that his career is set back by at least two years."
+  ],
+  "decisions": [
+   "Sheldon gives up his spot to win forgiveness, then revokes the gift."
+  ],
+  "science": [
+   "Neuro-linguistic programming",
+   "Capybaras",
+   "Quantum vacuum mass and cosmic expansion"
+  ],
+  "pop_culture": [
+   "The X-Files",
+   "Kobayashi Maru (Star Trek)",
+   "The Lord of the Rings",
+   "The Matrix",
+   "World of Warcraft",
+   "New Moon (Twilight)",
+   "Justice League"
+  ],
+  "running_jokes": [
+   "Sheldon's spot",
+   "Sheldon's literalism about IDs and authority",
+   "Raj's alcohol-enabled speech and deportation fear"
+  ],
+  "objects_locations": [
+   "Cheesecake Factory bar",
+   "Caltech cafeteria",
+   "Sheldon's Justice League membership card",
+   "Damaged Lord of the Rings Blu-ray case"
+  ],
+  "continuity": [
+   "Rover crash dates from S02E08.",
+   "Sheldon's near-mention of a spy echoes Joyce Kim (S03E22).",
+   "Penny appears behind the bar to hide Kaley Cuoco's broken leg."
+  ],
+  "consequences": [
+   "Howard is refused clearance and cannot join the project."
+  ],
+  "contradictions": [
+   "Fan wiki: Howard faces no legal consequence after the rover damage is told to the FBI."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Middle name is Joel.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Considers his couch spot valuable enough to offer as the ultimate apology.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Tries alcohol deliberately to drown his guilt and spits it out.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has known Howard for seven years.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Reads Twilight novels.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Loses a career opportunity because of Sheldon."
+   }
+  ]
+ },
+ {
+  "id": "S04E08",
+  "season": 4,
+  "episode": 8,
+  "number": 71,
+  "title": "The 21-Second Excitation",
+  "air_date": "2010-11-11",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady & Jim Reynolds; Teleplay: Lee Aronsohn & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "13.11",
+  "production_code": "3X6658",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "The men queue for a screening of Raiders of the Lost Ark with 21 extra seconds, but Wil Wheaton and friends are waved in ahead and the guys are shut out. Sheldon steals the film print and is chased by the audience in a parody of the film.",
+  "secondary": [
+   "Amy talks her way into Penny and Bernadette's girls' night, is hopeless at it, and pushes Truth or Dare onto why Penny left Leonard, upsetting her."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "wil-wheaton",
+   "captain-sweatpants",
+   "lonely-larry"
+  ],
+  "interactions": [
+   "First shared scenes of Amy and Bernadette.",
+   "Penny makes a phony phone call to Sheldon.",
+   "Wheaton taunts Sheldon by tweet.",
+   "Amy recites Chaucer's Miller's Tale in Middle English on a dare.",
+   "Amy strips in front of a startled Penny."
+  ],
+  "relationships": [
+   "Amy declares Penny her best friend; Penny goes along.",
+   "Penny says Leonard is great but got too serious before she was ready.",
+   "Sheldon-Wheaton feud continues."
+  ],
+  "emotional": [
+   "Penny is unsettled at the thought of Leonard becoming unavailable."
+  ],
+  "decisions": [
+   "Sheldon steals the print so that nobody else can see it."
+  ],
+  "science": [
+   "Bacteria in beef",
+   "Fungus on manicure tools",
+   "Cervix and uterus anatomy (Amy's self-description)"
+  ],
+  "pop_culture": [
+   "Raiders of the Lost Ark",
+   "Star Trek: Nemesis and First Contact",
+   "Jar Jar Binks",
+   "Eat, Pray, Love",
+   "The Miller's Tale"
+  ],
+  "running_jokes": [
+   "Sheldon-Wheaton rivalry",
+   "Sheldon's line-waiting mania",
+   "Amy's literal grasp of girl talk"
+  ],
+  "objects_locations": [
+   "Cinema queue",
+   "Penny's apartment",
+   "Cheesecake Factory bar",
+   "Film reels"
+  ],
+  "continuity": [
+   "Sheldon recalls a long wait for Star Trek: Nemesis.",
+   "Kaley Cuoco again tends bar because of her broken leg.",
+   "Mayim Bialik joins the opening-credits main cast."
+  ],
+  "consequences": [
+   "Amy becomes part of the women's trio."
+  ],
+  "contradictions": [
+   "Nemesis (2002) predates Sheldon and Leonard's 2003 meeting per S03E22 (fan wiki)."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Had never seen Raiders of the Lost Ark before this run-up.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she ended things with Leonard because he grew too serious too soon.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Knows Chaucer in Middle English.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Once waited 14 hours with Sheldon for Star Trek: Nemesis while Sheldon napped.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "First girls' night and first claim of best-friendship."
+   }
+  ]
+ },
+ {
+  "id": "S04E09",
+  "season": 4,
+  "episode": 9,
+  "number": 72,
+  "title": "The Boyfriend Complexity",
+  "air_date": "2010-11-18",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Jim Reynolds; Teleplay: Bill Prady & Steven Molaro & Dave Goetsch",
+  "us_viewers_millions": "13.02",
+  "production_code": "3X6659",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny's father Wyatt visits, and because he adores Leonard she asks Leonard to pose as her boyfriend again. Leonard milks it until Penny confesses; Wyatt is hurt by the lie, then privately begs Leonard not to give up on her.",
+  "secondary": [
+   "Howard brings Bernadette to Raj's all-night telescope session; a drunk Raj bonds with her by mocking Howard, lunges to kiss her and kisses Howard instead."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "wyatt"
+  ],
+  "interactions": [
+   "Leonard coaxes an 'I love you' out of Penny under cover of the act.",
+   "Sheldon rewrites the Penny sections of the Roommate Agreement, including fines.",
+   "Bernadette imitates Howard's mother.",
+   "Leonard and Wyatt play Wii fishing."
+  ],
+  "relationships": [
+   "Leonard is the only boyfriend of Penny's that Wyatt has liked.",
+   "Howard wants Raj and Bernadette to bond."
+  ],
+  "emotional": [
+   "Raj feels nobody will ever kiss him.",
+   "Penny resents her father's enthusiasm and feels guilty for deceiving him."
+  ],
+  "decisions": [
+   "Penny tells Wyatt the truth.",
+   "Wyatt urges Leonard to keep trying."
+  ],
+  "science": [
+   "Telescope observation run"
+  ],
+  "pop_culture": [
+   "Marvel heroes (She-Hulk, Wolverine, The Thing)",
+   "Indian Monopoly, Klingon Monopoly, Intergalactic Battleship",
+   "Wii"
+  ],
+  "running_jokes": [
+   "Roommate Agreement revisions",
+   "Howard's bond with his mother",
+   "Raj drinks to talk to women",
+   "Sheldon's knock and Thursday pizza night"
+  ],
+  "objects_locations": [
+   "Caltech telescope control room",
+   "Penny's apartment",
+   "Apartment 4A",
+   "Wii"
+  ],
+  "continuity": [
+   "Penny's refusal to say 'I love you' last season is echoed.",
+   "First appearance of Wyatt (Keith Carradine).",
+   "Bernadette's Mrs. Wolowitz impression first appears."
+  ],
+  "consequences": [
+   "Wyatt remains a Leonard partisan.",
+   "Howard and Raj are cagey about the kiss."
+  ],
+  "contradictions": [
+   "Penny's father was called Bob in S02E15 but is Wyatt here (fan wiki).",
+   "Wyatt wants grandchildren although S02E20 mentions Penny's nephew."
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Past boyfriends lacked such things as a degree, a real job or a clean record, by her own account.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Father is Wyatt.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Can impersonate Howard's mother closely.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Gets drunk and pranks colleagues on the telescope team.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Father's visit reopens feelings for Leonard."
+   },
+   {
+    "character": "leonard",
+    "why": "Gains Wyatt's blessing."
+   }
+  ]
+ },
+ {
+  "id": "S04E10",
+  "season": 4,
+  "episode": 10,
+  "number": 73,
+  "title": "The Alien Parasite Hypothesis",
+  "air_date": "2010-12-09",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Steve Holland; Teleplay: Lee Aronsohn & Jim Reynolds & Maria Ferrari",
+  "us_viewers_millions": "12.03",
+  "production_code": "3X6660",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Amy reacts with involuntary arousal to Penny's ex Zack and does not recognise the feeling. Sheldon prefers an alien-parasite diagnosis, then arranges for her to sleep with Zack after misreading Penny's advice. Zack's slowness puts Amy off, and holding Sheldon's hand afterwards does nothing for her.",
+  "secondary": [
+   "Howard and Raj dispute which would be the sidekick if a radioactive rat gave them powers, trying a spider jar and a wrestling match in which they only circle."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "zack-johnson"
+  ],
+  "interactions": [
+   "Sheldon and Amy work through a differential diagnosis over brain slices.",
+   "Sheldon urges Kolinahr and takes her specimens by mistake as his lunch.",
+   "Penny suggests Sheldon satisfy Amy himself.",
+   "Amy propositions Zack in scholarly language."
+  ],
+  "relationships": [
+   "Sheldon shows jealousy and irritation at Amy's attraction.",
+   "Amy discovers physical desire in a nominally intellectual relationship."
+  ],
+  "emotional": [
+   "Amy is confused by new physical urges.",
+   "Sheldon suppresses anger."
+  ],
+  "decisions": [
+   "Sheldon sets up a second meeting with Zack.",
+   "Amy adopts Vulcan self-discipline to manage urges."
+  ],
+  "science": [
+   "73 as prime, mirrored primes and binary palindrome",
+   "Hyperthyroidism, menopause, arousal",
+   "Neuroanatomy",
+   "Radioactive isotopes in lab rats"
+  ],
+  "pop_culture": [
+   "Star Trek (Vulcan Kolinahr, salute)",
+   "Comic sidekicks",
+   "Shakespeare"
+  ],
+  "running_jokes": [
+   "Amy's 'hoo' reaction",
+   "Howard-Raj bickering",
+   "Leonard stuck at the nerd table"
+  ],
+  "objects_locations": [
+   "Bar",
+   "Amy's lab",
+   "Laundry room",
+   "Heart-shaped locket from Howard",
+   "Spider in a jar"
+  ],
+  "continuity": [
+   "Howard's childhood karate lesson echoes his kung fu claim in S03E02 (fan wiki)."
+  ],
+  "consequences": [
+   "Amy's physical interest in Sheldon becomes a later issue."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Considers 73 the best number.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Gives her weight as 130 pounds.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Treasures a heart locket from Howard.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Took one karate lesson at 11.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "amy",
+    "why": "First sexual awakening."
+   },
+   {
+    "character": "sheldon",
+    "why": "73 speech."
+   }
+  ]
+ },
+ {
+  "id": "S04E11",
+  "season": 4,
+  "episode": 11,
+  "number": 74,
+  "title": "The Justice League Recombination",
+  "air_date": "2010-12-16",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Maria Ferrari; Teleplay: Bill Prady & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "13.24",
+  "production_code": "3X6661",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny is dating Zack again; after the guys mock Zack and apologise, they recruit him as Superman for a Justice League group costume at Stuart's New Year's Eve contest. Penny balks at being Wonder Woman until a talk with Leonard reveals she is with Zack mainly to avoid being alone on the holiday.",
+  "secondary": [
+   "Raj is stuck as Aquaman and hates it.",
+   "Sheldon, as the Flash, imagines racing to the Grand Canyon to scream about Leonard."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "zack-johnson",
+   "stuart"
+  ],
+  "interactions": [
+   "Penny shames the guys for bullying.",
+   "Sheldon, Zack and then Leonard try to coax Penny out.",
+   "Penny punches Howard for a remark about her costume.",
+   "At midnight Penny kisses Zack while watching Leonard."
+  ],
+  "relationships": [
+   "Penny admits seeing Leonard complicates things.",
+   "Zack had not realised she ever dated this Leonard."
+  ],
+  "emotional": [
+   "Leonard is hurt at being replaced, even as Superman.",
+   "Penny is lonely and conflicted."
+  ],
+  "decisions": [
+   "Zack joins as Superman; Penny agrees to wear the black wig."
+  ],
+  "science": [
+   "Science magazine",
+   "Starfish regeneration"
+  ],
+  "pop_culture": [
+   "Mystic Warlords of Ka'a",
+   "Justice League",
+   "Archie comics",
+   "SpongeBob",
+   "Muppets",
+   "Doctor Who",
+   "Auld Lang Syne"
+  ],
+  "running_jokes": [
+   "Aquaman is worst",
+   "Sheldon's knock (hundreds as the Flash)",
+   "The group's cowardice",
+   "Zack's slowness"
+  ],
+  "objects_locations": [
+   "Comic book store",
+   "Costume contest",
+   "Apartment thermostat"
+  ],
+  "continuity": [
+   "Recalls the previous year's costume contest.",
+   "Aquaman complaint follows S03E20."
+  ],
+  "consequences": [
+   "The group wins Best Group Costume, then flees a car theft."
+  ],
+  "character_info": [
+   {
+    "character": "stuart",
+    "fact": "Says he works 70 hours a week for about $1.65 an hour.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Is under quarantine after Jell-O shots from yellow-fever petri dishes.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Does not believe in wearing costumes (at this time).",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Took up with Zack again to have company at New Year.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Admits lingering feelings for Leonard."
+   }
+  ]
+ },
+ {
+  "id": "S04E12",
+  "season": 4,
+  "episode": 12,
+  "number": 75,
+  "title": "The Bus Pants Utilization",
+  "air_date": "2011-01-06",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Maria Ferrari; Teleplay: Bill Prady & Steven Molaro & Eric Kaplan",
+  "us_viewers_millions": "13.98",
+  "production_code": "3X6662",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard proposes a smartphone app that solves differential equations with Howard and Raj. Sheldon takes over, is voted out, sabotages them with a theremin and loses his rides. Penny gets him to apologise by letting him do it sarcastically, but he is soon ejected again and ends up coding her shoe app.",
+  "secondary": [
+   "Penny pitches an app that photographs shoes and finds where to buy them online."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj"
+  ],
+  "interactions": [
+   "Sheldon suspects Penny of stealing the idea.",
+   "Sheldon tries to bribe Howard and Raj to defect.",
+   "Penny comforts Sheldon with cocoa in the stairwell."
+  ],
+  "relationships": [
+   "Penny again brokers peace between Sheldon and Leonard."
+  ],
+  "emotional": [
+   "Sheldon is dejected at exclusion."
+  ],
+  "decisions": [
+   "Leonard removes Sheldon from the team and stops driving him."
+  ],
+  "science": [
+   "Differential equations",
+   "App development code on the whiteboard",
+   "Theremin"
+  ],
+  "pop_culture": [
+   "'Deep in the Heart of Texas'",
+   "Star Trek",
+   "Declaration of Independence",
+   "Napoleon complex"
+  ],
+  "running_jokes": [
+   "Sheldon's self-awarded titles",
+   "Leonard's height",
+   "Penny eats free food",
+   "Sarcasm lessons for Sheldon"
+  ],
+  "objects_locations": [
+   "Theremin",
+   "Bus pants",
+   "Public bus",
+   "Apartment lobby",
+   "Caltech cafeteria"
+  ],
+  "continuity": [
+   "Recalls Sheldon's expulsion from the physics bowl team (S01E13)."
+  ],
+  "consequences": [
+   "Penny gets Sheldon working on her shoe-finder algorithm."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Wears 'bus pants' over his trousers on public transport.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Plays the theremin.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Tries to name the app so the acronym spells SHELDON, or 'Project Nodlehs'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Would use app money to build a place over the garage to get away from his mother.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she hangs out with the guys partly for the free food.",
+    "class": "CONFIRMED"
+   }
+  ]
+ },
+ {
+  "id": "S04E13",
+  "season": 4,
+  "episode": 13,
+  "number": 76,
+  "title": "The Love Car Displacement",
+  "air_date": "2011-01-20",
+  "director": "Anthony Rich",
+  "writer": "Story: Chuck Lorre & Bill Prady & Dave Goetsch; Teleplay: Lee Aronsohn & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "13.63",
+  "production_code": "3X6663",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "The group attends a science symposium with a Big Sur spa, with Penny along as Amy's guest. Bernadette's tall ex, Glenn, triggers Howard's insecurity, leading to bed-swapping in which Penny and Leonard nearly hook up until Raj interrupts. The next day's panel collapses into personal attacks.",
+  "secondary": [
+   "Sheldon runs a formal trip orientation and demotes Penny to the second car for mutiny.",
+   "On the drive home everyone is sour and Leonard is pulled over for speeding."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "glenn-season-4"
+  ],
+  "interactions": [
+   "Amy 'upgrades' Penny to the lead car.",
+   "Howard and Bernadette sing 'I Got You Babe' in the second car.",
+   "Penny shares a bed with Amy, who bites during night terrors.",
+   "Penny asks the audience for a ride and Glenn volunteers."
+  ],
+  "relationships": [
+   "Howard and Bernadette quarrel over his jealousy and clumsy remarks.",
+   "Penny and Leonard agree to casual sex but are interrupted; Penny calls it only a hook-up.",
+   "Amy announces on her blog that Penny is her best friend."
+  ],
+  "emotional": [
+   "Howard feels inadequate beside Glenn.",
+   "Leonard is frustrated and jealous."
+  ],
+  "decisions": [
+   "Amy and Sheldon choose separate rooms to avoid learning each other's bathroom habits."
+  ],
+  "science": [
+   "Symposium on science and societal impact",
+   "Chemical elements guessing game",
+   "Microbiology"
+  ],
+  "pop_culture": [
+   "'I Got You Babe'",
+   "Bridget Jones's Diary",
+   "Star Trek (shields, Neutral Zone)",
+   "Nintendo Mii avatars"
+  ],
+  "running_jokes": [
+   "'Howard is a complete and total ass' chain",
+   "Sheldon's rigid road-trip rules",
+   "Raj drunk in order to speak"
+  ],
+  "objects_locations": [
+   "Institute of Interdisciplinary Studies symposium",
+   "Big Sur spa hotel",
+   "Two cars",
+   "Walkie-talkies",
+   "SmartBoard"
+  ],
+  "continuity": [
+   "Recasts Leonard-Penny tension before Priya returns in S04E16."
+  ],
+  "consequences": [
+   "Leonard speeds home and is stopped by police."
+  ],
+  "contradictions": [
+   "Sources differ on the venue: fan wiki mentions San Francisco and Big Sur; Wikipedia only Big Sur.",
+   "Leonard cites four women since Penny; fan wiki counts three."
+  ],
+  "character_info": [
+   {
+    "character": "amy",
+    "fact": "Has night terrors, during which she bites; asks to be pinned and have her hair stroked.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Says travel makes her constipated.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "bernadette",
+    "fact": "Dated her college professor Glenn for a year; he calls her Bernie.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Lists degrees B.S., M.S., M.A., Ph.D. and Sc.D.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Prefers the title Road Trip God.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Her hands are bigger than Leonard's.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Jealousy fight with Bernadette."
+   },
+   {
+    "character": "leonard",
+    "why": "Near reunion with Penny."
+   }
+  ]
+ },
+ {
+  "id": "S04E14",
+  "season": 4,
+  "episode": 14,
+  "number": 77,
+  "title": "The Thespian Catalyst",
+  "air_date": "2011-02-03",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Jim Reynolds; Teleplay: Bill Prady & Steven Molaro & Maria Ferrari",
+  "us_viewers_millions": "13.83",
+  "production_code": "3X6664",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon's condescending lecture on topological insulators is mocked on Twitter, so at Amy's suggestion he pays Penny for acting lessons. Working through a Star Trek fan-fiction script he wrote at ten, with Penny as Spock and himself as his mother, he breaks down crying and Penny phones Mary.",
+  "secondary": [
+   "Raj, lonely, daydreams repeatedly about Bernadette, ending in a Bollywood dance number, and concludes he is not gay."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette"
+  ],
+  "interactions": [
+   "The friends read Sheldon the hostile tweets.",
+   "Bernadette reassures Raj.",
+   "Penny tells Mary she thinks she broke her son."
+  ],
+  "relationships": [
+   "Raj develops a fixation on Bernadette.",
+   "Penny helps Sheldon and has to call his mother."
+  ],
+  "emotional": [
+   "Sheldon is overwhelmed by fear of being taken from his mother.",
+   "Raj's loneliness."
+  ],
+  "decisions": [
+   "Sheldon takes acting lessons and pays for them."
+  ],
+  "science": [
+   "Topological insulators"
+  ],
+  "pop_culture": [
+   "Star Trek / Mr. Spock",
+   "Bollywood",
+   "Twitter",
+   "Syfy channel rename",
+   "Darth Vader and the Death Star"
+  ],
+  "running_jokes": [
+   "Sheldon's arrogance as a teacher",
+   "Raj's crush on a friend's girlfriend",
+   "Mary as Sheldon's emotional fix"
+  ],
+  "objects_locations": [
+   "Lecture hall",
+   "Cheesecake Factory",
+   "Penny's apartment",
+   "'73 Prime' T-shirt"
+  ],
+  "continuity": [
+   "Sheldon wears the number 73 from S04E10.",
+   "Raj's Bernadette interest follows the S04E09 bonding."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "At ten wrote a fan-fiction script, 'Where No Sheldon Has Gone Before'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Finds Labradoodles sexually appealing.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Has trouble accepting the Sci-Fi channel becoming Syfy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Has Mary Cooper's number at hand.",
+    "class": "INFERRED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Childhood fear of separation surfaces."
+   },
+   {
+    "character": "raj",
+    "why": "Crush on Bernadette begins."
+   }
+  ]
+ },
+ {
+  "id": "S04E15",
+  "season": 4,
+  "episode": 15,
+  "number": 78,
+  "title": "The Benefactor Factor",
+  "air_date": "2011-02-10",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Lee Aronsohn & Dave Goetsch; Teleplay: Chuck Lorre & Eric Kaplan & Steve Holland",
+  "us_viewers_millions": "12.79",
+  "production_code": "3X6665",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "President Siebert needs the physicists at a donor fundraiser; Sheldon refuses until Amy warns him money might go to other departments, then offends the benefactors. Wealthy Mrs. Latham takes a liking to Leonard, who first refuses to trade sex for funding, then sleeps with her after she promises the donation regardless.",
+  "secondary": [
+   "Friends urge Leonard on; next day colleagues applaud him and Siebert admits he once did the same."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "mrs-latham",
+   "president-siebert"
+  ],
+  "interactions": [
+   "Sheldon gives Leonard a box of condoms, Viagra, baby oil and an old photo of Latham.",
+   "Penny catches Leonard's walk of shame and joins the jokes."
+  ],
+  "relationships": [
+   "Brief liaison between Leonard and Mrs. Latham.",
+   "Leonard likens her to his mother."
+  ],
+  "emotional": [
+   "Leonard is flustered and then embarrassed."
+  ],
+  "decisions": [
+   "Sheldon attends after all.",
+   "Leonard chooses to sleep with Latham for his own reasons, the money being assured."
+  ],
+  "science": [
+   "Departmental research funding",
+   "Experimental particle physics equipment"
+  ],
+  "pop_culture": [
+   "28 Days Later",
+   "Slumdog Millionaire"
+  ],
+  "running_jokes": [
+   "Sheldon's inability to schmooze",
+   "Leonard's desperation",
+   "Sheldon's insults aimed at other sciences"
+  ],
+  "objects_locations": [
+   "Caltech fundraiser",
+   "Caltech cafeteria",
+   "Restaurant dinner"
+  ],
+  "continuity": [
+   "Siebert first appears on screen after a mention in S02E23."
+  ],
+  "consequences": [
+   "The donation is secured; Siebert bans Sheldon from fundraisers."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Received a Dissertation of the Year award in experimental particle physics.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "His mother picks out his clothes.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Is technically engaged to a Saudi prince, Faisal, who funds her lab.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Sleeps with a donor and becomes a department joke."
+   }
+  ]
+ },
+ {
+  "id": "S04E16",
+  "season": 4,
+  "episode": 16,
+  "number": 79,
+  "title": "The Cohabitation Formulation",
+  "air_date": "2011-02-17",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn & Dave Goetsch; Teleplay: Bill Prady & Steven Molaro & Jim Reynolds",
+  "us_viewers_millions": "12.41",
+  "production_code": "3X6666",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Priya returns and she and Leonard openly start dating despite Raj's ban. Bernadette makes Howard choose between her and his mother; he moves in with her, expects to be mothered and is soon thrown out, going home to a brisket.",
+  "secondary": [
+   "Amy coaxes Penny into admitting how upset she is about Priya, then records her brainwaves to study jealousy."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali"
+  ],
+  "interactions": [
+   "Sheldon insists on making tea for an upset Howard.",
+   "Raj asks Penny to put Priya off with Leonard's bedroom flaws.",
+   "Priya and Leonard trade Shakespeare lines, stoking Penny's jealousy.",
+   "Amy compares Penny unfavourably with Priya."
+  ],
+  "relationships": [
+   "Leonard and Priya become a couple.",
+   "Howard and Bernadette first say 'I love you' on move-in.",
+   "Penny is shown not to be over Leonard."
+  ],
+  "emotional": [
+   "Penny breaks down crying.",
+   "Howard is dejected at being sent home."
+  ],
+  "decisions": [
+   "Howard leaves his mother by email.",
+   "Bernadette refuses to be a substitute mother."
+  ],
+  "science": [
+   "Brainwave recording of jealousy",
+   "Rhesus monkey experiment"
+  ],
+  "pop_culture": [
+   "Dr. Phil",
+   "CSI",
+   "The Taming of the Shrew",
+   "Catalina weekend"
+  ],
+  "running_jokes": [
+   "Mandatory hot beverage",
+   "Howard's mother shouting",
+   "Raj 'forbidding' the couple"
+  ],
+  "objects_locations": [
+   "Bernadette's apartment (first seen)",
+   "Cheesecake Factory",
+   "Brisket",
+   "EEG electrodes"
+  ],
+  "continuity": [
+   "Picks up Priya from S04E06 with a recap.",
+   "Howard does not truly move out until S06E07."
+  ],
+  "consequences": [
+   "Penny's jealousy drives the next episodes.",
+   "Howard is 'grounded' by his mother."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Helps his mother with her wig and other morning routine.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Needs hypoallergenic laundry and help getting to the dentist.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "priya-koothrappali",
+    "fact": "Is an international lawyer who took an acting class at Cambridge.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Is a community-college dropout, per Amy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Has a married sister aged 38.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Realises she still wants Leonard."
+   },
+   {
+    "character": "bernadette",
+    "why": "Sets limits with Howard."
+   }
+  ]
+ },
+ {
+  "id": "S04E17",
+  "season": 4,
+  "episode": 17,
+  "number": 80,
+  "title": "The Toast Derivation",
+  "air_date": "2011-02-24",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Dave Goetsch & Maria Ferrari; Teleplay: Chuck Lorre & Steven Molaro & Jim Reynolds",
+  "us_viewers_millions": "12.35",
+  "production_code": "3X6667",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "With Leonard now dining at Raj's, Amy tells Sheldon that Leonard, not he, is the group's nucleus. Sheldon assembles a new circle of Stuart, Kripke, Zack and, by Twitter, LeVar Burton, but they ignore his agenda and he returns to the old friends, who have missed him.",
+  "secondary": [
+   "Amy and Bernadette take Penny dancing to forget Leonard; finding the preserved snowflake he gave her revives her feelings."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali",
+   "stuart",
+   "barry-kripke",
+   "zack-johnson",
+   "levar-burton"
+  ],
+  "interactions": [
+   "Sheldon pours out his problem to Penny at the bar.",
+   "Stuart uses Sheldon's shower.",
+   "Priya explains the origin of 'toast', irking Sheldon.",
+   "Burton arrives, sees the karaoke and leaves."
+  ],
+  "relationships": [
+   "Priya is absorbed into the friend group.",
+   "Penny struggles with being single."
+  ],
+  "emotional": [
+   "Sheldon feels displaced.",
+   "Penny's longing for Leonard returns."
+  ],
+  "decisions": [
+   "Sheldon goes back to his old friends.",
+   "Penny, content to abstain, changes her mind."
+  ],
+  "science": [
+   "Nucleus analogy for social groups",
+   "The New England Journal of High Energy Physics (goody bag)"
+  ],
+  "pop_culture": [
+   "LeVar Burton / Star Trek: TNG",
+   "Zork and other vintage video games",
+   "'Walking on Sunshine'",
+   "Milk Duds"
+  ],
+  "running_jokes": [
+   "Sheldon's Zork obsession",
+   "Kripke's 'waffle'/raffle",
+   "Thursday pizza night"
+  ],
+  "objects_locations": [
+   "Raj's apartment",
+   "Preserved North Pole snowflake",
+   "Karaoke machine",
+   "Cheesecake Factory bar"
+  ],
+  "continuity": [
+   "The snowflake was Leonard's gift in S03E01.",
+   "Priya refers to the loom serapes (S01E04) and the 25 cats (S04E03)."
+  ],
+  "character_info": [
+   {
+    "character": "stuart",
+    "fact": "Is living in his comic book store.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Hates haggis and blood pudding.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Was once punched by Bill Gates over a remark about Windows Vista.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "amy",
+    "fact": "Calls her electric toothbrush Gerard and uses it as a sex toy.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "zack-johnson",
+    "fact": "Holds the group's interest with a racy dating story.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Tests whether he can be a group's centre."
+   },
+   {
+    "character": "penny",
+    "why": "Snowflake moment."
+   }
+  ]
+ },
+ {
+  "id": "S04E18",
+  "season": 4,
+  "episode": 18,
+  "number": 81,
+  "title": "The Prestidigitation Approximation",
+  "air_date": "2011-03-10",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Steve Holland & Eddie Gorodetsky; Teleplay: Chuck Lorre & Steven Molaro & Eric Kaplan",
+  "us_viewers_millions": "12.06",
+  "production_code": "3X6668",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Priya reshapes Leonard with contacts and new clothes and makes him promise to cut ties with Penny. He botches it, Penny crashes their dinner, and when he finally tells her the truth she agrees to keep her distance and kisses him goodbye.",
+  "secondary": [
+   "Howard's card trick drives Sheldon to hack a supercomputer and shop for uranium; there is no trick, since Raj (and Penny) have been playing along."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "priya-koothrappali"
+  ],
+  "interactions": [
+   "Penny saves Leonard's silk shirt in the laundry room.",
+   "Sheldon barcodes a deck to fake his own version.",
+   "Raj signals Sheldon's card to Howard."
+  ],
+  "relationships": [
+   "Priya is jealous of Penny.",
+   "Leonard and Penny suspend their friendship."
+  ],
+  "emotional": [
+   "Sheldon's ego is crushed by not knowing the secret.",
+   "Penny is hurt."
+  ],
+  "decisions": [
+   "Priya may take a job in Los Angeles that her company offered.",
+   "Penny agrees to distance."
+  ],
+  "science": [
+   "52! shuffle permutations",
+   "Cray supercomputer at Oak Ridge",
+   "Uranium-235 as tracer"
+  ],
+  "pop_culture": [
+   "Kama Sutra",
+   "Star Trek uniforms",
+   "Craigslist"
+  ],
+  "running_jokes": [
+   "Sheldon's obsession over being outwitted",
+   "Leonard walking into things",
+   "Mary as ultimate punishment"
+  ],
+  "objects_locations": [
+   "Contact lenses",
+   "Deck of cards",
+   "Tandoori Palace (first seen)",
+   "Laundry room",
+   "Caltech cafeteria"
+  ],
+  "continuity": [
+   "Sheldon's government run-in recalls the boyhood reactor story (S01E04).",
+   "Lieutenant Uhura uniform pays off in S04E24."
+  ],
+  "consequences": [
+   "Homeland Security catches Sheldon and leaves punishment to his mother.",
+   "Penny avoids Leonard for much of the rest of the season."
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Tried contact lenses in the seventh grade.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Was debate club president at school.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Owns two Star Trek uniforms.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Owns a Lieutenant Uhura uniform.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Birthday is October 6.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Performs card tricks.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Says goodbye to Leonard."
+   },
+   {
+    "character": "leonard",
+    "why": "Gives up Penny's friendship for Priya."
+   }
+  ]
+ },
+ {
+  "id": "S04E19",
+  "season": 4,
+  "episode": 19,
+  "number": 82,
+  "title": "The Zarnecki Incursion",
+  "air_date": "2011-03-31",
+  "director": "Peter Chakos",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Maria Ferrari; Teleplay: Bill Prady & Dave Goetsch & Jim Reynolds",
+  "us_viewers_millions": "11.92",
+  "production_code": "3X6669",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon's World of Warcraft account is hacked and stripped. Howard traces the thief, Todd Zarnecki, to Carlsbad, but Todd refuses and seizes Sheldon's bat'leth. After the car breaks down, Penny drives them back, kicks Todd in the groin and gets everything restored.",
+  "secondary": [
+   "Amy and Bernadette rally Penny against Priya; Penny comes to share their hostility after meeting her in the building.",
+   "Leonard lies to Priya that he is working late, and Penny notices he did not call Priya when stranded."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali",
+   "todd-zarnecki"
+  ],
+  "interactions": [
+   "Sheldon calls the police and FBI over the theft.",
+   "Penny brings Sheldon a consoling cheesecake.",
+   "Raj resents being asked to cover for Leonard to his sister.",
+   "Amy shows open hostility to Priya in the hallway."
+  ],
+  "relationships": [
+   "Priya is irritated that Leonard is helping and lying.",
+   "Penny feels territorial about the guys and her work on Leonard."
+  ],
+  "emotional": [
+   "Sheldon hyperventilates with anxiety.",
+   "Penny is bitter that Priya benefits from how she loosened Leonard up."
+  ],
+  "decisions": [
+   "The guys drive to Carlsbad to confront the hacker.",
+   "Penny takes over the quest."
+  ],
+  "science": [
+   "Primate social-group behaviour",
+   "Account hacking and tracing"
+  ],
+  "pop_culture": [
+   "World of Warcraft (Azeroth, Blizzard)",
+   "Klingon bat'leth",
+   "Wheel of Fortune",
+   "Ride of the Valkyries",
+   "Beyonce",
+   "Sea World"
+  ],
+  "running_jokes": [
+   "Police have no jurisdiction in a game world",
+   "'Nebraska-style' justice",
+   "Leonard's unreliable car",
+   "Penny wants to throw poo at Priya"
+  ],
+  "objects_locations": [
+   "Battle ostrich Glenn",
+   "Wand of Untainted Power",
+   "Bat'leth",
+   "Zarnecki's house in Carlsbad",
+   "Mrs. Wolowitz's living room (first seen)"
+  ],
+  "continuity": [
+   "Sheldon's earlier levels and the Sword of Azeroth from S01E03.",
+   "Priya's ban on Penny from S04E18."
+  ],
+  "consequences": [
+   "Sheldon recovers his possessions."
+  ],
+  "contradictions": [
+   "Fan wiki: much of the described theft is impossible under real World of Warcraft rules."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "His level 85 Blood Elf rides a battle ostrich named Glenn.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Settles a geek quest with a groin kick, which she calls the Nebraska way.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Likes Beyonce and once owned a Scooby-Doo Trapper Keeper.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Says his mother has a knack for Wheel of Fortune puzzles.",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "penny",
+    "why": "Rescues the guys' quest."
+   }
+  ]
+ },
+ {
+  "id": "S04E20",
+  "season": 4,
+  "episode": 20,
+  "number": 83,
+  "title": "The Herb Garden Germination",
+  "air_date": "2011-04-07",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Eric Kaplan & Eddie Gorodetsky; Teleplay: Bill Prady & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "11.40",
+  "production_code": "3X6670",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny tells Amy that Bernadette may break up with Howard, and the rumour runs through the group just as Howard decides to propose. Raj, who has a crush on Bernadette, hopes for rejection, but she accepts.",
+  "secondary": [
+   "Amy and Sheldon turn gossip into a meme-theory experiment, seeding a sex story alongside a dull herb-garden story, later pregnancy alongside orthotics.",
+   "On a video call with their parents, Priya tries to stop Raj mentioning her relationship with Leonard."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali",
+   "brian-greene",
+   "v-m-koothrappali",
+   "mrs-koothrappali"
+  ],
+  "interactions": [
+   "Sheldon and Amy laugh at Brian Greene's book talk.",
+   "Raj flirts with Bernadette at the Cheesecake Factory.",
+   "Amy listens in by computer while Leonard probes Sheldon."
+  ],
+  "relationships": [
+   "Howard and Bernadette become engaged.",
+   "Priya keeps Leonard hidden from her parents.",
+   "The friends believe Sheldon and Amy are sleeping together."
+  ],
+  "emotional": [
+   "Raj cries at the engagement.",
+   "Friends worry Howard will be crushed."
+  ],
+  "decisions": [
+   "Howard proposes; Bernadette accepts."
+  ],
+  "science": [
+   "Memetic epidemiology",
+   "Parallel universes (The Hidden Reality)",
+   "Werner Heisenberg"
+  ],
+  "pop_culture": [
+   "Brian Greene",
+   "Wii Sports archery",
+   "Star Wars bathroom art"
+  ],
+  "running_jokes": [
+   "Nobody can keep a secret",
+   "Sheldon's bathroom floor tape",
+   "Sheldon's word-association to trains"
+  ],
+  "objects_locations": [
+   "Book store",
+   "Caltech cafeteria",
+   "Herb garden rumour",
+   "Wedding ring from Howard's cousin"
+  ],
+  "continuity": [
+   "Raj's crush on Bernadette from S04E14.",
+   "The secret of the crush matters again in S05E01 (fan wiki)."
+  ],
+  "consequences": [
+   "Gossip reaches the whole circle in under a day.",
+   "Engagement sets up the Season 5 wedding arc."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Full name is Bernadette Maryann Rostenkowski.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Was taunted at school as 'smelly pooper'.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Requires people to stand behind tape while flossing in his bathroom.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has feelings for Bernadette.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Proposes."
+   },
+   {
+    "character": "bernadette",
+    "why": "Accepts."
+   },
+   {
+    "character": "raj",
+    "why": "Loses hope."
+   }
+  ]
+ },
+ {
+  "id": "S04E21",
+  "season": 4,
+  "episode": 21,
+  "number": 84,
+  "title": "The Agreement Dissection",
+  "air_date": "2011-04-28",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Dave Goetsch & Eddie Gorodetsky; Teleplay: Chuck Lorre & Steven Molaro & Eric Kaplan",
+  "us_viewers_millions": "10.71",
+  "production_code": "3X6671",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Priya uses legal skill to void Sheldon's Roommate Agreement charges. Sheldon joins the women's night out, dances with them and takes a drunk Amy home, where she urges him to fight dirty and kisses him. He then forces Leonard to sign a new agreement by threatening to tell Priya's parents about them.",
+  "secondary": [
+   "The others swap pizza night for Greek food.",
+   "A capuchin monkey from Amy's addiction study smokes in her apartment."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali"
+  ],
+  "interactions": [
+   "Sheldon barges in on Leonard's shower and ends up using Penny's toilet.",
+   "Drunk Amy kisses Penny.",
+   "Sheldon fakes a Star Trek self-destruct on his laptop that will email the Koothrappalis."
+  ],
+  "relationships": [
+   "First kiss between Sheldon and Amy; next day they agree to restore things as before.",
+   "Sheldon and Priya become enemies.",
+   "Priya threatens to leave Leonard if he does not sign."
+  ],
+  "emotional": [
+   "Amy shows real romantic feeling.",
+   "Sheldon feels his order under attack."
+  ],
+  "decisions": [
+   "Leonard signs under pressure.",
+   "Sheldon chooses to play dirty."
+  ],
+  "science": [
+   "Nicotine addiction study in monkeys",
+   "Contract law as argued by Priya"
+  ],
+  "pop_culture": [
+   "Star Trek: 'Let That Be Your Last Battlefield'",
+   "'I Kissed a Girl'",
+   "Starfleet Academy",
+   "Yoo-hoo"
+  ],
+  "running_jokes": [
+   "Roommate Agreement",
+   "Pizza night",
+   "Sheldon's hidden Texan skills"
+  ],
+  "objects_locations": [
+   "Bar",
+   "Dance club",
+   "Amy's apartment",
+   "Smoking monkey",
+   "Revised Roommate Agreement"
+  ],
+  "continuity": [
+   "The agreement's use against Penny dates back to S04E09."
+  ],
+  "consequences": [
+   "Leonard and Priya move their nights to Raj's apartment because of the feud (S04E24)."
+  ],
+  "contradictions": [
+   "Fan wiki: Sheldon's pizzeria history differs from S02E06.",
+   "Fan wiki: earlier episodes have Sheldon insisting he will never dance."
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Learned ballroom dances including waltz, rumba and cha-cha at childhood cotillions.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Is an honorary Starfleet Academy graduate.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Drinks milk at bars and likes Yoo-hoo.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Turns affectionate when drunk, then vomits.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "priya-koothrappali",
+    "fact": "Studied at Cambridge and is a skilled lawyer.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First kiss with Amy."
+   },
+   {
+    "character": "amy",
+    "why": "First open romantic move."
+   }
+  ]
+ },
+ {
+  "id": "S04E22",
+  "season": 4,
+  "episode": 22,
+  "number": 85,
+  "title": "The Wildebeest Implementation",
+  "air_date": "2011-05-05",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Eric Kaplan; Teleplay: Bill Prady & Eddie Gorodetsky & Maria Ferrari",
+  "us_viewers_millions": "10.50",
+  "production_code": "3X6672",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Priya invites Howard and Bernadette to dinner, and Amy and Penny use Bernadette as a spy code-named Wildebeest to plant false news about Penny. The lies about a film with Angelina Jolie and an astronaut boyfriend unravel and Bernadette cracks.",
+  "secondary": [
+   "Raj tries an experimental social-anxiety drug; it lets him talk to Angela at a coffee shop but removes all inhibitions and he strips.",
+   "Sheldon tests his three-person chess."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali",
+   "angela-season-4"
+  ],
+  "interactions": [
+   "Amy practises restroom socialising with Penny.",
+   "Sheldon grants a lonely Raj a hearing while 'entertaining' imaginary opponents.",
+   "Priya needles Penny's acting; Leonard is trapped about why he would be surprised."
+  ],
+  "relationships": [
+   "Priya is jealous of Leonard's interest in Penny.",
+   "Leonard plans to visit India to meet Priya's parents."
+  ],
+  "emotional": [
+   "Raj is lonely.",
+   "Bernadette turns fierce under strain."
+  ],
+  "decisions": [
+   "Raj takes the drug."
+  ],
+  "science": [
+   "Experimental anxiety drug with a beta blocker",
+   "Three-person chess"
+  ],
+  "pop_culture": [
+   "Angelina Jolie",
+   "3D films"
+  ],
+  "running_jokes": [
+   "'Befuddled'",
+   "Raj cannot speak to women",
+   "Raj's nudity"
+  ],
+  "objects_locations": [
+   "Public restroom",
+   "Shoe store",
+   "Raj's apartment",
+   "Coffee shop",
+   "Three-person chess board"
+  ],
+  "continuity": [
+   "Raj's cow-urine extract recalls Priya's warning in S04E16.",
+   "Howard's scepticism about astronauts precedes his own Season 5 flight."
+  ],
+  "consequences": [
+   "Raj ends up naked in the apartment as the others play chess."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Shows a short temper under pressure.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Designs a three-person chess variant.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "amy",
+    "fact": "Treats restroom trips as newly social.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Tries medication for selective mutism/social anxiety."
+   },
+   {
+    "character": "bernadette",
+    "why": "First display of temper."
+   }
+  ]
+ },
+ {
+  "id": "S04E23",
+  "season": 4,
+  "episode": 23,
+  "number": 86,
+  "title": "The Engagement Reaction",
+  "air_date": "2011-05-12",
+  "director": "Howard Murray",
+  "writer": "Story: Bill Prady & Eric Kaplan & Jim Reynolds; Teleplay: Chuck Lorre & Steven Molaro & Steve Holland",
+  "us_viewers_millions": "10.78",
+  "production_code": "3X6673",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Howard's mother likes Bernadette over lunch, but collapses in the bathroom as he tells her of the engagement. It proves to be food poisoning, not a heart attack; Bernadette, who blamed herself, yells at Howard in a voice like his mother's.",
+  "secondary": [
+   "Penny and Priya warm to each other comparing Leonard's habits.",
+   "Germ-wary Sheldon ducks into a biohazard room and is quarantined for two weeks."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "bernadette",
+   "priya-koothrappali"
+  ],
+  "interactions": [
+   "Raj hides the mouthwash to torment Sheldon.",
+   "Sheldon gargles tequila as antiseptic and swallows it.",
+   "Howard breaks down the door and injures his shoulder.",
+   "Friends play cards with quarantined Sheldon in hazmat suits."
+  ],
+  "relationships": [
+   "Mrs. Wolowitz approves of Bernadette.",
+   "Priya relaxes about Penny and Leonard."
+  ],
+  "emotional": [
+   "Howard fears for his mother; Bernadette feels guilty."
+  ],
+  "decisions": [
+   "Sheldon goes to hospital after Penny questions his heroism."
+  ],
+  "science": [
+   "Germ transmission",
+   "Heart disease",
+   "Quarantine"
+  ],
+  "pop_culture": [
+   "Mystic Warlords of Ka'a",
+   "Power Rangers"
+  ],
+  "running_jokes": [
+   "Sheldon's germ phobia",
+   "Howard-mother shouting",
+   "Raj's card commentary"
+  ],
+  "objects_locations": [
+   "Cheesecake Factory",
+   "Delicatessen lunch",
+   "Hospital and biohazard room",
+   "Laundry room"
+  ],
+  "continuity": [
+   "Penny recalls breaking Howard's nose (S02E12).",
+   "Bernadette's mother-voice grows from S04E09."
+  ],
+  "consequences": [
+   "Howard's arm is in a sling.",
+   "Sheldon is quarantined."
+  ],
+  "contradictions": [
+   "Fan wiki: Sheldon entered hospitals in earlier seasons without this level of germ fear."
+  ],
+  "character_info": [
+   {
+    "character": "howard",
+    "fact": "Family has a history of heart disease, he says.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Has privately nicknamed Bernadette's parents after Hitler and Eva Braun.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "His Aunt Ruth died after catching something on a hospital visit to Uncle Roger.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Fears steak knives.",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Styles himself 'King of Foreplay'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Has New Delhi friends who dress as Power Rangers, per Priya.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "Mother learns of the engagement."
+   }
+  ]
+ },
+ {
+  "id": "S04E24",
+  "season": 4,
+  "episode": 24,
+  "number": 87,
+  "title": "The Roommate Transmogrification",
+  "air_date": "2011-05-19",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Steven Molaro & Eddie Gorodetsky; Teleplay: Bill Prady & Eric Kaplan & Jim Reynolds",
+  "us_viewers_millions": "11.30",
+  "production_code": "3X6674",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s04",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Bernadette earns her PhD and a lucrative drug-company job. With Leonard and Priya loud at Raj's, Raj moves in with Sheldon. Leonard learns Priya is returning to India and reveals their relationship to her parents, and Penny, after admitting regret over Leonard, wakes in bed with Raj.",
+  "secondary": [
+   "Bernadette buys Howard a Rolex and tells him not to worry about money, causing a fight.",
+   "Friends tease Howard as the non-doctor."
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "amy",
+   "bernadette",
+   "priya-koothrappali",
+   "v-m-koothrappali",
+   "mrs-koothrappali"
+  ],
+  "interactions": [
+   "Raj signs a temporary roommate agreement and lays out an elegant Thai dinner.",
+   "Sheldon changes the Wi-Fi password to mock Penny.",
+   "Leonard sits on Raj in his own bed.",
+   "Amy belittles microbiology."
+  ],
+  "relationships": [
+   "Penny says she should not have broken up with Leonard.",
+   "Priya had hidden Leonard from her parents until a sibling's bigger scandal.",
+   "Howard and Bernadette quarrel over money."
+  ],
+  "emotional": [
+   "Howard feels diminished.",
+   "Leonard feels betrayed.",
+   "Penny is horrified the next morning."
+  ],
+  "decisions": [
+   "Raj becomes temporary roommate.",
+   "Leonard outs the relationship."
+  ],
+  "science": [
+   "Microbiology versus neurobiology",
+   "Elephants and fermented fruit",
+   "Self-massage for a stiff neck"
+  ],
+  "pop_culture": [
+   "'Ice Ice Baby'",
+   "Star Trek role-play and Gene Roddenberry",
+   "Lieutenant Uhura uniform",
+   "Rolex",
+   "Beethoven's Fifth"
+  ],
+  "running_jokes": [
+   "Leonard's lactose intolerance",
+   "Howard lacks a doctorate",
+   "Penny steals Wi-Fi",
+   "Walk of shame"
+  ],
+  "objects_locations": [
+   "Rolex watch",
+   "Cheesecake Factory",
+   "Raj's bedroom",
+   "Leonard's bedroom",
+   "Caltech cafeteria"
+  ],
+  "continuity": [
+   "Uhura uniform from S04E18.",
+   "S05E01 reveals Penny and Raj did not actually have sex.",
+   "The night is brought up again in S08E04."
+  ],
+  "consequences": [
+   "Priya's departure looms.",
+   "Cliffhanger: Penny caught leaving Leonard's room with Raj."
+  ],
+  "contradictions": [
+   "Fan-wiki plot calls Bernadette Howard's wife although they are only engaged.",
+   "Bernadette dismisses heart research although Howard cited family heart disease in S04E23."
+  ],
+  "character_info": [
+   {
+    "character": "bernadette",
+    "fact": "Receives her PhD in microbiology and is hired by a large pharmaceutical company.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Admits she regrets ending things with Leonard.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Is lactose intolerant.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Listens to 'Ice Ice Baby' on headphones.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Sets his Wi-Fi password to 'pennygetyourownwifi'.",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Is now the only man of the group without a doctorate.",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "bernadette",
+    "why": "Gets her doctorate."
+   },
+   {
+    "character": "penny",
+    "why": "Night with Raj."
+   },
+   {
+    "character": "raj",
+    "why": "Night with Penny."
+   }
+  ]
+ }
+]
