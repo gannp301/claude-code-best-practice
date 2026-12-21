@@ -26,8 +26,8 @@
 | [S03E19](#s03e19) | The Wheaton Recurrence | 2010-04-12 | summary |
 | [S03E20](#s03e20) | The Spaghetti Catalyst | 2010-05-03 | summary |
 | [S03E21](#s03e21) | The Plimpton Stimulation | 2010-05-10 | summary |
-| [S03E22](#s03e22) | The Staircase Implementation | 2010-05-17 | metadata |
-| [S03E23](#s03e23) | The Lunar Excitation | 2010-05-24 | metadata |
+| [S03E22](#s03e22) | The Staircase Implementation | 2010-05-17 | summary |
+| [S03E23](#s03e23) | The Lunar Excitation | 2010-05-24 | summary |
 
 
 <a id="s03e01"></a>
@@ -1924,11 +1924,221 @@ Series no. 61 · aired 2010-05-10 · status `summary` · confidence high · sour
 
 ## S03E22 — The Staircase Implementation
 
-Series no. 62 · aired 2010-05-17 · status `metadata` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 62 · aired 2010-05-17 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+
+**Main storyline:** A thermostat fight sends Leonard to Penny's couch, where he recounts moving in with Sheldon in 2003: the interview, the Roommate Agreement and the first meeting with Sheldon for Howard and Raj. He explains that a botched rocket-fuel experiment wrecked the elevator and that Sheldon saved his life and kept it secret.
+
+**Characters:** Leonard Hofstadter, Penny, Sheldon Cooper, Howard Wolowitz, Rajesh Koothrappali
+
+**Secondary storylines:**
+
+- Joyce Kim, Leonard's girlfriend, turns out to be a North Korean spy after his classified rocket fuel; Sheldon's intrusion foils the seduction
+- Penny's claim about what she was doing seven years earlier is undercut by a flashback of her holding a negative pregnancy test
+- Back in the present, Leonard apologizes and then a new fight starts over Babylon 5
+
+**Character interactions:**
+
+- Departing roommate Sebastian warns Leonard that Sheldon is crazy
+- Leonard knocks on the wrong door and the neighbor gives a similar verdict on Sheldon
+- Sheldon quizzes Leonard on his job and science fiction preferences before letting him in
+- Sheldon keeps knocking while Leonard is in bed with Joyce Kim
+- Sheldon pushes Leonard out of the elevator before the fuel blows
+- Penny, unsympathetic, asks why Leonard stayed and then urges him to make up
+
+**Relationship developments:**
+
+- Origin of Leonard and Sheldon's roommate bond: Leonard stays partly out of gratitude, since Sheldon never reported him
+- Leonard brings Howard and Raj into Sheldon's home for the first time on screen
+- Leonard and Penny are apart but friendly enough for him to ask to sleep on her couch
+
+**Emotional developments:**
+
+- Leonard's exasperation with Sheldon mixed with loyalty
+- Penny's amusement as the reconciliation collapses immediately
+
+**Important decisions:**
+
+- Leonard moves in despite two warnings and a threatening message painted on the bedroom wall
+- Sheldon grabs the smoking fuel situation and saves Leonard, then tells no landlord, police or Homeland Security
+- Leonard apologizes over the thermostat
+
+**Scientific concepts:**
+
+- rocket fuel and hydrazine propulsion
+- Ginzburg-Landau theory on Sheldon's whiteboard
+- noble gases used as an interview question
+
+**Pop culture references:**
+
+- Babylon 5
+- Firefly, which Sheldon wrongly expects to run for years
+- iPod versus Microsoft's coming player
+- Nintendo GameCube
+- Homeland Security
+
+**Running jokes:**
+
+- Sheldon's spot (claimed here after trying several places on the new couch)
+- The broken elevator
+- Roommate Agreement
+- Sheldon's thermostat rules
+- Howard's mother heard offscreen
+
+**Character facts established:**
+
+- **leonard:** Started at the university in 2003 and moved in with Sheldon then because the rent was reasonable (CONFIRMED)
+- **leonard:** Worked on classified government rocket fuel around 2003 (CONFIRMED)
+- **sheldon:** Before Leonard he furnished the living room with two lawn chairs (CONFIRMED)
+- **sheldon:** Interviews prospective roommates with multiple rounds of questions (CONFIRMED)
+- **sheldon:** Saved Leonard from an exploding fuel container and kept it quiet (CONFIRMED)
+- **sheldon:** Had a previous roommate, Sebastian, who left (CONFIRMED)
+- **penny:** Had a pregnancy scare around 2003 (STRONGLY SUPPORTED)
+- **penny:** Says she has her father's feet (CONFIRMED)
+- **howard:** Built a model rocket he hoped would break the sound barrier (CONFIRMED)
+
+**Objects and locations:**
+
+- apartment 4A in 2003 with two lawn chairs and a TV on cinder blocks
+- the bedroom wall reading DIE SHELDON DIE
+- the working elevator
+- the current couch, brought in by Leonard
+- Howard's model rocket
+
+**Continuity and callbacks:**
+
+- Explains why the elevator has been broken since the series began; it is repaired in S12E23
+- Shows the first meeting referred to in S01E12, where Howard says they liked Leonard
+- Sheldon later tells Amy his Microsoft player prediction in S07E19
+- Sheldon says he can drive but chooses not to, against his poor simulator driving in S02E05
+- First view of Penny's old bedroom in Nebraska, per the wiki
+
+**Long-term consequences:**
+
+- The elevator stays out of order for years
+- Joyce Kim defects back to North Korea
+
+**Contradictions:**
+
+- S01E14 has Leonard saying the elevator has been broken for two years, this episode dates it to 2003
+- S10E05 ties Sheldon's three knocks to catching his father with another woman, unlike the knocking scene here (wiki)
+- Sheldon bursting in on Leonard here sits awkwardly with S02 'Hamburger Postulate' claim of never facing such a situation (wiki, S01E05)
+- Flashback numbering of Roommate Agreement section 8 covers both television and visitors (wiki)
+
+**Key episode for:**
+
+- Sheldon Cooper: Origin story of the roommate arrangement, the spot and the Agreement
+- Leonard Hofstadter: How he met Sheldon and why he stayed
 
 
 <a id="s03e23"></a>
 
 ## S03E23 — The Lunar Excitation
 
-Series no. 63 · aired 2010-05-24 · status `metadata` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+Series no. 63 · aired 2010-05-24 · status `summary` · confidence high · sources: tvmaze, wp-s03, fandom-episodes
+
+**Main storyline:** While the guys bounce a laser off a retroreflector on the Moon from the roof, Penny's dim date Zack embarrasses her, and she drunkenly blames Leonard for ruining her tolerance for idiots and sleeps with him. Meanwhile Howard and Raj secretly put Sheldon on a dating site and it matches him with Amy Farrah Fowler, who turns out to share his quirks.
+
+**Characters:** Sheldon Cooper, Leonard Hofstadter, Penny, Howard Wolowitz, Rajesh Koothrappali, Amy Farrah Fowler, Zack Johnson, Leslie Winkle, Mrs. Gunderson
+
+**Secondary storylines:**
+
+- Leonard concludes casual sex with exes is now acceptable and tries it on Leslie, then drunk on Penny, and is rejected both times
+- Raj hides a soiled sock in the apartment to force Sheldon onto the date
+
+**Character interactions:**
+
+- Zack fears the laser will blow up the Moon and does not follow Leonard's explanation
+- Sheldon decides Penny can do better than Zack
+- Penny tells Leonard the night was a mistake born of anger and drink
+- Leslie asks whether Blondie dumped him, then shuts the door on him
+- Penny throws the drunk Leonard out
+- Sheldon predicts the date will fail, then offers Amy a drink
+
+**Relationship developments:**
+
+- Penny and Leonard, broken up, sleep together once
+- Penny's date with Zack Johnson ends her interest
+- Sheldon and Amy meet for the first time and bond over hosiery aversion and mothers
+- Leslie declines to take Leonard back
+
+**Emotional developments:**
+
+- Penny is humiliated by Zack and frustrated that Leonard changed her standards
+- Leonard feels used and then sees a double standard
+- Howard is alarmed by what the match has created
+
+**Important decisions:**
+
+- Raj and Howard create Sheldon's profile without telling him
+- Sheldon agrees to the date only to get the dirty sock removed
+- Amy states she dates once a year to satisfy her mother and rules out physical contact
+
+**Scientific concepts:**
+
+- lunar laser ranging with the Apollo 11 retroreflector
+- light round trip to the Moon of about 2.5 seconds
+- Nd:YAG laser (whiteboard)
+- Einstein's 1917 theoretical basis for the laser
+- heavy nitrogen tank
+
+**Pop culture references:**
+
+- The Good Wife
+- Frankenstein's monster
+- Spock and pon farr
+- online dating algorithms
+
+**Running jokes:**
+
+- Sheldon dismisses dating algorithms as hokum
+- Sheldon's hosiery aversion
+- Sheldon's rules (hot chocolate only in months containing an r)
+- Howard's insult-prone view of Leonard and Sheldon
+
+**Character facts established:**
+
+- **sheldon:** Drinks hot chocolate only in months with an r in their names (CONFIRMED)
+- **sheldon:** Is averse to soiled hosiery (CONFIRMED)
+- **sheldon:** Has an agreement with his mother about dating-type obligations (STRONGLY SUPPORTED)
+- **amy:** Agreed to one date a year to satisfy her mother (CONFIRMED)
+- **amy:** Also dislikes soiled hosiery; drinks tepid water (CONFIRMED)
+- **penny:** Claims Leonard ruined her tolerance for stupid men (CONFIRMED)
+- **penny:** Shouts yee-haw during sex (CONFIRMED)
+- **raj:** Watches The Good Wife through a telescope on a neighbor's TV (CONFIRMED)
+- **zack-johnson:** Designs menus for the Cheesecake Factory (CONFIRMED)
+- **leonard:** Tried to reconnect with Leslie for casual sex and was refused (CONFIRMED)
+
+**Objects and locations:**
+
+- building roof (first time shown)
+- apartment 5 floor roof access
+- telescope and laser
+- dirty sock
+- coffee shop
+- Leslie Winkle's lab
+
+**Continuity and callbacks:**
+
+- First appearances of Amy Farrah Fowler and Zack Johnson
+- Mrs. Gunderson, downstairs in 3A, appears after being only mentioned
+- The roof returns in S05E24
+- Sheldon earlier called dating algorithms hokum in S02E03
+- Zack works on Cheesecake Factory menus
+- Howard and Bernadette similarly bonded over mothers
+
+**Long-term consequences:**
+
+- Sheldon and Amy's acquaintance begins and leads to marriage in S11E24
+- Leslie Winkle does not return as a guest until the 200th episode
+
+**Contradictions:**
+
+- Amy's profession is not yet stated in this episode
+- Wiki dates the next Leslie appearance to 2016 (episode 200) as nearly six years later; wiki trivia also calls Leslie a main character
+
+**Key episode for:**
+
+- Amy Farrah Fowler: First appearance
+- Sheldon Cooper: Meets Amy
+- Penny: Realizes Leonard changed her standards
+- Leonard Hofstadter: Post-breakup night with Penny
