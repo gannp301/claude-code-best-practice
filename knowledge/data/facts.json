@@ -9233,6 +9233,56 @@
  },
  {
   "id": "F00672",
+  "character": "george-cooper-jr",
+  "category": "career",
+  "topic": "adult business",
+  "value": "owns the Dr. Tire store chain",
+  "episode": "S11E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "F00673",
+  "character": "george-cooper-jr",
+  "category": "biography",
+  "topic": "after father's death",
+  "value": "says he was left to look after Mary and Missy",
+  "episode": "S11E23",
+  "class": "CONFIRMED",
+  "canon": "tbbt",
+  "sources": [
+   "wp-s11"
+  ]
+ },
+ {
+  "id": "F00674",
+  "character": "george-cooper-jr",
+  "category": "career",
+  "topic": "early business (GAMFM)",
+  "value": "buys Jim McAllister's auto service business with Ruben",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-gm"
+  ]
+ },
+ {
+  "id": "F00675",
+  "character": "amanda-mcallister",
+  "category": "career",
+  "topic": "job (GAMFM)",
+  "value": "television weather reporter, formerly a waitress",
+  "class": "CONFIRMED",
+  "canon": "expanded",
+  "sources": [
+   "wp-gm"
+  ]
+ },
+ {
+  "id": "F00676",
   "character": "sheldon",
   "category": "habit",
   "topic": "knock",
@@ -9245,7 +9295,7 @@
   ]
  },
  {
-  "id": "F00673",
+  "id": "F00677",
   "character": "sheldon",
   "category": "habit",
   "topic": "daily retreat",
@@ -9258,7 +9308,7 @@
   ]
  },
  {
-  "id": "F00674",
+  "id": "F00678",
   "character": "sheldon",
   "category": "biography",
   "topic": "driver's license",
@@ -9271,7 +9321,7 @@
   ]
  },
  {
-  "id": "F00675",
+  "id": "F00679",
   "character": "sheldon",
   "category": "habit",
   "topic": "hot beverage",
@@ -9284,7 +9334,7 @@
   ]
  },
  {
-  "id": "F00676",
+  "id": "F00680",
   "character": "sheldon",
   "category": "possession",
   "topic": "storage unit",
