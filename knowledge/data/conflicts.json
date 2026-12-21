@@ -1348,13 +1348,15 @@
   "id": "C106",
   "topic": "Total Emmy wins for TBBT",
   "versions": [
-   "7 wins from 46 nominations",
-   "10 wins"
+   "7 wins from 46 nominations (wp-series)",
+   "10 wins (press; THR: from 52 nominations)"
   ],
   "status": "unresolved",
   "sources": [
    "wp-series",
-   "cbs-tbbt-finale"
+   "hr-parsons-leaving",
+   "thewrap-finale",
+   "tvline-tbbt-origins"
   ]
  },
  {
@@ -1443,6 +1445,44 @@
   "status": "unresolved",
   "sources": [
    "fandom-topics"
+  ]
+ },
+ {
+  "id": "C114",
+  "topic": "Saltzberg length of service",
+  "versions": [
+   "six seasons",
+   "seven seasons as of April 2014"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "wp-series",
+   "ucla-saltzberg"
+  ]
+ },
+ {
+  "id": "C115",
+  "topic": "Finale live+3 viewers",
+  "versions": [
+   "23.44 million (body)",
+   "24.4 million (subtitle)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "thewrap-finale"
+  ]
+ },
+ {
+  "id": "C116",
+  "topic": "When Parsons told producers, relative to 22 August 2018",
+  "versions": [
+   "five days before (Deadline via Looper)",
+   "morning after the first table read, about six days before (Radloff via TVLine)"
+  ],
+  "status": "unresolved",
+  "sources": [
+   "looper-why-ending",
+   "tvline-ending-reactions"
   ]
  }
 ]
