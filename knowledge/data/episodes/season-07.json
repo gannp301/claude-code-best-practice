@@ -14,7 +14,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Leonard still on the North Sea research ship, Penny and Sheldon keep each other company while missing him. A phone call finds Leonard partying happily, which upsets Penny until Sheldon reveals that Leonard asked him to look after her. An attempt to trade secrets hurts Sheldon's feelings and ends with Penny apologising with a hug.",
@@ -136,6 +137,12 @@
     "character": "sheldon",
     "why": "Takes on looking after Penny at Leonard's request."
    }
+  ],
+  "guest_cast": [
+   "Regina King as Mrs. Davis",
+   "Sophie Oda as Grace",
+   "Aaron Takahashi as Scientist",
+   "Alex Ball as Waiter"
   ]
  },
  {
@@ -153,7 +160,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard returns from the expedition early and hides in Penny's apartment for a few days alone with her. Sheldon deduces that someone is there, assumes Penny is cheating, and bursts in with Amy to find Leonard. Sheldon feels betrayed and refuses to believe anything Leonard says until Howard's tearful plea ends the feud.",
@@ -266,6 +274,10 @@
     "character": "sheldon",
     "why": "Feels abandoned by his best friend."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom",
+   "Barak Hardley as Pizza Delivery Guy"
   ]
  },
  {
@@ -283,7 +295,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After his friends skip his mystery dinner, Raj stages a ten-clue scavenger hunt across Pasadena for a hidden gold coin. Teams are drawn from a hat, pairing Sheldon with Penny, Howard with Amy, and Leonard with Bernadette. Raj has secretly slipped a coin into everyone's pocket so all win, which enrages the competitors.",
@@ -411,6 +424,9 @@
     "character": "amy",
     "why": "First bonding with Howard."
    }
+  ],
+  "guest_cast": [
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -428,7 +444,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy remarks that Indiana Jones makes no difference to the outcome of Raiders of the Lost Ark, ruining one of Sheldon's favourite films for him. He retaliates by watching her beloved Little House on the Prairie with her and picking apart its historical errors. She calls out the revenge and asks him to say when he is angry instead.",
@@ -555,6 +572,10 @@
     "character": "amy",
     "why": "Sets terms for handling conflict."
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -572,7 +593,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Amy takes a temporary neurobiology consulting project at Caltech. Sheldon is content until Howard says working alongside a partner would be awful, then withdraws an approval Amy never asked for and embarrasses her in front of new colleagues. His late-night apology insults her again.",
@@ -694,6 +716,10 @@
     "character": "bernadette",
     "why": "Confronts Howard over priorities."
    }
+  ],
+  "guest_cast": [
+   "Todd Eric Andrews as Dr. Gunderson",
+   "Ayumi Izuka as Scientist"
   ]
  },
  {
@@ -711,7 +737,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon apparently works out how to synthesise a new stable super-heavy element, and a Chinese team confirms it. He then finds he misread units and was off by a factor of ten thousand, so the acclaim torments him as fraud. Amy delights him by saying she is not proud of him.",
@@ -844,6 +871,9 @@
     "character": "penny",
     "why": "Reveals her keepsake box."
    }
+  ],
+  "guest_cast": [
+   "Tom Fonss as Student"
   ]
  },
  {
@@ -861,7 +891,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Arthur Jeffries (Professor Proton) asks Leonard rather than Sheldon to review his paper on vacuum tubes. A jealous Sheldon annoys him, then recruits Bill Nye as a replacement idol, who soon abandons him. After Leonard explains why he values Sheldon, Arthur lets Sheldon review the paper.",
@@ -986,6 +1017,10 @@
     "character": "raj",
     "why": "Voices his feelings to Howard."
    }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries",
+   "Bill Nye as Himself"
   ]
  },
  {
@@ -1003,7 +1038,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard finds a DVD rented on Sheldon's card that was never returned seven years earlier. Sheldon agrees not to pester him if Leonard wears a horribly itchy sweater until it is resolved. After rash and dead ends, Sheldon admits he paid the fine years ago and saved it as a lesson.",
@@ -1106,6 +1142,10 @@
     "character": "sheldon",
     "why": "Long-game teaching prank."
    }
+  ],
+  "guest_cast": [
+   "Kate Micucci as Lucy",
+   "Morgan Hewitt as Lizzy"
   ]
  },
  {
@@ -1123,7 +1163,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The gang spends Thanksgiving at Mrs. Wolowitz's house while she is laid up with gout. Penny learns that the 'joke' Las Vegas wedding she had with Zack years earlier was legally real, hurting Leonard, and Zack comes over to sign annulment papers. Penny and Leonard fight and then reconcile.",
@@ -1249,6 +1290,11 @@
     "character": "sheldon",
     "why": "Bonds with Mike over his late father."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Casey Sander as Mr. Rostenkowski",
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -1266,7 +1312,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Fame over the accidental super-heavy element leads Sheldon to walk out of an NPR interview, until Wil Wheaton's advice helps him embrace it. Leonard then finds the element does not exist because data was faked, and Sheldon feels robbed. Sheldon issues a retraction and endures Kripke's taunts before fighting with Leonard on air.",
@@ -1390,6 +1437,11 @@
     "character": "raj",
     "why": "Destabilises the Wolowitz marriage as a guest."
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "John Ross Bowie as Barry Kripke",
+   "Ira Flatow as Himself"
   ]
  },
  {
@@ -1407,7 +1459,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Sheldon flies to Texas to help with his sister Missy's home birth. In his absence the group imagines how their lives would look had he not been part of them, in a series of fantasy scenarios. He returns with a nephew, and Leonard shows Amy that her photo is on Sheldon's screensaver.",
@@ -1529,6 +1582,12 @@
     "character": "sheldon",
     "why": "Becomes an uncle."
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "Kevin Sussman as Stuart Bloom",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Brian Thomas Smith as Zack"
   ]
  },
  {
@@ -1546,7 +1605,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny lands a small role on NCIS but her scene is cut. Trying to comfort her, Leonard admits he does not think she will make it, then tries to make amends with a Star Wars video audition opportunity. A drunk, despairing Penny proposes, and Leonard's hesitation leaves them both unsure.",
@@ -1655,6 +1715,11 @@
     "character": "leonard",
     "why": "Honesty about her career and hesitation."
    }
+  ],
+  "guest_cast": [
+   "Marcus Folmar as Security Guard",
+   "Lexie Contursi as Girl",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -1672,7 +1737,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The day after her drunk proposal, Penny tells Leonard he was right not to accept, that she does not want to break up, and that she has quit the Cheesecake Factory to act full time. Leonard struggles to sound supportive. Sheldon, on forced vacation, tags along with her and backs her, and Leonard finally admits he is proud of her courage.",
@@ -1791,6 +1857,12 @@
     "character": "bernadette",
     "why": "Stands up for Stuart."
    }
+  ],
+  "guest_cast": [
+   "Brian Posehn as Bert",
+   "Josh Peck as Jesse",
+   "Ian Scott Rudolph as Captain Sweatpants",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -1808,7 +1880,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "The guys fail to get Comic-Con tickets, so Sheldon decides to run his own convention and approaches James Earl Jones at a sushi restaurant. Jones takes a liking to him and drags him on a night on the town, then offers all of them Comic-Con entry as his guests.",
@@ -1908,6 +1981,10 @@
     "character": "sheldon",
     "why": "Night out with James Earl Jones."
    }
+  ],
+  "guest_cast": [
+   "James Earl Jones as Himself",
+   "Carrie Fisher as Herself"
   ]
  },
  {
@@ -1925,7 +2002,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "For Valentine's Day Amy arranges a Napa Valley wine train trip with Howard and Bernadette, choosing a vintage train to lure Sheldon. He bonds with train enthusiast Eric and ignores her until she confronts him. Sheldon angrily offers mock romance and kisses her, then keeps going because he likes it.",
@@ -2042,6 +2120,11 @@
     "character": "raj",
     "why": "Meets Yvette."
    }
+  ],
+  "guest_cast": [
+   "Tania Raymonde as Yvette",
+   "Eric Petersen as Eric",
+   "Alex Ball as Waiter"
   ]
  },
  {
@@ -2059,7 +2142,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Leonard buys a dining table with Penny's encouragement, which Sheldon fights as an unwanted change. Told that Amy has changed him too, Sheldon goes to break up with her, but she steers his anger toward Leonard instead. Sheldon's sadness eventually sends everyone back to the coffee table.",
@@ -2171,6 +2255,12 @@
     "character": "sheldon",
     "why": "Near-breakup over change."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Casey Sander as Mr. Rostenkowski",
+   "Christopher Neiman as Dr. Dreyfus",
+   "Mike Massimino as Himself"
   ]
  },
  {
@@ -2188,7 +2278,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Bernadette asks why Sheldon is mean to Howard, and Sheldon recites years of pranks. Howard tries to repair things by inviting Sheldon to a NASA talk in Houston. During severe turbulence on the flight, each admits the other is a friend he would badly miss.",
@@ -2313,6 +2404,10 @@
     "character": "penny",
     "why": "Leonard buys her a car."
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney",
+   "Gilda Stratton as Flight Attendant V.O"
   ]
  },
  {
@@ -2330,7 +2425,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After the NASA talk, Sheldon drops in on his mother and sees her with a man, Ron, through the window. He condemns her hypocrisy and is sent to his old room until Howard shares his own regret about driving away his mother's suitor. Sheldon resolves to accept her outwardly and judge inwardly.",
@@ -2456,6 +2552,10 @@
     "character": "stuart",
     "why": "Affirms Leonard and Penny."
    }
+  ],
+  "guest_cast": [
+   "Laurie Metcalf as Mary Cooper",
+   "Kevin Sussman as Stuart Bloom"
   ]
  },
  {
@@ -2473,7 +2573,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Three friends face choices: Sheldon cannot pick between a PlayStation 4 and an Xbox One, Penny must decide whether to take the Serial Apeist sequel, and Raj must handle Emily and a returning Lucy. Penny takes the role and Raj dates both, while Sheldon never decides.",
@@ -2585,6 +2686,12 @@
     "character": "raj",
     "why": "Juggles two women."
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Laura Spencer as Emily Sweeney",
+   "Fernando Rivera as Salesperson",
+   "Rod Keller as Customer"
   ]
  },
  {
@@ -2602,7 +2709,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "New evidence for primordial gravitational waves leaves Sheldon feeling he wasted twenty years on unprovable string theory. Prompted by Penny's breakup analogy and Cosmopolitan advice, he purges his string theory books, gets a new haircut and hunts for a new field, ending up drunk and waking beside a geology book.",
@@ -2730,6 +2838,11 @@
     "character": "raj",
     "why": "Emily becomes his girlfriend."
    }
+  ],
+  "guest_cast": [
+   "Laura Spencer as Emily Sweeney",
+   "John Ross Bowie as Barry Kripke",
+   "Stephen Hawking as Himself"
   ]
  },
  {
@@ -2747,7 +2860,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "With Sheldon hunting a new research field and Penny unhappy on her film, Anything Can Happen Thursday is revived and the group catches Amy and Bernadette out after they lied to dodge the complaining. Penny takes Sheldon to a psychic who says committing to Amy will solve his problems, and Amy later tries to make amends in a schoolgirl uniform.",
@@ -2844,6 +2958,11 @@
     "character": "sheldon",
     "why": "Psychic pushes him toward committing to Amy."
    }
+  ],
+  "guest_cast": [
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Laura Spencer as Emily Sweeney",
+   "Kimberly Hebert Gregory as Ms. Davora"
   ]
  },
  {
@@ -2861,7 +2980,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Arthur Jeffries dies just before the guys' Star Wars Day marathon. Sheldon insists he is unaffected, then dreams of Arthur as a Jedi ghost who advises him to cherish the people still with him; he wakes and hugs Leonard.",
@@ -2974,6 +3094,9 @@
     "character": "leonard",
     "why": "Rethinks regrets about marriage."
    }
+  ],
+  "guest_cast": [
+   "Bob Newhart as Professor Proton - Arthur Jeffries"
   ]
  },
  {
@@ -2991,7 +3114,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "Penny is fired from Serial Ape-ist 2 after Leonard defends her against the director, and Wil Wheaton loses his job too. Deciding she needs Leonard rather than fame, she says they should marry; he produces a ring he has carried for years and they become engaged.",
@@ -3094,6 +3218,14 @@
     "character": "raj",
     "why": "Relationship with Emily becomes sexual."
    }
+  ],
+  "guest_cast": [
+   "Wil Wheaton as Himself",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Laura Spencer as Emily Sweeney",
+   "Steve Valentine as Kenneth",
+   "Beau Casper Smart as Travis",
+   "Kalika Kauahi as Marta"
   ]
  },
  {
@@ -3111,7 +3243,8 @@
   "sources": [
    "tvmaze",
    "wp-s07",
-   "fandom-episodes"
+   "fandom-episodes",
+   "tbbt-guide"
   ],
   "confidence": "high",
   "main_story": "After Leonard and Penny announce their engagement, a run of changes overwhelms Sheldon: the university refuses his switch to inflationary cosmology, Leonard wants to live with Penny, Amy floats moving in, and the comic book store burns. He leaves town by train despite Leonard finding him at the station.",
@@ -3227,6 +3360,12 @@
     "character": "stuart",
     "why": "Loses store and gains a new home."
    }
+  ],
+  "guest_cast": [
+   "Christine Baranski as Beverly Hofstadter",
+   "Carol Ann Susi as Mrs. Wolowitz",
+   "Kevin Sussman as Stuart Bloom",
+   "Monica Garcia as Maria"
   ]
  }
 ]
