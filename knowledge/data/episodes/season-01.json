@@ -1,0 +1,2213 @@
+[
+ {
+  "id": "S01E01",
+  "season": 1,
+  "episode": 1,
+  "number": 1,
+  "title": "Pilot",
+  "air_date": "2007-09-24",
+  "director": "James Burrows",
+  "writer": "Chuck Lorre & Bill Prady",
+  "us_viewers_millions": "9.52",
+  "production_code": "276023",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Physicists Leonard and Sheldon abandon a visit to a high-IQ sperm bank and come home to find Penny, an aspiring actress, moving in across the hall. Smitten, Leonard has her over for takeout, lets her use their shower, and then agrees to collect her TV from her ex, Kurt. Kurt sends Leonard and Sheldon home without the TV or their pants, and Penny treats the guys to dinner.",
+  "secondary": [
+   "Howard and Raj arrive with a 1974 Stephen Hawking video and meet Penny wrapped in a towel",
+   "Howard makes clumsy passes at Penny while Raj cannot speak in front of her"
+  ],
+  "characters": [
+   "leonard",
+   "sheldon",
+   "penny",
+   "howard",
+   "raj",
+   "kurt",
+   "althea-davis"
+  ],
+  "interactions": [
+   "Leonard and Penny trade awkward greetings on the landing",
+   "Penny sits in Sheldon's spot and gets his full justification for it",
+   "Leonard shows Penny how to work the shower",
+   "Howard sings to Penny in the car"
+  ],
+  "relationships": [
+   "Leonard's crush on Penny starts at first sight",
+   "Sheldon predicts Leonard has no realistic chance",
+   "Penny becomes a friend of the group over the dinner offer",
+   "Penny has just left Kurt after four years living together; he cheated"
+  ],
+  "emotional": [
+   "Penny breaks down crying over Kurt and the guys do not know how to respond",
+   "Leonard is humiliated by Kurt but stays hopeful"
+  ],
+  "decisions": [
+   "Leonard and Sheldon back out of donating: Sheldon argues they cannot guarantee gifted offspring",
+   "Leonard volunteers to retrieve Penny's TV and drags Sheldon along"
+  ],
+  "science": [
+   "Sheldon's opening idea about the double-slit experiment with observed photons",
+   "Whiteboard quantum mechanics, string theory and a Born-Oppenheimer joke",
+   "Wave-particle duality and complementarity used by Leonard as a paradox analogy",
+   "Sheldon on uneven stair height causing falls"
+  ],
+  "pop_culture": [
+   "Klingon Boggle",
+   "A Beautiful Mind",
+   "Lily Allen's 'Smile' on Penny's stereo",
+   "Mac Davis song sung by Howard",
+   "Darth Vader and Luke Skywalker shampoo",
+   "MySpace"
+  ],
+  "running_jokes": [
+   "Sheldon's spot (first explanation)",
+   "Raj unable to talk to women",
+   "Howard as would-be ladies' man",
+   "Sheldon dismissing astrology"
+  ],
+  "objects_locations": [
+   "Apartment 4A and Penny's 4B across the hall",
+   "High-IQ sperm bank",
+   "Kurt's building (entered behind two Girl Scouts)",
+   "Whiteboards",
+   "Sheldon's spot on the couch"
+  ],
+  "continuity": [
+   "Series premiere",
+   "The doorway view of Penny is restaged in S05E13",
+   "S08E05 confirms Penny's move-in date as 24 September 2007",
+   "Sheldon later mentions Howard found Penny's film 'Serial-Apist' online right after this day (wiki note)",
+   "An earlier unaired pilot preceded this one"
+  ],
+  "contradictions": [
+   "Whiteboard shown does not match Sheldon's description of it (wiki goof)",
+   "Leonard's story of a grandmother at Thanksgiving fits poorly with his later-established New Jersey family (wiki note)"
+  ],
+  "consequences": [
+   "Sets up the Leonard-Penny romance arc and Penny's place in the group"
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "From Nebraska; works at the Cheesecake Factory; writing a screenplay about a Nebraska girl who moves to act",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Sagittarius; mostly vegetarian except fish and the occasional steak",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Lived with boyfriend Kurt for four years until he cheated",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Claims a fixed couch spot chosen for temperature, airflow and TV angle",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Claims 212 MySpace friends",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has a twin sister, Missy, described as a Fuddruckers hostess",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "As a child testing stair height he tripped his father, who broke his clavicle",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Previous girlfriend Joyce Kim turned out to be a North Korean spy",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Puts his and Sheldon's combined IQ at 360",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "His grandmother with Alzheimer's undressed at a Thanksgiving",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Impersonates Stephen Hawking; wears alien pins and novelty belt buckles",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Selective mutism: cannot speak in front of women",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Meets Penny"
+   },
+   {
+    "character": "penny",
+    "why": "First appearance and arrival in the building"
+   },
+   {
+    "character": "sheldon",
+    "why": "Series introduction of his spot and habits"
+   }
+  ]
+ },
+ {
+  "id": "S01E02",
+  "season": 1,
+  "episode": 2,
+  "number": 2,
+  "title": "The Big Bran Hypothesis",
+  "air_date": "2007-10-01",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Robert Cohen & Dave Goetsch",
+  "us_viewers_millions": "8.50",
+  "production_code": "3T6601",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "After hauling Penny's flat-pack furniture upstairs, Sheldon is so disturbed by her messy apartment that he sneaks in at night to clean it, and Leonard ends up helping. Penny is furious when she wakes. She calms down after venting to the silent Raj, forgives Leonard when he apologizes, and lets the guys help with her media center, which she finishes herself while they overengineer it.",
+  "secondary": [
+   "Group Thai dinner with Sheldon's lecture on forks in Thailand",
+   "Leonard and Sheldon work out how to get the heavy box up the stairs with the elevator broken"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj"
+  ],
+  "interactions": [
+   "Leonard signs for Penny's furniture",
+   "Sheldon's attempted apology includes praising Leonard as a lover",
+   "Leonard holds up a sarcasm sign for Sheldon",
+   "Penny hugs a startled, silent Raj"
+  ],
+  "relationships": [
+   "Leonard risks his standing with Penny by joining the cleanup",
+   "Penny forgives him with a hug",
+   "Penny takes her spare key back after the break-in"
+  ],
+  "emotional": [
+   "Sheldon cannot sleep knowing about the mess",
+   "Penny feels invaded, then grudgingly admits the place looks better"
+  ],
+  "decisions": [
+   "Sheldon uses Penny's spare key to enter at night",
+   "Leonard joins the cleaning instead of stopping him",
+   "Penny assembles the unit herself"
+  ],
+  "science": [
+   "Inclined plane and sine of 30 degrees to halve lifting force",
+   "Superman catching Lois Lane disputed on physics grounds",
+   "Mandelbrot set"
+  ],
+  "pop_culture": [
+   "Superman movie marathon",
+   "Green Lantern power ring proposed for lifting",
+   "The Secret (book) in Penny's apartment",
+   "IKEA-style pictogram instructions Howard blames for Sweden's lack of a space program",
+   "Xbox dancing"
+  ],
+  "running_jokes": [
+   "Sheldon misses sarcasm (Leonard's sign)",
+   "Sheldon's compulsion for order",
+   "Raj mute around Penny"
+  ],
+  "objects_locations": [
+   "Broken elevator and stairwell",
+   "Penny's spare key",
+   "Leonard's lightsaber, taken to investigate the noise",
+   "Big Bran cereal",
+   "Penny's media center"
+  ],
+  "continuity": [
+   "Elevator already out of order (explained in S03E22 era flashback; wiki cites 'The Staircase Implementation')",
+   "Penny's sister and brother-in-law first mentioned (wiki)",
+   "Shuttle Atlantis model joins the set"
+  ],
+  "contradictions": [
+   "Sheldon's claim about the force and work needed on the stairs ignores power and friction (wiki note)",
+   "Wiki gives 8.58M viewers against 8.50M in the metadata"
+  ],
+  "consequences": [
+   "Penny learns how intrusive Sheldon's compulsions can be"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Cannot tolerate disorder even in a neighbor's home; cleaned it while she slept",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has trouble detecting sarcasm",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he holds a master's degree and two PhDs",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Eats high-fibre Big Bran; allows himself low-fibre cereal when feeling accomplished",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Allergic to bees",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Allergic to peanuts",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Owns more than 2,600 comic books",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Very messy housekeeper; quick temper; snores",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Capable of assembling furniture herself",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First display of compulsive cleaning and sarcasm blindness"
+   },
+   {
+    "character": "penny",
+    "why": "First major clash with Sheldon"
+   }
+  ]
+ },
+ {
+  "id": "S01E03",
+  "season": 1,
+  "episode": 3,
+  "number": 3,
+  "title": "The Fuzzy Boots Corollary",
+  "air_date": "2007-10-08",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre; Teleplay: Bill Prady & Steven Molaro",
+  "us_viewers_millions": "8.35",
+  "production_code": "3T6602",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Seeing Penny kiss a man at her door sends Leonard into a slump. The guys push him to date a colleague, and Leslie Winkle proposes skipping to a kiss, then turns him down for lack of arousal. Sheldon points out that Penny never rejected him, so Leonard asks her to dinner; she assumes it is a group outing, and the evening ends with Leonard concussed and unwilling to call it a date.",
+  "secondary": [
+   "World of Warcraft raid in which Sheldon takes the Sword of Azeroth and sells it on eBay to Howard",
+   "Howard and Raj test whether Sheldon is a robot",
+   "Howard drags the group to salsa class"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "leslie-winkle",
+   "doug"
+  ],
+  "interactions": [
+   "Leonard asks Leslie out in heavy scientific jargon",
+   "Sheldon talks Leonard out of getting a cat",
+   "Leonard invents excuses for the others' absence at dinner"
+  ],
+  "relationships": [
+   "Leslie ends the Leonard experiment after one kiss",
+   "Penny explains Doug was a weekend rebound fling, not a boyfriend",
+   "Penny suspects Leonard meant the dinner as a date"
+  ],
+  "emotional": [
+   "Leonard feels rejected, considers a cat and emo music",
+   "His confidence returns at dinner, then fails him when Penny asks directly"
+  ],
+  "decisions": [
+   "Leonard approaches a coworker",
+   "Leonard keeps the date despite the misunderstanding",
+   "Leonard denies it was a date"
+  ],
+  "science": [
+   "Leslie heats instant noodles with a laser",
+   "Asimov's Three Laws of Robotics",
+   "Leonard's olive physics demonstration"
+  ],
+  "pop_culture": [
+   "World of Warcraft",
+   "eBay",
+   "Jenga",
+   "Leonard sings Augustana's 'Boston'"
+  ],
+  "running_jokes": [
+   "Cats as the answer to loneliness",
+   "Sheldon doubting Leonard can get a girl",
+   "Sheldon as possibly a robot"
+  ],
+  "objects_locations": [
+   "Leslie's lab",
+   "Dance studio",
+   "Restaurant",
+   "Key bowl by the door",
+   "Sword of Azeroth (fictional in-game item)"
+  ],
+  "continuity": [
+   "Leslie Winkle's first appearance",
+   "Sheldon later buys 25 cats after splitting from Amy, mirroring the advice he gives here (wiki)",
+   "Sheldon's robot possibility resurfaces in later joking"
+  ],
+  "contradictions": [
+   "Howard quotes only two of the three robotics laws (wiki note)"
+  ],
+  "consequences": [
+   "Leonard's first attempt at dating Penny, unacknowledged"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Middle name Leakey, after the anthropologist",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Considered names for a would-be cat, including Sergeant Fuzzyboots",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Sweats heavily before a date and changes shirts hours early",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Gets over breakups with casual weekend flings",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Betrays his friends in a game to sell loot for money",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Refers to having asthma (rarely repeated)",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Hints he has slept with a much older dance instructor",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "First dinner with Penny and first kiss with Leslie"
+   }
+  ]
+ },
+ {
+  "id": "S01E04",
+  "season": 1,
+  "episode": 4,
+  "number": 4,
+  "title": "The Luminous Fish Effect",
+  "air_date": "2007-10-15",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: David Litt & Lee Aronsohn",
+  "us_viewers_millions": "7.94",
+  "production_code": "3T6603",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon insults Dr. Eric Gablehauser, the new physics department head, and is fired. Refusing to apologize, he drifts through odd projects: egg experiments, glow-in-the-dark fish nightlights and weaving on a loom. Leonard calls Sheldon's mother, Mary, who makes him apologize; he is reinstated after she charms Gablehauser.",
+  "secondary": [
+   "Sheldon tags along grocery shopping and exasperates Penny with lectures"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "mary-cooper",
+   "eric-gablehauser"
+  ],
+  "interactions": [
+   "Sheldon lectures Penny on following distance, tomatoes, vitamins and tampons",
+   "Mary advises letting Sheldon come to you",
+   "Mary flirts with Gablehauser"
+  ],
+  "relationships": [
+   "Mary is the one person who can order Sheldon to behave",
+   "Mutual attraction between Mary and Gablehauser",
+   "The friends meet Mary for the first time"
+  ],
+  "emotional": [
+   "Sheldon hides in his room when pushed",
+   "Sheldon asks whether Gablehauser will be his new dad"
+  ],
+  "decisions": [
+   "Sheldon refuses to apologize",
+   "Leonard brings in Mary",
+   "Sheldon apologizes under her orders"
+  ],
+  "science": [
+   "Bioluminescent fish as nightlights",
+   "Sheldon on bacterial growth rates",
+   "Egg experiments"
+  ],
+  "pop_culture": [
+   "Death ray talk",
+   "Serapes and ponchos from the loom"
+  ],
+  "running_jokes": [
+   "Sheldon's obsessive side projects",
+   "Penny's check-engine light (first mention)",
+   "Mary's faith against Sheldon's science"
+  ],
+  "objects_locations": [
+   "Caltech (first appearance)",
+   "Sheldon's bedroom (first seen)",
+   "Loom",
+   "Luminous fish tank",
+   "Supermarket",
+   "Penny's car"
+  ],
+  "continuity": [
+   "Sheldon's loom work recalled in S04E17 (matching serapes; Raj still wears his)",
+   "First mention that Sheldon has a brother",
+   "Sheldon's father is established as dead",
+   "Mary recalls a similar apology from Sheldon's childhood"
+  ],
+  "contradictions": [
+   "Mary mentions a family dog, odd against Sheldon's later dog fear (wiki note)",
+   "Sheldon's car-weight arithmetic is wrong (wiki note)",
+   "Fan wiki dates this Oct 22, conflicting with Oct 15 metadata (wiki swaps it with S01E05)"
+  ],
+  "consequences": [
+   "Sheldon regains his job",
+   "Mary becomes the recurring lever for managing Sheldon"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Born in a K-mart, according to Mary",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Went from fifth grade straight to college, around age 11",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Comes out of a sulk for his mother's peach cobbler",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Father is deceased; also has a brother",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "mary-cooper",
+    "fact": "Devout Christian, warm and down-to-earth Texan mother",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Treats being fired as his first day off in decades",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "penny",
+    "fact": "Drives a car with a lit check-engine light",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Fired and rehired; mother introduced"
+   },
+   {
+    "character": "mary-cooper",
+    "why": "First appearance"
+   }
+  ]
+ },
+ {
+  "id": "S01E05",
+  "season": 1,
+  "episode": 5,
+  "number": 5,
+  "title": "The Hamburger Postulate",
+  "air_date": "2007-10-22",
+  "director": "Andrew D. Weyman",
+  "writer": "Story: Jennifer Glickman & Hart Hanson; Teleplay: Dave Goetsch & Steven Molaro",
+  "us_viewers_millions": "8.81",
+  "production_code": "3T6604",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Leslie recruits Leonard to play cello in the physics department string quartet and, after a rehearsal at the apartment, seduces him. Leonard decides to pursue a real relationship with her over an imagined one with Penny, but Leslie says she only needed a one-night release and is set until the new year. Penny reassures him that someone right for him exists.",
+  "secondary": [
+   "Sheldon, baffled by the tie on the doorknob, summons Penny for an explanation",
+   "Leslie corrects the equations on Sheldon's whiteboard",
+   "Sheldon adopts the Cheesecake Factory burger for Tuesdays"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "leslie-winkle"
+  ],
+  "interactions": [
+   "Penny, as waitress, threatens to send away the arguing table",
+   "Penny decodes the tie for Sheldon",
+   "Sheldon phones Leonard to say the tie message arrived",
+   "Howard says a 'little bird' told him about the night"
+  ],
+  "relationships": [
+   "Leonard and Leslie have a one-night stand",
+   "Leonard cares what Penny thinks of it",
+   "Penny walks away from him with a hidden smile"
+  ],
+  "emotional": [
+   "Leonard is let down when Leslie wants no attachment",
+   "Sheldon is outraged that someone altered his work even though it solved the problem"
+  ],
+  "decisions": [
+   "Leonard joins the quartet",
+   "Leonard chooses to try for Leslie",
+   "Sheldon decides to eat at the Cheesecake Factory every Tuesday"
+  ],
+  "science": [
+   "Irradiated colleague makes quartet members uneasy",
+   "Semiotics",
+   "Pupil dilation as a sign of attraction",
+   "Leslie fixes Sheldon's equation"
+  ],
+  "pop_culture": [
+   "Battle re-enactment with nerdy alterations",
+   "Orcs, magic and Superman's weakness",
+   "Big Boy burgers",
+   "Jenga, Latin music"
+  ],
+  "running_jokes": [
+   "Leslie versus Sheldon",
+   "Tie on the doorknob",
+   "Sheldon's food rituals"
+  ],
+  "objects_locations": [
+   "Cheesecake Factory (first on screen)",
+   "Leonard's cello",
+   "Whiteboard",
+   "Tie on the bedroom door"
+  ],
+  "continuity": [
+   "Leonard's failed ask-out from S01E03 is brought up by Sheldon",
+   "Sheldon's Tuesday burger habit starts here",
+   "Age-11 college start repeated (wiki)"
+  ],
+  "contradictions": [
+   "Leslie's pupil remark about heroin is medically backwards (wiki note)",
+   "Fan wiki dates this Oct 15, which the metadata gives to S01E04"
+  ],
+  "consequences": [
+   "Leslie established as a casual partner for Leonard",
+   "The group starts frequenting Penny's restaurant"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Plays the cello",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Previous favourite burger was the Big Boy; picks the Cheesecake Factory burger for Tuesdays",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Does not understand the tie-on-doorknob signal",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Says she is usually on the other side of the doorknob tie",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "First on-screen hookup, with Leslie"
+   }
+  ]
+ },
+ {
+  "id": "S01E06",
+  "season": 1,
+  "episode": 6,
+  "number": 6,
+  "title": "The Middle-earth Paradigm",
+  "air_date": "2007-10-29",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Dave Goetsch; Teleplay: David Litt & Robert Cohen",
+  "us_viewers_millions": "8.41",
+  "production_code": "3T6605",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "The guys accept Penny's Halloween party invitation because of the costumes, then flounder socially. Kurt arrives and manhandles Leonard, who leaves. A drunk, upset Penny follows him, and they kiss; Leonard stops it going further because she has been drinking, then crows at a watching Kurt after a second kiss.",
+  "secondary": [
+   "All four first dress as the Flash and have to change",
+   "Raj ends up in bed with Cheryl, who takes his silence for good listening",
+   "Howard hits on women as Robin Hood"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "kurt",
+   "cheryl"
+  ],
+  "interactions": [
+   "Sheldon acts as Leonard's wingman",
+   "Leonard taunts Kurt and is lifted off the floor",
+   "Penny defends Leonard to Kurt as her little buddy"
+  ],
+  "relationships": [
+   "First Leonard-Penny kiss",
+   "Leonard refuses to take advantage of her",
+   "Raj and Cheryl hook up"
+  ],
+  "emotional": [
+   "Penny wonders what is wrong with her for inviting Kurt back",
+   "Leonard calls her perfect",
+   "Leonard feels out of place in her social circle"
+  ],
+  "decisions": [
+   "Leonard confronts Kurt",
+   "Leonard turns down going further",
+   "Penny let Kurt come because he apologized"
+  ],
+  "science": [
+   "Sheldon dresses as the Doppler effect; nobody gets it"
+  ],
+  "pop_culture": [
+   "The Flash",
+   "Frodo and The Lord of the Rings",
+   "Thor",
+   "Robin Hood mistaken for Peter Pan",
+   "Paintball"
+  ],
+  "running_jokes": [
+   "Sheldon's unrecognised nerd costume",
+   "Everyone wanting the same superhero",
+   "Raj's silence"
+  ],
+  "objects_locations": [
+   "Penny's Halloween party in 4B",
+   "Paintball",
+   "Howard's quiver with condoms"
+  ],
+  "continuity": [
+   "The Leonard-Penny 'first kiss' is later discounted in favour of S01E16 (wiki cites a later episode)",
+   "Cheryl reportedly reappears at the Cheesecake Factory",
+   "Flash costume seen again in Leonard's closet in S01E09",
+   "Amy wears Raggedy Ann, a guest costume here, in a later episode"
+  ],
+  "consequences": [
+   "First real romantic step between Leonard and Penny"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Middle name Leakey because his father once worked with Louis Leakey",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Calls dibs on a Frodo costume as backup to the Flash",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Costume choice: the Doppler effect",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Dresses as Robin Hood; carries condoms in the quiver",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "raj",
+    "fact": "Dresses as Thor; first on-screen sexual encounter",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Dresses as a cat for Halloween",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "First kiss with Penny"
+   },
+   {
+    "character": "penny",
+    "why": "First kiss with Leonard"
+   },
+   {
+    "character": "raj",
+    "why": "Sleeps with Cheryl without saying a word"
+   }
+  ]
+ },
+ {
+  "id": "S01E07",
+  "season": 1,
+  "episode": 7,
+  "number": 7,
+  "title": "The Dumpling Paradox",
+  "air_date": "2007-11-05",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Lee Aronsohn & Jennifer Glickman",
+  "us_viewers_millions": "9.37",
+  "production_code": "3T6606",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Christy, Penny's promiscuous not-quite-relative from Nebraska, arrives to stay and Howard promptly beds her, then moves her into his mother's house. Without him the group cannot function, so the others go to retrieve him and find Christy fighting with Mrs. Wolowitz. She leaves, and Howard returns to game night.",
+  "secondary": [
+   "Penny, locked out by the lovers, sleeps on the guys' couch and fills in at Halo, where she is a natural",
+   "Howard demonstrates flawed phone voice recognition"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "christy-vanderbel",
+   "chen"
+  ],
+  "interactions": [
+   "Sheldon improvises couch-sleeping instructions for Penny",
+   "Penny interrupts Sheldon's Saturday Doctor Who",
+   "Penny and three friends tease the oblivious gamers"
+  ],
+  "relationships": [
+   "Howard and Christy's brief fling ends after a fight with his mother",
+   "Penny warns Howard the affection lasts only while he pays",
+   "The four-man group proves interdependent"
+  ],
+  "emotional": [
+   "Sheldon is distraught at an odd number for Halo",
+   "The guys fear the group is breaking up"
+  ],
+  "decisions": [
+   "Howard invites Christy to move in",
+   "Penny chooses dancing over another game night",
+   "Sheldon, Leonard and Raj march to Howard's house"
+  ],
+  "science": [
+   "Reductio ad absurdum discussed (incorrectly, per wiki)"
+  ],
+  "pop_culture": [
+   "Halo 3",
+   "Doctor Who",
+   "Voice-command phone"
+  ],
+  "running_jokes": [
+   "Howard living with his shouting, unseen mother (first heard)",
+   "Raj forgotten in the dark kitchen",
+   "Fixed weekly schedule (Halo Night)"
+  ],
+  "objects_locations": [
+   "Szechuan Palace (four dumplings)",
+   "Howard's mother's house",
+   "Penny's robe, loofah and stuffed bears, fouled by the lovers",
+   "Master Chief helmet"
+  ],
+  "continuity": [
+   "Mrs. Wolowitz's first (voice-only) appearance",
+   "Dumpling order returns as a sore point in S02E19",
+   "Last-but-one episode before the 2007-08 writers' strike"
+  ],
+  "contradictions": [
+   "Penny gives up her robe but wears one later (wiki goof)",
+   "Halo Night is called Wednesday though the morning after Christy arrives is a Saturday (wiki goof)",
+   "Raj speaks with Penny present, before alcohol is discovered in S01E08 (wiki goof)"
+  ],
+  "consequences": [
+   "Penny established as a skilled gamer"
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Has a brother, who slept with Christy while she was engaged to Penny's cousin",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Natural talent at Halo on a first go",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Lives with his mother",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Watches Doctor Who every Saturday morning",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Detests one-on-one Halo; insists on even teams",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he would ask Leonard to move out if he could afford the rent",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Standard Chinese order is built around four dumplings for four people",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "howard",
+    "why": "First fling to disrupt the group"
+   }
+  ]
+ },
+ {
+  "id": "S01E08",
+  "season": 1,
+  "episode": 8,
+  "number": 8,
+  "title": "The Grasshopper Experiment",
+  "air_date": "2007-11-12",
+  "director": "Ted Wass",
+  "writer": "Story: Dave Goetsch & Steven Molaro; Teleplay: Lee Aronsohn & Robert Cohen",
+  "us_viewers_millions": "9.32",
+  "production_code": "3T6607",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Raj's parents arrange a date for him with Lalita Gupta, a childhood acquaintance now studying dentistry, though he cannot speak to women. While Penny practises bartending, a Grasshopper reveals that alcohol lets him talk. On the date he turns into an obnoxious drunk, and Lalita, charmed by Sheldon, leaves to eat with Sheldon instead.",
+  "secondary": [
+   "Howard phones Lalita posing as Raj with a put-on accent",
+   "Penny secretly spikes Sheldon's virgin drink and he ends up singing"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "v-m-koothrappali",
+   "mrs-koothrappali",
+   "lalita-gupta"
+  ],
+  "interactions": [
+   "Dr. and Mrs. Koothrappali quiz Raj by webcam",
+   "Sheldon likens Lalita to Princess Panchali from a childhood folktale",
+   "Sheldon tells Raj's parents their son was drunk on the date"
+  ],
+  "relationships": [
+   "Lalita never meant to marry Raj and only came to placate her parents",
+   "Raj sees Sheldon as stealing the date; Sheldon had no romantic interest",
+   "Raj speaks to Penny for the first time"
+  ],
+  "emotional": [
+   "Raj is angry at parental meddling",
+   "Raj swings from delight to humiliation"
+  ],
+  "decisions": [
+   "Howard sets up the date against Raj's wishes",
+   "The group holds the date at Penny's restaurant to monitor him",
+   "Penny runs her own 'experiment' on Sheldon"
+  ],
+  "science": [
+   "Alcohol as disinhibitor of selective mutism, treated as an experiment"
+  ],
+  "pop_culture": [
+   "Fiddler on the Roof ('To Life')",
+   "'The Monkey and the Princess' folktale",
+   "Disneyland Snow White"
+  ],
+  "running_jokes": [
+   "Raj talks only with alcohol (begins)",
+   "Virgin Cuba libre for Sheldon",
+   "Howard cut off from crude drink orders"
+  ],
+  "objects_locations": [
+   "Webcam",
+   "Penny's apartment bar practice",
+   "Cheesecake Factory bar",
+   "Grasshopper cocktail"
+  ],
+  "continuity": [
+   "First appearance of Raj's parents",
+   "Grasshopper becomes Raj's signature drink (e.g. S02E04, S04E22, S05E20)",
+   "Amy later plays Snow White at Disneyland (S06E18 per wiki)",
+   "Last episode aired before the writers' strike"
+  ],
+  "contradictions": [
+   "Leonard speaks of Sheldon's 'parents' although Sheldon's father is dead (wiki note)"
+  ],
+  "consequences": [
+   "Alcohol becomes Raj's workaround for talking to women"
+  ],
+  "character_info": [
+   {
+    "character": "raj",
+    "fact": "Can speak to women after drinking alcohol",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Turns arrogant and obnoxious when drunk",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "raj",
+    "fact": "Parents, Dr. V.M. and Mrs. Koothrappali, try to arrange his marriage from India",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "His mother read him 'The Monkey and the Princess' when he was sick",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Orders rum and Coke without rum; first time drunk when Penny adds it",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Says he already has a dentist, so sees no reason to see Lalita again",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "raj",
+    "why": "Discovers alcohol lets him speak to women"
+   },
+   {
+    "character": "penny",
+    "why": "Starts bartending shifts"
+   }
+  ]
+ },
+ {
+  "id": "S01E09",
+  "season": 1,
+  "episode": 9,
+  "number": 9,
+  "title": "The Cooper-Hofstadter Polarization",
+  "air_date": "2008-03-17",
+  "director": "Joel Murray",
+  "writer": "Story: Bill Prady & Stephen Engel; Teleplay: Chuck Lorre & Lee Aronsohn & Dave Goetsch",
+  "us_viewers_millions": "8.93",
+  "production_code": "3T6608",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard finds, in the trash, an invitation to present his and Sheldon's joint supersolids research. Sheldon refuses to present and forbids Leonard to, so Leonard goes alone. Sheldon shows up to mock him, tries to explode Leonard's head with his mind, and the two scuffle; Howard posts the video online.",
+  "secondary": [
+   "The guys drive remote-control cars and switch lights over the internet, annoying Penny",
+   "Penny helps Leonard choose an outfit and tries to mediate",
+   "Howard posts a photo of a sleeping Penny as his girlfriend"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "chinese-sheldon",
+   "chinese-leonard"
+  ],
+  "interactions": [
+   "Penny finds Leonard's closet full of clothes from middle school",
+   "Penny's mediation on the stairs makes things worse",
+   "Penny mimics Sheldon's head-exploding gesture at Howard",
+   "Sheldon apologizes for the attempted head explosion"
+  ],
+  "relationships": [
+   "First serious rift between the roommates",
+   "Sheldon treats the joint work as mainly his own idea",
+   "Howard fakes a relationship with Penny online"
+  ],
+  "emotional": [
+   "Leonard resents being subordinated",
+   "Sheldon declares Leonard should never speak to him again"
+  ],
+  "decisions": [
+   "Sheldon bins the invitation without asking",
+   "Leonard presents alone"
+  ],
+  "science": [
+   "Paradoxical moment-of-inertia changes from putative supersolids",
+   "Bose-Einstein condensate conference",
+   "Spherical-chicken physics joke",
+   "Occam's razor",
+   "X-10 home automation"
+  ],
+  "pop_culture": [
+   "Scanners",
+   "Battlestar Galactica flight suit",
+   "YouTube and Facebook"
+  ],
+  "running_jokes": [
+   "Credit disputes between Sheldon and Leonard",
+   "Humiliating online videos",
+   "Howard's creepiness"
+  ],
+  "objects_locations": [
+   "Pasadena Marriott conference",
+   "Mailboxes",
+   "Leonard's closet with Bottle City of Kandor replica and Flash costume",
+   "Remote-control camera cars"
+  ],
+  "continuity": [
+   "First episode after the writers' strike (aired March 2008)",
+   "Flash costume from S01E06 seen in closet",
+   "Embarrassing viral videos recur (S03E18, S05E22, S06E02)"
+  ],
+  "contradictions": [
+   "Conference topic is condensed matter though Leonard calls it particle physics (wiki note)",
+   "The YouTube video differs from the fight as staged (wiki note)"
+  ],
+  "consequences": [
+   "Fight goes online and is watched in China"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Has not grown since eighth grade and still owns clothes from then",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Owns a Battlestar Galactica flight suit he will not use as a mere Halloween costume",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Got his doctorate at 24; Sheldon at 16",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Dislikes presenting research to people he considers unworthy",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Secretly let Leonard think author order was alphabetical",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "howard",
+    "fact": "Posts others' embarrassing footage and photos online without permission",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Defies Sheldon over their research"
+   },
+   {
+    "character": "sheldon",
+    "why": "Physical fight with Leonard"
+   }
+  ]
+ },
+ {
+  "id": "S01E10",
+  "season": 1,
+  "episode": 10,
+  "number": 10,
+  "title": "The Loobenfeld Decay",
+  "air_date": "2008-03-24",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Bill Prady & Lee Aronsohn",
+  "us_viewers_millions": "8.53",
+  "production_code": "3T6609",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny lands the part of Mimi in Rent but sings badly, so Leonard invents a symposium to skip the show. Sheldon finds the lie too flimsy and replaces it with an intervention for a fictional drug-addicted cousin, Leo, then hires research assistant Toby Loobenfeld to play him. Leonard still has to watch a recording, and Penny warms to 'Leo'.",
+  "secondary": [
+   "To keep up the story, the four take a road trip to Long Beach and tour the Queen Mary"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "toby-loobenfeld"
+  ],
+  "interactions": [
+   "Sheldon wakes Leonard to report holes in the lie",
+   "Howard is briefly hurt at being left off the symposium",
+   "Sheldon and 'Leo' argue over characterisation"
+  ],
+  "relationships": [
+   "Leonard lies to spare Penny's feelings",
+   "Penny flirts with the fake cousin, to Leonard's dismay"
+  ],
+  "emotional": [
+   "Sheldon is unsettled by how easily Leonard lies and calls it sociopathic",
+   "Leonard is irritated and jealous"
+  ],
+  "decisions": [
+   "Sheldon tells Penny the first lie was false and substitutes his own",
+   "Sheldon builds an online footprint for Leo"
+  ],
+  "science": [
+   "Molecular positronium symposium (invented excuse)",
+   "Sociopathy"
+  ],
+  "pop_culture": [
+   "Rent",
+   "Terminator: The Sarah Connor Chronicles (why Skynet would build a teenage girl robot)",
+   "Facebook, eHarmony, a blog",
+   "RMS Queen Mary"
+  ],
+  "running_jokes": [
+   "Sheldon cannot lie casually, only elaborately",
+   "Door knock with name repeated (four knocks here)"
+  ],
+  "objects_locations": [
+   "Lobby trash can where takeout is hidden",
+   "Queen Mary, Long Beach",
+   "Penny's performance recording"
+  ],
+  "continuity": [
+   "Early form of Sheldon's repeated knock",
+   "Summer Glau, referenced via her Terminator role, later guest stars (S02E17)"
+  ],
+  "contradictions": [
+   "Germophobe Sheldon retrieves food from the trash (wiki note)"
+  ],
+  "consequences": [
+   "Leonard watches the performance after all"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Cannot drive, so relies on Leonard",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "When he lies, he over-engineers every detail",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Dislikes wasting food, even after binning it",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Lies readily to protect someone's feelings",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Performed Mimi in Rent; sings off key",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First elaborate Sheldon lie"
+   }
+  ]
+ },
+ {
+  "id": "S01E11",
+  "season": 1,
+  "episode": 11,
+  "number": 11,
+  "title": "The Pancake Batter Anomaly",
+  "air_date": "2008-03-31",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Lee Aronsohn; Teleplay: Bill Prady & Stephen Engel",
+  "us_viewers_millions": "8.44",
+  "production_code": "3T6610",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny mentions her Nebraska relatives were sick, and Sheldon soon falls ill and becomes unbearably needy. Leonard, Howard and Raj flee to a Planet of the Apes marathon, leaving Penny stuck nursing him. When Leonard's glasses break he sneaks home for spares, guided by remote camera, gets caught and abandoned with the patient, and knocks himself into a pillar.",
+  "secondary": [
+   "Sheldon takes himself to the Cheesecake Factory for soup",
+   "Howard and Raj run Leonard's 'mission' with camera, headset and motion detector"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "cheryl"
+  ],
+  "interactions": [
+   "Sheldon asks for throat swabs and a urine measuring cup",
+   "Penny rubs chest ointment on him and sings Soft Kitty",
+   "Leonard lies to Penny by phone about a radiation suit and fakes a meltdown"
+  ],
+  "relationships": [
+   "First extended Sheldon-Penny caretaking bond",
+   "Penny calls Leonard a rat bastard for lying",
+   "Friends protect themselves first"
+  ],
+  "emotional": [
+   "Sheldon is childlike and frightened when ill",
+   "Leonard feels guilty but stays away"
+  ],
+  "decisions": [
+   "Leonard claims to be at work",
+   "Penny takes Sheldon home and stays",
+   "Leonard declines laser eye surgery and goes back for glasses"
+  ],
+  "science": [
+   "Lime gelatin used as makeshift petri dishes",
+   "States of matter joke",
+   "Endoscope/camera remote guidance"
+  ],
+  "pop_culture": [
+   "Planet of the Apes five-film marathon and ape masks",
+   "Tri-dimensional chess"
+  ],
+  "running_jokes": [
+   "Sheldon when sick (code 'milky green')",
+   "Soft Kitty (first)",
+   "Mrs. Wolowitz refusing guests",
+   "Leonard's injuries"
+  ],
+  "objects_locations": [
+   "Measuring cup used for both urine and pancake batter",
+   "Vicks VapoRub",
+   "Spare glasses",
+   "Movie theatre",
+   "Pasadena City Hall in the window view"
+  ],
+  "continuity": [
+   "Soft Kitty debuts and recurs throughout the series",
+   "Howard recalls an ear infection of 2006",
+   "'Rat bastard' returns in S03E23",
+   "Germany trip details revised in S06E22 (wiki)"
+  ],
+  "contradictions": [
+   "Father is alive during Sheldon's Germany trip at 15, but later episodes say he died when Sheldon was 14 (S07E09, S07E22)",
+   "Aluminium (mobile-type) home conflicts with Young Sheldon (wiki note)",
+   "Sheldon's lack of German here versus later study (wiki note)",
+   "Wikipedia says Leonard breaks his glasses; wiki says Howard does"
+  ],
+  "consequences": [
+   "Penny learns the Soft Kitty ritual"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "IQ of 187",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "His mother sang Soft Kitty and rubbed on chest ointment when he was ill",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Visiting professor at a Heidelberg institute at 15; a maid gave him an enema after a language mix-up",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Sick-day food: split pea soup with hot dog slices and croutons, as his mother made",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Fears organ harvesters if he passes out on the bus",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Measures urine output when ill",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Nearly blind without glasses; refuses LASIK",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Soft Kitty and sick-day behaviour introduced"
+   },
+   {
+    "character": "penny",
+    "why": "First time caring for Sheldon"
+   }
+  ]
+ },
+ {
+  "id": "S01E12",
+  "season": 1,
+  "episode": 12,
+  "number": 12,
+  "title": "The Jerusalem Duality",
+  "air_date": "2008-04-14",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Jennifer Glickman & Stephen Engel; Teleplay: Dave Goetsch & Steven Molaro",
+  "us_viewers_millions": "7.63",
+  "production_code": "3T6611",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Fifteen-year-old prodigy Dennis Kim arrives and outshines Sheldon, who gives up string theory and meddles unbearably in his friends' work, then pursues a Nobel Peace Prize with a plan to copy Jerusalem in the Mexican desert. The guys engineer a distraction with girls; Dennis leaves with one, and Sheldon happily resumes his research.",
+  "secondary": [
+   "Sheldon critiques Leonard's cosmic-ray experiment, Howard's shuttle structure and Raj's work until each throws him out",
+   "The boys ask Penny where to find a teenage girl for Dennis and get the door slammed"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "eric-gablehauser",
+   "dennis-kim",
+   "professor-goldfarb",
+   "emma"
+  ],
+  "interactions": [
+   "Dennis calls Sheldon's approach a dead end",
+   "Sheldon calls Howard's payload support a shelf",
+   "Friends tell Sheldon to go away in turn"
+  ],
+  "relationships": [
+   "Sheldon sees a teenager as a rival",
+   "The friends act together to remove the threat",
+   "Dennis pairs off with Emma"
+  ],
+  "emotional": [
+   "Sheldon despairs that someone smarter has arrived",
+   "Raj feels guilty seeing Dennis ruined; Sheldon does not"
+  ],
+  "decisions": [
+   "Sheldon abandons physics for peace-making",
+   "The guys set up a daughters' event to distract Dennis"
+  ],
+  "science": [
+   "Teleportation and whether the original self survives",
+   "String theory, false vacuum, loop corrections",
+   "Soft component of cosmic radiation at sea level",
+   "Helium versus argon lasers",
+   "Titanium versus carbon nanotubes",
+   "Cold fusion"
+  ],
+  "pop_culture": [
+   "Star Wars 'disturbance in the force'",
+   "Mozart and Salieri",
+   "The Matrix",
+   "Field of Dreams-style 'build it'",
+   "Hava Nagila",
+   "Model rockets"
+  ],
+  "running_jokes": [
+   "Sheldon's contempt for engineering",
+   "Sheldon's Texas farm aphorisms",
+   "'Go away'",
+   "Sheldon against guessing"
+  ],
+  "objects_locations": [
+   "Sheldon's office and the Caltech cafeteria (first seen)",
+   "Stevenson Award",
+   "Howard's lab",
+   "Vending machine",
+   "Park"
+  ],
+  "continuity": [
+   "Sheldon's string theory dead end foreshadows S07E20-era abandonment of the field (wiki cites 'The Relationship Diremption')",
+   "Howard's shuttle hardware work anticipates his flight in S05"
+  ],
+  "contradictions": [
+   "Sheldon's readiness to share credit clashes with S01E09 (wiki note)"
+  ],
+  "consequences": [
+   "Dennis Kim derailed",
+   "Sheldon returns to his research"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Started graduate school at 14",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Youngest Stevenson Award winner, at 14 and a half, until Dennis",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Refuses to be teleported if it means the original is destroyed",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Holds a master's in engineering; builds payload hardware for the space shuttle",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Has had a lab for about three years; his mother leaves him affectionate notes",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Designing an experiment on cosmic radiation at sea level",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "First serious crisis of intellectual confidence"
+   }
+  ]
+ },
+ {
+  "id": "S01E13",
+  "season": 1,
+  "episode": 13,
+  "number": 13,
+  "title": "The Bat Jar Conjecture",
+  "air_date": "2008-04-21",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Stephen Engel & Jennifer Glickman; Teleplay: Bill Prady & Robert Cohen",
+  "us_viewers_millions": "7.39",
+  "production_code": "3T6612",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "The guys enter the university Physics Bowl, but Sheldon's domineering gets him kicked off, softened by a Batman cookie jar. Sheldon fields a rival team of near-random staff while the others recruit Leslie. On the last question only Sheldon's janitor, a former Soviet physicist, knows the answer; Sheldon rejects it and loses.",
+  "secondary": [
+   "Penny's spill makes her laptop's A key stick",
+   "Penny sleeps through the contest, then stumps both men with a pop-culture quiz"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "leslie-winkle",
+   "eric-gablehauser",
+   "dmitri"
+  ],
+  "interactions": [
+   "Sheldon answers every practice question himself and orders Star Trek uniforms",
+   "Leslie joins only on hearing the opponent is Sheldon",
+   "Leonard offers Sheldon the choice to win as a team"
+  ],
+  "relationships": [
+   "Friends expel Sheldon",
+   "Leslie and Sheldon's feud deepens over gender and research slights"
+  ],
+  "emotional": [
+   "Sheldon is devastated and isolates in the cafeteria",
+   "His pride outweighs winning"
+  ],
+  "decisions": [
+   "Sheldon agrees to compete after Leonard quotes Spock",
+   "The team removes him",
+   "Sheldon forbids teammates to answer and refuses the correct one"
+  ],
+  "science": [
+   "Physics Bowl problems; final answer minus eight pi alpha",
+   "Heavy Quark Physics",
+   "Human-alien reproduction speculation"
+  ],
+  "pop_culture": [
+   "New Star Trek film and Spock's birth",
+   "Wrath of Khan 'needs of the many'",
+   "Batman",
+   "Queen's 'We Are the Champions'",
+   "The Brady Bunch",
+   "Raj floats the Blossom and Wonder Years actresses as fourth member"
+  ],
+  "running_jokes": [
+   "Team-name acronyms PMS and AA",
+   "Leslie versus 'dumbass'-style rivalry with Sheldon",
+   "Trek is the only pop culture they know"
+  ],
+  "objects_locations": [
+   "Batman cookie jar",
+   "Cafeteria",
+   "Physics Bowl stage",
+   "Penny's laptop"
+  ],
+  "continuity": [
+   "Batman cookie jar appears often later",
+   "Mayim Bialik (Blossom) is floated long before she joins as Amy",
+   "Abby in S03 is played by Danica McKellar"
+  ],
+  "contradictions": [
+   "Trophy awarded though the match is called preliminary (wiki note)"
+  ],
+  "consequences": [
+   "PMS (Perpetual Motion Squad) wins"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Considers quiz competitions beneath him until invoked by Spock's maxim",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Gives himself the captain's gold Trek uniform",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Has a wrist problem he calls an old Nintendo injury",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Speaks poor Spanish",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Cannot answer basic pop-culture questions outside Star Trek",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leslie-winkle",
+    "fact": "Holds a grudge over Sheldon's attacks on her research and sex",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "sheldon",
+    "why": "Thrown off the team; gets the Batman cookie jar"
+   },
+   {
+    "character": "leslie-winkle",
+    "why": "Beats Sheldon with the guys"
+   }
+  ]
+ },
+ {
+  "id": "S01E14",
+  "season": 1,
+  "episode": 14,
+  "number": 14,
+  "title": "The Nerdvana Annihilation",
+  "air_date": "2008-04-28",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady; Teleplay: Stephen Engel & Steven Molaro",
+  "us_viewers_millions": "8.07",
+  "production_code": "3T6613",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Leonard wins an $800 auction for what he thinks is a miniature of the 1960 Time Machine prop; it is full size. Hauling it up blocks the stairs, Penny loses a shift and berates their childish toys, and Leonard moves to sell his collection. Sheldon points out her own cute collectibles, she apologizes, and Leonard reconsiders.",
+  "secondary": [
+   "Sheldon has nested nightmares of Morlocks and wants the machine gone",
+   "The others squabble over Leonard's collection"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "mike-season-1"
+  ],
+  "interactions": [
+   "Sheldon sends Penny over the roof to the next building",
+   "Leonard threatens to open a mint Geordi La Forge figure",
+   "Sheldon defends Leonard by attacking Penny's stuffed toys"
+  ],
+  "relationships": [
+   "Leonard gauges himself by Penny's opinion",
+   "Penny affirms what he loves is part of him",
+   "Her new boyfriend Mike dashes Leonard's hopes"
+  ],
+  "emotional": [
+   "Leonard feels he will never get a girl like Penny",
+   "Penny regrets her outburst",
+   "Sheldon is terrified by his dream"
+  ],
+  "decisions": [
+   "The four split the $800 at $200 each",
+   "Leonard decides to sell to Larry at the comic store, then takes everything back"
+  ],
+  "science": [
+   "Time travel planning; cloaking device to avoid crowding Alexander Graham Bell's lab",
+   "Cost per pound of the machine"
+  ],
+  "pop_culture": [
+   "The Time Machine (1960), Eloi and Morlocks",
+   "Auction sniping",
+   "Star Trek action figure",
+   "Golden-Age Flash figure",
+   "Care Bears, My Little Pony, Beanie Babies, Hello Kitty"
+  ],
+  "running_jokes": [
+   "Sheldon's sandwich layering rules",
+   "Broken elevator",
+   "'Pants must be worn' rule aimed at Howard"
+  ],
+  "objects_locations": [
+   "Full-size time machine prop",
+   "Stairwell and roof",
+   "Comic book store (Larry) mentioned"
+  ],
+  "continuity": [
+   "Penny's stuffed bears from S01E07 echoed",
+   "Larry at the comic store predates Stuart",
+   "The machine's fate is never stated"
+  ],
+  "contradictions": [
+   "Elevator said to be broken two years, but S03 flashback makes it longer (wiki goof)"
+  ],
+  "consequences": [
+   "Leonard keeps his collection"
+  ],
+  "character_info": [
+   {
+    "character": "penny",
+    "fact": "Collects stuffed animals, Beanie Babies, My Little Ponies, Care Bears; wears Hello Kitty shorts",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Insists cheese sit against the bread as a moisture barrier in sandwiches",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Co-owns a full-size Time Machine prop (with the other three)",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Daydreams of rescuing Penny like a superhero",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "Nearly gives up collecting to impress Penny"
+   }
+  ]
+ },
+ {
+  "id": "S01E15",
+  "season": 1,
+  "episode": 15,
+  "number": 15,
+  "title": "The Pork Chop Indeterminacy",
+  "air_date": "2008-05-05",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre; Teleplay: Lee Aronsohn & Bill Prady",
+  "us_viewers_millions": "7.38",
+  "production_code": "3T6614",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Sheldon's attractive twin, Missy, visits to get his signature on papers from their late father's estate. Leonard, Howard and Raj compete for her, and Leonard tricks Sheldon into policing her genetic future until Missy forces him to back off. She turns down Leonard and Howard; Raj, on a trial drug, nearly succeeds until it wears off.",
+  "secondary": [
+   "Raj joins a clinical trial for social anxiety medication",
+   "Penny rescues Missy from the guys' attention"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "missy-cooper"
+  ],
+  "interactions": [
+   "Missy recalls Sheldon turning her Easy-Bake Oven into a furnace",
+   "Sheldon rules each friend unfit",
+   "Missy kicks Sheldon in the groin to settle it",
+   "Howard tries magic tricks"
+  ],
+  "relationships": [
+   "Missy is receptive to Raj",
+   "Leonard settles a rivalry by Wii boxing",
+   "Missy says she is proud of her brother"
+  ],
+  "emotional": [
+   "Sheldon is offended that Missy calls him a rocket scientist",
+   "Raj is defeated when his voice fails"
+  ],
+  "decisions": [
+   "Leonard invites Missy to stay",
+   "Sheldon concedes she may date whom she likes"
+  ],
+  "science": [
+   "Large Hadron Collider black-hole fears",
+   "Social anxiety drug trial",
+   "Genetic reasoning about offspring",
+   "Ceramic substrates for circuits"
+  ],
+  "pop_culture": [
+   "Wii boxing",
+   "Superman underwear",
+   "Kama Sutra",
+   "Disneyland"
+  ],
+  "running_jokes": [
+   "Raj's mutism and workarounds",
+   "Howard's passes",
+   "Sheldon's low opinion of friends as partners"
+  ],
+  "objects_locations": [
+   "Sheldon's office",
+   "Estate papers",
+   "Nail salon",
+   "Golden Gate bridge decor in Sheldon's room"
+  ],
+  "continuity": [
+   "Missy first mentioned in S01E01",
+   "Returns by voice in S07E11 and at the wedding in S11E24",
+   "Howard's hoped-for shuttle trip happens in S05",
+   "Alternate title 'The Shiksa Indeterminacy' used abroad"
+  ],
+  "contradictions": [
+   "Young Sheldon has the twins share a room until 12, against a robot to keep her out at 8 (wiki note)",
+   "Leonard calls Sheldon the man of the family despite an older brother (wiki note)"
+  ],
+  "consequences": [
+   "Sheldon loses the right to vet Missy's dates"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Twin sister Missy calls him Shelly",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "At 8 rebuilt Missy's Easy-Bake Oven into a furnace for making circuits for a guard robot",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Had imaginary colleagues, not friends, as a child",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Resents being called a rocket scientist",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "missy-cooper",
+    "fact": "Twin sister; came for a friend's wedding at Disneyland; handles Sheldon with a kick",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Lactose intolerant; wears Superman underwear",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "missy-cooper",
+    "why": "First appearance"
+   },
+   {
+    "character": "raj",
+    "why": "Second method (medication) for talking to women"
+   }
+  ]
+ },
+ {
+  "id": "S01E16",
+  "season": 1,
+  "episode": 16,
+  "number": 16,
+  "title": "The Peanut Reaction",
+  "air_date": "2008-05-12",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Bill Prady & Lee Aronsohn; Teleplay: Dave Goetsch & Steven Molaro",
+  "us_viewers_millions": "7.79",
+  "production_code": "3T6615",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny learns Leonard has never had a birthday party and organizes a surprise one, blackmailing Sheldon to cooperate. Howard must keep Leonard away, fakes a peanut reaction, and then really eats the bar when Sheldon's shopping overruns. Leonard misses the party, but Penny gives him a birthday kiss.",
+  "secondary": [
+   "Sheldon ends up serving customers at an electronics store while choosing a router",
+   "Sheldon and Raj play a Tetris and arm-wrestling hybrid"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "althea-davis",
+   "dan"
+  ],
+  "interactions": [
+   "Penny threatens to draw on Sheldon's mint comics",
+   "Penny bribes Howard with tips about her friends",
+   "Raj sings drunk and shirtless"
+  ],
+  "relationships": [
+   "Penny goes to real effort for Leonard",
+   "Howard risks his health for Leonard's surprise",
+   "Penny kisses Leonard, this time sober"
+  ],
+  "emotional": [
+   "Leonard's parties-free childhood moves Penny",
+   "Sheldon recalls his own birthdays as scarring"
+  ],
+  "decisions": [
+   "Penny plans the party over Sheldon's objections",
+   "Howard deliberately eats peanuts"
+  ],
+  "science": [
+   "Horoscopes dismissed as pseudoscience",
+   "Severe peanut allergy"
+  ],
+  "pop_culture": [
+   "Tetris",
+   "Blade Runner screening with extra seconds",
+   "Halo",
+   "Cyndi Lauper's 'True Colors'"
+  ],
+  "running_jokes": [
+   "Sheldon on gift-giving",
+   "Astrology arguments",
+   "Secret knocks",
+   "Sheldon mistaken for store staff"
+  ],
+  "objects_locations": [
+   "Cheesecake Factory",
+   "Electronics store",
+   "Hospital emergency room (nurse Althea)",
+   "Router gift",
+   "Weak '1234' store password"
+  ],
+  "continuity": [
+   "Althea Davis from the sperm bank in S01E01 reappears as ER nurse",
+   "Penny later calls this kiss the official first one (over S01E06)",
+   "Penny's horoscope interest from S01E01"
+  ],
+  "contradictions": [
+   "Penny calls Sheldon a Taurus; S08E16 has him as a Pisces, which she had not expected"
+  ],
+  "consequences": [
+   "Second Leonard-Penny kiss"
+  ],
+  "character_info": [
+   {
+    "character": "leonard",
+    "fact": "Never had a birthday party; his mother celebrated only achievements",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Has a Halo rival from Copenhagen",
+    "class": "STRONGLY SUPPORTED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "At 12 wanted a titanium centrifuge and got a motorized dirt bike",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Views his own childhood birthday parties as traumatic",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Severe peanut allergy; swells up after a peanut bar",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Believes in horoscopes and organizes a surprise party",
+    "class": "CONFIRMED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "First planned birthday party and sober kiss from Penny"
+   },
+   {
+    "character": "howard",
+    "why": "Deliberately triggers his allergy for a friend"
+   }
+  ]
+ },
+ {
+  "id": "S01E17",
+  "season": 1,
+  "episode": 17,
+  "number": 17,
+  "title": "The Tangerine Factor",
+  "air_date": "2008-05-19",
+  "director": "Mark Cendrowski",
+  "writer": "Story: Chuck Lorre & Bill Prady; Teleplay: Lee Aronsohn & Steven Molaro",
+  "us_viewers_millions": "7.34",
+  "production_code": "3T6616",
+  "status": "summary",
+  "sources": [
+   "tvmaze",
+   "wp-s01",
+   "fandom-episodes"
+  ],
+  "confidence": "high",
+  "main_story": "Penny dumps Mike for blogging about their sex life; Leonard's sympathetic counsel sends her back, only to find Mike with another woman. Leonard then asks her out and she accepts. Both fear ruining the friendship, Sheldon offers Schrödinger's cat, and a kiss convinces Penny the cat is alive.",
+  "secondary": [
+   "Sheldon learns Mandarin from Howard to accuse Szechuan Palace of using oranges in tangerine chicken, and confronts the owner"
+  ],
+  "characters": [
+   "sheldon",
+   "leonard",
+   "penny",
+   "howard",
+   "raj",
+   "chen"
+  ],
+  "interactions": [
+   "Penny throws Mike's iPod from the guys' window",
+   "Penny consults Sheldon in her apartment",
+   "Chen nearly calls the police on Sheldon"
+  ],
+  "relationships": [
+   "Penny and Mike break up",
+   "First official Leonard-Penny date",
+   "Both consult Sheldon as go-between"
+  ],
+  "emotional": [
+   "Penny doubts her taste in men",
+   "Leonard fears losing his one chance",
+   "Penny worries about losing a friend"
+  ],
+  "decisions": [
+   "Leonard asks 'what about me?' and Penny says yes",
+   "Both go ahead despite doubts"
+  ],
+  "science": [
+   "Schrödinger's cat and the Copenhagen interpretation",
+   "Amygdala versus neocortex in speech",
+   "Tangerine versus orange"
+  ],
+  "pop_culture": [
+   "Scooby-Doo villains",
+   "Fantasia's dancing hippos",
+   "Through the Looking-Glass",
+   "Talisman board game",
+   "Helen of Troy"
+  ],
+  "running_jokes": [
+   "Sheldon choosing a seat in an unfamiliar room",
+   "Sheldon's restaurant grievance",
+   "Howard hunting for the sex blog"
+  ],
+  "objects_locations": [
+   "Szechuan Palace",
+   "Mike's smashed iPod",
+   "Caltech cafeteria",
+   "Penny's apartment"
+  ],
+  "continuity": [
+   "Mike introduced in S01E14",
+   "Schrödinger's cat recalled in S02E02 and later",
+   "Szechuan Palace returns in S03",
+   "Season finale; date aftermath opens season 2"
+  ],
+  "contradictions": [
+   "Penny's window-throwing uses 4A although her own flat faces the entrance (wiki goof)"
+  ],
+  "consequences": [
+   "Leonard and Penny start dating"
+  ],
+  "character_info": [
+   {
+    "character": "sheldon",
+    "fact": "Takes Mandarin lessons just to dispute a chicken dish; speaks it very badly",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Needs to assess cushions, airflow and light before picking a seat elsewhere",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "sheldon",
+    "fact": "Insists 'nauseous' is wrong for 'nauseated'",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "penny",
+    "fact": "Comforts herself with ice cream and chocolate sauce",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "leonard",
+    "fact": "Tolerates only small amounts of non-fat ice cream",
+    "class": "CONFIRMED"
+   },
+   {
+    "character": "howard",
+    "fact": "Speaks Mandarin well enough to teach it",
+    "class": "STRONGLY SUPPORTED"
+   }
+  ],
+  "key_for": [
+   {
+    "character": "leonard",
+    "why": "First date with Penny"
+   },
+   {
+    "character": "penny",
+    "why": "Accepts a date with Leonard"
+   },
+   {
+    "character": "sheldon",
+    "why": "Schrödinger's cat advice"
+   }
+  ]
+ }
+]
