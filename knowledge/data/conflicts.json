@@ -1484,5 +1484,47 @@
    "looper-why-ending",
    "tvline-ending-reactions"
   ]
+ },
+ {
+  "id": "C117",
+  "topic": "Director of S01E04",
+  "versions": [
+   "Wikipedia and fan wiki: Mark Cendrowski",
+   "Episode guide: Bob Koherr"
+  ],
+  "status": "source disagreement",
+  "sources": [
+   "wp-s01",
+   "fandom-episodes",
+   "tbbt-guide"
+  ]
+ },
+ {
+  "id": "C118",
+  "topic": "Director of S03E16",
+  "versions": [
+   "Wikipedia and fan wiki: Peter Chakos",
+   "Episode guide: Mark Cendrowski"
+  ],
+  "status": "source disagreement",
+  "sources": [
+   "wp-s03",
+   "fandom-episodes",
+   "tbbt-guide"
+  ]
+ },
+ {
+  "id": "C119",
+  "topic": "Writers of S06E12",
+  "versions": [
+   "Wikipedia: Jim Reynolds (story), Steven Molaro (teleplay)",
+   "Fan wiki and episode guide: longer credit, used in the record"
+  ],
+  "status": "source disagreement",
+  "sources": [
+   "wp-s06",
+   "fandom-episodes",
+   "tbbt-guide"
+  ]
  }
 ]
